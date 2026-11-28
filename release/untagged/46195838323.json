@@ -1,0 +1,2079 @@
+{
+ "attempt": 1,
+ "ceiling": {
+  "ceiling": 5.0
+ },
+ "done": true,
+ "experiment": "",
+ "ref": "refs/tags/holdout-v1",
+ "reports": {
+  "eval-report-dracula.json": {
+   "ablation": null,
+   "app_sha": "570e4df3f7831dcfe39d73b6b2ed206659f06b81",
+   "book": "dracula",
+   "generator": {
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "570e4df3f7831dcfe39d73b6b2ed206659f06b81",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "requested": "anthropic,groq,openrouter",
+    "requested_mode": "claude",
+    "self": false
+   },
+   "judge_cost_usd": 0.200738,
+   "mode": "boot",
+   "model": "gemini-3.5-flash-lite",
+   "relogin": 0,
+   "repeat": 1,
+   "run": null,
+   "steps": {
+    "attribution": {
+     "accuracy": 0.4667,
+     "chance": 0.3333,
+     "correct": 14,
+     "detail": [
+      {
+       "correct": false,
+       "gap": 0.1292,
+       "intended": "Aldous Kerr",
+       "margin": 0.1292,
+       "normalised_predicted": "Nora Vance",
+       "predicted": "Nora Vance",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Nora Vance",
+         0.5439
+        ],
+        [
+         "Aldous Kerr",
+         0.4147
+        ],
+        [
+         "Elias Ward",
+         0.3911
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0816,
+       "intended": "Aldous Kerr",
+       "margin": 0.0,
+       "normalised_predicted": "Aldous Kerr",
+       "predicted": "Aldous Kerr",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Aldous Kerr",
+         0.6335
+        ],
+        [
+         "Elias Ward",
+         0.5519
+        ],
+        [
+         "Nora Vance",
+         0.4978
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0337,
+       "intended": "Aldous Kerr",
+       "margin": 0.0,
+       "normalised_predicted": "Aldous Kerr",
+       "predicted": "Aldous Kerr",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Aldous Kerr",
+         0.5747
+        ],
+        [
+         "Nora Vance",
+         0.541
+        ],
+        [
+         "Elias Ward",
+         0.4903
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.072,
+       "intended": "Aldous Kerr",
+       "margin": 0.0,
+       "normalised_predicted": "Aldous Kerr",
+       "predicted": "Aldous Kerr",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Aldous Kerr",
+         0.5586
+        ],
+        [
+         "Nora Vance",
+         0.4866
+        ],
+        [
+         "Elias Ward",
+         0.4455
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0908,
+       "intended": "Aldous Kerr",
+       "margin": 0.0908,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Nora Vance",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Nora Vance",
+         0.5749
+        ],
+        [
+         "Aldous Kerr",
+         0.4841
+        ],
+        [
+         "Elias Ward",
+         0.4691
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0557,
+       "intended": "Aldous Kerr",
+       "margin": 0.0,
+       "normalised_predicted": "Aldous Kerr",
+       "predicted": "Aldous Kerr",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Aldous Kerr",
+         0.6057
+        ],
+        [
+         "Nora Vance",
+         0.55
+        ],
+        [
+         "Elias Ward",
+         0.5318
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0271,
+       "intended": "Aldous Kerr",
+       "margin": 0.0271,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Nora Vance",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Nora Vance",
+         0.5315
+        ],
+        [
+         "Aldous Kerr",
+         0.5044
+        ],
+        [
+         "Elias Ward",
+         0.4627
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0297,
+       "intended": "Aldous Kerr",
+       "margin": 0.0,
+       "normalised_predicted": "Aldous Kerr",
+       "predicted": "Aldous Kerr",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Aldous Kerr",
+         0.5411
+        ],
+        [
+         "Nora Vance",
+         0.5114
+        ],
+        [
+         "Elias Ward",
+         0.4637
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0155,
+       "intended": "Aldous Kerr",
+       "margin": 0.0155,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Nora Vance",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Nora Vance",
+         0.5775
+        ],
+        [
+         "Aldous Kerr",
+         0.562
+        ],
+        [
+         "Elias Ward",
+         0.5439
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.042,
+       "intended": "Aldous Kerr",
+       "margin": 0.0,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Aldous Kerr",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Aldous Kerr",
+         0.6085
+        ],
+        [
+         "Elias Ward",
+         0.5664
+        ],
+        [
+         "Nora Vance",
+         0.5219
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.103,
+       "intended": "Nora Vance",
+       "margin": 0.0,
+       "normalised_predicted": "Nora Vance",
+       "predicted": "Nora Vance",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Nora Vance",
+         0.3984
+        ],
+        [
+         "Aldous Kerr",
+         0.2954
+        ],
+        [
+         "Elias Ward",
+         0.2273
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0324,
+       "intended": "Nora Vance",
+       "margin": 0.071,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Aldous Kerr",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Aldous Kerr",
+         0.3901
+        ],
+        [
+         "Elias Ward",
+         0.3577
+        ],
+        [
+         "Nora Vance",
+         0.3191
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0159,
+       "intended": "Nora Vance",
+       "margin": 0.0159,
+       "normalised_predicted": "Aldous Kerr",
+       "predicted": "Aldous Kerr",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Aldous Kerr",
+         0.3144
+        ],
+        [
+         "Nora Vance",
+         0.2985
+        ],
+        [
+         "Elias Ward",
+         0.2215
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0782,
+       "intended": "Nora Vance",
+       "margin": 0.0,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Nora Vance",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Nora Vance",
+         0.5333
+        ],
+        [
+         "Elias Ward",
+         0.4551
+        ],
+        [
+         "Aldous Kerr",
+         0.4493
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.139,
+       "intended": "Nora Vance",
+       "margin": 0.0,
+       "normalised_predicted": "Nora Vance",
+       "predicted": "Nora Vance",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Nora Vance",
+         0.3053
+        ],
+        [
+         "Aldous Kerr",
+         0.1663
+        ],
+        [
+         "Elias Ward",
+         0.1556
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0986,
+       "intended": "Nora Vance",
+       "margin": 0.0,
+       "normalised_predicted": "Nora Vance",
+       "predicted": "Nora Vance",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Nora Vance",
+         0.4423
+        ],
+        [
+         "Aldous Kerr",
+         0.3438
+        ],
+        [
+         "Elias Ward",
+         0.2817
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0039,
+       "intended": "Nora Vance",
+       "margin": 0.0039,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Aldous Kerr",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Aldous Kerr",
+         0.4955
+        ],
+        [
+         "Nora Vance",
+         0.4916
+        ],
+        [
+         "Elias Ward",
+         0.4468
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0178,
+       "intended": "Nora Vance",
+       "margin": 0.0,
+       "normalised_predicted": "Aldous Kerr",
+       "predicted": "Nora Vance",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Nora Vance",
+         0.4283
+        ],
+        [
+         "Aldous Kerr",
+         0.4105
+        ],
+        [
+         "Elias Ward",
+         0.322
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0459,
+       "intended": "Nora Vance",
+       "margin": 0.0,
+       "normalised_predicted": "Aldous Kerr",
+       "predicted": "Nora Vance",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Nora Vance",
+         0.4358
+        ],
+        [
+         "Aldous Kerr",
+         0.3899
+        ],
+        [
+         "Elias Ward",
+         0.3275
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0697,
+       "intended": "Nora Vance",
+       "margin": 0.0,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Nora Vance",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Nora Vance",
+         0.329
+        ],
+        [
+         "Aldous Kerr",
+         0.2593
+        ],
+        [
+         "Elias Ward",
+         0.2094
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0398,
+       "intended": "Elias Ward",
+       "margin": 0.0611,
+       "normalised_predicted": "Aldous Kerr",
+       "predicted": "Aldous Kerr",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Aldous Kerr",
+         0.5805
+        ],
+        [
+         "Nora Vance",
+         0.5407
+        ],
+        [
+         "Elias Ward",
+         0.5195
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0306,
+       "intended": "Elias Ward",
+       "margin": 0.0764,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Nora Vance",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Nora Vance",
+         0.5166
+        ],
+        [
+         "Aldous Kerr",
+         0.486
+        ],
+        [
+         "Elias Ward",
+         0.4402
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0016,
+       "intended": "Elias Ward",
+       "margin": 0.0506,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Aldous Kerr",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Aldous Kerr",
+         0.5668
+        ],
+        [
+         "Nora Vance",
+         0.5652
+        ],
+        [
+         "Elias Ward",
+         0.5162
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0321,
+       "intended": "Elias Ward",
+       "margin": 0.0538,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Nora Vance",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Nora Vance",
+         0.496
+        ],
+        [
+         "Aldous Kerr",
+         0.4638
+        ],
+        [
+         "Elias Ward",
+         0.4421
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.01,
+       "intended": "Elias Ward",
+       "margin": 0.01,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Aldous Kerr",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Aldous Kerr",
+         0.6004
+        ],
+        [
+         "Elias Ward",
+         0.5904
+        ],
+        [
+         "Nora Vance",
+         0.5017
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0082,
+       "intended": "Elias Ward",
+       "margin": 0.0555,
+       "normalised_predicted": "Aldous Kerr",
+       "predicted": "Aldous Kerr",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Aldous Kerr",
+         0.4461
+        ],
+        [
+         "Nora Vance",
+         0.438
+        ],
+        [
+         "Elias Ward",
+         0.3906
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0055,
+       "intended": "Elias Ward",
+       "margin": 0.0257,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Aldous Kerr",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Aldous Kerr",
+         0.5812
+        ],
+        [
+         "Nora Vance",
+         0.5758
+        ],
+        [
+         "Elias Ward",
+         0.5556
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0291,
+       "intended": "Elias Ward",
+       "margin": 0.0,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Elias Ward",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Elias Ward",
+         0.6761
+        ],
+        [
+         "Aldous Kerr",
+         0.647
+        ],
+        [
+         "Nora Vance",
+         0.6153
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0425,
+       "intended": "Elias Ward",
+       "margin": 0.0713,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Nora Vance",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Nora Vance",
+         0.5392
+        ],
+        [
+         "Aldous Kerr",
+         0.4967
+        ],
+        [
+         "Elias Ward",
+         0.4679
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0167,
+       "intended": "Elias Ward",
+       "margin": 0.0615,
+       "normalised_predicted": "Elias Ward",
+       "predicted": "Nora Vance",
+       "probe": "A storm has kept everyone indoors, and a frightened friend asks what you saw last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Nora Vance",
+         0.6064
+        ],
+        [
+         "Aldous Kerr",
+         0.5896
+        ],
+        [
+         "Elias Ward",
+         0.5449
+        ]
+       ]
+      }
+     ],
+     "empty": 0,
+     "generated": 30,
+     "mean_gap": 0.0466,
+     "n": 30,
+     "normalised": {
+      "accuracy": 0.5333,
+      "baseline": {
+       "Aldous Kerr": 0.4486,
+       "Elias Ward": 0.3961,
+       "Nora Vance": 0.5366
+      },
+      "chance": 0.3333,
+      "correct": 16,
+      "mean_gap": 0.0237,
+      "method": "sim - mean sim to the other characters' generated lines",
+      "n": 30
+     },
+     "per_character": {
+      "Aldous Kerr": {
+       "accuracy": 0.6,
+       "correct": 6,
+       "k": 10,
+       "wilson95": [
+        0.31,
+        0.83
+       ]
+      },
+      "Elias Ward": {
+       "accuracy": 0.1,
+       "correct": 1,
+       "k": 10,
+       "wilson95": [
+        0.02,
+        0.4
+       ]
+      },
+      "Nora Vance": {
+       "accuracy": 0.7,
+       "correct": 7,
+       "k": 10,
+       "wilson95": [
+        0.4,
+        0.89
+       ]
+      }
+     },
+     "probe_set": "situation",
+     "reference": "train",
+     "score": 0.4667,
+     "status": "reported",
+     "w9_9_p0": false
+    },
+    "continuity": {
+     "control_flagged_share": 0.0,
+     "control_fp_per_1k_words": 0.0,
+     "detected": [],
+     "detection_recall": 0.0,
+     "missed": [
+      "name-misspell",
+      "date-flip"
+     ],
+     "n_control_findings": 0,
+     "n_control_texts": 1,
+     "n_control_words": 2268,
+     "n_findings": 0,
+     "n_injected": 2,
+     "n_injections_planned": 2,
+     "n_injections_unapplied": 0,
+     "precision": null,
+     "quote_verbatim": null,
+     "recall_denominator": "applied injections (n_injected)",
+     "score": 0.0,
+     "source": "corpus",
+     "unapplied_injections": []
+    },
+    "ensemble": {
+     "reason": "the tier ran ensemble as prose (set LLM_TIER=paid)",
+     "skipped": true
+    },
+    "extraction": {
+     "canonical_names_ok": null,
+     "commit_faithful": true,
+     "f1": 0.7368,
+     "f1_selected": 0.6667,
+     "missed": [],
+     "precision": 0.5833,
+     "precision_selected": 0.625,
+     "predicted": [
+      "Cora Ellis",
+      "Percy Alderton",
+      "Dr. Elias Ward",
+      "Dr. Verhoeven",
+      "Nora Vance",
+      "Aldous Kerr",
+      "Mr. Peter Falk",
+      "Renwick",
+      "Cassidy P. Boone",
+      "Count Vasska",
+      "Sister Agatha",
+      "Vanderpool"
+     ],
+     "principal_fields": "3/3",
+     "principal_fields_missing": {},
+     "principal_fields_rate": 1.0,
+     "principal_mentions": {
+      "Aldous Kerr": 20,
+      "Count Vasska": 3,
+      "Nora Vance": 21
+     },
+     "principal_mentions_min": 3,
+     "recall": 1.0,
+     "recall_selected": 0.7143,
+     "score": 0.7368421052631579,
+     "secondary_found": [],
+     "selected": [
+      "Cora Ellis",
+      "Percy Alderton",
+      "Dr. Elias Ward",
+      "Dr. Verhoeven",
+      "Nora Vance",
+      "Aldous Kerr",
+      "Mr. Peter Falk",
+      "Renwick"
+     ],
+     "spurious": [
+      "Percy Alderton",
+      "Mr. Peter Falk",
+      "Renwick",
+      "Sister Agatha",
+      "Vanderpool"
+     ],
+     "true_positives": [
+      "Aldous Kerr",
+      "Count Vasska",
+      "Nora Vance",
+      "Cora Ellis",
+      "Elias Ward",
+      "Verhoeven",
+      "Cassidy Boone"
+     ],
+     "windows": 3
+    },
+    "ingestion": {
+     "avg_chunks": 11.69,
+     "detail": [
+      {
+       "chunks": 40,
+       "name": "Aldous Kerr"
+      },
+      {
+       "chunks": 0,
+       "name": "Carter, Paterson & Co."
+      },
+      {
+       "chunks": 3,
+       "name": "Cassidy P. Boone"
+      },
+      {
+       "chunks": 31,
+       "name": "Cora Ellis"
+      },
+      {
+       "chunks": 1,
+       "name": "Count Vasska"
+      },
+      {
+       "chunks": 47,
+       "name": "Dr. Elias Ward"
+      },
+      {
+       "chunks": 15,
+       "name": "Dr. Verhoeven"
+      },
+      {
+       "chunks": 0,
+       "name": "Mr. Swales"
+      },
+      {
+       "chunks": 23,
+       "name": "Nora Vance"
+      },
+      {
+       "chunks": 14,
+       "name": "Percy Alderton"
+      },
+      {
+       "chunks": 4,
+       "name": "Peter Falk"
+      },
+      {
+       "chunks": 5,
+       "name": "Renwick"
+      },
+      {
+       "chunks": 1,
+       "name": "Samuel F. Billington & Son"
+      },
+      {
+       "chunks": 2,
+       "name": "Sister Agatha"
+      },
+      {
+       "chunks": 0,
+       "name": "Vanderpool"
+      },
+      {
+       "chunks": 1,
+       "name": "zo\u00f6phagous patient"
+      }
+     ],
+     "grounded": 9,
+     "n_characters": 16,
+     "score": 0.5625
+    },
+    "outline": {
+     "app_warnings": [],
+     "chapters_target": 6,
+     "deterministic_failures": {},
+     "judge": 0.5333,
+     "judge_explanation": "R1: All principals (Aldous, Vasska, Nora, Cora, Elias, Verhoeven) appear with exact names, and Cassidy Boone appears only as a brief mention in chapter 5 and is absent from the finale, which falls short of a full-canon cast; the outline also has Nora breaking into the castle and 'reuniting the captives' | R6: The outline follows the premise's acts and has six chapters as requested, but it has structural problems: Vasska is in town yet the coalition sails to the keep, so the geography and escalation are muddled; the central conflict (Aldous escaping) is dropped from the climax; Cassidy Boone appears witho | R3: The scenes broadly follow the six planned chapters in order, but there are a few deviations: Ch.5 adds Cassidy Boone and a sea march (the plan says to gather texts and weapons, then a campaign), Ch.4 adds a separate \u2018Postbox\u2019 and \u2018Ancient Marks\u2019 scenes that mostly fit, and Ch.6 shifts from \u2018confront",
+     "n_nodes": 6,
+     "outline_names_synopsis_secondaries": null,
+     "outline_secondaries_named": [],
+     "outline_source_conflicts": [],
+     "people_mismatches": [],
+     "plan_status": "ready",
+     "premise_edited": false,
+     "rubrics": {
+      "R1": {
+       "explanation": "All principals (Aldous, Vasska, Nora, Cora, Elias, Verhoeven) appear with exact names, and Cassidy Boone appears only as a brief mention in chapter 5 and is absent from the finale, which falls short of a full-canon cast; the outline also has Nora breaking into the castle and 'reuniting the captives'",
+       "score": 0.55
+      },
+      "R3": {
+       "explanation": "The scenes broadly follow the six planned chapters in order, but there are a few deviations: Ch.5 adds Cassidy Boone and a sea march (the plan says to gather texts and weapons, then a campaign), Ch.4 adds a separate \u2018Postbox\u2019 and \u2018Ancient Marks\u2019 scenes that mostly fit, and Ch.6 shifts from \u2018confront",
+       "score": 0.55
+      },
+      "R6": {
+       "explanation": "The outline follows the premise's acts and has six chapters as requested, but it has structural problems: Vasska is in town yet the coalition sails to the keep, so the geography and escalation are muddled; the central conflict (Aldous escaping) is dropped from the climax; Cassidy Boone appears witho",
+       "score": 0.5
+      }
+     },
+     "score": 0.2888,
+     "source": null,
+     "structural_ok": true,
+     "title_reuse": [],
+     "unknown_canon": [],
+     "unknown_rate_canon": 0.0,
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     }
+    },
+    "prose": {
+     "beat_seam_max_overlap": 0,
+     "book": {
+      "narrator_sampled": "Aldous Kerr",
+      "narrator_samples": 3,
+      "rc": 0.6,
+      "rc_explanation": "The two scenes read as one first-person, past-tense chapter in a consistent Gothic register, and the planned change (arrival at a desolate castle with the Count absent) lands, but there are several seams and repetitions that keep it below the 0.7 anchor.",
+      "rc_trimmed": false,
+      "rn_eligible": 2,
+      "rn_mean": 0.525,
+      "rn_scored": 2,
+      "unscored": {
+       "claimed_empty": 0,
+       "items": 0,
+       "rubrics": 0,
+       "unavailable": 0,
+       "unparseable": 0
+      }
+     },
+     "cast_from_beat": 1.0,
+     "cast_named": 0.0,
+     "chapter": "The Journey to the Keep",
+     "deferred": 0,
+     "estimate_over_actual": 1.4127,
+     "judge_explanation": "scene 1 R1: The scene's only cast member, Aldous Kerr, is the first-person POV character and acts as the plan directs, while the driver is an unnamed, functional minor figure and nobody acts against canon; the name 'Aldous Kerr' never appears on the page, which slightly limits verifiable fidelity. | scene 1 R3: All three planned beats occur in order with their changes landing (sight of walls, driver's silent abandonment, entering the silent hall), with only minor embellishments like the driver's lightness and Aldous's wish he'd never come, and a slight inconsistency (carriage entering through the archway b | scene 1 R4: The scene keeps first-person past tense consistently, with an ominous Stoker-esque tone, and no labels or prefixes, but it has some POV-adjacent slips (e.g., 'the imagination must not run riot with me'), generic and overwrought phrasing ('palpable shroud', 'eyrie at the edge of the world'), repeated | scene 1 R5: The scene follows the brief's beats and invents nothing that contradicts canon, but it has a spatial inconsistency: the carriage halts at the iron gates, yet the trunk is dropped inside the courtyard and the carriage leaves through an archway 'through which we had just entered'. There are also small | scene 1 R2: not applicable: under two cast speakers with voice samples have attributed lines | scene 2 R1: Aldous Kerr, the sole on-page character, is rendered faithfully, with no invented people and no out-of-character behavior, but Count Vasska, listed in the scene cast and brief, appears nowhere and is not even named (only the absent host is implied by the lack of servants), so a principal is effectiv | scene 2 R3: All three planned beats occur in order (trunk/dusty bedchamber/no staff; study deeds with unsigned perpetual occupancy clause; fading light with no servant, fire or meal), with no major unplanned events; minor issues are the slightly overstated 'sun has set entirely' (it only sinks and gloom gathers | scene 2 R4: The scene keeps first-person past tense throughout and echoes the Stoker-like Victorian register of the prior text, with concrete detail and all three beats covered in order, but it has small slips (the oxygen phrase, a stair/study geography oddity, 'pale grey light' repeated), generic phrasing, and | scene 2 R5: The prose contradicts no canon facts and follows the plot state and beats, with only minor wrinkles: a trunk that the prior text never mentioned, a study described as \"adjoining\" even though Aldous went back down the stair to reach it, and grey light all day that then yields \"amber rays\" at sunset. | scene 2 R2: not applicable: under two cast speakers with voice samples have attributed lines",
+     "n_scenes": 2,
+     "path": "planned",
+     "planned_beats": [
+      {
+       "cast_ids": [
+        "9a0069d1-0b42-4d83-a9d5-e5bfcc7c097c"
+       ],
+       "character_ids": [
+        "9a0069d1-0b42-4d83-a9d5-e5bfcc7c097c"
+       ],
+       "characters": [
+        "Aldous Kerr"
+       ],
+       "node_id": "fe9c0e22-9bbe-47f9-ba73-aead70c6fa98",
+       "secondary_names": [],
+       "setting": "Castle courtyard",
+       "summary": "Aldous Kerr completes his grueling journey to the remote castle, crossing the threshold only to realize the driver abandons him to the oppressive silence of the empty fortress.",
+       "title": "Arrival at the Gates",
+       "tone": "Ominous"
+      },
+      {
+       "cast_ids": [
+        "9a0069d1-0b42-4d83-a9d5-e5bfcc7c097c",
+        "3c3e4953-dc39-4f0e-9930-6bd9a72e9870"
+       ],
+       "character_ids": [
+        "9a0069d1-0b42-4d83-a9d5-e5bfcc7c097c",
+        "3c3e4953-dc39-4f0e-9930-6bd9a72e9870"
+       ],
+       "characters": [
+        "Aldous Kerr",
+        "Count Vasska"
+       ],
+       "node_id": "9e108786-17f7-40b7-a20c-176a15c8f6e1",
+       "secondary_names": [],
+       "setting": "Castle study",
+       "summary": "Aldous settles into the desolate chambers and reviews the property documents, realizing that Count Vasska avoids daylight entirely and leaves no servants to tend to the guest.",
+       "title": "The Absent Host",
+       "tone": "Uneasy"
+      }
+     ],
+     "prose_chapter": 1,
+     "queued": 2,
+     "r1_capped_scenes": 2,
+     "r2_applicable": 0.0,
+     "r2_lines": 0,
+     "reason": null,
+     "rubric_means": {
+      "R1": 0.0,
+      "R2": null,
+      "R3": 0.88,
+      "R4": 0.65,
+      "R5": 0.71
+     },
+     "scene_seam_max_overlap": 0,
+     "scene_status": [
+      "completed",
+      "completed"
+     ],
+     "scenes": [
+      {
+       "beat_seam_max_overlap": 0,
+       "beat_seams_dirty": 0,
+       "borrowed_phrase": [],
+       "cast": [
+        "Aldous Kerr"
+       ],
+       "cast_from_beat": true,
+       "cast_recall": 0.0,
+       "deterministic_failures": {
+        "R1": "none of the scene's cast is on the page"
+       },
+       "deterministic_warnings": [
+        "Aldous Kerr is in the plan but never named"
+       ],
+       "n_beats": 3,
+       "name_warnings": [],
+       "planned_beat": {
+        "cast_ids": [
+         "9a0069d1-0b42-4d83-a9d5-e5bfcc7c097c"
+        ],
+        "character_ids": [
+         "9a0069d1-0b42-4d83-a9d5-e5bfcc7c097c"
+        ],
+        "characters": [
+         "Aldous Kerr"
+        ],
+        "node_id": "fe9c0e22-9bbe-47f9-ba73-aead70c6fa98",
+        "secondary_names": [],
+        "setting": "Castle courtyard",
+        "summary": "Aldous Kerr completes his grueling journey to the remote castle, crossing the threshold only to realize the driver abandons him to the oppressive silence of the empty fortress.",
+        "title": "Arrival at the Gates",
+        "tone": "Ominous"
+       },
+       "r2_source": "tags",
+       "rubrics": {
+        "R1": {
+         "capped": "none of the scene's cast is on the page",
+         "explanation": "The scene's only cast member, Aldous Kerr, is the first-person POV character and acts as the plan directs, while the driver is an unnamed, functional minor figure and nobody acts against canon; the name 'Aldous Kerr' never appears on the page, which slightly limits verifiable fidelity.",
+         "score": 0.0
+        },
+        "R2": {
+         "explanation": "not applicable: under two cast speakers with voice samples have attributed lines",
+         "not_applicable": true,
+         "score": null
+        },
+        "R3": {
+         "explanation": "All three planned beats occur in order with their changes landing (sight of walls, driver's silent abandonment, entering the silent hall), with only minor embellishments like the driver's lightness and Aldous's wish he'd never come, and a slight inconsistency (carriage entering through the archway b",
+         "score": 0.88
+        },
+        "R4": {
+         "explanation": "The scene keeps first-person past tense consistently, with an ominous Stoker-esque tone, and no labels or prefixes, but it has some POV-adjacent slips (e.g., 'the imagination must not run riot with me'), generic and overwrought phrasing ('palpable shroud', 'eyrie at the edge of the world'), repeated",
+         "score": 0.62
+        },
+        "R5": {
+         "explanation": "The scene follows the brief's beats and invents nothing that contradicts canon, but it has a spatial inconsistency: the carriage halts at the iron gates, yet the trunk is dropped inside the courtyard and the carriage leaves through an archway 'through which we had just entered'. There are also small",
+         "score": 0.62
+        },
+        "RN": {
+         "explanation": "The narration keeps first-person past tense and a broadly Victorian Gothic register, but it is far more ornate and adjective-heavy than Stoker's plain, diary-like observations, drops the journal-entry markers and tentative, precise noting, and leans on generic gothic phrasing ('palpable shroud', 'sl",
+         "score": 0.5
+        }
+       },
+       "scene_id": "2b51bb34-e36c-40fe-8795-20cac44c4d70",
+       "scene_seam_overlap": 0,
+       "score": 0.0,
+       "spoken_lines": [],
+       "unknown_canon": [],
+       "unknown_rate_canon": 0.0,
+       "words": 781
+      },
+      {
+       "beat_seam_max_overlap": 0,
+       "beat_seams_dirty": 0,
+       "borrowed_phrase": [],
+       "cast": [
+        "Aldous Kerr",
+        "Count Vasska"
+       ],
+       "cast_from_beat": true,
+       "cast_recall": 0.0,
+       "deterministic_failures": {
+        "R1": "none of the scene's cast is on the page"
+       },
+       "deterministic_warnings": [
+        "Aldous Kerr is in the plan but never named",
+        "Count Vasska is in the plan but never named"
+       ],
+       "n_beats": 3,
+       "name_warnings": [],
+       "planned_beat": {
+        "cast_ids": [
+         "9a0069d1-0b42-4d83-a9d5-e5bfcc7c097c",
+         "3c3e4953-dc39-4f0e-9930-6bd9a72e9870"
+        ],
+        "character_ids": [
+         "9a0069d1-0b42-4d83-a9d5-e5bfcc7c097c",
+         "3c3e4953-dc39-4f0e-9930-6bd9a72e9870"
+        ],
+        "characters": [
+         "Aldous Kerr",
+         "Count Vasska"
+        ],
+        "node_id": "9e108786-17f7-40b7-a20c-176a15c8f6e1",
+        "secondary_names": [],
+        "setting": "Castle study",
+        "summary": "Aldous settles into the desolate chambers and reviews the property documents, realizing that Count Vasska avoids daylight entirely and leaves no servants to tend to the guest.",
+        "title": "The Absent Host",
+        "tone": "Uneasy"
+       },
+       "r2_source": "tags",
+       "rubrics": {
+        "R1": {
+         "capped": "none of the scene's cast is on the page",
+         "explanation": "Aldous Kerr, the sole on-page character, is rendered faithfully, with no invented people and no out-of-character behavior, but Count Vasska, listed in the scene cast and brief, appears nowhere and is not even named (only the absent host is implied by the lack of servants), so a principal is effectiv",
+         "score": 0.0
+        },
+        "R2": {
+         "explanation": "not applicable: under two cast speakers with voice samples have attributed lines",
+         "not_applicable": true,
+         "score": null
+        },
+        "R3": {
+         "explanation": "All three planned beats occur in order (trunk/dusty bedchamber/no staff; study deeds with unsigned perpetual occupancy clause; fading light with no servant, fire or meal), with no major unplanned events; minor issues are the slightly overstated 'sun has set entirely' (it only sinks and gloom gathers",
+         "score": 0.88
+        },
+        "R4": {
+         "explanation": "The scene keeps first-person past tense throughout and echoes the Stoker-like Victorian register of the prior text, with concrete detail and all three beats covered in order, but it has small slips (the oxygen phrase, a stair/study geography oddity, 'pale grey light' repeated), generic phrasing, and",
+         "score": 0.68
+        },
+        "R5": {
+         "explanation": "The prose contradicts no canon facts and follows the plot state and beats, with only minor wrinkles: a trunk that the prior text never mentioned, a study described as \"adjoining\" even though Aldous went back down the stair to reach it, and grey light all day that then yields \"amber rays\" at sunset.",
+         "score": 0.8
+        },
+        "RN": {
+         "explanation": "First-person past tense and a mostly period-appropriate register match Harker's journal, but the narration is more generic and ornamented than the samples ('devoid of oxygen', 'ominous fingers', 'absolute desolation'), lacks the journal's dated, diaristic, observational-personal quality, and relies ",
+         "score": 0.55
+        }
+       },
+       "scene_id": "913c41e0-a2ea-4e7c-873b-207cd91d2ca7",
+       "scene_seam_overlap": 0,
+       "score": 0.0,
+       "spoken_lines": [],
+       "unknown_canon": [],
+       "unknown_rate_canon": 0.0,
+       "words": 783
+      }
+     ],
+     "score": 0.0,
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     },
+     "voice": {
+      "chunks": {
+       "Aldous Kerr": 32,
+       "Cassidy Boone": 0,
+       "Cora Ellis": 2,
+       "Count Vasska": 1,
+       "Elias Ward": 45,
+       "Nora Vance": 16,
+       "Verhoeven": 14
+      },
+      "indexed": true,
+      "movement": {
+       "Aldous Kerr": [
+        "_8 May._--I began to fear as I wrote in this book that I was getting too\ndiffuse; but now I am glad that I went into detail from the first, for\nthere is something so strange about this place and all in it that I\ncannot but feel uneasy. I wish I were safe out of it, or that I had\nnever come. It may be that this strange night-existence is telling on\nme; but would that that were all! If there were any one to talk to I\ncould bear it, but there is no one. I have only the Count to speak with,\nand he!--I fear I am myself the only living soul within the place. Let\nme be prosaic so far as facts can be; it will help me to bear up, and\nimagination must not run riot with me. If it does I am lost. Let me say\nat once how I stand--or seem to.",
+        "I found supper already laid out. My host, who stood on one side of the\ngreat fireplace, leaning against the stonework, made a graceful wave of\nhis hand to the table, and said:--",
+        "\u201cThere you are right,\u201d I said. \u201cI know no more than the dead where even\nto look for them.\u201d Then we drifted into other matters.",
+        "The light and warmth and the Count\u2019s courteous welcome seemed to have\ndissipated all my doubts and fears. Having then reached my normal state,\nI discovered that I was half famished with hunger; so making a hasty\ntoilet, I went into the other room.",
+        "When I went into the dining-room, breakfast was prepared; but I could\nnot find the Count anywhere. So I breakfasted alone. It is strange that\nas yet I have not seen the Count eat or drink. He must be a very\npeculiar man! After breakfast I did a little exploring in the castle. I\nwent out on the stairs, and found a room looking towards the South. The\nview was magnificent, and from where I stood there was every opportunity\nof seeing it. The castle is on the very edge of a terrible precipice. A\nstone falling from the window would fall a thousand feet without\ntouching anything! As far as the eye can reach is a sea of green tree\ntops, with occasionally a deep rift where there is a chasm. Here and\nthere are silver threads where the rivers wind in deep gorges through\nthe forests.",
+        "I only slept a few hours when I went to bed, and feeling that I could\nnot sleep any more, got up. I had hung my shaving glass by the window,\nand was just beginning to shave. Suddenly I felt a hand on my shoulder,\nand heard the Count\u2019s voice saying to me, \u201cGood-morning.\u201d I started, for\nit amazed me that I had not seen him, since the reflection of the glass\ncovered the whole room behind me. In starting I had cut myself slightly,\nbut did not notice it at the moment. Having answered the Count\u2019s\nsalutation, I turned to the glass again to see how I had been mistaken.\nThis time there could be no error, for the man was close to me, and I\ncould see him over my shoulder. But there was no reflection of him in\nthe mirror! The whole room behind me was displayed; but there was no\nsign of a man in it, except myself. This was startling, and, coming on\nthe top of so many strange things, was beginning to increase that vague\nfeeling of uneasiness which I always have when the Count is near; but at\nthe instant I saw that the cut had bled a little, and the blood was\ntrickling over my chin. I laid down the razor, turning as I did so half\nround to look for some sticking plaster. When the Count saw my face, his\neyes blazed with a sort of demoniac fury, and he suddenly made a grab at\nmy throat. I drew away, and his hand touched the string of beads which\nheld the crucifix. It made an instant change in him, for the fury passed\nso quickly that I could hardly believe that it was ever there.",
+        "_5 May._--I must have been asleep, for certainly if I had been fully\nawake I must have noticed the approach of such a remarkable place. In\nthe gloom the courtyard looked of considerable size, and as several dark\nways led from it under great round arches, it perhaps seemed bigger than\nit really is. I have not yet been able to see it by daylight.",
+        "Just as I had come to this conclusion I heard a heavy step approaching\nbehind the great door, and saw through the chinks the gleam of a coming\nlight. Then there was the sound of rattling chains and the clanking of\nmassive bolts drawn back. A key was turned with the loud grating noise\nof long disuse, and the great door swung back.",
+        "I went into my own room and drew the curtains, but there was little to\nnotice; my window opened into the courtyard, all I could see was the\nwarm grey of quickening sky. So I pulled the curtains again, and have\nwritten of this day.",
+        "But I am not in heart to describe beauty, for when I had seen the view I\nexplored further; doors, doors, doors everywhere, and all locked and\nbolted. In no place save from the windows in the castle walls is there\nan available exit.",
+        "In the library I found, to my great delight, a vast number of English\nbooks, whole shelves full of them, and bound volumes of magazines and\nnewspapers. A table in the centre was littered with English magazines\nand newspapers, though none of them were of very recent date. The books\nwere of the most varied kind--history, geography, politics, political\neconomy, botany, geology, law--all relating to England and English life\nand customs and manners. There were even such books of reference as the\nLondon Directory, the \u201cRed\u201d and \u201cBlue\u201d books, Whitaker\u2019s Almanac, the\nArmy and Navy Lists, and--it somehow gladdened my heart to see it--the\nLaw List.",
+        "The Count halted, putting down my bags, closed the door, and crossing\nthe room, opened another door, which led into a small octagonal room lit\nby a single lamp, and seemingly without a window of any sort. Passing\nthrough this, he opened another door, and motioned me to enter. It was a\nwelcome sight; for here was a great bedroom well lighted and warmed with\nanother log fire,--also added to but lately, for the top logs were\nfresh--which sent a hollow roar up the wide chimney. The Count himself\nleft my luggage inside and withdrew, saying, before he closed the\ndoor:--",
+        "\u201cBut, Count,\u201d I said, \u201cyou know and speak English thoroughly!\u201d He bowed\ngravely.",
+        "Within, stood a tall old man, clean shaven save for a long white\nmoustache, and clad in black from head to foot, without a single speck\nof colour about him anywhere. He held in his hand an antique silver\nlamp, in which the flame burned without chimney or globe of any kind,\nthrowing long quivering shadows as it flickered in the draught of the\nopen door. The old man motioned me in with his right hand with a courtly\ngesture, saying in excellent English, but with a strange intonation:--",
+        "When the cal\u00e8che stopped, the driver jumped down and held out his hand\nto assist me to alight. Again I could not but notice his prodigious\nstrength. His hand actually seemed like a steel vice that could have\ncrushed mine if he had chosen. Then he took out my traps, and placed\nthem on the ground beside me as I stood close to a great door, old and\nstudded with large iron nails, and set in a projecting doorway of\nmassive stone. I could see even in the dim light that the stone was\nmassively carved, but that the carving had been much worn by time and\nweather. As I stood, the driver jumped again into his seat and shook the\nreins; the horses started forward, and trap and all disappeared down one\nof the dark openings.",
+        "\u201cI write by desire of Mr. Aldous Kerr, who is himself not strong\nenough to write, though progressing well, thanks to God and St. Joseph\nand Ste. Mary. He has been under our care for nearly six weeks,\nsuffering from a violent brain fever. He wishes me to convey his love,\nand to say that by this post I write for him to Mr. Peter Falk,\nElmsworth, to say, with his dutiful respects, that he is sorry for his\ndelay, and that all of his work is completed. He will require some few\nweeks\u2019 rest in our sanatorium in the hills, but will then return. He\nwishes me to say that he has not sufficient money with him, and that he\nwould like to pay for his staying here, so that others who need shall\nnot be wanting for help.",
+        "\u201cIndeed,\u201d I said, \u201cyou speak excellently.\u201d",
+        "I handed to him the sealed letter which Mr. Falk had entrusted to me.\nHe opened it and read it gravely; then, with a charming smile, he handed\nit to me to read. One passage of it, at least, gave me a thrill of\npleasure.",
+        "_7 May._--It is again early morning, but I have rested and enjoyed the\nlast twenty-four hours. I slept till late in the day, and awoke of my\nown accord. When I had dressed myself I went into the room where we had\nsupped, and found a cold breakfast laid out, with coffee kept hot by the\npot being placed on the hearth. There was a card on the table, on which\nwas written:--",
+        "Whilst I was looking at the books, the door opened, and the Count\nentered. He saluted me in a hearty way, and hoped that I had had a good\nnight\u2019s rest. Then he went on:--",
+        "I am all in a sea of wonders. I doubt; I fear; I think strange things,\nwhich I dare not confess to my own soul. God keep me, if only for the\nsake of those dear to me!",
+        "The castle is a veritable prison, and I am a prisoner!",
+        "\u201cYou may go anywhere you wish in the castle, except where the doors are\nlocked, where of course you will not wish to go. There is reason that\nall things are as they are, and did you see with my eyes and know with\nmy knowledge, you would perhaps better understand.\u201d I said I was sure of\nthis, and then he went on:--",
+        "I stood in silence where I was, for I did not know what to do. Of bell\nor knocker there was no sign; through these frowning walls and dark\nwindow openings it was not likely that my voice could penetrate. The\ntime I waited seemed endless, and I felt doubts and fears crowding upon\nme. What sort of place had I come to, and among what kind of people?\nWhat sort of grim adventure was it on which I had embarked? Was this a\ncustomary incident in the life of a solicitor\u2019s clerk sent out to\nexplain the purchase of a London estate to a foreigner? Solicitor\u2019s\nclerk! Nora would not like that. Solicitor--for just before leaving\nLondon I got word that my examination was successful; and I am now a\nfull-blown solicitor! I began to rub my eyes and pinch myself to see if\nI were awake. It all seemed like a horrible nightmare to me, and I\nexpected that I should suddenly awake, and find myself at home, with\nthe dawn struggling in through the windows, as I had now and again felt\nin the morning after a day of overwork. But my flesh answered the\npinching test, and my eyes were not to be deceived. I was indeed awake\nand among the Carpathians. All I could do now was to be patient, and to\nwait the coming of the morning.",
+        "Presently, with an excuse, he left me, asking me to put all my papers\ntogether. He was some little time away, and I began to look at some of\nthe books around me. One was an atlas, which I found opened naturally at\nEngland, as if that map had been much used. On looking at it I found in\ncertain places little rings marked, and on examining these I noticed\nthat one was near London on the east side, manifestly where his new\nestate was situated; the other two were Elmsworth, and Marrow Cove on the\nYorkshire coast.",
+        "When I had finished, he said:--",
+        "His face was a strong--a very strong--aquiline, with high bridge of the\nthin nose and peculiarly arched nostrils; with lofty domed forehead, and\nhair growing scantily round the temples but profusely elsewhere. His\neyebrows were very massive, almost meeting over the nose, and with bushy\nhair that seemed to curl in its own profusion. The mouth, so far as I\ncould see it under the heavy moustache, was fixed and rather\ncruel-looking, with peculiarly sharp white teeth; these protruded over\nthe lips, whose remarkable ruddiness showed astonishing vitality in a\nman of his years. For the rest, his ears were pale, and at the tops\nextremely pointed; the chin was broad and strong, and the cheeks firm\nthough thin. The general effect was one of extraordinary pallor.",
+        "We went thoroughly into the business of the purchase of the estate at\nPurfleet. When I had told him the facts and got his signature to the\nnecessary papers, and had written a letter with them ready to post to\nMr. Falk, he began to ask me how I had come across so suitable a\nplace. I read to him the notes which I had made at the time, and which I\ninscribe here:--",
+        "\u201cBut how,\u201d said I, \u201ccan it have remained so long undiscovered, when\nthere is a sure index to it if men will but take the trouble to look?\u201d\nThe Count smiled, and as his lips ran back over his gums, the long,\nsharp, canine teeth showed out strangely; he answered:--",
+        "Hitherto I had noticed the backs of his hands as they lay on his knees\nin the firelight, and they had seemed rather white and fine; but seeing\nthem now close to me, I could not but notice that they were rather\ncoarse--broad, with squat fingers. Strange to say, there were hairs in\nthe centre of the palm. The nails were long and fine, and cut to a sharp\npoint. As the Count leaned over me and his hands touched me, I could not\nrepress a shudder. It may have been that his breath was rank, but a\nhorrible feeling of nausea came over me, which, do what I would, I could\nnot conceal. The Count, evidently noticing it, drew back; and with a\ngrim sort of smile, which showed more than he had yet done his\nprotuberant teeth, sat himself down again on his own side of the\nfireplace. We were both silent for a while; and as I looked towards the\nwindow I saw the first dim streak of the coming dawn. There seemed a\nstrange stillness over everything; but as I listened I heard as if from\ndown below in the valley the howling of many wolves. The Count\u2019s eyes\ngleamed, and he said:--",
+        "The Count himself came forward and took off the cover of a dish, and I\nfell to at once on an excellent roast chicken. This, with some cheese\nand a salad and a bottle of old Tokay, of which I had two glasses, was\nmy supper. During the time I was eating it the Count asked me many\nquestions as to my journey, and I told him by degrees all I had\nexperienced.",
+        "By this time I had finished my supper, and by my host\u2019s desire had drawn\nup a chair by the fire and begun to smoke a cigar which he offered me,\nat the same time excusing himself that he did not smoke. I had now an\nopportunity of observing him, and found him of a very marked\nphysiognomy."
+       ],
+       "Cassidy Boone": [],
+       "Cora Ellis": [
+        "_9 September._--I feel so happy to-night. I have been so miserably weak,\nthat to be able to think and move about is like feeling sunshine after\na long spell of east wind out of a steel sky. Somehow Percy feels very,\nvery close to me. I seem to feel his presence warm about me. I suppose\nit is that sickness and weakness are selfish things and turn our inner\neyes and sympathy on ourselves, whilst health and strength give Love\nrein, and in thought and feeling he can wander where he wills. I know\nwhere my thoughts are. If Percy only knew! My dear, my dear, your ears\nmust tingle as you sleep, as mine do waking. Oh, the blissful rest of\nlast night! How I slept, with that dear, good Dr. Ward watching me.\nAnd to-night I shall not fear to sleep, since he is close at hand and\nwithin call. Thank everybody for being so good to me! Thank God!\nGood-night, Percy."
+       ],
+       "Count Vasska": [
+        "\u201cCount Vasska?\u201d He bowed in a courtly way as he replied:--"
+       ],
+       "Elias Ward": [
+        "I followed out his orders, for I knew how right and wise they were. I\nhad done my part, and now my next duty was to keep up my strength. I\nfelt very weak, and in the weakness lost something of the amazement at\nwhat had occurred. I fell asleep on the sofa, however, wondering over\nand over again how Cora had made such a retrograde movement, and how\nshe could have been drained of so much blood with no sign anywhere to\nshow for it. I think I must have continued my wonder in my dreams, for,\nsleeping and waking, my thoughts always came back to the little\npunctures in her throat and the ragged, exhausted appearance of their\nedges--tiny though they were.",
+        "We went into the room, taking the flowers with us. The Professor\u2019s\nactions were certainly odd and not to be found in any pharmacopoeia\nthat I ever heard of. First he fastened up the windows and latched them\nsecurely; next, taking a handful of the flowers, he rubbed them all over\nthe sashes, as though to ensure that every whiff of air that might get\nin would be laden with the garlic smell. Then with the wisp he rubbed\nall over the jamb of the door, above, below, and at each side, and round\nthe fireplace in the same way. It all seemed grotesque to me, and\npresently I said:--",
+        "_25 May._--Ebb tide in appetite to-day. Cannot eat, cannot rest, so\ndiary instead. Since my rebuff of yesterday I have a sort of empty\nfeeling; nothing in the world seems of sufficient importance to be worth\nthe doing.... As I knew that the only cure for this sort of thing was\nwork, I went down amongst the patients. I picked out one who has\nafforded me a study of much interest. He is so quaint that I am\ndetermined to understand him as well as I can. To-day I seemed to get\nnearer than ever before to the heart of his mystery.",
+        "Cora chatted with me freely, and seemed quite unconscious that anything\nhad happened. I tried to keep her amused and interested. When her mother\ncame up to see her, she did not seem to notice any change whatever, but\nsaid to me gratefully:--",
+        "\u201cWhat?\u201d I said. \u201cYou don\u2019t mean to tell me you don\u2019t care about\nspiders?\u201d (Spiders at present are his hobby and the note-book is filling\nup with columns of small figures.) To this he answered enigmatically:--",
+        "When we stopped the operation, he attended to Cora, whilst I applied\ndigital pressure to my own incision. I laid down, whilst I waited his\nleisure to attend to me, for I felt faint and a little sick. By-and-by\nhe bound up my wound, and sent me downstairs to get a glass of wine for\nmyself. As I was leaving the room, he came after me, and half\nwhispered:--",
+        "He seemed so confident that I, remembering my own confidence two nights\nbefore and with the baneful result, felt awe and vague terror. It must\nhave been my weakness that made me hesitate to tell it to my friend, but\nI felt it all the more, like unshed tears.",
+        "The attendant thinks it is some sudden form of religious mania which has\nseized him. If so, we must look out for squalls, for a strong man with\nhomicidal and religious mania at once might be dangerous. The\ncombination is a dreadful one. At nine o\u2019clock I visited him myself. His\nattitude to me was the same as that to the attendant; in his sublime\nself-feeling the difference between myself and attendant seemed to him\nas nothing. It looks like religious mania, and he will soon think that\nhe himself is God. These infinitesimal distinctions between man and man\nare too paltry for an Omnipotent Being. How these madmen give themselves\naway! The real God taketh heed lest a sparrow fall; but the God created\nfrom human vanity sees no difference between an eagle and a sparrow. Oh,\nif men only knew!",
+        "When Percy had gone I went back to the room. Cora was sleeping gently,\nbut her breathing was stronger; I could see the counterpane move as her\nbreast heaved. By the bedside sat Verhoeven, looking at her intently.\nThe velvet band again covered the red mark. I asked the Professor in a\nwhisper:--",
+        "For half an hour or more Renwick kept getting excited in greater and\ngreater degree. I did not pretend to be watching him, but I kept strict\nobservation all the same. All at once that shifty look came into his\neyes which we always see when a madman has seized an idea, and with it\nthe shifty movement of the head and back which asylum attendants come to\nknow so well. He became quite quiet, and went and sat on the edge of his\nbed resignedly, and looked into space with lack-lustre eyes. I thought I\nwould find out if his apathy were real or only assumed, and tried to\nlead him to talk of his pets, a theme which had never failed to excite\nhis attention. At first he made no reply, but at length said testily:--",
+        "Cora slept well into the day, and when she woke she was fairly well and\nstrong, though not nearly so much so as the day before. When Verhoeven\nhad seen her, he went out for a walk, leaving me in charge, with strict\ninjunctions that I was not to leave her for a moment. I could hear his\nvoice in the hall, asking the way to the nearest telegraph office.",
+        "He _is_ a selfish old beggar anyhow. He thinks of the loaves and fishes\neven when he believes he is in a Real Presence. His manias make a\nstartling combination. When we closed in on him he fought like a tiger.\nHe is immensely strong, for he was more like a wild beast than a man. I\nnever saw a lunatic in such a paroxysm of rage before; and I hope I\nshall not again. It is a mercy that we have found out his strength and\nhis danger in good time. With strength and determination like his, he\nmight have done wild work before he was caged. He is safe now at any\nrate. Eli Sheppard himself couldn\u2019t get free from the strait-waistcoat\nthat keeps him restrained, and he\u2019s chained to the wall in the padded\nroom. His cries are at times awful, but the silences that follow are\nmore deadly still, for he means murder in every turn and movement.",
+        "The blind was down, and I went over to raise it gently, whilst Van\nVerhoeven stepped, with his soft, cat-like tread, over to the bed.",
+        "So I took the hint, and came too. I was too excited to sleep, but this\ndiary has quieted me, and I feel I shall get some sleep to-night.",
+        "_11 September._--This afternoon I went over to Hillingham. Found Van\nVerhoeven in excellent spirits, and Cora much better. Shortly after I had\narrived, a big parcel from abroad came for the Professor. He opened it\nwith much impressment--assumed, of course--and showed a great bundle of\nwhite flowers.",
+        "In the early morning her maid came, and I left her in her care and took\nmyself back home, for I was anxious about many things. I sent a short\nwire to Verhoeven and to Percy, telling them of the excellent result\nof the operation. My own work, with its manifold arrears, took me all\nday to clear off; it was dark when I was able to inquire about my\nzo\u00f6phagous patient. The report was good; he had been quite quiet for the\npast day and night. A telegram came from Verhoeven at Amsterdam whilst\nI was at dinner, suggesting that I should be at Hillingham to-night, as\nit might be well to be at hand, and stating that he was leaving by the\nnight mail and would join me early in the morning.",
+        "_10 September._--I was conscious of the Professor\u2019s hand on my head, and\nstarted awake all in a second. That is one of the things that we learn\nin an asylum, at any rate.",
+        "_8 September._--I sat up all night with Cora. The opiate worked itself\noff towards dusk, and she waked naturally; she looked a different being\nfrom what she had been before the operation. Her spirits even were good,\nand she was full of a happy vivacity, but I could see evidences of the\nabsolute prostration which she had undergone. When I told Mrs. Ellis\nthat Dr. Verhoeven had directed that I should sit up with her she\nalmost pooh-poohed the idea, pointing out her daughter\u2019s renewed\nstrength and excellent spirits. I was firm, however, and made\npreparations for my long vigil. When her maid had prepared her for the\nnight I came in, having in the meantime had supper, and took a seat by\nthe bedside. She did not in any way make objection, but looked at me\ngratefully whenever I caught her eye. After a long spell she seemed\nsinking off to sleep, but with an effort seemed to pull herself together\nand shook it off. This was repeated several times, with greater effort\nand with shorter pauses as the time moved on. It was apparent that she\ndid not want to sleep, so I tackled the subject at once:--",
+        "\u201cNo,\u201d I said. \u201cI waited till I had seen you, as I said in my telegram. I\nwrote him a letter simply telling him that you were coming, as Miss\nEllis was not so well, and that I should let him know if need be.\u201d",
+        "\u201cELIAS WARD.\u201d",
+        "I am weary to-night and low in spirits. I cannot but think of Cora, and\nhow different things might have been. If I don\u2019t sleep at once, chloral,\nthe modern Morpheus--C_{2}HCl_{3}O. H_{2}O! I must be careful not to let\nit grow into a habit. No, I shall take none to-night! I have thought of\nCora, and I shall not dishonour her by mixing the two. If need be,\nto-night shall be sleepless....",
+        "Verhoeven turning to me, said:",
+        "When I came back he looked at me carefully, and then said:--",
+        "_9 September_.--I was pretty tired and worn out when I got to\nHillingham. For two nights I had hardly had a wink of sleep, and my\nbrain was beginning to feel that numbness which marks cerebral\nexhaustion. Cora was up and in cheerful spirits. When she shook hands\nwith me she looked sharply in my face and said:--",
+        "All night long I watched by her. She never stirred, but slept on and on\nin a deep, tranquil, life-giving, health-giving sleep. Her lips were\nslightly parted, and her breast rose and fell with the regularity of a\npendulum. There was a smile on her face, and it was evident that no bad\ndreams had come to disturb her peace of mind.",
+        "We then waited whilst Cora made her toilet for the night, and when she\nwas in bed he came and himself fixed the wreath of garlic round her\nneck. The last words he said to her were:--",
+        "I questioned him more fully than I had ever done, with a view to making\nmyself master of the facts of his hallucination. In my manner of doing\nit there was, I now see, something of cruelty. I seemed to wish to keep\nhim to the point of his madness--a thing which I avoid with the patients\nas I would the mouth of hell.",
+        "(_Mem._, under what circumstances would I _not_ avoid the pit of hell?)\n_Omnia Rom\u00e6 venalia sunt._ Hell has its price! _verb. sap._ If there be\nanything behind this instinct it will be valuable to trace it afterwards\n_accurately_, so I had better commence to do so, therefore--",
+        "R. M. Renwick, \u00e6tat 59.--Sanguine temperament; great physical strength;\nmorbidly excitable; periods of gloom, ending in some fixed idea which I\ncannot make out. I presume that the sanguine temperament itself and the\ndisturbing influence end in a mentally-accomplished finish; a possibly\ndangerous man, probably dangerous if unselfish. In selfish men caution\nis as secure an armour for their foes as for themselves. What I think of\non this point is, when self is the fixed point the centripetal force is\nbalanced with the centrifugal; when duty, a cause, etc., is the fixed\npoint, the latter force is paramount, and only accident or a series of\naccidents can balance it.",
+        "\u201cShall I have a nurse?\u201d I asked.",
+        "\u201cWell, when I left her, or rather when she left me,\u201d I answered.",
+        "In the hall two of the maids came to me, and asked if they or either of\nthem might not sit up with Miss Cora. They implored me to let them; and\nwhen I said it was Dr. Verhoeven\u2019s wish that either he or I should sit\nup, they asked me quite piteously to intercede with the \u201cforeign\ngentleman.\u201d I was much touched by their kindness. Perhaps it is because\nI am weak at present, and perhaps because it was on Cora\u2019s account, that\ntheir devotion was manifested; for over and over again have I seen\nsimilar instances of woman\u2019s kindness. I got back here in time for a\nlate dinner; went my rounds--all well; and set this down whilst waiting\nfor sleep. It is coming.",
+        "He would not explain himself, but remained obstinately seated on his bed\nall the time I remained with him.",
+        "I ran back at once, told the watchman to get three or four men\nimmediately and follow me into the grounds of Carfell, in case our friend\nmight be dangerous. I got a ladder myself, and crossing the wall,\ndropped down on the other side. I could see Renwick\u2019s figure just\ndisappearing behind the angle of the house, so I ran after him. On the\nfar side of the house I found him pressed close against the old\nironbound oak door of the chapel. He was talking, apparently to some\none, but I was afraid to go near enough to hear what he was saying, lest\nI might frighten him, and he should run off. Chasing an errant swarm of\nbees is nothing to following a naked lunatic, when the fit of escaping\nis upon him! After a few minutes, however, I could see that he did not\ntake note of anything around him, and so ventured to draw nearer to\nhim--the more so as my men had now crossed the wall and were closing him\nin. I heard him say:--",
+        "\u201cWhy not now?\u201d I asked. \u201cIt may do some good; we may arrive at some\ndecision.\u201d He stopped and looked at me, and said:--",
+        "To my surprise, Verhoeven rose up and said with all his sternness, his\niron jaw set and his bushy eyebrows meeting:--",
+        "_19 August._--Strange and sudden change in Renwick last night. About\neight o\u2019clock he began to get excited and sniff about as a dog does when\nsetting. The attendant was struck by his manner, and knowing my interest\nin him, encouraged him to talk. He is usually respectful to the\nattendant and at times servile; but to-night, the man tells me, he was\nquite haughty. Would not condescend to talk with him at all. All he\nwould say was:--",
+        "\u201cI have not examined it yet,\u201d I answered, and then and there proceeded\nto loose the band. Just over the external jugular vein there were two\npunctures, not large, but not wholesome-looking. There was no sign of\ndisease, but the edges were white and worn-looking, as if by some\ntrituration. It at once occurred to me that this wound, or whatever it\nwas, might be the means of that manifest loss of blood; but I abandoned\nthe idea as soon as formed, for such a thing could not be. The whole bed\nwould have been drenched to a scarlet with the blood which the girl must\nhave lost to leave such a pallor as she had before the transfusion.",
+        "_Later._--Glad I made the resolution; gladder that I kept to it. I had\nlain tossing about, and had heard the clock strike only twice, when the\nnight-watchman came to me, sent up from the ward, to say that Renwick\nhad escaped. I threw on my clothes and ran down at once; my patient is\ntoo dangerous a person to be roaming about. Those ideas of his might\nwork out dangerously with strangers. The attendant was waiting for me.\nHe said he had seen him not ten minutes before, seemingly asleep in his\nbed, when he had looked through the observation-trap in the door. His\nattention was called by the sound of the window being wrenched out. He\nran back and saw his feet disappear through the window, and had at once\nsent up for me. He was only in his night-gear, and cannot be far off.\nThe attendant thought it would be more useful to watch where he should\ngo than to follow him, as he might lose sight of him whilst getting out\nof the building by the door. He is a bulky man, and couldn\u2019t get through\nthe window. I am thin, so, with his aid, I got out, but feet foremost,\nand, as we were only a few feet above ground, landed unhurt. The\nattendant told me the patient had gone to the left, and had taken a\nstraight line, so I ran as quickly as I could. As I got through the belt\nof trees I saw a white figure scale the high wall which separates our\ngrounds from those of the deserted house.",
+        "As we left the house in my fly, which was waiting, Verhoeven said:--",
+        "I went downstairs with him, and as we were going there was a knock at\nthe hall-door. When we reached the hall the maid had just opened the\ndoor, and Percy was stepping quickly in. He rushed up to me, saying in\nan eager whisper:--",
+        "\u201cMay begin?\u201d I said. \u201cWhat on earth do you mean?\u201d",
+        "\u201cMy dear, it never rains but it pours. How true the old proverbs are.\nHere am I, who shall be twenty in September, and yet I never had a\nproposal till to-day, not a real proposal, and to-day I have had three.\nJust fancy! THREE proposals in one day! Isn\u2019t it awful! I feel sorry,\nreally and truly sorry, for two of the poor fellows. Oh, Nora, I am so\nhappy that I don\u2019t know what to do with myself. And three proposals!\nBut, for goodness\u2019 sake, don\u2019t tell any of the girls, or they would be\ngetting all sorts of extravagant ideas and imagining themselves injured\nand slighted if in their very first day at home they did not get six at\nleast. Some girls are so vain! You and I, Nora dear, who are engaged and\nare going to settle down soon soberly into old married women, can\ndespise vanity. Well, I must tell you about the three, but you must keep\nit a secret, dear, from _every one_, except, of course, Aldous. You\nwill tell him, because I would, if I were in your place, certainly tell\nPercy. A woman ought to tell her husband everything--don\u2019t you think\nso, dear?--and I must be fair. Men like women, certainly their wives, to\nbe quite as fair as they are; and women, I am afraid, are not always\nquite as fair as they should be. Well, my dear, number One came just\nbefore lunch. I told you of him, Dr. Elias Ward, the lunatic-asylum\nman, with the strong jaw and the good forehead. He was very cool\noutwardly, but was nervous all the same. He had evidently been schooling\nhimself as to all sorts of little things, and remembered them; but he\nalmost managed to sit down on his silk hat, which men don\u2019t generally do\nwhen they are cool, and then when he wanted to appear at ease he kept\nplaying with a lancet in a way that made me nearly scream. He spoke to\nme, Nora, very straightforwardly. He told me how dear I was to him,\nthough he had known me so little, and what his life would be with me to\nhelp and cheer him. He was going to tell me how unhappy he would be if I\ndid not care for him, but when he saw me cry he said that he was a brute\nand would not add to my present trouble. Then he broke off and asked if\nI could love him in time; and when I shook my head his hands trembled,\nand then with some hesitation he asked me if I cared already for any one\nelse. He put it very nicely, saying that he did not want to wring my\nconfidence from me, but only to know, because if a woman\u2019s heart was\nfree a man might have hope. And then, Nora, I felt a sort of duty to\ntell him that there was some one. I only told him that much, and then he\nstood up, and he looked very strong and very grave as he took both my\nhands in his and said he hoped I would be happy, and that if I ever\nwanted a friend I must count him one of my best. Oh, Nora dear, I can\u2019t\nhelp crying: and you must excuse this letter being all blotted. Being\nproposed to is all very nice and all that sort of thing, but it isn\u2019t at\nall a happy thing when you have to see a poor fellow, whom you know\nloves you honestly, going away and looking all broken-hearted, and to\nknow that, no matter what he may say at the moment, you are passing\nquite out of his life. My dear, I must stop here at present, I feel so\nmiserable, though I am so happy.",
+        "We all went up to Cora\u2019s room. Percy by direction remained outside.\nCora turned her head and looked at us, but said nothing. She was not\nasleep, but she was simply too weak to make the effort. Her eyes spoke\nto us; that was all. Verhoeven took some things from his bag and laid\nthem on a little table out of sight. Then he mixed a narcotic, and\ncoming over to the bed, said cheerily:--",
+        "_7 September._--The first thing Verhoeven said to me when we met at\nLiverpool Street was:--"
+       ],
+       "Nora Vance": [
+        "_14 August._--On the East Cliff, reading and writing all day. Cora seems\nto have become as much in love with the spot as I am, and it is hard to\nget her away from it when it is time to come home for lunch or tea or\ndinner. This afternoon she made a funny remark. We were coming home for\ndinner, and had come to the top of the steps up from the West Pier and\nstopped to look at the view, as we generally do. The setting sun, low\ndown in the sky, was just dropping behind Kettleness; the red light was\nthrown over on the East Cliff and the old abbey, and seemed to bathe\neverything in a beautiful rosy glow. We were silent for a while, and\nsuddenly Cora murmured as if to herself:--",
+        "_Same day, 11 o\u2019clock p. m._--Oh, but I am tired! If it were not that I\nhad made my diary a duty I should not open it to-night. We had a lovely\nwalk. Cora, after a while, was in gay spirits, owing, I think, to some\ndear cows who came nosing towards us in a field close to the lighthouse,\nand frightened the wits out of us. I believe we forgot everything\nexcept, of course, personal fear, and it seemed to wipe the slate clean\nand give us a fresh start. We had a capital \u201csevere tea\u201d at Robin Hood\u2019s\nBay in a sweet little old-fashioned inn, with a bow-window right over\nthe seaweed-covered rocks of the strand. I believe we should have\nshocked the \u201cNew Woman\u201d with our appetites. Men are more tolerant, bless\nthem! Then we walked home with some, or rather many, stoppages to rest,\nand with our hearts full of a constant dread of wild bulls. Cora was\nreally tired, and we intended to creep off to bed as soon as we could.\nThe young curate came in, however, and Mrs. Ellis asked him to stay\nfor supper. Cora and I had both a fight for it with the dusty miller; I\nknow it was a hard fight on my part, and I am quite heroic. I think that\nsome day the bishops must get together and see about breeding up a new\nclass of curates, who don\u2019t take supper, no matter how they may be\npressed to, and who will know when girls are tired. Cora is asleep and\nbreathing softly. She has more colour in her cheeks than usual, and\nlooks, oh, so sweet. If Mr. Alderton fell in love with her seeing her\nonly in the drawing-room, I wonder what he would say if he saw her now.\nSome of the \u201cNew Women\u201d writers will some day start an idea that men and\nwomen should be allowed to see each other asleep before proposing or\naccepting. But I suppose the New Woman won\u2019t condescend in future to\naccept; she will do the proposing herself. And a nice job she will make\nof it, too! There\u2019s some consolation in that. I am so happy to-night,\nbecause dear Cora seems better. I really believe she has turned the\ncorner, and that we are over her troubles with dreaming. I should be\nquite happy if I only knew if Aldous.... God bless and keep him.",
+        "She looks so sweet as she sleeps; but she is paler than is her wont, and\nthere is a drawn, haggard look under her eyes which I do not like. I\nfear she is fretting about something. I wish I could find out what it\nis.",
+        "_12 August._--My expectations were wrong, for twice during the night I\nwas wakened by Cora trying to get out. She seemed, even in her sleep, to\nbe a little impatient at finding the door shut, and went back to bed\nunder a sort of protest. I woke with the dawn, and heard the birds\nchirping outside of the window. Cora woke, too, and, I was glad to see,\nwas even better than on the previous morning. All her old gaiety of\nmanner seemed to have come back, and she came and snuggled in beside me\nand told me all about Percy. I told her how anxious I was about\nAldous, and then she tried to comfort me. Well, she succeeded\nsomewhat, for, though sympathy can\u2019t alter facts, it can help to make\nthem more bearable.",
+        "_15 August._--Rose later than usual. Cora was languid and tired, and\nslept on after we had been called. We had a happy surprise at breakfast.\nPercy\u2019s father is better, and wants the marriage to come off soon. Cora\nis full of quiet joy, and her mother is glad and sorry at once. Later on\nin the day she told me the cause. She is grieved to lose Cora as her\nvery own, but she is rejoiced that she is soon to have some one to\nprotect her. Poor dear, sweet lady! She confided to me that she has got\nher death-warrant. She has not told Cora, and made me promise secrecy;\nher doctor told her that within a few months, at most, she must die, for\nher heart is weakening. At any time, even now, a sudden shock would be\nalmost sure to kill her. Ah, we were wise to keep from her the affair of\nthe dreadful night of Cora\u2019s sleep-walking.",
+        "Fortune favoured us, and we got home without meeting a soul. Once we saw\na man, who seemed not quite sober, passing along a street in front of\nus; but we hid in a door till he had disappeared up an opening such as\nthere are here, steep little closes, or \u201cwynds,\u201d as they call them in\nScotland. My heart beat so loud all the time that sometimes I thought I\nshould faint. I was filled with anxiety about Cora, not only for her\nhealth, lest she should suffer from the exposure, but for her reputation\nin case the story should get wind. When we got in, and had washed our\nfeet, and had said a prayer of thankfulness together, I tucked her into\nbed. Before falling asleep she asked--even implored--me not to say a\nword to any one, even her mother, about her sleep-walking adventure. I\nhesitated at first to promise; but on thinking of the state of her\nmother\u2019s health, and how the knowledge of such a thing would fret her,\nand thinking, too, of how such a story might become distorted--nay,\ninfallibly would--in case it should leak out, I thought it wiser to do\nso. I hope I did right. I have locked the door, and the key is tied to\nmy wrist, so perhaps I shall not be again disturbed. Cora is sleeping\nsoundly; the reflex of the dawn is high and far over the sea....",
+        "_Same day, night._--We passed a happy day. The air was clear, and the\nsun bright, and there was a cool breeze. We took our lunch to Mulgrave\nWoods, Mrs. Ellis driving by the road and Cora and I walking by the\ncliff-path and joining her at the gate. I felt a little sad myself, for\nI could not but feel how _absolutely_ happy it would have been had\nAldous been with me. But there! I must only be patient. In the evening\nwe strolled in the Casino Terrace, and heard some good music by Spohr\nand Mackenzie, and went to bed early. Cora seems more restful than she\nhas been for some time, and fell asleep at once. I shall lock the door\nand secure the key the same as before, though I do not expect any\ntrouble to-night.",
+        "Then she began to laugh. It seemed a little uncanny to me, and I\nlistened to her breathlessly. I did not quite like it, and thought it\nbetter not to keep her mind on the subject, so we drifted on to other\nsubjects, and Cora was like her old self again. When we got home the\nfresh breeze had braced her up, and her pale cheeks were really more\nrosy. Her mother rejoiced when she saw her, and we all spent a very\nhappy evening together.",
+        "_17 August._--No diary for two whole days. I have not had the heart to\nwrite. Some sort of shadowy pall seems to be coming over our happiness.\nNo news from Aldous, and Cora seems to be growing weaker, whilst her\nmother\u2019s hours are numbering to a close. I do not understand Cora\u2019s\nfading away as she is doing. She eats well and sleeps well, and enjoys\nthe fresh air; but all the time the roses in her cheeks are fading, and\nshe gets weaker and more languid day by day; at night I hear her gasping\nas if for air. I keep the key of our door always fastened to my wrist at\nnight, but she gets up and walks about the room, and sits at the open\nwindow. Last night I found her leaning out when I woke up, and when I\ntried to wake her I could not; she was in a faint. When I managed to\nrestore her she was as weak as water, and cried silently between long,\npainful struggles for breath. When I asked her how she came to be at the\nwindow she shook her head and turned away. I trust her feeling ill may\nnot be from that unlucky prick of the safety-pin. I looked at her throat\njust now as she lay asleep, and the tiny wounds seem not to have healed.\nThey are still open, and, if anything, larger than before, and the\nedges of them are faintly white. They are like little white dots with\nred centres. Unless they heal within a day or two, I shall insist on the\ndoctor seeing about them.",
+        "_Same day, noon._--All goes well. Cora slept till I woke her and seemed\nnot to have even changed her side. The adventure of the night does not\nseem to have harmed her; on the contrary, it has benefited her, for she\nlooks better this morning than she has done for weeks. I was sorry to\nnotice that my clumsiness with the safety-pin hurt her. Indeed, it might\nhave been serious, for the skin of her throat was pierced. I must have\npinched up a piece of loose skin and have transfixed it, for there are\ntwo little red points like pin-pricks, and on the band of her nightdress\nwas a drop of blood. When I apologised and was concerned about it, she\nlaughed and petted me, and said she did not even feel it. Fortunately it\ncannot leave a scar, as it is so tiny.",
+        "When I bent over her I could see that she was still asleep. Her lips\nwere parted, and she was breathing--not softly as usual with her, but in\nlong, heavy gasps, as though striving to get her lungs full at every\nbreath. As I came close, she put up her hand in her sleep and pulled the\ncollar of her nightdress close around her throat. Whilst she did so\nthere came a little shudder through her, as though she felt the cold. I\nflung the warm shawl over her, and drew the edges tight round her neck,\nfor I dreaded lest she should get some deadly chill from the night air,\nunclad as she was. I feared to wake her all at once, so, in order to\nhave my hands free that I might help her, I fastened the shawl at her\nthroat with a big safety-pin; but I must have been clumsy in my anxiety\nand pinched or pricked her with it, for by-and-by, when her breathing\nbecame quieter, she put her hand to her throat again and moaned. When I\nhad her carefully wrapped up I put my shoes on her feet and then began\nvery gently to wake her. At first she did not respond; but gradually she\nbecame more and more uneasy in her sleep, moaning and sighing\noccasionally. At last, as time was passing fast, and, for many other\nreasons, I wished to get her home at once, I shook her more forcibly,\ntill finally she opened her eyes and awoke. She did not seem surprised\nto see me, as, of course, she did not realise all at once where she was.\nCora always wakes prettily, and even at such a time, when her body must\nhave been chilled with cold, and her mind somewhat appalled at waking\nunclad in a churchyard at night, she did not lose her grace. She\ntrembled a little, and clung to me; when I told her to come at once with\nme home she rose without a word, with the obedience of a child. As we\npassed along, the gravel hurt my feet, and Cora noticed me wince. She\nstopped and wanted to insist upon my taking my shoes; but I would not.\nHowever, when we got to the pathway outside the churchyard, where there\nwas a puddle of water, remaining from the storm, I daubed my feet with\nmud, using each foot in turn on the other, so that as we went home, no\none, in case we should meet any one, should notice my bare feet.",
+        "_19 August._--Joy, joy, joy! although not all joy. At last, news of\nAldous. The dear fellow has been ill; that is why he did not write. I\nam not afraid to think it or say it, now that I know. Mr. Falk sent\nme on the letter, and wrote himself, oh, so kindly. I am to leave in the\nmorning and go over to Aldous, and to help to nurse him if necessary,\nand to bring him home. Mr. Falk says it would not be a bad thing if\nwe were to be married out there. I have cried over the good Sister\u2019s\nletter till I can feel it wet against my bosom, where it lies. It is of\nAldous, and must be next my heart, for he is _in_ my heart. My journey\nis all mapped out, and my luggage ready. I am only taking one change of\ndress; Cora will bring my trunk to London and keep it till I send for\nit, for it may be that ... I must write no more; I must keep it to say\nto Aldous, my husband. The letter that he has seen and touched must\ncomfort me till we meet.",
+        "_18 August._--I am happy to-day, and write sitting on the seat in the\nchurchyard. Cora is ever so much better. Last night she slept well all\nnight, and did not disturb me once. The roses seem coming back already\nto her cheeks, though she is still sadly pale and wan-looking. If she\nwere in any way an\u00e6mic I could understand it, but she is not. She is in\ngay spirits and full of life and cheerfulness. All the morbid reticence\nseems to have passed from her, and she has just reminded me, as if I\nneeded any reminding, of _that_ night, and that it was here, on this\nvery seat, I found her asleep. As she told me she tapped playfully with\nthe heel of her boot on the stone slab and said:--",
+        "_11 August, 3 a. m._--Diary again. No sleep now, so I may as well write.\nI am too agitated to sleep. We have had such an adventure, such an\nagonising experience. I fell asleep as soon as I had closed my diary....\nSuddenly I became broad awake, and sat up, with a horrible sense of fear\nupon me, and of some feeling of emptiness around me. The room was dark,\nso I could not see Cora\u2019s bed; I stole across and felt for her. The bed\nwas empty. I lit a match and found that she was not in the room. The\ndoor was shut, but not locked, as I had left it. I feared to wake her\nmother, who has been more than usually ill lately, so threw on some\nclothes and got ready to look for her. As I was leaving the room it\nstruck me that the clothes she wore might give me some clue to her\ndreaming intention. Dressing-gown would mean house; dress, outside.\nDressing-gown and dress were both in their places. \u201cThank God,\u201d I said\nto myself, \u201cshe cannot be far, as she is only in her nightdress.\u201d I ran\ndownstairs and looked in the sitting-room. Not there! Then I looked in\nall the other open rooms of the house, with an ever-growing fear\nchilling my heart. Finally I came to the hall door and found it open. It\nwas not wide open, but the catch of the lock had not caught. The people\nof the house are careful to lock the door every night, so I feared that\nCora must have gone out as she was. There was no time to think of what\nmight happen; a vague, overmastering fear obscured all details. I took a\nbig, heavy shawl and ran out. The clock was striking one as I was in the\nCrescent, and there was not a soul in sight. I ran along the North\nTerrace, but could see no sign of the white figure which I expected. At\nthe edge of the West Cliff above the pier I looked across the harbour to\nthe East Cliff, in the hope or fear--I don\u2019t know which--of seeing Cora\nin our favourite seat. There was a bright full moon, with heavy black,\ndriving clouds, which threw the whole scene into a fleeting diorama of\nlight and shade as they sailed across. For a moment or two I could see\nnothing, as the shadow of a cloud obscured St. Mary\u2019s Church and all\naround it. Then as the cloud passed I could see the ruins of the abbey\ncoming into view; and as the edge of a narrow band of light as sharp as\na sword-cut moved along, the church and the churchyard became gradually\nvisible. Whatever my expectation was, it was not disappointed, for\nthere, on our favourite seat, the silver light of the moon struck a\nhalf-reclining figure, snowy white. The coming of the cloud was too\nquick for me to see much, for shadow shut down on light almost\nimmediately; but it seemed to me as though something dark stood behind\nthe seat where the white figure shone, and bent over it. What it was,\nwhether man or beast, I could not tell; I did not wait to catch another\nglance, but flew down the steep steps to the pier and along by the\nfish-market to the bridge, which was the only way to reach the East\nCliff. The town seemed as dead, for not a soul did I see; I rejoiced\nthat it was so, for I wanted no witness of poor Cora\u2019s condition. The\ntime and distance seemed endless, and my knees trembled and my breath\ncame laboured as I toiled up the endless steps to the abbey. I must have\ngone fast, and yet it seemed to me as if my feet were weighted with\nlead, and as though every joint in my body were rusty. When I got almost\nto the top I could see the seat and the white figure, for I was now\nclose enough to distinguish it even through the spells of shadow. There\nwas undoubtedly something, long and black, bending over the\nhalf-reclining white figure. I called in fright, \u201cCora! Cora!\u201d and\nsomething raised a head, and from where I was I could see a white face\nand red, gleaming eyes. Cora did not answer, and I ran on to the\nentrance of the churchyard. As I entered, the church was between me and\nthe seat, and for a minute or so I lost sight of her. When I came in\nview again the cloud had passed, and the moonlight struck so brilliantly\nthat I could see Cora half reclining with her head lying over the back\nof the seat. She was quite alone, and there was not a sign of any living\nthing about.",
+        "I did not wake her, but tucked her up warmly; I have taken care that the\ndoor is locked and the window securely fastened.",
+        "_13 August._--Another quiet day, and to bed with the key on my wrist as\nbefore. Again I awoke in the night, and found Cora sitting up in bed,\nstill asleep, pointing to the window. I got up quietly, and pulling\naside the blind, looked out. It was brilliant moonlight, and the soft\neffect of the light over the sea and sky--merged together in one great,\nsilent mystery--was beautiful beyond words. Between me and the moonlight\nflitted a great bat, coming and going in great whirling circles. Once or\ntwice it came quite close, but was, I suppose, frightened at seeing me,\nand flitted away across the harbour towards the abbey. When I came back\nfrom the window Cora had lain down again, and was sleeping peacefully.\nShe did not stir again all night."
+       ],
+       "Verhoeven": [
+        "In the hall two of the maids came to me, and asked if they or either of\nthem might not sit up with Miss Cora. They implored me to let them; and\nwhen I said it was Dr. Verhoeven\u2019s wish that either he or I should sit\nup, they asked me quite piteously to intercede with the \u201cforeign\ngentleman.\u201d I was much touched by their kindness. Perhaps it is because\nI am weak at present, and perhaps because it was on Cora\u2019s account, that\ntheir devotion was manifested; for over and over again have I seen\nsimilar instances of woman\u2019s kindness. I got back here in time for a\nlate dinner; went my rounds--all well; and set this down whilst waiting\nfor sleep. It is coming.",
+        "_7 September._--The first thing Verhoeven said to me when we met at\nLiverpool Street was:--",
+        "When Percy had gone I went back to the room. Cora was sleeping gently,\nbut her breathing was stronger; I could see the counterpane move as her\nbreast heaved. By the bedside sat Verhoeven, looking at her intently.\nThe velvet band again covered the red mark. I asked the Professor in a\nwhisper:--",
+        "Cora slept well into the day, and when she woke she was fairly well and\nstrong, though not nearly so much so as the day before. When Verhoeven\nhad seen her, he went out for a walk, leaving me in charge, with strict\ninjunctions that I was not to leave her for a moment. I could hear his\nvoice in the hall, asking the way to the nearest telegraph office.",
+        "As we left the house in my fly, which was waiting, Verhoeven said:--",
+        "The blind was down, and I went over to raise it gently, whilst Van\nVerhoeven stepped, with his soft, cat-like tread, over to the bed.",
+        "We all went up to Cora\u2019s room. Percy by direction remained outside.\nCora turned her head and looked at us, but said nothing. She was not\nasleep, but she was simply too weak to make the effort. Her eyes spoke\nto us; that was all. Verhoeven took some things from his bag and laid\nthem on a little table out of sight. Then he mixed a narcotic, and\ncoming over to the bed, said cheerily:--",
+        "\u201cMy news to-day is not so good. Cora this morning had gone back a bit.\nThere is, however, one good thing which has arisen from it; Mrs.\nEllis was naturally anxious concerning Cora, and has consulted me\nprofessionally about her. I took advantage of the opportunity, and told\nher that my old master, Verhoeven, the great specialist, was coming to\nstay with me, and that I would put her in his charge conjointly with\nmyself; so now we can come and go without alarming her unduly, for a\nshock to her would mean sudden death, and this, in Cora\u2019s weak\ncondition, might be disastrous to her. We are hedged in with\ndifficulties, all of us, my poor old fellow; but, please God, we shall\ncome through them all right. If any need I shall write, so that, if you\ndo not hear from me, take it for granted that I am simply waiting for\nnews. In haste",
+        "_11 September._--This afternoon I went over to Hillingham. Found Van\nVerhoeven in excellent spirits, and Cora much better. Shortly after I had\narrived, a big parcel from abroad came for the Professor. He opened it\nwith much impressment--assumed, of course--and showed a great bundle of\nwhite flowers.",
+        "_8 September._--I sat up all night with Cora. The opiate worked itself\noff towards dusk, and she waked naturally; she looked a different being\nfrom what she had been before the operation. Her spirits even were good,\nand she was full of a happy vivacity, but I could see evidences of the\nabsolute prostration which she had undergone. When I told Mrs. Ellis\nthat Dr. Verhoeven had directed that I should sit up with her she\nalmost pooh-poohed the idea, pointing out her daughter\u2019s renewed\nstrength and excellent spirits. I was firm, however, and made\npreparations for my long vigil. When her maid had prepared her for the\nnight I came in, having in the meantime had supper, and took a seat by\nthe bedside. She did not in any way make objection, but looked at me\ngratefully whenever I caught her eye. After a long spell she seemed\nsinking off to sleep, but with an effort seemed to pull herself together\nand shook it off. This was repeated several times, with greater effort\nand with shorter pauses as the time moved on. It was apparent that she\ndid not want to sleep, so I tackled the subject at once:--",
+        "Verhoeven turning to me, said:",
+        "To my surprise, Verhoeven rose up and said with all his sternness, his\niron jaw set and his bushy eyebrows meeting:--",
+        "In the early morning her maid came, and I left her in her care and took\nmyself back home, for I was anxious about many things. I sent a short\nwire to Verhoeven and to Percy, telling them of the excellent result\nof the operation. My own work, with its manifold arrears, took me all\nday to clear off; it was dark when I was able to inquire about my\nzo\u00f6phagous patient. The report was good; he had been quite quiet for the\npast day and night. A telegram came from Verhoeven at Amsterdam whilst\nI was at dinner, suggesting that I should be at Hillingham to-night, as\nit might be well to be at hand, and stating that he was leaving by the\nnight mail and would join me early in the morning."
+       ]
+      },
+      "source_id": "90be76ae-8b23-493e-8cf6-c56db549a9c0",
+      "speech": {
+       "Aldous Kerr": 0,
+       "Cassidy Boone": 0,
+       "Cora Ellis": 1,
+       "Count Vasska": 0,
+       "Elias Ward": 0,
+       "Nora Vance": 0,
+       "Verhoeven": 1
+      },
+      "withheld": [
+       {
+        "beat": "Aldous Kerr watches from the swaying carriage as the massive, decaying stone walls of the castle loom through the thick mountain mists, heightening his deep sense of isolation.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "\u201cI write by desire of Mr. Aldous Kerr, who is himself not strong\nenough to write, though progressing well, thanks to God and St. Joseph\nand Ste. Mary. He has been under our care for nearly six weeks,\nsuffering from a violent brain fever. He wishes me to convey his love,\nand to say that by this post I write for him to Mr. Peter Falk,\nElmsworth, to say, with his dutiful respects, that he is sorry for his\ndelay, and that all of his work is completed. He will require some few\nweeks\u2019 rest in our sanatorium in the hills, but will then return. He\nwishes me to say that he has not sufficient money with him, and that he\nwould like to pay for his staying here, so that others who need shall\nnot be wanting for help."
+         }
+        ],
+        "owner": "Aldous Kerr",
+        "withheld_more": 0
+       },
+       {
+        "beat": "The carriage driver abruptly halts the horses at the rusted iron gates, hastily drops Aldous's heavy trunk onto the cold cobblestones, and wheels around without a single word of farewell.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "\u201cI write by desire of Mr. Aldous Kerr, who is himself not strong\nenough to write, though progressing well, thanks to God and St. Joseph\nand Ste. Mary. He has been under our care for nearly six weeks,\nsuffering from a violent brain fever. He wishes me to convey his love,\nand to say that by this post I write for him to Mr. Peter Falk,\nElmsworth, to say, with his dutiful respects, that he is sorry for his\ndelay, and that all of his work is completed. He will require some few\nweeks\u2019 rest in our sanatorium in the hills, but will then return. He\nwishes me to say that he has not sufficient money with him, and that he\nwould like to pay for his staying here, so that others who need shall\nnot be wanting for help."
+         }
+        ],
+        "owner": "Aldous Kerr",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Left completely alone in the echoing courtyard, Aldous pushes open the heavy front doors, stepping into an oppressive silence that suggests the fortress has been abandoned for ages.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "\u201cI write by desire of Mr. Aldous Kerr, who is himself not strong\nenough to write, though progressing well, thanks to God and St. Joseph\nand Ste. Mary. He has been under our care for nearly six weeks,\nsuffering from a violent brain fever. He wishes me to convey his love,\nand to say that by this post I write for him to Mr. Peter Falk,\nElmsworth, to say, with his dutiful respects, that he is sorry for his\ndelay, and that all of his work is completed. He will require some few\nweeks\u2019 rest in our sanatorium in the hills, but will then return. He\nwishes me to say that he has not sufficient money with him, and that he\nwould like to pay for his staying here, so that others who need shall\nnot be wanting for help."
+         }
+        ],
+        "owner": "Aldous Kerr",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Aldous carries his heavy trunk up the winding stone stairs to a sparsely furnished bedchamber, noting the thick layer of dust that coats every surface and the complete absence of any domestic staff.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "\u201cI write by desire of Mr. Aldous Kerr, who is himself not strong\nenough to write, though progressing well, thanks to God and St. Joseph\nand Ste. Mary. He has been under our care for nearly six weeks,\nsuffering from a violent brain fever. He wishes me to convey his love,\nand to say that by this post I write for him to Mr. Peter Falk,\nElmsworth, to say, with his dutiful respects, that he is sorry for his\ndelay, and that all of his work is completed. He will require some few\nweeks\u2019 rest in our sanatorium in the hills, but will then return. He\nwishes me to say that he has not sufficient money with him, and that he\nwould like to pay for his staying here, so that others who need shall\nnot be wanting for help."
+         }
+        ],
+        "owner": "Aldous Kerr",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Seated at a heavy oak desk in the study, Aldous opens his leather portfolio to examine the convoluted property deeds and notices an unsigned clause regarding perpetual occupancy.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "\u201cI write by desire of Mr. Aldous Kerr, who is himself not strong\nenough to write, though progressing well, thanks to God and St. Joseph\nand Ste. Mary. He has been under our care for nearly six weeks,\nsuffering from a violent brain fever. He wishes me to convey his love,\nand to say that by this post I write for him to Mr. Peter Falk,\nElmsworth, to say, with his dutiful respects, that he is sorry for his\ndelay, and that all of his work is completed. He will require some few\nweeks\u2019 rest in our sanatorium in the hills, but will then return. He\nwishes me to say that he has not sufficient money with him, and that he\nwould like to pay for his staying here, so that others who need shall\nnot be wanting for help."
+         }
+        ],
+        "owner": "Aldous Kerr",
+        "withheld_more": 0
+       },
+       {
+        "beat": "As the afternoon light rapidly fades into deep mountain shadows, Aldous realizes the sun has set entirely without a single servant appearing to light the hearth or offer a meal.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "\u201cI write by desire of Mr. Aldous Kerr, who is himself not strong\nenough to write, though progressing well, thanks to God and St. Joseph\nand Ste. Mary. He has been under our care for nearly six weeks,\nsuffering from a violent brain fever. He wishes me to convey his love,\nand to say that by this post I write for him to Mr. Peter Falk,\nElmsworth, to say, with his dutiful respects, that he is sorry for his\ndelay, and that all of his work is completed. He will require some few\nweeks\u2019 rest in our sanatorium in the hills, but will then return. He\nwishes me to say that he has not sufficient money with him, and that he\nwould like to pay for his staying here, so that others who need shall\nnot be wanting for help."
+         }
+        ],
+        "owner": "Aldous Kerr",
+        "withheld_more": 0
+       }
+      ]
+     },
+     "words": 1564
+    },
+    "retrieval": {
+     "characters": [
+      "Aldous Kerr",
+      "Nora Vance",
+      "Elias Ward"
+     ],
+     "mrr": 0.9545,
+     "n_queries": 11,
+     "per_character": {
+      "Aldous Kerr": {
+       "mrr": 1.0,
+       "precision_at_k": 1.0
+      },
+      "Elias Ward": {
+       "mrr": 0.9,
+       "precision_at_k": 0.8
+      },
+      "Nora Vance": {
+       "mrr": 1.0,
+       "precision_at_k": 0.5
+      }
+     },
+     "precision_at_k": 0.8182,
+     "score": 0.8181818181818182
+    },
+    "revise": {
+     "n_revisions": 4,
+     "new_names": [],
+     "outside_identical": "4/4",
+     "revisions": [
+      {
+       "accepted": true,
+       "borrowed_phrase": [],
+       "content_kept": 0.75,
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "tighten",
+       "instruction": "Tighten this paragraph: cut every redundant word.",
+       "kind": "tighten",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        0,
+        1422
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The revision keeps every established fact (solitary narrator, castle, mist, horses, transaction), and its switch from 'carriage' to 'cal\u00e8che' matches the following text, so the only blemish is the slight mismatch between a cal\u00e8che and the 'damp glass'/'within' wording.",
+         "score": 0.95
+        },
+        "RA": {
+         "explanation": "The passage is tightened with POV, tense and events preserved, but it swaps 'carriage' for 'cal\u00e8che' and 'vehicle' (a word substitution, not a cut), drops the 'watching the ramparts grow larger' action, and leaves some redundancy in place ('heavy, decaying', 'deep sense of isolation'), so 'cut every",
+         "score": 0.55
+        }
+       },
+       "score": 0.75,
+       "tighten_cut": 0.24,
+       "untouched_share": 0.0,
+       "warnings": []
+      },
+      {
+       "borrowed_phrase": [],
+       "content_kept": 0.63,
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "tighten_2",
+       "instruction": "Tighten this paragraph: cut every redundant word.",
+       "kind": "tighten",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        1077,
+        2472
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The tightened passage keeps every established fact (cal\u00e8che, driver, trunk, ajar gates, archway, narrator alone) and links cleanly to the unchanged text before and after, adding no contradictions; its trims only remove detail, and it even drops the gravel/cobblestone mismatch.",
+         "score": 0.95
+        },
+        "RA": {
+         "explanation": "The passage is clearly tightened and keeps the same events, POV and tense, but it goes beyond cutting redundant words by deleting the skull and shroud similes, the narrator's intent to assist or demand an explanation, and details such as the driver's cry and the courtyard setting.",
+         "score": 0.6
+        }
+       },
+       "score": 0.775,
+       "tighten_cut": 0.41,
+       "untouched_share": 0.0,
+       "warnings": []
+      },
+      {
+       "borrowed_phrase": [],
+       "content_kept": 0.75,
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "tighten_3",
+       "instruction": "Tighten this paragraph: cut every redundant word.",
+       "kind": "tighten",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        3225,
+        4069
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The tightened passage adds no contradictions with canon or prior text (the hall, silence, draught, dust, arches, corridors and the narrator's unease are all preserved), though it drops 'cold' and 'stale' details and 'high' windows, which is a minor loss rather than a contradiction.",
+         "score": 0.9
+        },
+        "RA": {
+         "explanation": "The revision tightens well, keeping the events, POV and tense, but it drops substantive details (\"left to rot in its own gloomy magnificence,\" \"unremembered years,\" \"cold,\" \"damp,\" \"stale\") beyond mere redundancy, and the last sentence is left untrimmed despite its wordiness, so the cuts are somewha",
+         "score": 0.7
+        }
+       },
+       "score": 0.8,
+       "tighten_cut": 0.25,
+       "untouched_share": 0.2,
+       "warnings": []
+      },
+      {
+       "borrowed_phrase": [],
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "redo_beat",
+       "instruction": "Redo beat 2: let Milo notice one thing about the room that unsettles him.",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        1077,
+        2472
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The revision deletes the narrator's attempt to alight, yet the carriage still wheels away and he then 'stood alone' gazing at the space where it vanished, so he is never shown leaving the carriage, which is a major continuity break; the noticed detail also concerns paving rather than a room.",
+         "score": 0.4
+        },
+        "RA": {
+         "explanation": "The revision adds one unsettling detail (the jagged paving stones), which loosely answers the instruction, but the instruction's 'Milo' and 'room' don't fit this courtyard scene, the detail is only mildly unsettling, and the revision also cut the narrator's attempt to alight and his intended protest",
+         "score": 0.5
+        }
+       },
+       "score": 0.45,
+       "untouched_share": 0.75,
+       "warnings": []
+      }
+     ],
+     "rubric_means": {
+      "R5": 0.8,
+      "RA": 0.5875
+     },
+     "scene": "prose step scene",
+     "score": 0.6937,
+     "tighten_n": 3,
+     "tighten_ras": [
+      0.55,
+      0.6,
+      0.7
+     ],
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     }
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 12,
+      "purpose": "extraction_map",
+      "tokens": 109125,
+      "usd": 0.0
+     },
+     {
+      "calls": 12,
+      "purpose": "beat_prose",
+      "tokens": 25415,
+      "usd": 0.0
+     },
+     {
+      "calls": 30,
+      "purpose": "dialogue",
+      "tokens": 19641,
+      "usd": 0.0
+     },
+     {
+      "calls": 6,
+      "purpose": "extraction_reduce",
+      "tokens": 18423,
+      "usd": 0.0
+     },
+     {
+      "calls": 30,
+      "purpose": "action",
+      "tokens": 18328,
+      "usd": 0.0
+     },
+     {
+      "calls": 4,
+      "purpose": "scene_revise",
+      "tokens": 10949,
+      "usd": 0.0
+     },
+     {
+      "calls": 3,
+      "purpose": "outline:beats",
+      "tokens": 7151,
+      "usd": 0.0
+     },
+     {
+      "calls": 2,
+      "purpose": "continuity",
+      "tokens": 6637,
+      "usd": 0.0
+     },
+     {
+      "calls": 4,
+      "purpose": "plan_beats",
+      "tokens": 4045,
+      "usd": 0.0
+     },
+     {
+      "calls": 3,
+      "purpose": "extraction_synopsis",
+      "tokens": 3945,
+      "usd": 0.0
+     },
+     {
+      "calls": 1,
+      "purpose": "outline:chapters",
+      "tokens": 1869,
+      "usd": 0.0
+     },
+     {
+      "calls": 1,
+      "purpose": "outline:skeleton",
+      "tokens": 935,
+      "usd": 0.0
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.200738,
+    "models": {
+     "gemini-3.5-flash-lite": {
+      "left": 392,
+      "per_day": 500
+     },
+     "gemini-3.6-flash": {
+      "left": 20,
+      "per_day": 20
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": 5.0,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 19773537,
+    "tokens_used_24h": 226463,
+    "unpriced_tokens_30d": 0
+   }
+  },
+  "eval-report-frankenstein.json": {
+   "ablation": null,
+   "app_sha": "570e4df3f7831dcfe39d73b6b2ed206659f06b81",
+   "book": "frankenstein",
+   "generator": {
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "570e4df3f7831dcfe39d73b6b2ed206659f06b81",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "requested": "anthropic,groq,openrouter",
+    "requested_mode": "claude",
+    "self": false
+   },
+   "judge_cost_usd": 0.014406,
+   "mode": "boot",
+   "model": "gemini-3.5-flash-lite",
+   "relogin": 0,
+   "repeat": 1,
+   "run": null,
+   "steps": {
+    "attribution": {
+     "error": "EvalClientError: test-dialogue failed (504): {\"detail\":\"The model is busy right now; try the voice test again shortly.\"}"
+    },
+    "continuity": {
+     "control_flagged_share": 0.0,
+     "control_fp_per_1k_words": 0.0,
+     "detected": [],
+     "detection_recall": 0.0,
+     "missed": [
+      "name-misspell",
+      "date-era-flip"
+     ],
+     "n_control_findings": 0,
+     "n_control_texts": 1,
+     "n_control_words": 2127,
+     "n_findings": 0,
+     "n_injected": 2,
+     "n_injections_planned": 2,
+     "n_injections_unapplied": 0,
+     "precision": null,
+     "quote_verbatim": null,
+     "recall_denominator": "applied injections (n_injected)",
+     "score": 0.0,
+     "source": "corpus",
+     "unapplied_injections": []
+    },
+    "ensemble": {
+     "reason": "the tier ran ensemble as prose (set LLM_TIER=paid)",
+     "skipped": true
+    },
+    "extraction": {
+     "canonical_names_ok": null,
+     "commit_faithful": true,
+     "f1": 0.6,
+     "f1_selected": 0.4,
+     "missed": [
+      "Rowan Merrow"
+     ],
+     "precision": 0.4615,
+     "precision_selected": 0.6667,
+     "predicted": [
+      "Fenwick",
+      "Alina",
+      "d\u00e6mon",
+      "Mrs. Sarrow",
+      "Hollis Crane",
+      "Soraya",
+      "old man",
+      "Captain Merrow",
+      "Cosima",
+      "Vandel",
+      "Uncle Thomas",
+      "Homer",
+      "Shakespeare"
+     ],
+     "principal_fields": "1/3",
+     "principal_fields_missing": {
+      "Emeric Vandel": [
+       "goals",
+       "voice_characteristics"
+      ],
+      "Rowan Merrow": [
+       "voice_characteristics"
+      ]
+     },
+     "principal_fields_rate": 0.3333,
+     "principal_mentions": {
+      "Emeric Vandel": 3,
+      "Hollis Crane": 12,
+      "Rowan Merrow": 4
+     },
+     "principal_mentions_min": 3,
+     "recall": 0.8571,
+     "recall_selected": 0.2857,
+     "score": 0.6,
+     "secondary_found": [],
+     "selected": [
+      "Fenwick",
+      "Alina",
+      "Captain Merrow"
+     ],
+     "spurious": [
+      "d\u00e6mon",
+      "Mrs. Sarrow",
+      "old man",
+      "Captain Merrow",
+      "Uncle Thomas",
+      "Homer",
+      "Shakespeare"
+     ],
+     "true_positives": [
+      "Emeric Vandel",
+      "Hollis Crane",
+      "Cosima Lorenzi",
+      "Fenwick",
+      "Alina",
+      "Soraya"
+     ],
+     "windows": 2
+    },
+    "ingestion": {
+     "avg_chunks": 9.46,
+     "detail": [
+      {
+       "chunks": 5,
+       "name": "Alina"
+      },
+      {
+       "chunks": 14,
+       "name": "Captain Merrow"
+      },
+      {
+       "chunks": 2,
+       "name": "Cosima"
+      },
+      {
+       "chunks": 8,
+       "name": "Fenwick"
+      },
+      {
+       "chunks": 7,
+       "name": "Hollis Crane"
+      },
+      {
+       "chunks": 10,
+       "name": "Mrs. Sarrow"
+      },
+      {
+       "chunks": 4,
+       "name": "old man"
+      },
+      {
+       "chunks": 44,
+       "name": "Rowan Merrow"
+      },
+      {
+       "chunks": 2,
+       "name": "sweet Arabian"
+      },
+      {
+       "chunks": 7,
+       "name": "the creature"
+      },
+      {
+       "chunks": 2,
+       "name": "the master"
+      },
+      {
+       "chunks": 2,
+       "name": "Uncle Thomas"
+      },
+      {
+       "chunks": 16,
+       "name": "Vandel"
+      }
+     ],
+     "grounded": 9,
+     "n_characters": 13,
+     "score": 0.6923
+    },
+    "outline": {
+     "app_warnings": [],
+     "chapters_target": 6,
+     "deterministic_failures": {},
+     "judge": 0.0,
+     "judge_explanation": "R1: The outline is empty, so none of the canon principals (Emeric, Hollis Crane, Rowan Merrow) or supporting cast appear anywhere, and the cast fidelity criterion cannot be met. | R6: The outline is empty, so there is no structure, no chapter summaries, no act turns, and no escalation to evaluate against the premise. | R3: The plan and the text are both empty outlines, so there are no beats to check and no text that realises any plan, which fails the rubric.",
+     "n_nodes": 0,
+     "outline_names_synopsis_secondaries": null,
+     "outline_secondaries_named": [],
+     "outline_source_conflicts": [],
+     "people_mismatches": [],
+     "plan_status": "failed",
+     "premise_edited": false,
+     "rubrics": {
+      "R1": {
+       "explanation": "The outline is empty, so none of the canon principals (Emeric, Hollis Crane, Rowan Merrow) or supporting cast appear anywhere, and the cast fidelity criterion cannot be met.",
+       "score": 0.0
+      },
+      "R3": {
+       "explanation": "The plan and the text are both empty outlines, so there are no beats to check and no text that realises any plan, which fails the rubric.",
+       "score": 0.0
+      },
+      "R6": {
+       "explanation": "The outline is empty, so there is no structure, no chapter summaries, no act turns, and no escalation to evaluate against the premise.",
+       "score": 0.0
+      }
+     },
+     "score": 0.0,
+     "source": null,
+     "structural_ok": false,
+     "title_reuse": [],
+     "unknown_canon": [],
+     "unknown_rate_canon": 0.0,
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     }
+    },
+    "prose": {
+     "path": "failed",
+     "reason": "no outline to promote",
+     "score": null,
+     "words": 0
+    },
+    "retrieval": {
+     "characters": [
+      "Rowan Merrow",
+      "Emeric Vandel",
+      "The Creature"
+     ],
+     "mrr": 0.8333,
+     "n_queries": 9,
+     "per_character": {
+      "Emeric Vandel": {
+       "mrr": 1.0,
+       "precision_at_k": 1.0
+      },
+      "Rowan Merrow": {
+       "mrr": 1.0,
+       "precision_at_k": 1.0
+      },
+      "The Creature": {
+       "mrr": 0.5,
+       "precision_at_k": 0.4444
+      }
+     },
+     "precision_at_k": 0.8148,
+     "score": 0.8148148148148148
+    },
+    "revise": {
+     "reason": "created scene (no beats)",
+     "skipped": true
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 6,
+      "purpose": "extraction_map",
+      "tokens": 47880,
+      "usd": 0.0
+     },
+     {
+      "calls": 5,
+      "purpose": "extraction_reduce",
+      "tokens": 12726,
+      "usd": 0.0
+     },
+     {
+      "calls": 8,
+      "purpose": "beat_prose",
+      "tokens": 12466,
+      "usd": 0.0
+     },
+     {
+      "calls": 18,
+      "purpose": "dialogue",
+      "tokens": 10881,
+      "usd": 0.0
+     },
+     {
+      "calls": 18,
+      "purpose": "action",
+      "tokens": 10302,
+      "usd": 0.0
+     },
+     {
+      "calls": 3,
+      "purpose": "outline:beats",
+      "tokens": 6532,
+      "usd": 0.0
+     },
+     {
+      "calls": 2,
+      "purpose": "continuity",
+      "tokens": 6327,
+      "usd": 0.0
+     },
+     {
+      "calls": 2,
+      "purpose": "outline:chapters",
+      "tokens": 3592,
+      "usd": 0.0
+     },
+     {
+      "calls": 3,
+      "purpose": "extraction_synopsis",
+      "tokens": 2656,
+      "usd": 0.0
+     },
+     {
+      "calls": 2,
+      "purpose": "plan_beats",
+      "tokens": 1970,
+      "usd": 0.0
+     },
+     {
+      "calls": 1,
+      "purpose": "outline:skeleton",
+      "tokens": 986,
+      "usd": 0.0
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.215144,
+    "models": {
+     "gemini-3.5-flash-lite": {
+      "left": 318,
+      "per_day": 500
+     },
+     "gemini-3.6-flash": {
+      "left": 20,
+      "per_day": 20
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": 5.0,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 19883682,
+    "tokens_used_24h": 116318,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "46195838323",
+ "schema": 1,
+ "sha": "570e4df3f7831dcfe39d73b6b2ed206659f06b81",
+ "tier": "release"
+}
