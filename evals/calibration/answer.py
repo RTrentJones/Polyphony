@@ -211,23 +211,26 @@ async def step_calibration_answers(ctx: StepContext) -> dict:
     answers: dict[str, object] = {}
     judges: dict[str, str | None] = {}
     stopped = None
-    for it in mine:
-        if getattr(judge, "exhausted", False):
-            stopped = "judge chain exhausted"
-            break
-        try:
-            reply = await judge.ask_json(prompt(it))
-        except (QuotaExhaustedError, JudgeUnavailable) as e:
-            stopped = f"{type(e).__name__}: {e}"[:300]
-            break
-        answers[it["id"]] = parse(it, reply)
-        judges[it["id"]] = getattr(judge, "provider_id", None)
-    if judge is not ctx.judge:
-        # The report's judge_cost_usd is the chain judge's (evals/run.py): the
-        # strict judge's spend is counted there too. Its model is `strict_model`.
-        ctx.judge.cost_usd = getattr(ctx.judge, "cost_usd", 0.0) + getattr(
-            judge, "cost_usd", 0.0
-        )
+    try:
+        for it in mine:
+            if getattr(judge, "exhausted", False):
+                stopped = "judge chain exhausted"
+                break
+            try:
+                reply = await judge.ask_json(prompt(it))
+            except (QuotaExhaustedError, JudgeUnavailable) as e:
+                stopped = f"{type(e).__name__}: {e}"[:300]
+                break
+            answers[it["id"]] = parse(it, reply)
+            judges[it["id"]] = getattr(judge, "provider_id", None)
+    finally:
+        if judge is not ctx.judge:
+            # The report's judge_cost_usd is the chain judge's (evals/run.py):
+            # the strict judge's spend is counted there too, also when a
+            # provider error ends the step partway. Its model is `strict_model`.
+            ctx.judge.cost_usd = getattr(ctx.judge, "cost_usd", 0.0) + getattr(
+                judge, "cost_usd", 0.0
+            )
     unparseable = sum(1 for a in answers.values() if a is None)
     return {
         "score": None,  # answers for the agreement script, nothing to trend

@@ -199,69 +199,73 @@ async def step_arms_compare(ctx: StepContext) -> dict:
     gt = ctx.ground_truth
     canon = f"<canon>\n{gt['synopsis']}\nCast: {', '.join(gt['cast'])}\n</canon>"
     pairs, stopped = [], None
-    for treat, ctrl in units(runs):
-        for rep, pos in sorted(treat["rows"]):
-            t_row = treat["rows"][(rep, pos)]
-            c_row = ctrl["rows"].get((rep, pos)) if ctrl else None
-            pair: dict = {
-                "day": treat["day"],
-                "arm": treat["arm"],
-                "runs": {treat["arm"]: treat["run"], CONTROL: ctrl and ctrl["run"]},
-                "position": pos,
-                "replicate": rep,
-                "excluded": None,
-                "orders": None,
-                "outcome": None,
-            }
-            if ctrl is None:
-                pair["excluded"] = "unpaired"
-            elif treat["digest"] != ctrl["digest"]:
-                pair["excluded"] = "outline_differs"
-            else:
-                why = {treat["arm"]: excluded(t_row), CONTROL: excluded(c_row)}
-                if c_row is None:
-                    pair["excluded"] = "unpaired"  # A never reached this chapter
-                elif any(why.values()):
-                    pair["excluded"] = {k: v for k, v in why.items() if v}
-            old = done.get(pair_key(pair))
-            if old is not None and not pair["excluded"]:
-                pairs.append(old | {"resumed": True})  # verbatim
-                continue
-            if pair["excluded"] or stopped or judge.exhausted:
+    try:
+        for treat, ctrl in units(runs):
+            for rep, pos in sorted(treat["rows"]):
+                t_row = treat["rows"][(rep, pos)]
+                c_row = ctrl["rows"].get((rep, pos)) if ctrl else None
+                pair: dict = {
+                    "day": treat["day"],
+                    "arm": treat["arm"],
+                    "runs": {treat["arm"]: treat["run"], CONTROL: ctrl and ctrl["run"]},
+                    "position": pos,
+                    "replicate": rep,
+                    "excluded": None,
+                    "orders": None,
+                    "outcome": None,
+                }
+                if ctrl is None:
+                    pair["excluded"] = "unpaired"
+                elif treat["digest"] != ctrl["digest"]:
+                    pair["excluded"] = "outline_differs"
+                else:
+                    why = {treat["arm"]: excluded(t_row), CONTROL: excluded(c_row)}
+                    if c_row is None:
+                        pair["excluded"] = "unpaired"  # A never reached this chapter
+                    elif any(why.values()):
+                        pair["excluded"] = {k: v for k, v in why.items() if v}
+                old = done.get(pair_key(pair))
+                if old is not None and not pair["excluded"]:
+                    pairs.append(old | {"resumed": True})  # verbatim
+                    continue
+                if pair["excluded"] or stopped or judge.exhausted:
+                    pairs.append(pair)
+                    continue
+                texts = {
+                    treat["arm"]: compare.chapter_text(t_row),
+                    CONTROL: compare.chapter_text(c_row),
+                }
+                plan = compare.plan_text(t_row)
+                if plan != compare.plan_text(c_row):
+                    raise SystemExit(f"{STEP}: plans differ on {treat['day']} at {pos}")
+                pair["words"] = {k: len(v.split()) for k, v in texts.items()}
+                first, second = random.Random(
+                    f"{seed}|{ctx.book}|{treat['day']}|{treat['arm']}|{rep}|{pos}"
+                ).sample([treat["arm"], CONTROL], 2)
+                try:
+                    x = await compare.preferred(
+                        judge, compare.prompt(canon, plan, texts[first], texts[second])
+                    )
+                    y = await compare.preferred(
+                        judge, compare.prompt(canon, plan, texts[second], texts[first])
+                    )
+                except QuotaExhaustedError as e:  # the spend ceiling, or a spent cap
+                    stopped = f"{type(e).__name__}: {e}"[:300]
+                    pairs.append(pair)
+                    continue
+                pair["orders"] = [
+                    [first, second, x["answer"], x["status"]],
+                    [second, first, y["answer"], y["status"]],
+                ]
+                pair["outcome"] = outcome(x["answer"], y["answer"], first, second)
                 pairs.append(pair)
-                continue
-            texts = {
-                treat["arm"]: compare.chapter_text(t_row),
-                CONTROL: compare.chapter_text(c_row),
-            }
-            plan = compare.plan_text(t_row)
-            if plan != compare.plan_text(c_row):
-                raise SystemExit(f"{STEP}: plans differ on {treat['day']} at {pos}")
-            pair["words"] = {k: len(v.split()) for k, v in texts.items()}
-            first, second = random.Random(
-                f"{seed}|{ctx.book}|{treat['day']}|{treat['arm']}|{rep}|{pos}"
-            ).sample([treat["arm"], CONTROL], 2)
-            try:
-                x = await compare.preferred(
-                    judge, compare.prompt(canon, plan, texts[first], texts[second])
-                )
-                y = await compare.preferred(
-                    judge, compare.prompt(canon, plan, texts[second], texts[first])
-                )
-            except QuotaExhaustedError as e:  # the spend ceiling, or a spent cap
-                stopped = f"{type(e).__name__}: {e}"[:300]
-                pairs.append(pair)
-                continue
-            pair["orders"] = [
-                [first, second, x["answer"], x["status"]],
-                [second, first, y["answer"], y["status"]],
-            ]
-            pair["outcome"] = outcome(x["answer"], y["answer"], first, second)
-            pairs.append(pair)
-    if judge is not ctx.judge:  # the report's judge_cost_usd reads ctx.judge
-        ctx.judge.cost_usd = getattr(ctx.judge, "cost_usd", 0.0) + getattr(
-            judge, "cost_usd", 0.0
-        )
+    finally:
+        # Spending reaches the report (its judge_cost_usd reads ctx.judge) even
+        # when a provider error ends the step partway.
+        if judge is not ctx.judge:
+            ctx.judge.cost_usd = getattr(ctx.judge, "cost_usd", 0.0) + getattr(
+                judge, "cost_usd", 0.0
+            )
     eligible = [p for p in pairs if not p["excluded"]]
     rated = [p for p in eligible if p["outcome"] is not None]
     return {

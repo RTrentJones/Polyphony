@@ -79,6 +79,21 @@ def setup(tmp_path, monkeypatch):
     return run
 
 
+async def test_spending_reaches_the_report_when_the_judge_raises(setup):
+    calls = []
+
+    def pick(prompt):
+        calls.append(prompt)
+        if len(calls) == 2:
+            raise RuntimeError("provider connection lost")
+        return 1
+
+    _, ctx = setup(pick)
+    with pytest.raises(RuntimeError):
+        await arms.step_arms_compare(ctx)
+    assert ctx.judge.cost_usd == 0.5
+
+
 def _treated_first(prompt):
     return prompt.index("TREATED") < prompt.index("CONTROL")
 
