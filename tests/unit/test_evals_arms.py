@@ -170,6 +170,17 @@ async def test_the_strict_judge_sees_the_primaries_only_and_a_redispatch_resumes
     assert by[("N", 1)]["resumed"] and by[("N", 1)]["outcome"] == "N"  # verbatim
     assert by[("N", 2)]["outcome"] == "A" and len(judge.prompts) == 2
     assert again["resumed_from"] == [first["report_id"]]
+    # A report made under another seed is another configuration: refused.
+    (d / "eval-report-dracula.json").write_text(
+        json.dumps(
+            {
+                "book": "dracula",
+                "steps": {"arms_compare": {"arms": first | {"seed": 7}}},
+            }
+        )
+    )
+    with pytest.raises(SystemExit, match="cannot be resumed"):
+        await arms.step_arms_compare(ctx)
 
 
 async def test_runs_of_two_apps_are_refused_and_a_product_failure_with_text_stays_in(
@@ -313,6 +324,10 @@ def test_the_analysis_refuses_conflicts_unrated_pairs_and_foreign_reports(tmp_pa
     seen = _result("sonnet", {("N", 1): ["N"]}, run="2")
     assert arms_analyze.table([gone, seen])[1]["sonnet"]["N"] == {"rated": 1}
     assert arms_analyze.table([gone])[1]["sonnet"]["N"] == {"excluded:unpaired": 1}
+    # Neither rated: the eligible sighting wins in either order, so it is unrated.
+    open_ = _result("sonnet", {("N", 1): [None]}, run="2")
+    for order in ([gone, open_], [open_, gone]):
+        assert arms_analyze.table(order)[1]["sonnet"]["N"] == {"unrated": 1}
     for bad in ({"app_sha": "b" * 40}, {"days_digest": "e" * 64}, {"judge": "free"}):
         with pytest.raises(SystemExit):
             arms_analyze.check_pins([first | bad], SHA, DIGEST)

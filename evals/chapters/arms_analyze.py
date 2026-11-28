@@ -150,7 +150,15 @@ def table(results: list[dict]) -> tuple[dict, dict]:
             if old is None:
                 kept[judge][key] = new
             elif new.get("outcome") is None:
-                continue
+                # Neither sighting rated: an eligible one outranks an exclusion
+                # (a dispatch that lacked the pair's A run), so the pair still
+                # counts as unrated and holds the analysis back.
+                if (
+                    old.get("outcome") is None
+                    and old.get("excluded")
+                    and not new.get("excluded")
+                ):
+                    kept[judge][key] = new
             elif old.get("outcome") is None:
                 kept[judge][key] = new
             elif old["outcome"] != new["outcome"]:

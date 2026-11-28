@@ -122,15 +122,23 @@ def excluded(row: dict | None) -> str | None:
     return None if compare.chapter_text(row) else "no_scenes"
 
 
-def prior(book: str, judge: str) -> tuple[dict, list[str]]:
+def prior(book: str, judge: str, pins: dict) -> tuple[dict, list[str]]:
     """({pair key: rated pair}, [report ids]) from this judge's earlier
-    `arms_compare` reports in from_runs: what a re-dispatch resumes."""
+    `arms_compare` reports in from_runs: what a re-dispatch resumes. A report
+    made under other pins (seed, app sha, day file, strict model) is refused:
+    its judgments are another configuration's and are never copied in."""
     done: dict = {}
     ids: list[str] = []
     for r in prior_reports(book):
         got = ((r.get("steps") or {}).get(STEP) or {}).get("arms")
         if not isinstance(got, dict) or got.get("judge") != judge:
             continue
+        other = {k: got.get(k) for k in pins}
+        if other != pins:
+            raise SystemExit(
+                f"{STEP}: report {got.get('report_id')} was made under {other}, "
+                f"not {pins}: it cannot be resumed"
+            )
         ids.append(str(got.get("report_id")))
         for p in got.get("pairs") or []:
             if p.get("outcome") is not None:
@@ -175,7 +183,13 @@ async def step_arms_compare(ctx: StepContext) -> dict:
         return {"skipped": True, "reason": f"the {name} judge is unavailable"}
     if os.getenv("EVAL_JUDGE_MODE") == "strict":  # the second opinion: primaries only
         runs = [r for r in runs if r["arm"] in (CONTROL, *PRIMARIES)]
-    done, resumed_from = prior(ctx.book, name)
+    pins = {
+        "seed": seed,
+        "app_sha": shas[0],
+        "days_digest": days_digest,
+        "strict_model": model,
+    }
+    done, resumed_from = prior(ctx.book, name, pins)
     gt = ctx.ground_truth
     canon = f"<canon>\n{gt['synopsis']}\nCast: {', '.join(gt['cast'])}\n</canon>"
     pairs, stopped = [], None
