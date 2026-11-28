@@ -129,7 +129,8 @@ decisions changes.
   21. Nothing was judged or spent. Judging restarts when December's lines reset (Dec 1 UTC), or sooner if the user sets
   `EVAL_CLAUDE_LINES`.
 - **Item 5.** The first holdout run and a development run at the same code are recorded in `docs/scoreboard.md`
-  ($0.70 together, release tier). They found continuity returning no findings on every book.
+  ($0.70 together, release tier). They found continuity returning no findings on all four books; whether that is a regression is not
+  established (the recorded 1.00 was on `cel`).
 
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;

@@ -24,10 +24,12 @@ development 46195838323 ($0.22; the writer's daily quota ran out during Frankens
 - **The holdout gap is in voice, not in writing.** Retrieval is 0.50–0.53 on the holdout against 0.81–0.82 on the
   development books, and cast extraction 0.42–0.56 against 0.60–0.74 (holdout precision 0.27–0.44: it reports
   characters who are not cast). Outline, prose and revise are no worse on the holdout than on development.
-- **Continuity finds nothing, anywhere.** 0 of 2 planted contradictions on all four books, with no finding of any
-  kind returned (the check ran: one writer call each, job succeeded). The last recorded full run had it at 1.00 (wave
-  11). This is on development books too, so it is not a holdout effect: it is a regression, or drift in the free
-  writer, that no run since had measured. Cause not yet known; the eval does not keep the checker's raw answer.
+- **Continuity finds nothing on these four books.** 0 of 2 planted contradictions on each, with no finding of any
+  kind returned (the check ran: one writer call each, job succeeded). It is on development books too, so it is not a
+  holdout effect. Whether it is a regression is **not established**: the 1.00 on record (wave 11, SPEC-80) was on the
+  `cel` corpus, which this row did not run, and the record holds no clean Dracula or Frankenstein continuity score to
+  compare with (the audit found Dracula's recall a false constant near 0 for a harness reason, since fixed). The eval
+  does not keep the checker's raw answer, so the cause is unknown too.
 - **A planned chapter can score zero on a deterministic check.** On holdout-a and Dracula both scenes were capped
   because the chapter's cast was never named in the prose (`cast_named` 0.0), while the judged rubrics were ordinary
   (R3 0.65–0.88, R5 0.67–0.71).
@@ -40,8 +42,8 @@ judged by the free chain, and are not comparable with a Sonnet-judged row. The n
 comparison.
 
 ### Follow-ups this row opens (none is a holdout "fix")
-1. Find why continuity returns no findings: keep the checker's raw answer in the eval report, rerun on a development
-   book, and bisect against the wave 11 code if it reproduces.
+1. Find why continuity returns no findings: run `cel` at this code (the one corpus with a recorded 1.00), keep the
+   checker's raw answer in the eval report, and bisect against the wave 11 code only if `cel` has fallen too.
 2. Make the attribution step tolerate a corpus without `voice_situation`, so the holdout measures it.
 3. Rerun Frankenstein's development column on a day with quota.
 All three wait for wave 22's last judge run (SPEC-99 pins the eval and app paths until then).
