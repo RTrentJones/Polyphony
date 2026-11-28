@@ -5,6 +5,7 @@ from types import SimpleNamespace
 
 import pytest
 
+import evals.run  # noqa: F401 — registers every step in the runner's order first
 from evals.chapters import arms, arms_analyze
 
 pytestmark = pytest.mark.unit
@@ -181,6 +182,20 @@ async def test_the_strict_judge_sees_the_primaries_only_and_a_redispatch_resumes
     )
     with pytest.raises(SystemExit, match="cannot be resumed"):
         await arms.step_arms_compare(ctx)
+    # Two earlier reports that rated one pair differently are refused too.
+    (d / "eval-report-dracula.json").write_text(
+        json.dumps({"book": "dracula", "steps": {"arms_compare": {"arms": first}}})
+    )
+    clash = json.loads(json.dumps(first))
+    clash["report_id"] = "other"
+    clash["pairs"][0]["outcome"] = "A"
+    d2 = root / "78" / "eval-report-78"
+    d2.mkdir(parents=True)
+    (d2 / "eval-report-dracula.json").write_text(
+        json.dumps({"book": "dracula", "steps": {"arms_compare": {"arms": clash}}})
+    )
+    with pytest.raises(SystemExit, match="twice in from_runs"):
+        await arms.step_arms_compare(ctx)
 
 
 async def test_runs_of_two_apps_are_refused_and_a_product_failure_with_text_stays_in(
@@ -232,14 +247,24 @@ def _result(judge, outcomes, book="dracula", run="1", **kw):
     } | kw
 
 
+def _an(results, **kw):
+    """analyze() with the expected inventory taken from the primary's own rated
+    pairs (each test builds a small experiment of its own)."""
+    exp = {}
+    for r in results:
+        if r["judge"] == "sonnet":
+            for p in r["pairs"]:
+                if p["outcome"] is not None:
+                    exp[p["arm"]] = exp.get(p["arm"], 0) + 1
+    return arms_analyze.analyze(results, resamples=200, expected=exp, **kw)
+
+
 WINS = {("N", pos): ["N", "N", "tie"] for pos in range(1, 9)}  # 8 clusters prefer N
 FLAT = {("V", pos): ["V", "A"] for pos in range(1, 9)}  # no difference
 
 
 def test_the_analysis_scores_clusters_and_applies_holm_and_the_floor():
-    res = arms_analyze.analyze(
-        [_result("sonnet", WINS | FLAT | {("P", 1): ["A", "A"]})], resamples=200
-    )
+    res = _an([_result("sonnet", WINS | FLAT | {("P", 1): ["A", "A"]})])
     n, v = res["tests"]["sonnet"]["N"], res["tests"]["sonnet"]["V"]
     assert n["score"] == pytest.approx(0.8333, abs=1e-3) and n["n_clusters"] == 8
     assert n["pooled_pair_mean"] == pytest.approx(0.8333, abs=1e-3)
@@ -255,7 +280,7 @@ def test_the_analysis_scores_clusters_and_applies_holm_and_the_floor():
     assert "two thirds of E4's loss" in res["decisions"]["V"]
     assert res["decisions"]["P"].startswith("descriptive only")
     assert res["reading"].startswith("E4's loss is localised to: the book-narration")
-    floor = arms_analyze.analyze(
+    floor = _an(
         [
             _result(
                 "sonnet",
@@ -263,22 +288,15 @@ def test_the_analysis_scores_clusters_and_applies_holm_and_the_floor():
                 | {("N", 1): ["tie", "tie", "tie"]}
                 | {("N", p): ["tie", "tie", "A", "N"] for p in range(2, 9)},
             )
-        ],
-        resamples=200,
+        ]
     )
     assert floor["tests"]["sonnet"]["N"]["at_floor"]
     assert "order-driven" in floor["decisions"]["N"]
     assert floor["reading"] == "E4's loss is not localised by this design"
     helps = _result("sonnet", {("N", pos): ["A", "A"] for pos in range(1, 9)} | FLAT)
-    assert (
-        "the lever stays"
-        in arms_analyze.analyze([helps], resamples=200)["decisions"]["N"]
-    )
+    assert "the lever stays" in _an([helps])["decisions"]["N"]
     small = _result("sonnet", {("N", pos): ["N", "N"] for pos in range(1, 4)} | FLAT)
-    assert (
-        "too few clusters"
-        in arms_analyze.analyze([small], resamples=200)["decisions"]["N"]
-    )
+    assert "too few clusters" in _an([small])["decisions"]["N"]
 
 
 @pytest.mark.parametrize(
@@ -297,10 +315,7 @@ def test_the_analysis_scores_clusters_and_applies_holm_and_the_floor():
 def test_the_second_opinion_is_robust_contradicted_incomplete_or_not_robust(
     strict, want
 ):
-    res = arms_analyze.analyze(
-        [_result("sonnet", WINS | FLAT), _result("strict", strict | FLAT)],
-        resamples=200,
-    )
+    res = _an([_result("sonnet", WINS | FLAT), _result("strict", strict | FLAT)])
     assert res["second_opinion"]["N"].startswith(want)
     assert res["second_opinion"]["V"] == "descriptive only"
     assert res["agreement"]["both_rated"] > 0
@@ -316,8 +331,17 @@ def test_the_analysis_refuses_conflicts_unrated_pairs_and_foreign_reports(tmp_pa
     clash = _result("sonnet", {("N", 1): ["A", "A"]}, run="3")
     with pytest.raises(SystemExit, match="rated .* twice"):
         arms_analyze.table([first, same, clash])
+    # A report left out of the inputs stops the analysis, not shrinks it.
+    whole = _result("sonnet", WINS | FLAT)
+    with pytest.raises(SystemExit, match="registered experiment"):
+        arms_analyze.analyze([whole], resamples=200)  # the real inventory
+    with pytest.raises(SystemExit, match="registered experiment"):
+        arms_analyze.analyze(
+            [whole], resamples=200, expected={"N": 24, "V": 16, "P": 6}
+        )
+    assert arms_analyze.EXPECTED == {"N": 114, "V": 108, "P": 108}
     with pytest.raises(SystemExit, match="unrated"):
-        arms_analyze.analyze([first])
+        _an([first])
     # An excluded sighting that is later rated counts once, as rated.
     gone = _result("sonnet", {("N", 1): [None]})
     gone["pairs"][0]["excluded"] = "unpaired"

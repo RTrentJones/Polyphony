@@ -42,7 +42,9 @@ when it has not rated every such pair or has fewer than 7 clusters;
 otherwise `not robust`. Without a primary rejection it is descriptive.
 
 Conduct. The analysis runs once, after every eligible pair is rated by the
-primary: with any unrated it is refused. `--counts` prints coverage only (no
+primary: with any unrated it is refused, and so is a set of inputs whose
+rated pairs per contrast are not the registered experiment's (`EXPECTED`),
+so a report left out cannot shrink the analysis unnoticed. `--counts` prints coverage only (no
 outcome), for use before then.
 
 python -m evals.chapters.arms_analyze REPORT_OR_DIR... --app-sha SHA
@@ -69,6 +71,10 @@ LEVER = {
     "P": "the default POV mode",
 }
 FLOOR = 0.5  # the least share of rated pairs that must be order-consistent
+# The registered experiment's pairs per contrast (SPEC-99; SPEC-96's Result):
+# the analysis runs only on exactly these, so a report left out of its inputs
+# stops it instead of shrinking it.
+EXPECTED = {"N": 114, "V": 108, "P": 108}
 CAVEAT = (
     "exploratory; Flash-Lite-written; {judge}-judged, a judge not qualified on "
     "this instrument (Sonnet is bulk-qualified on SPEC-98 P2's passage "
@@ -294,7 +300,12 @@ def coverage(kept: dict, arm: str) -> dict:
     }
 
 
-def analyze(results: list[dict], resamples: int = stats.RESAMPLES) -> dict:
+def analyze(
+    results: list[dict],
+    resamples: int = stats.RESAMPLES,
+    expected: dict[str, int] | None = None,
+) -> dict:
+    expected = EXPECTED if expected is None else expected
     kept, counts = table(results)
     if PRIMARY not in kept:
         raise SystemExit(f"no `{STEP}` result judged by {PRIMARY}")
@@ -303,6 +314,12 @@ def analyze(results: list[dict], resamples: int = stats.RESAMPLES) -> dict:
         raise SystemExit(
             f"{unrated} eligible pairs are unrated by {PRIMARY}: the analysis "
             "runs once, after every pair is judged (use --counts)"
+        )
+    rated = {arm: counts[PRIMARY].get(arm, {}).get("rated", 0) for arm in expected}
+    if rated != expected:
+        raise SystemExit(
+            f"{PRIMARY} rated {rated}, the registered experiment has {expected}: "
+            "a report is missing from the inputs, or the pairing differs"
         )
     tests = {
         j: {arm: contrast(kept[j], arm, resamples) for arm in CONTRASTS} for j in kept

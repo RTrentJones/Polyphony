@@ -141,8 +141,14 @@ def prior(book: str, judge: str, pins: dict) -> tuple[dict, list[str]]:
             )
         ids.append(str(got.get("report_id")))
         for p in got.get("pairs") or []:
-            if p.get("outcome") is not None:
-                done.setdefault(pair_key(p), p)
+            if p.get("outcome") is None:
+                continue
+            old = done.setdefault(pair_key(p), p)
+            if old["outcome"] != p["outcome"]:  # as arms_analyze.table refuses
+                raise SystemExit(
+                    f"{STEP}: {judge} rated {pair_key(p)} twice in from_runs: "
+                    f"{old['outcome']} and {p['outcome']}"
+                )
     return done, ids
 
 
