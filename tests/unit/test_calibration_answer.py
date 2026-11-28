@@ -166,6 +166,7 @@ async def test_judge_strict_answers_with_the_strict_judge_alone(tmp_path, monkey
     strict = _Judge(
         [{"speakers": ["Bo Ray", "Ann Lee"]}, {"preferred": "A"}, {"score": 1}]
     )
+    chain.cost_usd, strict.cost_usd = 0.0, 0.25
     monkeypatch.setattr(nj, "strict_judges", lambda: {nj.STRICT: strict})
     from app.llm.providers import PROVIDERS
 
@@ -175,6 +176,7 @@ async def test_judge_strict_answers_with_the_strict_judge_alone(tmp_path, monkey
     )
     c = res["calibration"]
     assert not chain.calls and len(strict.calls) == 3
+    assert chain.cost_usd == pytest.approx(0.25)  # the strict spend, reported
     assert c["strict_model"] == default and c["unparseable"] == 0
     # The estimate and the ceiling check use the strict judge's own price.
     assert c["estimate"]["priced_as"] == default
