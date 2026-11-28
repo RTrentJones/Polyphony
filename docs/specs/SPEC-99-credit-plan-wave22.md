@@ -109,7 +109,19 @@ Signed: 2026-11-28, by the coordinator under the user's delegation ("Do not wait
 principal review's required changes, with no wave 22 pair judged and no wave 21 preference outcome read beyond SPEC-98
 P2's sixteen reader pairs. The user keeps every product decision.
 
+Amendment (2026-11-28, before the first wave 22 dispatch; conduct only). The harness could not be tagged: tag
+pushes and tag creation are blocked for the coordinating session, and the user was away under "Do not wait on me". The
+pin is therefore the merge commit 2fd05303d9a387faca791f3c615df7a256905cfe on `main`, held three ways: every dispatch
+is from `main`, and immediately before it the dispatcher checks that `git diff 2fd0530 origin/main -- app alembic
+alembic.ini requirements.txt evals .github/workflows/evals.yml` is empty (SPEC-96's dispatch-ref check), stopping if
+it is not; every published bundle records the harness sha it ran at, and the analysis refuses a bundle whose harness
+differs on those paths; and nothing touching those paths merges until wave 22's last judge run. Because SPEC-98 D98-1
+refuses a named experiment-tier run from a branch, the runs carry no experiment name and publish under
+`experiment/untagged/`; the analyzer takes only `arms_compare` results that carry this experiment's pins. If the user
+pushes `w22-harness` at 2fd0530, later dispatches use it. Nothing about pairs, instrument, score, statistic, judges or
+decisions changes.
+
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;
 `judge=strict` may run `arms_compare` or `calibration_answers` alone. Runs publish to the `eval-results` branch under
-`experiment/w22/`, and the analyzer reads them from there (`--results`, `--experiment w22`).
+`experiment/untagged/` (see the amendment), and the analyzer reads them from there (`--results`).
