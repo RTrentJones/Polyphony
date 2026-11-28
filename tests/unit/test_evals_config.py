@@ -24,6 +24,8 @@ def test_the_defaults_and_the_recorded_dispatch_shapes_are_valid():
     judged = {"claude": "yes", "claude_generate": "no", "from_runs": "1,2"}
     assert config.validate({**judged, "judge": "claude", "claude_usd_cap": "0.5"}) == []
     strict = {**judged, "judge": "strict", "steps": "narration_judges"}
+    strict_cal = {**strict, "steps": "calibration_answers", "calibration_run": "7"}
+    assert config.validate(strict_cal) == []
     assert config.validate(strict) == []
     assert config.validate({"holdout": "yes"}, ref_type="tag") == []
     assert config.validate({"experiment": "w22"}, ref_type="tag") == []
@@ -40,7 +42,7 @@ def test_the_defaults_and_the_recorded_dispatch_shapes_are_valid():
             "branch",
             "booted app",
         ),
-        ({"judge": "strict", "claude": "yes"}, "branch", "narration_judges alone"),
+        ({"judge": "strict", "claude": "yes"}, "branch", "arms_compare alone"),
         ({"judge": "opus"}, "branch", "judge must be one of"),
         ({"ablation": "pov_fix, no_voices"}, "branch", "ablation must be"),
         ({"ablation": "pov_fix", "base_url": "https://x"}, "branch", "booted app"),

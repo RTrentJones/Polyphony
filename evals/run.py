@@ -35,6 +35,7 @@ from evals.steps import pipeline  # noqa: F401 — registers the steps
 from evals.validation import step as validation  # noqa: F401 — W19 S7, opt-in
 from evals.validation import rn2  # noqa: F401 — SPEC-95 E2, opt-in
 from evals.calibration import answer as calibration  # noqa: F401 — E5, opt-in
+from evals.chapters import arms as chapters_arms  # noqa: F401 — SPEC-99, opt-in
 from evals.chapters import compare as chapters_compare  # noqa: F401 — E4, opt-in
 from evals.chapters import generate as chapters  # noqa: F401 — E4, opt-in
 from evals.narration import judges as narration  # noqa: F401 — SPEC-96, opt-in
@@ -48,6 +49,7 @@ OPT_IN = (
     calibration.STEP,
     chapters.STEP,
     chapters_compare.STEP,
+    chapters_arms.STEP,
     narration.STEP,
     narration.VALIDATION_STEP,
 )

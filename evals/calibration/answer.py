@@ -141,13 +141,14 @@ def parse(it: dict, reply) -> object | None:
     return None
 
 
-def estimate(items: list[dict]) -> dict:
-    """Calls, prompt tokens and USD if every call went to the paid judge."""
+def estimate(items: list[dict], model: str = _PRICED_AS) -> dict:
+    """Calls, prompt tokens and USD if every call went to the paid judge,
+    priced as `model` (the strict judge's own model under judge=strict)."""
     from app.llm.prices import PRICES
 
     asked = [it for it in items if it.get("kind") in PROMPTS]
     tokens = sum((len(prompt(it)) + _SYSTEM_CHARS) // 4 for it in asked)
-    price = PRICES[_PRICED_AS]
+    price = PRICES[model]
     return {
         "items": len(asked),
         "kinds": dict(Counter(it["kind"] for it in asked)),
@@ -155,7 +156,7 @@ def estimate(items: list[dict]) -> dict:
         "prompt_tokens": tokens,
         "usd_if_all_paid": round(price.cost(tokens, len(asked) * _OUT_TYPICAL), 2),
         "usd_worst": round(price.cost(tokens, len(asked) * _OUT_MAX), 2),
-        "priced_as": _PRICED_AS,
+        "priced_as": model,
     }
 
 
@@ -186,7 +187,18 @@ async def step_calibration_answers(ctx: StepContext) -> dict:
     ]
     if not mine:
         return {"skipped": True, "reason": f"no calibration item from {ctx.book}"}
-    est = estimate(mine)
+    # judge=strict (SPEC-98 P2): the Anthropic provider's default model alone
+    # answers, as in SPEC-96 Amendment 2; its model is recorded, and the
+    # estimate and ceiling check are priced as that model.
+    judge, strict_model = ctx.judge, None
+    if os.getenv("EVAL_JUDGE_MODE") == "strict":
+        from evals.narration import judges as narration_judges
+
+        judge = narration_judges.strict_judges()[narration_judges.STRICT]
+        if judge is None:
+            return {"skipped": True, "reason": "the strict judge is unavailable"}
+        strict_model = narration_judges.strict_model()
+    est = estimate(mine, strict_model or _PRICED_AS)
     print(f"{STEP} {ctx.book}: estimate {est}", flush=True)
     ceiling = _ceiling()
     if ceiling is not None and est["usd_worst"] > ceiling:
@@ -199,17 +211,26 @@ async def step_calibration_answers(ctx: StepContext) -> dict:
     answers: dict[str, object] = {}
     judges: dict[str, str | None] = {}
     stopped = None
-    for it in mine:
-        if getattr(ctx.judge, "exhausted", False):
-            stopped = "judge chain exhausted"
-            break
-        try:
-            reply = await ctx.judge.ask_json(prompt(it))
-        except (QuotaExhaustedError, JudgeUnavailable) as e:
-            stopped = f"{type(e).__name__}: {e}"[:300]
-            break
-        answers[it["id"]] = parse(it, reply)
-        judges[it["id"]] = getattr(ctx.judge, "provider_id", None)
+    try:
+        for it in mine:
+            if getattr(judge, "exhausted", False):
+                stopped = "judge chain exhausted"
+                break
+            try:
+                reply = await judge.ask_json(prompt(it))
+            except (QuotaExhaustedError, JudgeUnavailable) as e:
+                stopped = f"{type(e).__name__}: {e}"[:300]
+                break
+            answers[it["id"]] = parse(it, reply)
+            judges[it["id"]] = getattr(judge, "provider_id", None)
+    finally:
+        if judge is not ctx.judge:
+            # The report's judge_cost_usd is the chain judge's (evals/run.py):
+            # the strict judge's spend is counted there too, also when a
+            # provider error ends the step partway. Its model is `strict_model`.
+            ctx.judge.cost_usd = getattr(ctx.judge, "cost_usd", 0.0) + getattr(
+                judge, "cost_usd", 0.0
+            )
     unparseable = sum(1 for a in answers.values() if a is None)
     return {
         "score": None,  # answers for the agreement script, nothing to trend
@@ -221,6 +242,7 @@ async def step_calibration_answers(ctx: StepContext) -> dict:
             "book": ctx.book,
             "estimate": est,
             "stopped": stopped,
+            "strict_model": strict_model,
             "unparseable": unparseable,
             "answers": answers,
             "judges": judges,
