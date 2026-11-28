@@ -196,20 +196,30 @@ async def step_calibration_answers(ctx: StepContext) -> dict:
             f"ceiling ${ceiling}",
             "estimate": est,
         }
+    # judge=strict (SPEC-98 P2): the Anthropic provider's default model alone
+    # answers, as in SPEC-96 Amendment 2; its model is recorded.
+    judge, strict_model = ctx.judge, None
+    if os.getenv("EVAL_JUDGE_MODE") == "strict":
+        from evals.narration import judges as narration_judges
+
+        judge = narration_judges.strict_judges()[narration_judges.STRICT]
+        if judge is None:
+            return {"skipped": True, "reason": "the strict judge is unavailable"}
+        strict_model = narration_judges.strict_model()
     answers: dict[str, object] = {}
     judges: dict[str, str | None] = {}
     stopped = None
     for it in mine:
-        if getattr(ctx.judge, "exhausted", False):
+        if getattr(judge, "exhausted", False):
             stopped = "judge chain exhausted"
             break
         try:
-            reply = await ctx.judge.ask_json(prompt(it))
+            reply = await judge.ask_json(prompt(it))
         except (QuotaExhaustedError, JudgeUnavailable) as e:
             stopped = f"{type(e).__name__}: {e}"[:300]
             break
         answers[it["id"]] = parse(it, reply)
-        judges[it["id"]] = getattr(ctx.judge, "provider_id", None)
+        judges[it["id"]] = getattr(judge, "provider_id", None)
     unparseable = sum(1 for a in answers.values() if a is None)
     return {
         "score": None,  # answers for the agreement script, nothing to trend
@@ -221,6 +231,7 @@ async def step_calibration_answers(ctx: StepContext) -> dict:
             "book": ctx.book,
             "estimate": est,
             "stopped": stopped,
+            "strict_model": strict_model,
             "unparseable": unparseable,
             "answers": answers,
             "judges": judges,

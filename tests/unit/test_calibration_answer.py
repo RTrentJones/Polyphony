@@ -153,6 +153,34 @@ async def test_the_step_answers_its_books_items_and_reads_no_key(tmp_path, monke
     assert res["skipped"] and answer.ITEMS_ENV in res["reason"]
 
 
+async def test_judge_strict_answers_with_the_strict_judge_alone(tmp_path, monkeypatch):
+    """SPEC-98 P2: under judge=strict the chain's judge is never asked; the
+    strict judge answers and its model is recorded. Unavailable: skipped."""
+    from evals.narration import judges as nj
+
+    (p := tmp_path / "items.json").write_text(json.dumps(_items()))
+    monkeypatch.setenv(answer.ITEMS_ENV, str(p))
+    monkeypatch.delenv("MONTHLY_COST_CEILING_USD", raising=False)
+    monkeypatch.setenv("EVAL_JUDGE_MODE", "strict")
+    chain = _Judge([])
+    strict = _Judge(
+        [{"speakers": ["Bo Ray", "Ann Lee"]}, {"preferred": "A"}, {"score": 1}]
+    )
+    monkeypatch.setattr(nj, "strict_judges", lambda: {nj.STRICT: strict})
+    monkeypatch.setattr(nj, "strict_model", lambda: "the-default")
+    res = await answer.step_calibration_answers(
+        SimpleNamespace(book="dracula", judge=chain)
+    )
+    c = res["calibration"]
+    assert not chain.calls and len(strict.calls) == 3
+    assert c["strict_model"] == "the-default" and c["unparseable"] == 0
+    monkeypatch.setattr(nj, "strict_judges", lambda: {nj.STRICT: None})
+    res = await answer.step_calibration_answers(
+        SimpleNamespace(book="dracula", judge=chain)
+    )
+    assert res["skipped"] and "strict" in res["reason"]
+
+
 def _report(tmp_path, name, answers, judges, digest=None):
     c = {
         "items_digest": digest or answer.digest(_items()),

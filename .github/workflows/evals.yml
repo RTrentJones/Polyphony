@@ -329,8 +329,8 @@ jobs:
                 echo "::error title=Judge::judge=strict needs claude=yes and a booted app, as judge=claude does"
                 exit 1
               fi
-              if [ "$STEPS" != "narration_judges" ]; then
-                echo "::error title=Judge::judge=strict is for steps=narration_judges alone (got '$STEPS')"
+              if [ "$STEPS" != "narration_judges" ] && [ "$STEPS" != "calibration_answers" ]; then
+                echo "::error title=Judge::judge=strict is for steps=narration_judges or steps=calibration_answers alone (got '$STEPS')"
                 exit 1
               fi
               CHAIN="anthropic"

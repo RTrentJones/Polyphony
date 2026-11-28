@@ -158,6 +158,20 @@ Each phase is one PR (or a short series) through the usual gate, and ends on a n
   offering A, B or none, as the `calibration-items` artifact the existing `calibration_answers` step reads, with the
   key in its own artifact; `prefs_guard` refuses an item that carries anything from the key. `prefs.score` computes
   the table above from the reader's answers and each judge's.
+  **Result (2026-11-28; the reader finished all 18 items, judges answered on Nov 21 before the comparison was read):**
+  the reader's two repeats gave one confirmation and one reversal (p03), and two answers were "no preference", so 13
+  pairs are decisive and the bars are 10 (gate) and 9 (bulk).
+
+  | judge | order-consistent (bar 13/16) | agrees with the reader (of 13) | status |
+  |---|---|---|---|
+  | Sonnet (run 44860902992) | 14 | 9 | not qualified for the gate, by one pair; qualified for bulk first-pass judging |
+  | free chain, Groq (run 44861488012) | 4 | 4 | not qualified |
+
+  No judge decides the gate: its preference statistic stays advisory, labelled "not human-anchored", as the rule says.
+  Descriptive only (5 pairs each): on A–N the reader chose N on 3, A on 1, none on 1 (Sonnet N 4, A 1); on A–V the
+  reader chose V on 3, A on 1, none on 1 (Sonnet V 3, A 1, 1 inconsistent); both lean toward the arm without the wave
+  18 lever, the direction E4 found. The strict judge has not answered the set; `judge=strict` now also runs
+  `steps=calibration_answers` alone so it can (SPEC-99).
 - **P3 — The candidate gate (about 4 days, then 2 weeks advisory).** Frozen outlines (the three recorded in SPEC-96);
   release chapters generated once per release and cached on `eval-results`, regenerated weekly to catch provider drift;
   the first baseline, since no release exists yet, is the commit in production when P3 starts, tagged by hand as

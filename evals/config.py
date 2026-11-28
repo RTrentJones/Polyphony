@@ -22,6 +22,8 @@ from evals.spend import LINES
 
 ABLATIONS = ("pov_fix", "no_excerpts", "no_voices")
 JUDGES = ("chain", "claude", "strict")
+# The steps the strict judge may run, each alone (SPEC-96 Amendment 2; SPEC-98 P2).
+STRICT_STEPS = ("narration_judges", "calibration_answers")
 DEFAULT_BOOKS = "dracula frankenstein cel"
 # Every input the rules read, with the workflow's default.
 DEFAULTS = {
@@ -80,8 +82,11 @@ def validate(inputs: dict[str, str], ref_type: str = "branch") -> list[str]:
         if external:
             errors.append(f"judge={v['judge']} needs a booted app (base_url is set)")
         # The Judge chain step compares the whole input, so no stray comma.
-        if v["judge"] == "strict" and raw["steps"] != "narration_judges":
-            errors.append("judge=strict is for steps=narration_judges alone")
+        if v["judge"] == "strict" and raw["steps"] not in STRICT_STEPS:
+            errors.append(
+                "judge=strict is for steps=narration_judges or "
+                "steps=calibration_answers alone"
+            )
 
     if raw["ablation"]:  # the Ablation step matches the whole input
         if not all(flag in ABLATIONS for flag in raw["ablation"].split(",")):
