@@ -109,7 +109,29 @@ Signed: 2026-11-28, by the coordinator under the user's delegation ("Do not wait
 principal review's required changes, with no wave 22 pair judged and no wave 21 preference outcome read beyond SPEC-98
 P2's sixteen reader pairs. The user keeps every product decision.
 
+Amendment (2026-11-28, before the first wave 22 dispatch; conduct only). The harness could not be tagged: tag
+pushes and tag creation are blocked for the coordinating session, and the user was away under "Do not wait on me". The
+pin is therefore the merge commit 2fd05303d9a387faca791f3c615df7a256905cfe on `main`, held three ways: every dispatch
+is from `main`, and immediately before it the dispatcher checks that `git diff 2fd0530 origin/main -- app alembic
+alembic.ini requirements.txt evals .github/workflows/evals.yml` is empty (SPEC-96's dispatch-ref check), stopping if
+it is not; every published bundle records the harness sha it ran at, and before the analysis each such sha is compared
+with 2fd0530 on those paths by hand (`git diff`), the comparison recorded with the result and any difference stopping
+the analysis (the analyzer itself does not check this: it could not be changed without moving the pin); and nothing touching those paths merges until wave 22's last judge run. Because SPEC-98 D98-1
+refuses a named experiment-tier run from a branch, the runs carry no experiment name and publish under
+`experiment/untagged/`; the analyzer takes only `arms_compare` results that carry this experiment's pins. If the user
+pushes `w22-harness` at 2fd0530, later dispatches use it. Nothing about pairs, instrument, score, statistic, judges or
+decisions changes.
+
+## Progress (2026-11-28)
+- **Item 1.** The strict judge answered P2's set (run 46192413958, $0.21): 13 of 16 order-consistent, 8 of 13 with the
+  reader. It does not qualify, for the gate or for bulk; Sonnet (14, 9) stays wave 22's primary as signed.
+- **Item 2.** The first dispatch was refused by the budget rule: November's experiment line was already spent by wave
+  21. Nothing was judged or spent. Judging restarts when December's lines reset (Dec 1 UTC), or sooner if the user sets
+  `EVAL_CLAUDE_LINES`.
+- **Item 5.** The first holdout run and a development run at the same code are recorded in `docs/scoreboard.md`
+  ($0.70 together, release tier). They found continuity returning no findings on every book.
+
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;
 `judge=strict` may run `arms_compare` or `calibration_answers` alone. Runs publish to the `eval-results` branch under
-`experiment/w22/`, and the analyzer reads them from there (`--results`, `--experiment w22`).
+`experiment/untagged/` (see the amendment), and the analyzer reads them from there (`--results`).
