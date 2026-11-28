@@ -114,8 +114,9 @@ pushes and tag creation are blocked for the coordinating session, and the user w
 pin is therefore the merge commit 2fd05303d9a387faca791f3c615df7a256905cfe on `main`, held three ways: every dispatch
 is from `main`, and immediately before it the dispatcher checks that `git diff 2fd0530 origin/main -- app alembic
 alembic.ini requirements.txt evals .github/workflows/evals.yml` is empty (SPEC-96's dispatch-ref check), stopping if
-it is not; every published bundle records the harness sha it ran at, and the analysis refuses a bundle whose harness
-differs on those paths; and nothing touching those paths merges until wave 22's last judge run. Because SPEC-98 D98-1
+it is not; every published bundle records the harness sha it ran at, and before the analysis each such sha is compared
+with 2fd0530 on those paths by hand (`git diff`), the comparison recorded with the result and any difference stopping
+the analysis (the analyzer itself does not check this: it could not be changed without moving the pin); and nothing touching those paths merges until wave 22's last judge run. Because SPEC-98 D98-1
 refuses a named experiment-tier run from a branch, the runs carry no experiment name and publish under
 `experiment/untagged/`; the analyzer takes only `arms_compare` results that carry this experiment's pins. If the user
 pushes `w22-harness` at 2fd0530, later dispatches use it. Nothing about pairs, instrument, score, statistic, judges or
