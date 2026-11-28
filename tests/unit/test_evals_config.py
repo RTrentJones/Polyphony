@@ -42,7 +42,7 @@ def test_the_defaults_and_the_recorded_dispatch_shapes_are_valid():
             "branch",
             "booted app",
         ),
-        ({"judge": "strict", "claude": "yes"}, "branch", "calibration_answers alone"),
+        ({"judge": "strict", "claude": "yes"}, "branch", "arms_compare alone"),
         ({"judge": "opus"}, "branch", "judge must be one of"),
         ({"ablation": "pov_fix, no_voices"}, "branch", "ablation must be"),
         ({"ablation": "pov_fix", "base_url": "https://x"}, "branch", "booted app"),
