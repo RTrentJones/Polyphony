@@ -121,6 +121,15 @@ refuses a named experiment-tier run from a branch, the runs carry no experiment 
 pushes `w22-harness` at 2fd0530, later dispatches use it. Nothing about pairs, instrument, score, statistic, judges or
 decisions changes.
 
+## Progress (2026-11-28)
+- **Item 1.** The strict judge answered P2's set (run 46192413958, $0.21): 13 of 16 order-consistent, 8 of 13 with the
+  reader. It does not qualify, for the gate or for bulk; Sonnet (14, 9) stays wave 22's primary as signed.
+- **Item 2.** The first dispatch was refused by the budget rule: November's experiment line was already spent by wave
+  21. Nothing was judged or spent. Judging restarts when December's lines reset (Dec 1 UTC), or sooner if the user sets
+  `EVAL_CLAUDE_LINES`.
+- **Item 5.** The first holdout run and a development run at the same code are recorded in `docs/scoreboard.md`
+  ($0.70 together, release tier). They found continuity returning no findings on every book.
+
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;
 `judge=strict` may run `arms_compare` or `calibration_answers` alone. Runs publish to the `eval-results` branch under
