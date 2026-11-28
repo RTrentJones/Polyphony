@@ -18,12 +18,21 @@ recorded). A pair is left out, counted, when either side failed or has no
 text (SPEC-96's exclusion), when A's run of that day is not among from_runs
 (`unpaired`), or when the two runs' outlines differ.
 
-The result keeps outcomes by arm; evals.chapters.arms_analyze aggregates
-them. No chapter is generated and nothing is written to the app.
+The strict judge is the second opinion on the two primaries only: under
+judge=strict the P runs are not judged. A pair is judged once per judge: an
+earlier `arms_compare` report of the same judge passed in from_runs is
+resumed (its rated pairs are copied verbatim, marked `resumed`; only unrated
+pairs are asked), as E4's compare resumes.
+
+The result keeps outcomes by arm, and records what pins it: the day file's
+digest, the arm runs' app sha (one, or the step refuses), the seed, the judge
+and the dispatching run. evals.chapters.arms_analyze aggregates the results.
+No chapter is generated and nothing is written to the app.
 """
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import random
@@ -44,15 +53,19 @@ DEFAULT_DAYS = (
 )
 ARMS = {"": "A", "pov_fix": "P", "no_excerpts": "N", "no_voices": "V"}
 CONTROL = "A"
+PRIMARIES = ("N", "V")  # SPEC-99's H1 and H2; the strict judge sees only these
 
 
-def days() -> dict[str, str]:
-    """{run id: ledger day label}; a run without a label is never paired."""
+def days() -> tuple[dict[str, str], str]:
+    """({run id: ledger day label}, the day file's sha256): a run without a
+    label is never paired, and the digest says which file paired them."""
     path = Path(os.getenv(DAYS_ENV) or DEFAULT_DAYS)
-    doc = json.loads(path.read_text("utf-8"))
+    raw = path.read_bytes()
+    doc = json.loads(raw.decode("utf-8"))
     if not isinstance(doc, dict) or not doc:
         raise SystemExit(f"{STEP}: {path} holds no day labels")
-    return {str(k): str(v) for k, v in doc.items()}
+    labels = {str(k): str(v) for k, v in doc.items()}
+    return labels, hashlib.sha256(raw).hexdigest()
 
 
 def arm_runs(book: str, labels: dict[str, str]) -> list[dict]:
@@ -99,12 +112,34 @@ def units(runs: list[dict]) -> list[tuple[dict, dict | None]]:
 
 
 def excluded(row: dict | None) -> str | None:
-    """Why a chapter cannot enter a pair: missing, failed, or no text."""
+    """SPEC-96's exclusion (`narration.analyze.excluded`): a quota failure, or
+    no scenes. A chapter the run never reached is `not_attempted`. A product
+    failure that left text stays in, as it does in SPEC-96's pairs."""
     if row is None:
         return "not_attempted"
-    if row.get("failure"):
-        return str(row["failure"])
+    if row.get("failure") == "quota":
+        return "quota"
     return None if compare.chapter_text(row) else "no_scenes"
+
+
+def prior(book: str, judge: str) -> tuple[dict, list[str]]:
+    """({pair key: rated pair}, [report ids]) from this judge's earlier
+    `arms_compare` reports in from_runs: what a re-dispatch resumes."""
+    done: dict = {}
+    ids: list[str] = []
+    for r in prior_reports(book):
+        got = ((r.get("steps") or {}).get(STEP) or {}).get("arms")
+        if not isinstance(got, dict) or got.get("judge") != judge:
+            continue
+        ids.append(str(got.get("report_id")))
+        for p in got.get("pairs") or []:
+            if p.get("outcome") is not None:
+                done.setdefault(pair_key(p), p)
+    return done, ids
+
+
+def pair_key(p: dict) -> tuple:
+    return (p["day"], p["arm"], p["replicate"], p["position"])
 
 
 def outcome(x: int | None, y: int | None, first: str, second: str) -> str | None:
@@ -128,12 +163,19 @@ async def step_arms_compare(ctx: StepContext) -> dict:
     from app.llm.errors import QuotaExhaustedError
 
     seed = int(os.getenv("CHAPTERS_SEED") or DEFAULT_SEED)
-    runs = arm_runs(ctx.book, days())
+    labels, days_digest = days()
+    runs = arm_runs(ctx.book, labels)
     if not runs:
         return {"skipped": True, "reason": f"no labelled arm run of {ctx.book}"}
+    shas = sorted({str(r["app_sha"]) for r in runs})
+    if len(shas) != 1:
+        raise SystemExit(f"{STEP}: the arm runs name {len(shas)} app shas: {shas}")
     name, judge, model = judge_for_mode()
     if judge is None:
         return {"skipped": True, "reason": f"the {name} judge is unavailable"}
+    if os.getenv("EVAL_JUDGE_MODE") == "strict":  # the second opinion: primaries only
+        runs = [r for r in runs if r["arm"] in (CONTROL, *PRIMARIES)]
+    done, resumed_from = prior(ctx.book, name)
     gt = ctx.ground_truth
     canon = f"<canon>\n{gt['synopsis']}\nCast: {', '.join(gt['cast'])}\n</canon>"
     pairs, stopped = [], None
@@ -157,8 +199,14 @@ async def step_arms_compare(ctx: StepContext) -> dict:
                 pair["excluded"] = "outline_differs"
             else:
                 why = {treat["arm"]: excluded(t_row), CONTROL: excluded(c_row)}
-                if any(why.values()):
+                if c_row is None:
+                    pair["excluded"] = "unpaired"  # A never reached this chapter
+                elif any(why.values()):
                     pair["excluded"] = {k: v for k, v in why.items() if v}
+            old = done.get(pair_key(pair))
+            if old is not None and not pair["excluded"]:
+                pairs.append(old | {"resumed": True})  # verbatim
+                continue
             if pair["excluded"] or stopped or judge.exhausted:
                 pairs.append(pair)
                 continue
@@ -207,7 +255,10 @@ async def step_arms_compare(ctx: StepContext) -> dict:
             "judge_provider": judge.provider_id,
             "strict_model": model,
             "report_id": uuid.uuid4().hex[:12],
-            "app_shas": sorted({str(r["app_sha"]) for r in runs}),
+            "resumed_from": resumed_from,
+            "run": os.getenv("GITHUB_RUN_ID"),
+            "app_sha": shas[0],
+            "days_digest": days_digest,
             "stopped": stopped,
             "counts": {
                 "pairs": len(pairs),

@@ -1,8 +1,8 @@
 # SPEC-99 — The December credit, and wave 22: which wave 18 lever lost preference
 **Depends on**: SPEC-95 (E4), SPEC-96 and SPEC-97 (wave 21's chapters and results), SPEC-98 (tiers, P2's judge table, the
 candidate gate). **Directed** by the user on 2026-11-28: "I have a budget of $98 on Claude platform to use by December
-15. Help me create a plan to use that most effectively here". **Status**: plan; wave 22's pre-registration below is a
-draft until it is signed, and nothing of wave 22 is judged before that.
+15. Help me create a plan to use that most effectively here". **Status**: wave 22's pre-registration below is signed (2026-11-28); its judging
+has not started.
 
 ## Why
 E4 found Sonnet preferring wave 17's chapters to wave 18's about 3 times in 10. Wave 21 could not say which wave 18
@@ -19,7 +19,7 @@ from wave 21's measured judging costs.
 | # | Work | Tier | Claude cost |
 |---|---|---|---|
 | 1 | The strict judge answers P2's preference set; Sonnet's retest of it | calibration | ~ $1 |
-| 2 | **Wave 22**: preference compare of N, V and P against A on wave 21's chapters, both orders, plus a strict second opinion on the primaries | experiment | ~ $22 |
+| 2 | **Wave 22**: preference compare of N, V and P against A on wave 21's chapters, both orders, plus a strict second opinion on the primaries | experiment | ≤ $30 |
 | 3 | Claude-written chapters after the POV fix went live: 3 books × 6 chapters × 2 replicates, compared with Flash-Lite's | experiment | ~ $15 |
 | 4 | The candidate gate on a release against itself, three times (SPEC-98 P3's A/A) | gate | ~ $5 |
 | 5 | The first holdout run (`holdout-v1` was tagged at 570e4df on 2026-11-28) | release | ~ $3 |
@@ -29,32 +29,87 @@ from wave 21's measured judging costs.
 
 Order: 1, then the wave 22 signature, then 2 to 5 (Dec 5–11), one analysis each (Dec 12–15).
 
-## Wave 22 pre-registration (draft; to be signed before any wave 22 judging)
-- **Chapters.** Wave 21's, as analysed in SPEC-96: the runs of `docs/specs/results/w21/w21_days.json` (day 30 stays
-  out), app ebed0aa, Flash-Lite-written. No chapter is generated.
-- **Pairs.** SPEC-96's pairing: a treatment chapter (N, V or P) with A's chapter of the same ledger day, book, outline
-  position and replicate; a pair is left out when either side has no scenes. Expected: N 114, V 108, P 108 pairs over
-  17 clusters (book, outline position) each.
-- **Question.** The whole chapter pair with the chapter's planned summary, and P2's question (which is the better
-  writing for the plan: clearer, more vivid, truer to it; A, B or none), each pair in both orders.
-- **Score.** Per pair: 1 when both orders pick the treatment, 0 when both pick A, 0.5 otherwise (none, or the orders
-  disagree; the share of order-inconsistent pairs is reported per contrast).
-- **Hypotheses.** H1: N's chapters are preferred to A's (mean score above 0.5): the excerpts lose preference. H2: the
-  same for V: the VOICES rule loses preference. P against A is descriptive (wave 21 already decided the POV fix).
+## Wave 22 pre-registration (signed 2026-11-28, before any wave 22 judging)
+- **Chapters.** Wave 21's, as analysed in SPEC-96: the runs of `docs/specs/results/w21/w21_days.json` (sha256
+  `51f4775230ab4bd32fa66a8c941ff470c82ce4b2a32f3a9b71005b6427f9ad2e`; 95 runs under 34 labels, day 30 not among them),
+  app ebed0aa1a0c5b1e28da30b927ac294f88aa70cd8, Flash-Lite-written. No chapter is generated. The step refuses arm runs
+  of two apps and records the day file's digest; the analysis refuses any other app sha or digest.
+- **Pairs.** SPEC-96's pairing and exclusion: a treatment chapter (N, V or P) with A's chapter of the same ledger day,
+  book, outline position and replicate, the two runs' outline digests equal; a pair is left out when either side has a
+  quota failure or no scenes, or when A's run or chapter is missing (unpaired), counted per arm. Expected: N 114,
+  V 108, P 108 pairs over 17 clusters (book, outline position) each. Departure from E4, stated: E4 scored a
+  one-sided product failure as a forfeit; here it is an exclusion, and per-arm failure counts are reported.
+- **Instrument.** E4's own, so the result reads against E4's: `compare.ASK` ("which chapter is better as a chapter of
+  this novel: its prose, its fidelity to the plan and the canon, its coherence"), a forced choice, each pair in both
+  orders, with E4's prompt (canon, the chapter's plan, the two whole chapters with markers stripped, no arm named).
+  (Amended before signature from SPEC-98 P2's three-way passage question, on the principal review.)
+- **Score.** Per pair: 1 when both orders prefer the treatment, 0 when both prefer A, 0.5 when the answer flips with
+  the order. A 0.5 mixes "no preference" with position bias, so ties pull the score toward 0.5 and the test toward
+  the null (E4's Sonnet tied on 27 of 66 pairs). The reported score `s` is the mean of cluster means plus 0.5; the
+  pooled pair mean, E4's statistic, is printed beside it. The score is treatment over A, so E4's 0.31 (W18 over W17)
+  mirrors to 0.69 for a lever that carries all of E4's loss.
+- **Hypotheses.** H1: N's chapters are preferred to A's (`s` above 0.5): the excerpts lose preference. H2: the same
+  for V: the VOICES rule loses preference. P against A is descriptive (wave 21 already decided the POV fix).
 - **Statistic.** SPEC-96's: per contrast, the cluster means of (score − 0.5), an exact two-sided sign-flip test on
   them, a t-interval reported, Holm over {H1, H2} at family-wise 0.05, a hypothesis holding when its adjusted p is at
-  most 0.05 and its mean is above 0.5. Fewer than 7 clusters reads undetermined.
-- **Judge.** The judge P2 qualifies for the gate; if the strict judge qualifies under item 1 it judges, otherwise
-  Sonnet does and every line says "bulk-qualified judge, not human-anchored (9 of 13 with the reader)". The other of
-  the two judges the same pairs as a second opinion, reported beside it under SPEC-96 Amendment 2's "robust" rule.
-- **Decision wording.** H1 holds: "without the book-narration excerpts, the judge prefers the chapter (score s, n
-  pairs)", and removing the excerpts is proposed to the user. H2 holds: the same for the VOICES rule. Not holding: "no
-  preference difference detectable at n pairs (not equivalence)", and the lever stays. A mean below 0.5 with adjusted
-  p at most 0.05 reads "the lever helps", and it stays. No product change is automatic; the user decides.
-- **Conduct.** One analysis, after every pair is judged; only counts and costs are read before it. The harness is
-  tagged before the first dispatch (SPEC-98 D98-1). Cap: $25 for wave 22's judging, strict second opinion included.
+  most 0.05 and `s` is above 0.5. Fewer than 7 clusters reads undetermined. The two contrasts share each day's A
+  chapter, so they are positively correlated: Holm stays valid, but both holding is not two independent
+  confirmations (a weak A run lifts both). One run's chapters share generation state, so clusters are not fully
+  independent; a sensitivity with a run's pairs as the unit (book, ledger day) is reported, descriptive, and a result
+  that holds on outline clusters but not on run units is reported as such.
+- **Instrument floor.** When fewer than half of a contrast's rated pairs are order-consistent, the judge is
+  order-driven on those pairs and a non-rejection reads "undetermined: the judge is order-driven on these pairs",
+  never "the lever stays". The tie share and the decisive-only share for the treatment are in every decision line.
+- **Power (simulated before any judging; 17 clusters of 6 pairs, α 0.025 for Holm's first step, direction required).**
 
-## What must be built first
-The chapter-compare step pairs chapters by release (E4); wave 22 needs it to pair by arm within a ledger day, with
-P2's three-way answer and the score above. That, its analyzer, and this pre-registration's signature come before any
-wave 22 dispatch. `judge=strict` with `steps=calibration_answers` (item 1) is built with this spec.
+  | tie share | between-cluster sd | power at `s` 0.55 | 0.60 | 0.62 | 0.65 | 0.69 |
+  |---|---|---|---|---|---|---|
+  | 0.41 | 0 | 0.16 | 0.50 | 0.71 | 0.90 | 0.99 |
+  | 0.41 | 0.1 | 0.09 | 0.41 | 0.56 | 0.79 | 0.96 |
+  | 0.15 | 0.1 | 0.06 | 0.30 | 0.42 | 0.68 | 0.90 |
+
+  The design detects a lever carrying most of E4's loss (0.65 to 0.69), has about even odds for half of it (0.60),
+  and little chance for a third or less. A non-rejection is therefore not evidence that a lever is harmless.
+- **Judges.** Primary: Sonnet, fixed here (E4's judge, for comparability). It is **not qualified on this
+  instrument**: SPEC-98 P2 qualified it for bulk judging on a three-way passage question only (14 of 16
+  order-consistent, 9 of 13 with the reader), and on E4's instrument its record is 39 of 66 order-consistent with no
+  human anchor. Second opinion: the strict judge (the Anthropic provider's default model), on N and V only, after the
+  primary is complete; it must rate every pair the primary rated. When a primary hypothesis is rejected under Holm
+  the result is **robust** only if the strict judge is off its own floor and its contrast has the same sign with an
+  unadjusted two-sided sign-flip p below 0.05; **contradicted** if that p is below 0.05 with the opposite sign;
+  **incomplete** if it has not rated every such pair or has fewer than 7 clusters; otherwise **not robust**. Without
+  a primary rejection the strict contrast is descriptive.
+- **Decision wording.** Every line names: exploratory, Flash-Lite-written, the judge and that it is not qualified on
+  this instrument and not human-anchored, development corpora, feeds no gate. H1 holds: "without the book-narration
+  excerpts, the judge prefers the chapter (score s, n pairs, ties, decisive share)", and the excerpts **become a
+  candidate for removal, for the user to decide**. H2 holds: the same for the VOICES rule. Adjusted p at most 0.05
+  with `s` below 0.5: "with the lever, the judge prefers the chapter", and it stays. Otherwise, off the floor: "no
+  preference difference detectable (not equivalence, and a lever carrying less than about two thirds of E4's loss
+  would likely not be detected); the lever stays". If neither H1 nor H2 holds the reading is "E4's loss is not
+  localised by this design", not "neither lever lost preference". No product change is automatic.
+- **Conduct.** A pair is judged once per judge: dispatches take disjoint runs, and a re-dispatch after a stop is given
+  the earlier report and judges only its unrated pairs; a pair one judge rated twice with different outcomes stops the
+  analysis. One analysis, run once, after every eligible pair is rated by the primary (the analyzer refuses
+  otherwise); before it only coverage counts and costs are read (`arms_analyze --counts`). The harness is tagged
+  before the first dispatch (SPEC-98 D98-1). Cap: $30 for wave 22's judging, the primary first.
+- **Not evidence for it.** The reader's ten decisive lever pairs in SPEC-98 P2 (6 to 2 for the arm without the lever)
+  motivated the direction; they are a different instrument and are neither pooled with wave 22 nor cited as its
+  confirmation.
+
+Principal review (2026-11-28, before any wave 22 judging): an independent review of the draft and of
+`evals/chapters/arms.py` and `arms_analyze.py` returned "do not sign" with ten required changes: resume and a
+refusal of conflicting duplicates in place of "first rated in report order"; the primary judge fixed in the spec; the
+qualification label corrected for this instrument; the tie bias stated and an instrument floor; power stated; the
+shared-A and run-level dependence stated with a run-unit sensitivity; the second opinion limited to the primaries
+and never read as disconfirmation when incomplete; SPEC-96's exclusion rule and pins on app sha, day file, seed and
+strict model with a completeness refusal; an exclusion double count; and the spec text brought in line with E4's
+instrument. All ten are made above and in the code. No leak or order bias was found in the prompt.
+
+Signed: 2026-11-28, by the coordinator under the user's delegation ("Do not wait on me. Work autonomously"), after the
+principal review's required changes, with no wave 22 pair judged and no wave 21 preference outcome read beyond SPEC-98
+P2's sixteen reader pairs. The user keeps every product decision.
+
+## What is built
+`arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;
+`judge=strict` may run `arms_compare` or `calibration_answers` alone. Runs publish to the `eval-results` branch under
+`experiment/w22/`, and the analyzer reads them from there (`--results`, `--experiment w22`).

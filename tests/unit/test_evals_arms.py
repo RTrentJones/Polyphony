@@ -91,6 +91,7 @@ async def test_each_treatment_chapter_meets_its_days_control_blind_in_both_order
     by = {(p["arm"], p["position"]): p for p in a["pairs"]}
     assert by[("N", 1)]["outcome"] == "N" and by[("N", 2)]["outcome"] == "N"
     assert by[("N", 3)]["excluded"] == {"A": "no_scenes"}
+    assert a["app_sha"] == "a" * 40 and len(a["days_digest"]) == 64
     assert by[("V", 1)]["excluded"] == "unpaired"  # no A under its day label
     assert a["counts"] == {"pairs": 4, "eligible": 2, "rated": 2, "excluded": 2}
     assert len(judge.prompts) == 4  # two pairs, both orders
@@ -102,6 +103,17 @@ async def test_each_treatment_chapter_meets_its_days_control_blind_in_both_order
         assert "<canon>" in p and "PLAN (the outline's chapter)" in p
     assert ctx.judge.cost_usd == 0.5  # the judge's spend reaches the report
     assert a["judge"] == "sonnet" and a["book"] == "dracula"
+    # Apart from the two chapter bodies, the two orders' prompts are identical.
+    one, two = judge.prompts[0], judge.prompts[1]
+
+    def swap(t):
+        return (
+            t.replace("TREATED", "\0")
+            .replace("CONTROL", "TREATED")
+            .replace("\0", "CONTROL")
+        )
+
+    assert swap(one) == two
 
 
 async def test_an_answer_that_follows_the_order_is_a_tie(setup):
@@ -128,7 +140,59 @@ async def test_no_judge_or_no_run_skips_and_two_controls_are_refused(
         arms.units(runs)
 
 
-def _result(judge, outcomes, book="dracula"):
+async def test_the_strict_judge_sees_the_primaries_only_and_a_redispatch_resumes(
+    setup, tmp_path, monkeypatch
+):
+    import os
+    from pathlib import Path
+
+    root = Path(os.environ["EVAL_PRIOR_REPORTS"])
+    _report(root, "4", "pov_fix", [_row(1, "TREATED pov")])
+    days = Path(os.environ[arms.DAYS_ENV])
+    days.write_text(json.dumps(json.loads(days.read_text()) | {"4": "W21 day 1"}))
+    judge, ctx = setup(lambda p: 1 if _treated_first(p) else 2, name="strict")
+    monkeypatch.setenv("EVAL_JUDGE_MODE", "strict")
+    res = await arms.step_arms_compare(ctx)
+    assert {p["arm"] for p in res["arms"]["pairs"]} == {"N", "V"}  # no P
+    monkeypatch.delenv("EVAL_JUDGE_MODE")
+    # A re-dispatch given the earlier report judges only what it left unrated.
+    first = res["arms"]
+    first["pairs"][1]["outcome"] = None  # as if the run had stopped there
+    d = root / "77" / "eval-report-77"
+    d.mkdir(parents=True)
+    (d / "eval-report-dracula.json").write_text(
+        json.dumps({"book": "dracula", "steps": {"arms_compare": {"arms": first}}})
+    )
+    judge, ctx = setup(lambda p: 2 if _treated_first(p) else 1, name="strict")
+    monkeypatch.setenv("EVAL_JUDGE_MODE", "strict")
+    again = (await arms.step_arms_compare(ctx))["arms"]
+    by = {(p["arm"], p["position"]): p for p in again["pairs"]}
+    assert by[("N", 1)]["resumed"] and by[("N", 1)]["outcome"] == "N"  # verbatim
+    assert by[("N", 2)]["outcome"] == "A" and len(judge.prompts) == 2
+    assert again["resumed_from"] == [first["report_id"]]
+
+
+async def test_runs_of_two_apps_are_refused_and_a_product_failure_with_text_stays_in(
+    setup, monkeypatch
+):
+    import os
+    from pathlib import Path
+
+    assert arms.excluded(_row(1, "text", failure="product")) is None  # SPEC-96's rule
+    assert arms.excluded(_row(1, "text", failure="quota")) == "quota"
+    assert arms.excluded(None) == "not_attempted"
+    root = Path(os.environ["EVAL_PRIOR_REPORTS"])
+    f = root / "2" / "eval-report-2" / "eval-report-dracula.json"
+    f.write_text(json.dumps(json.loads(f.read_text()) | {"app_sha": "b" * 40}))
+    _, ctx = setup(lambda p: 1)
+    with pytest.raises(SystemExit, match="2 app shas"):
+        await arms.step_arms_compare(ctx)
+
+
+SHA, DIGEST = "a" * 40, "d" * 64
+
+
+def _result(judge, outcomes, book="dracula", run="1", **kw):
     """outcomes: {(arm, position): [outcome per day]}."""
     pairs = []
     for (arm, pos), per_day in outcomes.items():
@@ -141,57 +205,139 @@ def _result(judge, outcomes, book="dracula"):
                     "replicate": 1,
                     "excluded": None,
                     "outcome": o,
+                    "words": {arm: 900, "A": 1000},
                 }
             )
-    return {"book": book, "judge": judge, "pairs": pairs}
+    return {
+        "book": book,
+        "judge": judge,
+        "pairs": pairs,
+        "seed": 1,
+        "run": run,
+        "report_id": f"{judge}-{run}",
+        "app_sha": SHA,
+        "days_digest": DIGEST,
+        "strict_model": "m" if judge == "strict" else None,
+    } | kw
 
 
-def test_the_analysis_scores_clusters_and_applies_holm_and_the_second_opinion():
-    wins = {("N", pos): ["N", "N", "tie"] for pos in range(1, 9)}  # 8 clusters prefer N
-    flat = {("V", pos): ["V", "A"] for pos in range(1, 9)}  # no difference
-    few = {("P", 1): ["A", "A"]}
-    primary = _result("sonnet", wins | flat | few)
-    agrees = _result("strict", {k: ["N", "N"] for k in wins} | flat)
-    res = arms_analyze.analyze([primary, agrees], "sonnet", resamples=200)
+WINS = {("N", pos): ["N", "N", "tie"] for pos in range(1, 9)}  # 8 clusters prefer N
+FLAT = {("V", pos): ["V", "A"] for pos in range(1, 9)}  # no difference
+
+
+def test_the_analysis_scores_clusters_and_applies_holm_and_the_floor():
+    res = arms_analyze.analyze(
+        [_result("sonnet", WINS | FLAT | {("P", 1): ["A", "A"]})], resamples=200
+    )
     n, v = res["tests"]["sonnet"]["N"], res["tests"]["sonnet"]["V"]
     assert n["score"] == pytest.approx(0.8333, abs=1e-3) and n["n_clusters"] == 8
-    assert n["outcomes"] == {"treatment": 16, "tie": 8}
+    assert n["pooled_pair_mean"] == pytest.approx(0.8333, abs=1e-3)
+    assert n["outcomes"] == {"treatment": 16, "A": 0, "tie": 8}
+    assert n["tie_share"] == pytest.approx(0.3333, abs=1e-3)
+    assert n["decisive_win_share"] == 1.0 and not n["at_floor"]
+    assert n["mean_words"] == {"A": 1000.0, "N": 900.0}
+    assert n["by_run (descriptive)"]["n_clusters"] == 3  # the three day-runs
     assert v["score"] == 0.5 and v["p"] == 1.0
     assert res["holm"]["N"]["reject"] and not res["holm"]["V"]["reject"]
-    assert "removing them is proposed" in res["decisions"]["N"]
-    assert "the lever stays" in res["decisions"]["V"]
+    assert "candidate for removal, for the user to decide" in res["decisions"]["N"]
+    assert "not qualified on this instrument" in res["decisions"]["N"]
+    assert "two thirds of E4's loss" in res["decisions"]["V"]
     assert res["decisions"]["P"].startswith("descriptive only")
-    assert res["second_opinion"]["N"].startswith("robust")
-    assert res["second_opinion"]["V"] == "descriptive only"
-    disagrees = _result("strict", {k: ["N", "A"] for k in wins})
-    res = arms_analyze.analyze([primary, disagrees], "sonnet", resamples=200)
-    assert res["second_opinion"]["N"].startswith("not robust")
-    helps = _result("sonnet", {("N", pos): ["A", "A"] for pos in range(1, 9)} | flat)
-    assert (
-        "help"
-        in arms_analyze.analyze([helps], "sonnet", resamples=200)["decisions"]["N"]
+    assert res["reading"].startswith("E4's loss is localised to: the book-narration")
+    floor = arms_analyze.analyze(
+        [
+            _result(
+                "sonnet",
+                FLAT
+                | {("N", 1): ["tie", "tie", "tie"]}
+                | {("N", p): ["tie", "tie", "A", "N"] for p in range(2, 9)},
+            )
+        ],
+        resamples=200,
     )
-    small = _result("sonnet", {("N", pos): ["N", "N"] for pos in range(1, 4)} | flat)
+    assert floor["tests"]["sonnet"]["N"]["at_floor"]
+    assert "order-driven" in floor["decisions"]["N"]
+    assert floor["reading"] == "E4's loss is not localised by this design"
+    helps = _result("sonnet", {("N", pos): ["A", "A"] for pos in range(1, 9)} | FLAT)
+    assert (
+        "the lever stays"
+        in arms_analyze.analyze([helps], resamples=200)["decisions"]["N"]
+    )
+    small = _result("sonnet", {("N", pos): ["N", "N"] for pos in range(1, 4)} | FLAT)
     assert (
         "too few clusters"
-        in arms_analyze.analyze([small], "sonnet", resamples=200)["decisions"]["N"]
+        in arms_analyze.analyze([small], resamples=200)["decisions"]["N"]
     )
 
 
-def test_a_rejudged_pair_keeps_its_first_rated_outcome_and_bundles_are_read(tmp_path):
-    first = _result("sonnet", {("N", 1): [None, "N"]})
-    again = _result("sonnet", {("N", 1): ["A", "A"]})
-    kept, counts = arms_analyze.table([first, again])
-    got = {k[1]: p["outcome"] for k, p in kept["sonnet"].items()}
-    assert got == {"d0": "A", "d1": "N"}  # the unrated one is filled, the rated kept
-    assert counts["sonnet"]["N"]["duplicates"] == 1
+@pytest.mark.parametrize(
+    ("strict", "want"),
+    [
+        ({k: ["N", "N", "N"] for k in WINS}, "robust"),
+        ({k: ["A", "A", "A"] for k in WINS}, "contradicted"),
+        ({k: ["N", "A", "tie"] for k in WINS}, "not robust: not confirmed"),
+        (
+            {k: ["tie", "tie", "N"] for k in WINS},
+            "not robust: the second judge is order-driven",
+        ),
+        ({k: ["N", "N"] for k in WINS}, "incomplete"),
+    ],
+)
+def test_the_second_opinion_is_robust_contradicted_incomplete_or_not_robust(
+    strict, want
+):
+    res = arms_analyze.analyze(
+        [_result("sonnet", WINS | FLAT), _result("strict", strict | FLAT)],
+        resamples=200,
+    )
+    assert res["second_opinion"]["N"].startswith(want)
+    assert res["second_opinion"]["V"] == "descriptive only"
+    assert res["agreement"]["both_rated"] > 0
+
+
+def test_the_analysis_refuses_conflicts_unrated_pairs_and_foreign_reports(tmp_path):
+    first = _result("sonnet", {("N", 1): [None, "N"]} | FLAT)
+    same = _result("sonnet", {("N", 1): ["A", "N"]}, run="2")
+    kept, counts = arms_analyze.table([first, same])
+    got = {k[1]: p["outcome"] for k, p in kept["sonnet"].items() if k[2] == "N"}
+    assert got == {"d0": "A", "d1": "N"}  # the unrated one filled, the rated one kept
+    assert counts["sonnet"]["N"] == {"rated": 2}
+    clash = _result("sonnet", {("N", 1): ["A", "A"]}, run="3")
+    with pytest.raises(SystemExit, match="rated .* twice"):
+        arms_analyze.table([first, same, clash])
+    with pytest.raises(SystemExit, match="unrated"):
+        arms_analyze.analyze([first])
+    # An excluded sighting that is later rated counts once, as rated.
+    gone = _result("sonnet", {("N", 1): [None]})
+    gone["pairs"][0]["excluded"] = "unpaired"
+    seen = _result("sonnet", {("N", 1): ["N"]}, run="2")
+    assert arms_analyze.table([gone, seen])[1]["sonnet"]["N"] == {"rated": 1}
+    assert arms_analyze.table([gone])[1]["sonnet"]["N"] == {"excluded:unpaired": 1}
+    for bad in ({"app_sha": "b" * 40}, {"days_digest": "e" * 64}, {"judge": "free"}):
+        with pytest.raises(SystemExit):
+            arms_analyze.check_pins([first | bad], SHA, DIGEST)
+    with pytest.raises(SystemExit, match="mixed"):
+        arms_analyze.check_pins([first, same | {"seed": 2}], SHA, DIGEST)
+    assert arms_analyze.check_pins([first, same], SHA, DIGEST)["reports"] == 2
+    # Files and bundles are both read; one report seen twice is one report.
     bundle = {
         "reports": {
             "eval-report-dracula.json": {"steps": {"arms_compare": {"arms": first}}}
         }
     }
     f = tmp_path / "eval-report-x.json"
-    f.write_text(json.dumps({"steps": {"arms_compare": {"arms": again}}}))
-    assert len(arms_analyze.collect([f], [bundle])) == 2
-    with pytest.raises(SystemExit, match="judged by strict"):
-        arms_analyze.analyze([first], "strict")
+    f.write_text(json.dumps({"steps": {"arms_compare": {"arms": first}}}))
+    g = tmp_path / "eval-report-y.json"
+    g.write_text(json.dumps({"steps": {"arms_compare": {"arms": same}}}))
+    got = arms_analyze.collect([g, f], [bundle])
+    assert [r["report_id"] for r in got] == ["sonnet-1", "sonnet-2"]  # by run
+
+
+def test_counts_mode_prints_coverage_without_an_outcome(tmp_path, capsys):
+    f = tmp_path / "eval-report-x.json"
+    part = _result("sonnet", {("N", 1): [None, "N"]})
+    f.write_text(json.dumps({"steps": {"arms_compare": {"arms": part}}}))
+    arms_analyze.main([str(f), "--app-sha", SHA, "--days-digest", DIGEST, "--counts"])
+    out = capsys.readouterr().out
+    assert '"rated": 1' in out and '"unrated": 1' in out
+    assert "score" not in out and "outcomes" not in out
