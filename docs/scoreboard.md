@@ -30,6 +30,11 @@ development 46195838323 ($0.22; the writer's daily quota ran out during Frankens
   `cel` corpus, which this row did not run, and the record holds no clean Dracula or Frankenstein continuity score to
   compare with (the audit found Dracula's recall a false constant near 0 for a harness reason, since fixed). The eval
   does not keep the checker's raw answer, so the cause is unknown too.
+  **Follow-up the same day:** `cel` at this code (run 46201758680, free) found 2 of its 5 planted contradictions
+  (0.40: the timeline inversion and the broken alias; it missed the eye colour, the dead character who speaks and the
+  object in two places). So the checker runs and can find contradictions; it is not returning nothing by construction.
+  Against wave 11's 5 of 5 that is a fall, but each number is one draw of five items, so it is suggestive of a decline
+  (in the checker or in the free writer behind it), not a measured one.
 - **A planned chapter can score zero on a deterministic check.** On holdout-a and Dracula both scenes were capped
   because the chapter's cast was never named in the prose (`cast_named` 0.0), while the judged rubrics were ordinary
   (R3 0.65–0.88, R5 0.67–0.71).
@@ -42,8 +47,9 @@ judged by the free chain, and are not comparable with a Sonnet-judged row. The n
 comparison.
 
 ### Follow-ups this row opens (none is a holdout "fix")
-1. Find why continuity returns no findings: run `cel` at this code (the one corpus with a recorded 1.00), keep the
-   checker's raw answer in the eval report, and bisect against the wave 11 code only if `cel` has fallen too.
+1. Measure continuity properly: several draws on `cel` at this code and at the wave 11 code (875e129), with the
+   checker's raw answer kept in the eval report, to tell a real decline from one-draw noise and from drift in the
+   free writer.
 2. Make the attribution step tolerate a corpus without `voice_situation`, so the holdout measures it.
 3. Rerun Frankenstein's development column on a day with quota.
 All three wait for wave 22's last judge run (SPEC-99 pins the eval and app paths until then).
