@@ -167,13 +167,27 @@ async def test_judge_strict_answers_with_the_strict_judge_alone(tmp_path, monkey
         [{"speakers": ["Bo Ray", "Ann Lee"]}, {"preferred": "A"}, {"score": 1}]
     )
     monkeypatch.setattr(nj, "strict_judges", lambda: {nj.STRICT: strict})
-    monkeypatch.setattr(nj, "strict_model", lambda: "the-default")
+    from app.llm.providers import PROVIDERS
+
+    default = PROVIDERS["anthropic"].default_model  # the strict judge's model
     res = await answer.step_calibration_answers(
         SimpleNamespace(book="dracula", judge=chain)
     )
     c = res["calibration"]
     assert not chain.calls and len(strict.calls) == 3
-    assert c["strict_model"] == "the-default" and c["unparseable"] == 0
+    assert c["strict_model"] == default and c["unparseable"] == 0
+    # The estimate and the ceiling check use the strict judge's own price.
+    assert c["estimate"]["priced_as"] == default
+    sonnet = answer.estimate(
+        [it for it in _items()["items"] if it["book"] == "dracula"]
+    )
+    assert c["estimate"]["usd_worst"] > sonnet["usd_worst"]
+    monkeypatch.setenv("MONTHLY_COST_CEILING_USD", str(sonnet["usd_worst"]))
+    over = await answer.step_calibration_answers(
+        SimpleNamespace(book="dracula", judge=chain)
+    )
+    assert over["skipped"] and "ceiling" in over["reason"]
+    monkeypatch.delenv("MONTHLY_COST_CEILING_USD")
     monkeypatch.setattr(nj, "strict_judges", lambda: {nj.STRICT: None})
     res = await answer.step_calibration_answers(
         SimpleNamespace(book="dracula", judge=chain)
