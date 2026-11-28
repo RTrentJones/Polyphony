@@ -1,0 +1,105 @@
+{
+ "attempt": 1,
+ "ceiling": null,
+ "done": true,
+ "experiment": "",
+ "ref": "refs/tags/holdout-v1",
+ "reports": {
+  "eval-report-cel.json": {
+   "ablation": null,
+   "app_sha": "570e4df3f7831dcfe39d73b6b2ed206659f06b81",
+   "book": "cel",
+   "generator": {
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "570e4df3f7831dcfe39d73b6b2ed206659f06b81",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": null,
+    "provider": "groq",
+    "requested": "groq,openrouter",
+    "requested_mode": "chain",
+    "self": false
+   },
+   "judge_cost_usd": 0.0,
+   "mode": "boot",
+   "model": "gemini-3.5-flash-lite",
+   "relogin": 0,
+   "repeat": 1,
+   "run": null,
+   "steps": {
+    "continuity": {
+     "control_flagged_share": 0.0,
+     "control_fp_per_1k_words": 0.0,
+     "detected": [
+      "timeline-inversion",
+      "broken-alias"
+     ],
+     "detection_recall": 0.4,
+     "missed": [
+      "eye-colour",
+      "dead-speaks",
+      "object-two-places"
+     ],
+     "n_control_findings": 0,
+     "n_control_texts": 1,
+     "n_control_words": 866,
+     "n_findings": 2,
+     "n_injected": 5,
+     "n_injections_planned": 5,
+     "n_injections_unapplied": 0,
+     "precision": 1.0,
+     "quote_verbatim": 1.0,
+     "recall_denominator": "applied injections (n_injected)",
+     "score": 0.4,
+     "source": "excerpts",
+     "unapplied_injections": []
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 2,
+      "purpose": "continuity",
+      "tokens": 12269,
+      "usd": 0.0
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.0,
+    "models": {
+     "gemini-3.5-flash-lite": {
+      "left": 498,
+      "per_day": 500
+     },
+     "gemini-3.6-flash": {
+      "left": 20,
+      "per_day": 20
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": null,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 19987731,
+    "tokens_used_24h": 12269,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "46201758680",
+ "schema": 1,
+ "sha": "570e4df3f7831dcfe39d73b6b2ed206659f06b81",
+ "tier": "release"
+}
