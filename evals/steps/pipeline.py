@@ -603,6 +603,16 @@ async def step_retrieval(ctx: StepContext) -> dict:
 # D13: probe draws per character; W8-2: ten, pooled and reported, never gated
 # (the fixed-input gate is SPEC-55's probe rows). Run it last (S-3).
 ATTRIBUTION_DRAWS = 10
+# A corpus with no situation of its own (the frozen holdout corpora, which
+# cannot gain a field) is probed with these everyday prompts, neutral to every
+# voice: W16-3's set, as Frankenstein opts into.
+DEFAULT_VOICE_SITUATIONS = (
+    "Someone asks how you slept last night. Say a few sentences to them.",
+    "You are asked to describe the room you are in. Say a few sentences.",
+    "Someone asks what you had for your last meal. Say a few sentences to them.",
+    "Someone asks what the weather is like today. Say a few sentences to them.",
+    "Someone asks how you usually spend a quiet morning. Say a few sentences to them.",
+)
 
 
 async def step_attribution(ctx: StepContext) -> dict:
@@ -637,6 +647,9 @@ async def step_attribution(ctx: StepContext) -> dict:
     # W16-3: a corpus may opt into `voice_situations`, everyday prompts neutral
     # to every voice, cycled across the draws; else W9-2 (a)'s one situation.
     neutral = ctx.ground_truth.get("voice_situations") or []
+    probe_set = "neutral" if neutral else "situation"
+    if not neutral and not ctx.ground_truth.get("voice_situation"):
+        neutral, probe_set = list(DEFAULT_VOICE_SITUATIONS), "default_neutral"
     for char, draw in ((c, d) for c in gold for d in range(ATTRIBUTION_DRAWS)):
         probe = (
             neutral[draw % len(neutral)]
@@ -688,7 +701,7 @@ async def step_attribution(ctx: StepContext) -> dict:
         "w9_9_p0": not any((r["wilson95"] or (0, 0))[0] > 0.33 for r in per.values()),
         "status": "reported",
         "reference": "train",
-        "probe_set": "neutral" if neutral else "situation",
+        "probe_set": probe_set,
         # W15-4: topic-normalised accuracy, reported beside the raw score.
         "normalised": attribution.accuracy(normed)
         | {

@@ -239,6 +239,30 @@ async def test_attribution_cycles_a_corpus_neutral_probe_set(tmp_path, monkeypat
     assert "normalised" in out and "polar" not in client.prompts
 
 
+async def test_attribution_probes_a_corpus_with_no_situation_of_its_own(
+    tmp_path, monkeypatch
+):
+    """The holdout corpora carry no `voice_situation` and cannot gain one: the
+    step uses the default neutral set and says so (it raised KeyError)."""
+
+    async def fake_many(texts):
+        return [[1.0, 0.0] for _ in texts]
+
+    async def fake_one(text):
+        return [1.0, 0.0]
+
+    monkeypatch.setattr(embed, "embed_many", fake_many)
+    monkeypatch.setattr(embed, "embed_one", fake_one)
+    gt = {"synopsis": "s"}
+    gt["gold_lines"] = {w: {"train": ["a"], "test": ["b"]} for w in ("A", "B")}
+    client = _FakeClient({})
+    out = await pipeline.step_attribution(_ctx(tmp_path, client, gt))
+    neutral = list(pipeline.DEFAULT_VOICE_SITUATIONS)
+    draws = [neutral[d % len(neutral)] for d in range(pipeline.ATTRIBUTION_DRAWS)]
+    assert client.prompts == draws * 2 and out["probe_set"] == "default_neutral"
+    assert neutral == pipeline.load_corpus("frankenstein")[1]["voice_situations"]
+
+
 async def test_client_refuses_a_character_without_a_book():
     c = PolyphonyClient("http://localhost:8000")
     c._http.post = AsyncMock()
