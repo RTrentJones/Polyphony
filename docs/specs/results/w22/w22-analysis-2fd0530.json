@@ -1,0 +1,340 @@
+{
+ "pins": {
+  "app_sha": "ebed0aa1a0c5b1e28da30b927ac294f88aa70cd8",
+  "days_digest": "51f4775230ab4bd32fa66a8c941ff470c82ce4b2a32f3a9b71005b6427f9ad2e",
+  "seed": 20261201,
+  "strict_model": "(redacted: the Anthropic provider default at run time)",
+  "reports": 52
+ },
+ "primary": "sonnet",
+ "second": "strict",
+ "counts": {
+  "sonnet": {
+   "N": {
+    "excluded:no_scenes+no_scenes": 6,
+    "rated": 114
+   },
+   "P": {
+    "excluded:no_scenes+no_scenes": 6,
+    "excluded:unpaired": 6,
+    "rated": 108
+   },
+   "V": {
+    "excluded:no_scenes+no_scenes": 6,
+    "rated": 108
+   }
+  },
+  "strict": {
+   "N": {
+    "excluded:no_scenes+no_scenes": 6,
+    "rated": 114
+   },
+   "V": {
+    "excluded:no_scenes+no_scenes": 6,
+    "rated": 108
+   }
+  }
+ },
+ "tests": {
+  "sonnet": {
+   "N": {
+    "d": 0.0644,
+    "p": 0.10906982421875,
+    "t_ci": [
+     -0.014,
+     0.1428
+    ],
+    "exact": true,
+    "n_clusters": 17,
+    "n_pairs": 114,
+    "bootstrap (descriptive)": {
+     "d": 0.0658,
+     "ci": [
+      -0.0044,
+      0.1368
+     ],
+     "p": 0.079
+    },
+    "score": 0.5644,
+    "pooled_pair_mean": 0.5658,
+    "outcomes": {
+     "treatment": 42,
+     "A": 27,
+     "tie": 45
+    },
+    "tie_share": 0.3947,
+    "decisive_win_share": 0.6087,
+    "at_floor": false,
+    "pairs_by_book": {
+     "dracula": 42,
+     "frankenstein": 30,
+     "wuthering": 42
+    },
+    "mean_words": {
+     "A": 1557.8246,
+     "N": 1590.114
+    },
+    "by_run (descriptive)": {
+     "d": 0.0642,
+     "p": 0.112579345703125,
+     "t_ci": [
+      -0.016,
+      0.1444
+     ],
+     "n_clusters": 20,
+     "n_pairs": 114
+    }
+   },
+   "V": {
+    "d": 0.0742,
+    "p": 0.07183837890625,
+    "t_ci": [
+     -0.0053,
+     0.1538
+    ],
+    "exact": true,
+    "n_clusters": 17,
+    "n_pairs": 108,
+    "bootstrap (descriptive)": {
+     "d": 0.0787,
+     "ci": [
+      0.0093,
+      0.1478
+     ],
+     "p": 0.0334
+    },
+    "score": 0.5742,
+    "pooled_pair_mean": 0.5787,
+    "outcomes": {
+     "treatment": 41,
+     "A": 24,
+     "tie": 43
+    },
+    "tie_share": 0.3981,
+    "decisive_win_share": 0.6308,
+    "at_floor": false,
+    "pairs_by_book": {
+     "dracula": 36,
+     "frankenstein": 30,
+     "wuthering": 42
+    },
+    "mean_words": {
+     "A": 1566.3426,
+     "V": 1575.7407
+    },
+    "by_run (descriptive)": {
+     "d": 0.0746,
+     "p": 0.1057586669921875,
+     "t_ci": [
+      -0.016,
+      0.1651
+     ],
+     "n_clusters": 19,
+     "n_pairs": 108
+    }
+   },
+   "P": {
+    "d": 0.0329,
+    "p": 0.4453125,
+    "t_ci": [
+     -0.0516,
+     0.1174
+    ],
+    "exact": true,
+    "n_clusters": 17,
+    "n_pairs": 108,
+    "bootstrap (descriptive)": {
+     "d": 0.0324,
+     "ci": [
+      -0.0433,
+      0.1019
+     ],
+     "p": 0.4072
+    },
+    "score": 0.5329,
+    "pooled_pair_mean": 0.5324,
+    "outcomes": {
+     "treatment": 37,
+     "A": 30,
+     "tie": 41
+    },
+    "tie_share": 0.3796,
+    "decisive_win_share": 0.5522,
+    "at_floor": false,
+    "pairs_by_book": {
+     "dracula": 42,
+     "frankenstein": 30,
+     "wuthering": 36
+    },
+    "mean_words": {
+     "A": 1561.5463,
+     "P": 1575.0278
+    },
+    "by_run (descriptive)": {
+     "d": 0.036,
+     "p": 0.262908935546875,
+     "t_ci": [
+      -0.0294,
+      0.1013
+     ],
+     "n_clusters": 19,
+     "n_pairs": 108
+    }
+   }
+  },
+  "strict": {
+   "N": {
+    "d": 0.0413,
+    "p": 0.3991851806640625,
+    "t_ci": [
+     -0.0593,
+     0.1419
+    ],
+    "exact": true,
+    "n_clusters": 17,
+    "n_pairs": 114,
+    "bootstrap (descriptive)": {
+     "d": 0.0439,
+     "ci": [
+      -0.0482,
+      0.1316
+     ],
+     "p": 0.3632
+    },
+    "score": 0.5413,
+    "pooled_pair_mean": 0.5439,
+    "outcomes": {
+     "treatment": 51,
+     "A": 41,
+     "tie": 22
+    },
+    "tie_share": 0.193,
+    "decisive_win_share": 0.5543,
+    "at_floor": false,
+    "pairs_by_book": {
+     "dracula": 42,
+     "frankenstein": 30,
+     "wuthering": 42
+    },
+    "mean_words": {
+     "A": 1557.8246,
+     "N": 1590.114
+    },
+    "by_run (descriptive)": {
+     "d": 0.0408,
+     "p": 0.36407470703125,
+     "t_ci": [
+      -0.0498,
+      0.1315
+     ],
+     "n_clusters": 20,
+     "n_pairs": 114
+    }
+   },
+   "V": {
+    "d": 0.098,
+    "p": 0.027587890625,
+    "t_ci": [
+     0.0163,
+     0.1798
+    ],
+    "exact": true,
+    "n_clusters": 17,
+    "n_pairs": 108,
+    "bootstrap (descriptive)": {
+     "d": 0.1019,
+     "ci": [
+      0.0278,
+      0.1696
+     ],
+     "p": 0.0124
+    },
+    "score": 0.598,
+    "pooled_pair_mean": 0.6019,
+    "outcomes": {
+     "treatment": 55,
+     "A": 33,
+     "tie": 20
+    },
+    "tie_share": 0.1852,
+    "decisive_win_share": 0.625,
+    "at_floor": false,
+    "pairs_by_book": {
+     "dracula": 36,
+     "frankenstein": 30,
+     "wuthering": 42
+    },
+    "mean_words": {
+     "A": 1566.3426,
+     "V": 1575.7407
+    },
+    "by_run (descriptive)": {
+     "d": 0.0982,
+     "p": 0.0360870361328125,
+     "t_ci": [
+      0.0075,
+      0.189
+     ],
+     "n_clusters": 19,
+     "n_pairs": 108
+    }
+   },
+   "P": {
+    "d": null,
+    "p": null,
+    "t_ci": null,
+    "exact": true,
+    "n_clusters": 0,
+    "n_pairs": 0,
+    "bootstrap (descriptive)": {
+     "d": null,
+     "ci": null,
+     "p": null
+    },
+    "score": null,
+    "pooled_pair_mean": null,
+    "outcomes": {
+     "treatment": 0,
+     "A": 0,
+     "tie": 0
+    },
+    "tie_share": null,
+    "decisive_win_share": null,
+    "at_floor": false,
+    "pairs_by_book": {},
+    "mean_words": {},
+    "by_run (descriptive)": {
+     "d": null,
+     "p": null,
+     "t_ci": null,
+     "n_clusters": 0,
+     "n_pairs": 0
+    }
+   }
+  }
+ },
+ "holm": {
+  "V": {
+   "p_holm": 0.143677,
+   "reject": false
+  },
+  "N": {
+   "p_holm": 0.143677,
+   "reject": false
+  }
+ },
+ "decisions": {
+  "N": "no preference difference detectable (score 0.5644, n = 114, ties 0.3947, decisive pairs for the treatment 0.6087; not equivalence, and a lever carrying less than about two thirds of E4's loss would likely not be detected); the lever stays (exploratory; Flash-Lite-written; sonnet-judged, a judge not qualified on this instrument (Sonnet is bulk-qualified on SPEC-98 P2's passage instrument only, 9 of 13 with the reader) and not human-anchored; development corpora; feeds no gate)",
+  "V": "no preference difference detectable (score 0.5742, n = 108, ties 0.3981, decisive pairs for the treatment 0.6308; not equivalence, and a lever carrying less than about two thirds of E4's loss would likely not be detected); the lever stays (exploratory; Flash-Lite-written; sonnet-judged, a judge not qualified on this instrument (Sonnet is bulk-qualified on SPEC-98 P2's passage instrument only, 9 of 13 with the reader) and not human-anchored; development corpora; feeds no gate)",
+  "P": "descriptive only: score 0.5329, n = 108, ties 0.3796, decisive pairs for the treatment 0.5522, t-interval [-0.0516, 0.1174] (exploratory; Flash-Lite-written; sonnet-judged, a judge not qualified on this instrument (Sonnet is bulk-qualified on SPEC-98 P2's passage instrument only, 9 of 13 with the reader) and not human-anchored; development corpora; feeds no gate)"
+ },
+ "second_opinion": {
+  "N": "descriptive only",
+  "V": "descriptive only"
+ },
+ "agreement": {
+  "both_rated": 222,
+  "agree": 118
+ },
+ "reading": "E4's loss is not localised by this design"
+}

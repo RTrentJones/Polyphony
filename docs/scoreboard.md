@@ -52,4 +52,5 @@ comparison.
    free writer.
 2. Make the attribution step tolerate a corpus without `voice_situation`, so the holdout measures it.
 3. Rerun Frankenstein's development column on a day with quota.
-All three wait for wave 22's last judge run (SPEC-99 pins the eval and app paths until then).
+All three waited for wave 22's last judge run, which was on 2026-12-01 (SPEC-99, Result); the pin on the eval and app
+paths has lifted. Item 2 is the first to land.
