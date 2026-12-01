@@ -1,0 +1,596 @@
+{
+ "attempt": 1,
+ "ceiling": {
+  "ceiling": 3.0
+ },
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-frankenstein.json": {
+   "ablation": null,
+   "app_sha": "efbd508e8fa1b74b1c25efcb6a8b9d1c75defe89",
+   "book": "frankenstein",
+   "generator": {
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "efbd508e8fa1b74b1c25efcb6a8b9d1c75defe89",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "requested": "anthropic,groq,openrouter",
+    "requested_mode": "claude",
+    "self": false
+   },
+   "judge_cost_usd": 0.475938,
+   "mode": "boot",
+   "model": "gemini-3.5-flash-lite",
+   "relogin": 0,
+   "repeat": 1,
+   "run": null,
+   "steps": {
+    "arms_compare": {
+     "arms": {
+      "app_sha": "ebed0aa1a0c5b1e28da30b927ac294f88aa70cd8",
+      "book": "frankenstein",
+      "counts": {
+       "eligible": 15,
+       "excluded": 3,
+       "pairs": 18,
+       "rated": 15
+      },
+      "days_digest": "51f4775230ab4bd32fa66a8c941ff470c82ce4b2a32f3a9b71005b6427f9ad2e",
+      "judge": "sonnet",
+      "judge_provider": "anthropic",
+      "pairs": [
+       {
+        "arm": "V",
+        "day": "W21 day 3",
+        "excluded": null,
+        "orders": [
+         [
+          "A",
+          "V",
+          1,
+          "ok"
+         ],
+         [
+          "V",
+          "A",
+          1,
+          "ok"
+         ]
+        ],
+        "outcome": "tie",
+        "position": 1,
+        "replicate": 1,
+        "runs": {
+         "A": "41604749708",
+         "V": "41603702277"
+        },
+        "words": {
+         "A": 1588,
+         "V": 1430
+        }
+       },
+       {
+        "arm": "V",
+        "day": "W21 day 3",
+        "excluded": null,
+        "orders": [
+         [
+          "A",
+          "V",
+          1,
+          "ok"
+         ],
+         [
+          "V",
+          "A",
+          1,
+          "ok"
+         ]
+        ],
+        "outcome": "tie",
+        "position": 2,
+        "replicate": 1,
+        "runs": {
+         "A": "41604749708",
+         "V": "41603702277"
+        },
+        "words": {
+         "A": 1400,
+         "V": 1509
+        }
+       },
+       {
+        "arm": "V",
+        "day": "W21 day 3",
+        "excluded": {
+         "A": "no_scenes",
+         "V": "no_scenes"
+        },
+        "orders": null,
+        "outcome": null,
+        "position": 3,
+        "replicate": 1,
+        "runs": {
+         "A": "41604749708",
+         "V": "41603702277"
+        }
+       },
+       {
+        "arm": "V",
+        "day": "W21 day 3",
+        "excluded": null,
+        "orders": [
+         [
+          "A",
+          "V",
+          1,
+          "ok"
+         ],
+         [
+          "V",
+          "A",
+          1,
+          "ok"
+         ]
+        ],
+        "outcome": "tie",
+        "position": 4,
+        "replicate": 1,
+        "runs": {
+         "A": "41604749708",
+         "V": "41603702277"
+        },
+        "words": {
+         "A": 1515,
+         "V": 1551
+        }
+       },
+       {
+        "arm": "V",
+        "day": "W21 day 3",
+        "excluded": null,
+        "orders": [
+         [
+          "A",
+          "V",
+          1,
+          "ok"
+         ],
+         [
+          "V",
+          "A",
+          2,
+          "ok"
+         ]
+        ],
+        "outcome": "A",
+        "position": 5,
+        "replicate": 1,
+        "runs": {
+         "A": "41604749708",
+         "V": "41603702277"
+        },
+        "words": {
+         "A": 2163,
+         "V": 2142
+        }
+       },
+       {
+        "arm": "V",
+        "day": "W21 day 3",
+        "excluded": null,
+        "orders": [
+         [
+          "A",
+          "V",
+          1,
+          "ok"
+         ],
+         [
+          "V",
+          "A",
+          2,
+          "ok"
+         ]
+        ],
+        "outcome": "A",
+        "position": 6,
+        "replicate": 1,
+        "runs": {
+         "A": "41604749708",
+         "V": "41603702277"
+        },
+        "words": {
+         "A": 2227,
+         "V": 2296
+        }
+       },
+       {
+        "arm": "P",
+        "day": "W21 day 3b",
+        "excluded": null,
+        "orders": [
+         [
+          "P",
+          "A",
+          1,
+          "ok"
+         ],
+         [
+          "A",
+          "P",
+          2,
+          "ok"
+         ]
+        ],
+        "outcome": "P",
+        "position": 1,
+        "replicate": 1,
+        "runs": {
+         "A": "41795273592",
+         "P": "41794308734"
+        },
+        "words": {
+         "A": 1289,
+         "P": 1385
+        }
+       },
+       {
+        "arm": "P",
+        "day": "W21 day 3b",
+        "excluded": null,
+        "orders": [
+         [
+          "P",
+          "A",
+          2,
+          "ok"
+         ],
+         [
+          "A",
+          "P",
+          2,
+          "ok"
+         ]
+        ],
+        "outcome": "tie",
+        "position": 2,
+        "replicate": 1,
+        "runs": {
+         "A": "41795273592",
+         "P": "41794308734"
+        },
+        "words": {
+         "A": 1449,
+         "P": 1233
+        }
+       },
+       {
+        "arm": "P",
+        "day": "W21 day 3b",
+        "excluded": {
+         "A": "no_scenes",
+         "P": "no_scenes"
+        },
+        "orders": null,
+        "outcome": null,
+        "position": 3,
+        "replicate": 1,
+        "runs": {
+         "A": "41795273592",
+         "P": "41794308734"
+        }
+       },
+       {
+        "arm": "P",
+        "day": "W21 day 3b",
+        "excluded": null,
+        "orders": [
+         [
+          "P",
+          "A",
+          1,
+          "ok"
+         ],
+         [
+          "A",
+          "P",
+          2,
+          "ok"
+         ]
+        ],
+        "outcome": "P",
+        "position": 4,
+        "replicate": 1,
+        "runs": {
+         "A": "41795273592",
+         "P": "41794308734"
+        },
+        "words": {
+         "A": 1597,
+         "P": 1561
+        }
+       },
+       {
+        "arm": "P",
+        "day": "W21 day 3b",
+        "excluded": null,
+        "orders": [
+         [
+          "P",
+          "A",
+          1,
+          "ok"
+         ],
+         [
+          "A",
+          "P",
+          1,
+          "ok"
+         ]
+        ],
+        "outcome": "tie",
+        "position": 5,
+        "replicate": 1,
+        "runs": {
+         "A": "41795273592",
+         "P": "41794308734"
+        },
+        "words": {
+         "A": 2341,
+         "P": 2183
+        }
+       },
+       {
+        "arm": "P",
+        "day": "W21 day 3b",
+        "excluded": null,
+        "orders": [
+         [
+          "A",
+          "P",
+          1,
+          "ok"
+         ],
+         [
+          "P",
+          "A",
+          1,
+          "ok"
+         ]
+        ],
+        "outcome": "tie",
+        "position": 6,
+        "replicate": 1,
+        "runs": {
+         "A": "41795273592",
+         "P": "41794308734"
+        },
+        "words": {
+         "A": 2222,
+         "P": 2248
+        }
+       },
+       {
+        "arm": "P",
+        "day": "W21 day 6",
+        "excluded": null,
+        "orders": [
+         [
+          "P",
+          "A",
+          2,
+          "ok"
+         ],
+         [
+          "A",
+          "P",
+          1,
+          "ok"
+         ]
+        ],
+        "outcome": "A",
+        "position": 1,
+        "replicate": 1,
+        "runs": {
+         "A": "41999914210",
+         "P": "41996071177"
+        },
+        "words": {
+         "A": 1308,
+         "P": 1461
+        }
+       },
+       {
+        "arm": "P",
+        "day": "W21 day 6",
+        "excluded": null,
+        "orders": [
+         [
+          "A",
+          "P",
+          2,
+          "ok"
+         ],
+         [
+          "P",
+          "A",
+          1,
+          "ok"
+         ]
+        ],
+        "outcome": "P",
+        "position": 2,
+        "replicate": 1,
+        "runs": {
+         "A": "41999914210",
+         "P": "41996071177"
+        },
+        "words": {
+         "A": 1278,
+         "P": 1285
+        }
+       },
+       {
+        "arm": "P",
+        "day": "W21 day 6",
+        "excluded": {
+         "A": "no_scenes",
+         "P": "no_scenes"
+        },
+        "orders": null,
+        "outcome": null,
+        "position": 3,
+        "replicate": 1,
+        "runs": {
+         "A": "41999914210",
+         "P": "41996071177"
+        }
+       },
+       {
+        "arm": "P",
+        "day": "W21 day 6",
+        "excluded": null,
+        "orders": [
+         [
+          "A",
+          "P",
+          2,
+          "ok"
+         ],
+         [
+          "P",
+          "A",
+          1,
+          "ok"
+         ]
+        ],
+        "outcome": "P",
+        "position": 4,
+        "replicate": 1,
+        "runs": {
+         "A": "41999914210",
+         "P": "41996071177"
+        },
+        "words": {
+         "A": 1548,
+         "P": 1525
+        }
+       },
+       {
+        "arm": "P",
+        "day": "W21 day 6",
+        "excluded": null,
+        "orders": [
+         [
+          "A",
+          "P",
+          2,
+          "ok"
+         ],
+         [
+          "P",
+          "A",
+          1,
+          "ok"
+         ]
+        ],
+        "outcome": "P",
+        "position": 5,
+        "replicate": 1,
+        "runs": {
+         "A": "41999914210",
+         "P": "41996071177"
+        },
+        "words": {
+         "A": 2273,
+         "P": 2183
+        }
+       },
+       {
+        "arm": "P",
+        "day": "W21 day 6",
+        "excluded": null,
+        "orders": [
+         [
+          "A",
+          "P",
+          1,
+          "ok"
+         ],
+         [
+          "P",
+          "A",
+          1,
+          "ok"
+         ]
+        ],
+        "outcome": "tie",
+        "position": 6,
+        "replicate": 1,
+        "runs": {
+         "A": "41999914210",
+         "P": "41996071177"
+        },
+        "words": {
+         "A": 2166,
+         "P": 2226
+        }
+       }
+      ],
+      "report_id": "57651a53986b",
+      "resumed_from": [],
+      "run": "46548833873",
+      "seed": 20261201,
+      "stopped": null,
+      "strict_model": null
+     },
+     "judge_explanation": "arms_compare: 15/15 pairs rated",
+     "score": null
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.475938,
+    "models": {
+     "gemini-3.5-flash-lite": {
+      "left": 500,
+      "per_day": 500
+     },
+     "gemini-3.6-flash": {
+      "left": 20,
+      "per_day": 20
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": 3.0,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 20000000,
+    "tokens_used_24h": 0,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "46548833873",
+ "schema": 1,
+ "sha": "efbd508e8fa1b74b1c25efcb6a8b9d1c75defe89",
+ "tier": "experiment"
+}
