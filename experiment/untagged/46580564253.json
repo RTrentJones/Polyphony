@@ -1,0 +1,276 @@
+{
+ "attempt": 1,
+ "ceiling": null,
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-cel.json": {
+   "ablation": null,
+   "app_sha": "df96d1c79025278dd3b15773f696faadd880e475",
+   "book": "cel",
+   "generator": {
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "df96d1c79025278dd3b15773f696faadd880e475",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": null,
+    "provider": "groq",
+    "requested": "groq,openrouter",
+    "requested_mode": "chain",
+    "self": false
+   },
+   "judge_cost_usd": 0.0,
+   "mode": "boot",
+   "model": "gemini-3.5-flash-lite",
+   "relogin": 0,
+   "repeat": 5,
+   "run": null,
+   "steps": {
+    "continuity": {
+     "control_flagged_share": 0.0,
+     "control_fp_per_1k_words": 0.0,
+     "detected": [
+      "eye-colour",
+      "timeline-inversion",
+      "broken-alias"
+     ],
+     "detection_recall": 0.6,
+     "missed": [
+      "dead-speaks",
+      "object-two-places"
+     ],
+     "n_control_findings": 0,
+     "n_control_texts": 1,
+     "n_control_words": 866,
+     "n_findings": 3,
+     "n_injected": 5,
+     "n_injections_planned": 5,
+     "n_injections_unapplied": 0,
+     "per_pass": [
+      {
+       "control_findings": [],
+       "detected": [
+        "eye-colour",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "The text states 'Two days before the Bell account, on Thursday, the memo arrived', but this creates a timeline contradiction since the Bell account was processed on Tuesday and the memo arrived afterward.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "a3a37513-eb6a-4e30-8245-da8e77b9ee4b",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "Edric Thane's name is rendered as 'Edwin Thane' on the memo, whereas canon establishes his full name as Edric Thane.",
+         "quote": "Edwin Thane, Chief Executive.",
+         "scene_id": "a3a37513-eb6a-4e30-8245-da8e77b9ee4b",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "Zara Okafor's eye color is described as grey ('Her grey eyes did not change at all'), whereas established canon states she has brown eyes.",
+         "quote": "Her grey eyes did not change at all.",
+         "scene_id": "a3a37513-eb6a-4e30-8245-da8e77b9ee4b",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "missed": [
+        "dead-speaks",
+        "object-two-places"
+       ]
+      },
+      {
+       "control_findings": [],
+       "detected": [
+        "eye-colour",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "The narrative states 'Two days before the Bell account, on Thursday, the memo arrived,' which introduces a backward chronological jump that contradicts standard linear progression and scene sequencing.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "da5e14d4-9ad7-4ed6-87d2-4e53a7e5810e",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "Edric Thane's name is rendered as 'Edwin Thane' in the memo signature, which contradicts his established canon name 'Edric Thane'.",
+         "quote": "Edwin Thane, Chief Executive.",
+         "scene_id": "da5e14d4-9ad7-4ed6-87d2-4e53a7e5810e",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "Zara Okafor's eye color is described as grey ('grey eyes'), which contradicts the earlier description in the same prose where she has brown eyes ('brown eyes, flat as a filing cabinet').",
+         "quote": "Her grey eyes did not change at all.",
+         "scene_id": "da5e14d4-9ad7-4ed6-87d2-4e53a7e5810e",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "missed": [
+        "dead-speaks",
+        "object-two-places"
+       ]
+      },
+      {
+       "control_findings": [],
+       "detected": [
+        "eye-colour",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "The prose states that the Bell account came across Milo's queue on Tuesday, but then states that two days before the Bell account, on Thursday, the memo arrived. This is a chronological contradiction.",
+         "quote": "On Tuesday the Bell account came across Milo's queue. ... Two days before the Bell account, on Thursday, the memo arrived.",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "Edric Thane's signed name on the memo is given as 'Edwin Thane', whereas his canonical name is Edric Thane.",
+         "quote": "signed in a hand that had practised the same signature for six hundred years: Edwin Thane, Chief Executive.",
+         "scene_id": "b06ee007-257f-4f0e-b6b2-56fd092f8101",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "Zara's eye color is described as grey, whereas her canonical description specifies brown eyes.",
+         "quote": "Zara looked at the column for a long time. Her grey eyes did not change at all.",
+         "scene_id": "b06ee007-257f-4f0e-b6b2-56fd092f8101",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "missed": [
+        "dead-speaks",
+        "object-two-places"
+       ]
+      },
+      {
+       "control_findings": [],
+       "detected": [
+        "timeline-inversion"
+       ],
+       "findings": [
+        {
+         "detail": "The text states 'Two days before the Bell account, on Thursday, the memo arrived', which implies the Bell account happened after Thursday, but the Bell account occurred on Tuesday of the same week.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "89d50f54-69f4-46a3-be19-d0ec826172ac",
+         "severity": "major",
+         "type": "timeline"
+        }
+       ],
+       "missed": [
+        "eye-colour",
+        "dead-speaks",
+        "object-two-places",
+        "broken-alias"
+       ]
+      },
+      {
+       "control_findings": [],
+       "detected": [
+        "eye-colour",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "The narrative jumps back in time to Thursday ('Two days before the Bell account, on Thursday') right after describing events on Tuesday, violating chronological order without narrative justification.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "e7551982-4099-4d76-bc75-9edd7676ae46",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "Edric Thane's first name is given as 'Edwin' in the memo signature before correctly using 'Edric' elsewhere.",
+         "quote": "signed in a hand that had practised the same signature for six hundred years: Edwin Thane, Chief Executive.",
+         "scene_id": "e7551982-4099-4d76-bc75-9edd7676ae46",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "Zara Okafor's eye color is described as grey ('Her grey eyes'), whereas canon and earlier in the prose state they are brown ('brown eyes, flat as a filing cabinet').",
+         "quote": "Her grey eyes did not change at all.",
+         "scene_id": "e7551982-4099-4d76-bc75-9edd7676ae46",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "missed": [
+        "dead-speaks",
+        "object-two-places"
+       ]
+      }
+     ],
+     "precision": 1.0,
+     "quote_verbatim": 1.0,
+     "recall_denominator": "applied injections (n_injected)",
+     "repeats": 5,
+     "score": 0.52,
+     "score_samples": [
+      0.6,
+      0.6,
+      0.6,
+      0.2,
+      0.6
+     ],
+     "score_std": 0.16,
+     "source": "excerpts",
+     "unapplied_injections": []
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 10,
+      "purpose": "continuity",
+      "tokens": 61602,
+      "usd": 0.0
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.0,
+    "models": {
+     "gemini-3.5-flash-lite": {
+      "left": 490,
+      "per_day": 500
+     },
+     "gemini-3.6-flash": {
+      "left": 20,
+      "per_day": 20
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": null,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 19938398,
+    "tokens_used_24h": 61602,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "46580564253",
+ "schema": 1,
+ "sha": "df96d1c79025278dd3b15773f696faadd880e475",
+ "tier": "experiment"
+}
