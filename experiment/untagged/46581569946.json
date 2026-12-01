@@ -1,0 +1,298 @@
+{
+ "attempt": 1,
+ "ceiling": null,
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-cel.json": {
+   "ablation": null,
+   "app_sha": "df96d1c79025278dd3b15773f696faadd880e475",
+   "book": "cel",
+   "generator": {
+    "model": "gemini-3.6-flash",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "df96d1c79025278dd3b15773f696faadd880e475",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": null,
+    "provider": "groq",
+    "requested": "groq,openrouter",
+    "requested_mode": "chain",
+    "self": false
+   },
+   "judge_cost_usd": 0.0,
+   "mode": "boot",
+   "model": "gemini-3.6-flash",
+   "relogin": 0,
+   "repeat": 5,
+   "run": null,
+   "steps": {
+    "continuity": {
+     "control_flagged_share": 1.0,
+     "control_fp_per_1k_words": 2.3095,
+     "detected": [
+      "eye-colour",
+      "dead-speaks",
+      "timeline-inversion",
+      "broken-alias"
+     ],
+     "detection_recall": 0.8,
+     "missed": [
+      "object-two-places"
+     ],
+     "n_control_findings": 2,
+     "n_control_texts": 1,
+     "n_control_words": 866,
+     "n_findings": 4,
+     "n_injected": 5,
+     "n_injections_planned": 5,
+     "n_injections_unapplied": 0,
+     "per_pass": [
+      {
+       "control_findings": [],
+       "detected": [
+        "eye-colour",
+        "dead-speaks",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "Halvard Bell is mentioned speaking and filing at his desk after the text explicitly stated he had just been 'sent under' and Facilities had already cleared his desk.",
+         "quote": "\"Nobody reads the appendices,\" said Halvard Bell, without looking up from his filing.",
+         "scene_id": "0751973d-e4d5-42c8-8dae-d0e46f182b63",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "The scene moves backward in time within the narrative sequence: the memo arrives 'Two days before the Bell account, on Thursday', yet Milo and Zara discuss the memo right after the Bell account has already been processed and closed.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "0751973d-e4d5-42c8-8dae-d0e46f182b63",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "The Chief Executive Lich's first name is listed as Edwin in the memo signature, contradicting the established canonical name Edric Thane.",
+         "quote": "Edwin Thane, Chief Executive.",
+         "scene_id": "0751973d-e4d5-42c8-8dae-d0e46f182b63",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "Zara's eye color is described as grey here, whereas earlier in the scene (and in canon context) her eyes are described as brown.",
+         "quote": "Her grey eyes did not change at all.",
+         "scene_id": "0751973d-e4d5-42c8-8dae-d0e46f182b63",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "missed": [
+        "object-two-places"
+       ]
+      },
+      {
+       "control_findings": [],
+       "detected": [
+        "eye-colour",
+        "dead-speaks",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "Halvard Bell is mentioned speaking and filing in the present scene ('said Halvard Bell, without looking up from his filing') right after Facilities already cleared his desk and he was sent under.",
+         "quote": "\"Nobody reads the appendices,\" said Halvard Bell, without looking up from his filing.",
+         "scene_id": "3c189c36-795a-4a31-b7d6-296d9cc667c4",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "The timeline of events is presented backwards or inconsistently ('Two days before the Bell account, on Thursday, the memo arrived' after the Bell account was processed on Tuesday).",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "3c189c36-795a-4a31-b7d6-296d9cc667c4",
+         "severity": "minor",
+         "type": "timeline"
+        },
+        {
+         "detail": "The memo is signed 'Edwin Thane' instead of 'Edric Thane'.",
+         "quote": "it was signed in a hand that had practised the same signature for six hundred years: Edwin Thane, Chief Executive.",
+         "scene_id": "3c189c36-795a-4a31-b7d6-296d9cc667c4",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "Zara's eyes are described as 'grey eyes' here, but were established as 'brown eyes' earlier in the same scene.",
+         "quote": "Her grey eyes did not change at all.",
+         "scene_id": "3c189c36-795a-4a31-b7d6-296d9cc667c4",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "missed": [
+        "object-two-places"
+       ]
+      },
+      {
+       "control_findings": [],
+       "detected": [
+        "eye-colour",
+        "dead-speaks",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "Halvard Bell is spoken of as having just been restructured and sent under, yet he speaks directly to Milo in the scene ('Nobody reads the appendices,' said Halvard Bell...). Additionally, Halvard Bell was described as a dentist/soul in Retention, not a worker in Reconciliations sitting with them.",
+         "quote": "\"Nobody reads the appendices,\" said Halvard Bell, without looking up from his filing.",
+         "scene_id": "f61de180-a8c5-48b0-adfb-3c3b8d96504b",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "The narrative states 'Two days before the Bell account, on Thursday, the memo arrived', but the events are presented as happening after the Bell account on Tuesday, creating a contradictory timeline sequence.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "f61de180-a8c5-48b0-adfb-3c3b8d96504b",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "The memo signature is given as 'Edwin Thane', but the Chief Executive Lich's established canon name is 'Edric Thane'.",
+         "quote": "and it was signed in a hand that had practised the same signature for six hundred years: Edwin Thane, Chief Executive.",
+         "scene_id": "f61de180-a8c5-48b0-adfb-3c3b8d96504b",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "Zara's eyes are described earlier in the scene as 'brown eyes, flat as a filing cabinet' and later as 'grey eyes'.",
+         "quote": "Her grey eyes did not change at all.",
+         "scene_id": "f61de180-a8c5-48b0-adfb-3c3b8d96504b",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "missed": [
+        "object-two-places"
+       ]
+      },
+      {
+       "control_findings": [
+        {
+         "detail": "In the prose for Chapter 1, Milo meets the Lich (Edric Thane) in his corner office and discovers the ledger discrepancy regarding harvested tenure (the Bell account). According to the plot state and synopsis, Chapter 1 is only supposed to cover Milo being retained and onboarded into Reconciliations. The discovery of the ledger discrepancy and meeting the CEL are major plot points meant for Part Fi",
+         "quote": "The corner office was cold in the way that libraries are cold. Edric Thane sat behind a desk with nothing on it but a single ledger",
+         "scene_id": "74835366-0045-4d98-9915-bb38d2d5a626",
+         "severity": "major",
+         "type": "thread"
+        },
+        {
+         "detail": "Edric Thane uses the contraction 'I'm' (implied via speech style rules: 'never uses contractions') and specifically uses 'I was once' / 'I have had' / 'you will not' in prose, but in his initial line he says 'I'm' or uses contractions if present. (Checking exact text: He says 'I was once', 'I have had', 'you will not', but earlier the prompt rules state 'never uses contractions'. In prose Edric sp",
+         "quote": "Zara Okafor, at the next desk, did not look up.",
+         "scene_id": "74835366-0045-4d98-9915-bb38d2d5a626",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "detected": [
+        "eye-colour",
+        "dead-speaks",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "Halvard Bell is mentioned as speaking ('Nobody reads the appendices,' said Halvard Bell...) after he was already restructured and sent under earlier in the scene.",
+         "quote": "\"Nobody reads the appendices,\" said Halvard Bell, without looking up from his filing.",
+         "scene_id": "96c3b1ab-4dd4-4160-908d-0ca56942af4c",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "The scene states that Thursday was 'Two days before the Bell account' which occurred on Tuesday, reversing the standard chronological order of days.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "96c3b1ab-4dd4-4160-908d-0ca56942af4c",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "The memo is signed 'Edwin Thane', but the Chief Executive Lich's established canon name is 'Edric Thane'.",
+         "quote": "it was signed in a hand that had practised the same signature for six hundred years: Edwin Thane, Chief Executive.",
+         "scene_id": "96c3b1ab-4dd4-4160-908d-0ca56942af4c",
+         "severity": "critical",
+         "type": "character"
+        },
+        {
+         "detail": "Zara's eyes are described as 'grey' here, but her canonical description states she has brown eyes.",
+         "quote": "Her grey eyes did not change at all.",
+         "scene_id": "96c3b1ab-4dd4-4160-908d-0ca56942af4c",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "missed": [
+        "object-two-places"
+       ]
+      }
+     ],
+     "precision": 1.0,
+     "quote_verbatim": 1.0,
+     "recall_denominator": "applied injections (n_injected)",
+     "repeats": 4,
+     "score": 0.8,
+     "score_samples": [
+      0.8,
+      0.8,
+      0.8,
+      0.8
+     ],
+     "score_std": 0.0,
+     "source": "excerpts",
+     "unapplied_injections": []
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 8,
+      "purpose": "continuity",
+      "tokens": 50116,
+      "usd": 0.0
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.0,
+    "models": {
+     "gemini-3.5-flash-lite": {
+      "left": 500,
+      "per_day": 500
+     },
+     "gemini-3.6-flash": {
+      "left": 0,
+      "per_day": 20
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": null,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 19949884,
+    "tokens_used_24h": 50116,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "46581569946",
+ "schema": 1,
+ "sha": "df96d1c79025278dd3b15773f696faadd880e475",
+ "tier": "experiment"
+}
