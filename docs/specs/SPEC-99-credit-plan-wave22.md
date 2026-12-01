@@ -132,6 +132,64 @@ decisions changes.
   ($0.70 together, release tier). They found continuity returning no findings on all four books; whether that is a regression is not
   established (the recorded 1.00 was on `cel`).
 
+## Result (2026-12-01): wave 22 does not localise E4's loss
+
+One analysis, run once (`docs/specs/results/w22/`). Every line below is exploratory, on Flash-Lite-written chapters of
+the development corpora, judged by a judge that is not qualified on this instrument and not human-anchored, and feeds
+no gate. A score above 0.5 means the judge preferred the arm **without** the lever.
+
+| contrast | judge | pairs (clusters) | arm without the lever / A / tie | score | d | t-interval | sign-flip p | Holm p |
+|---|---|---|---|---|---|---|---|---|
+| N (no excerpts) vs A | Sonnet, primary | 114 (17) | 42 / 27 / 45 | 0.564 | +0.064 | [−0.014, 0.143] | 0.109 | 0.144 |
+| V (no VOICES rule) vs A | Sonnet, primary | 108 (17) | 41 / 24 / 43 | 0.574 | +0.074 | [−0.005, 0.154] | 0.072 | 0.144 |
+| P (person and tense fix) vs A | Sonnet, descriptive | 108 (17) | 37 / 30 / 41 | 0.533 | +0.033 | [−0.052, 0.117] | 0.445 | n/a |
+| N vs A | strict, descriptive | 114 (17) | 51 / 41 / 22 | 0.541 | +0.041 | [−0.059, 0.142] | 0.399 | n/a |
+| V vs A | strict, descriptive | 108 (17) | 55 / 33 / 20 | 0.598 | +0.098 | [0.016, 0.180] | 0.028 | n/a |
+
+- **Decision, as registered.** Neither H1 nor H2 is rejected under Holm (both adjusted p 0.144). Both contrasts are off
+  the instrument floor (ties 0.39 and 0.40 for Sonnet). The reading is "E4's loss is not localised by this design":
+  for N and for V, no preference difference detectable, which is not equivalence, and a lever carrying less than about
+  two thirds of E4's loss would likely not be detected. **Both levers stay.** No product change follows.
+- **What it does and does not say.** All five point estimates lean toward the arm without the lever, and none of the
+  Sonnet intervals excludes zero. The strict judge's V contrast has an unadjusted p of 0.028; without a primary
+  rejection it is descriptive by the rule above and is not read as a finding. It is the one place a follow-up would
+  look first. The run-unit sensitivity agrees with the cluster analysis on every line (largest shift in p: V under
+  Sonnet, 0.072 to 0.106).
+- **The judges agree on barely half the pairs.** Of 222 pairs both rated, their outcomes match on 118 (0.53), with
+  three outcomes possible. The strict judge ties half as often (0.19 against 0.39). Two judges that disagree this much
+  on single pairs bound what any one-judge preference contrast of this size can establish, and that is the more
+  durable result of the wave: a preference instrument on these chapters needs a human anchor before a contrast under
+  0.1 can be decided.
+- **Coverage.** Sonnet: N 114 rated, V 108, P 108. Strict: N 114, V 108, as required (it rated every pair the primary
+  rated on the primaries). Excluded under SPEC-96's rule: six pairs per contrast with no scenes on either side, and
+  six unpaired P pairs. No pair was rated twice with different outcomes.
+- **Spend.** $24.60 of the $30 cap: Sonnet $10.23, strict $14.38. December's experiment line had $35.
+
+### Conduct notes
+- **Pins held.** Seed 20261201, app sha ebed0aa, day-file digest 51f4775, one strict model across all strict reports
+  (the analyzer refuses otherwise). All 57 bundles record harness sha efbd508, and `git diff 2fd0530 efbd508 -- app
+  alembic alembic.ini requirements.txt evals .github/workflows/evals.yml` is empty, checked by hand before the
+  analysis as the amendment requires. Before the analysis only `--counts` output and costs were read.
+- **Twenty-seven runs judged nothing, at no API cost.** Two day units hold a primary-arm run with no chapters
+  (Frankenstein "W21 day 6", whose N run has no chapter rows; Wuthering "W21 day 5", whose A and V reports hold no
+  labelled arm run; both days were re-run in wave 21 as "6r" and "5r", which were judged). The step correctly built
+  zero pairs for them, and the coordinator's dispatcher, which counted a unit as done only when a bundle listed its
+  pairs, re-sent them 22 and 5 times before it was stopped and corrected. The cost was about seventy minutes of CI
+  time and 27 empty bundles on `eval-results`; no pair was judged twice and nothing was read. The dispatcher lives
+  outside the repository; the lesson for the next one is to take "zero pairs, not stopped" as done.
+- **The strict cap.** The dispatcher first ran the strict judge under a $14 split of the coordinator's own choosing.
+  When it became clear that split would stop the pass a few units short, the split was replaced with the registered
+  bound (the wave's $30 less Sonnet's $10.23). This was decided on cost and coverage counts alone, before any outcome
+  was read, and the wave total stayed under the registered cap.
+- **A container restart** stopped the dispatcher once mid-pass; it holds no state and resumed from `eval-results`.
+- **The pin on `main` lifts** with the last judge run (46571787397, 2026-12-01). The work that waited on it
+  (`docs/scoreboard.md`, follow-ups) can now merge.
+
+### What follows
+The plan's line for "more pairs for a close contrast" is not taken up as written: adding Sonnet pairs to a contrast
+whose two judges agree on 53% of pairs buys precision on an instrument that is not anchored. The better use of the
+remaining credit is the anchor itself and the items that do not depend on this instrument (items 3 to 5).
+
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;
 `judge=strict` may run `arms_compare` or `calibration_answers` alone. Runs publish to the `eval-results` branch under
