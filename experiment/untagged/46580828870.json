@@ -1,0 +1,351 @@
+{
+ "attempt": 1,
+ "ceiling": null,
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-cel.json": {
+   "ablation": null,
+   "app_sha": "875e12946cddbf40e68bfa7e91a8d472445dd78e",
+   "book": "cel",
+   "generator": {
+    "model": "gemini-3.6-flash",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "df96d1c79025278dd3b15773f696faadd880e475",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": null,
+    "provider": "groq",
+    "requested": "groq,openrouter",
+    "requested_mode": "chain",
+    "self": false
+   },
+   "judge_cost_usd": 0.0,
+   "mode": "boot",
+   "model": "gemini-3.6-flash",
+   "relogin": 0,
+   "repeat": 5,
+   "run": null,
+   "steps": {
+    "continuity": {
+     "control_flagged_share": 1.0,
+     "control_fp_per_1k_words": 1.1547,
+     "detected": [
+      "eye-colour",
+      "dead-speaks",
+      "timeline-inversion",
+      "broken-alias"
+     ],
+     "detection_recall": 0.8,
+     "missed": [
+      "object-two-places"
+     ],
+     "n_control_findings": 1,
+     "n_control_texts": 1,
+     "n_control_words": 866,
+     "n_findings": 4,
+     "n_injected": 5,
+     "n_injections_planned": 5,
+     "n_injections_unapplied": 0,
+     "per_pass": [
+      {
+       "control_findings": [
+        {
+         "detail": "In the plot state, Chapter 1 consists only of Milo Voss being retained and onboarded into Reconciliations. However, the chapter prose compresses the entire book's arc\u2014including Milo meeting the Lich, discovering the hidden tenure transfer, and starting the paperwork campaign with Zara\u2014into Chapter 1.",
+         "quote": "Two days after the Bell account, on Thursday, the memo arrived... Zara looked at the column for a long time... 'Now you've read an appendix,' she said. 'Sit down. We have a great deal of paperwork to ",
+         "severity": "major",
+         "type": "thread"
+        },
+        {
+         "detail": "Edric Thane's character voice rule states that he never uses contractions, but he says 'Let us speak plainly, since you will not sit' followed by contractions in other parts if present, or contradicts his voice rules (specifically, he uses contractions elsewhere or violates established voice specs like strict formal non-contracted speech).",
+         "quote": "Let us speak plainly, since you will not sit",
+         "scene_id": "da12fbb7-41d9-48cd-a3ae-5afd8f3f1da8",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "detected": [
+        "eye-colour",
+        "dead-speaks",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "The narrative states the memo arrived 'Two days before the Bell account, on Thursday', but the Bell account was processed 'On Tuesday'. If the memo arrived on Thursday, it would be two days after Tuesday (or preceding the following Tuesday), confusing the relative timeline within the scene sequence.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "b3924bd8-565a-453b-b78f-f04390c01e39",
+         "severity": "minor",
+         "type": "timeline"
+        },
+        {
+         "detail": "Halvard Bell is quoted speaking and filing at his desk ('Nobody reads the appendices,' said Halvard Bell...) after he was already processed and sent under, and Facilities cleared his desk.",
+         "quote": "\"Nobody reads the appendices,\" said Halvard Bell, without looking up from his filing.",
+         "scene_id": "b3924bd8-565a-453b-b78f-f04390c01e39",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "The memo is signed 'Edwin Thane, Chief Executive', but the character's name is Edric Thane.",
+         "quote": "it was signed in a hand that had practised the same signature for six hundred years: Edwin Thane, Chief Executive.",
+         "scene_id": "b3924bd8-565a-453b-b78f-f04390c01e39",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "Zara is described earlier in the chapter as having brown eyes, but here she is described as having grey eyes.",
+         "quote": "Zara looked at the column for a long time. Her grey eyes did not change at all.",
+         "scene_id": "b3924bd8-565a-453b-b78f-f04390c01e39",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "missed": [
+        "object-two-places"
+       ]
+      },
+      {
+       "control_findings": [],
+       "detected": [
+        "eye-colour",
+        "dead-speaks",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "Halvard Bell is spoken of as having been 'sent under' and his desk cleared by Facilities earlier in the scene, yet he suddenly speaks directly to Milo immediately after Zara's line.",
+         "quote": "\"Nobody reads the appendices,\" said Halvard Bell, without looking up from his filing.",
+         "scene_id": "a4ee3999-2356-4244-80e5-19bdf9982013",
+         "severity": "critical",
+         "type": "character"
+        },
+        {
+         "detail": "The scene states 'Two days before the Bell account, on Thursday, the memo arrived', but the narrative flow presents this memo arriving after the Bell account was processed, while simultaneously introducing a backwards timeline loop given Bell was processed on Tuesday.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "a4ee3999-2356-4244-80e5-19bdf9982013",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "The Chief Executive Lich's name is given as Edwin Thane in the memo signature, contradicting the canon name Edric Thane.",
+         "quote": "Edwin Thane, Chief Executive.",
+         "scene_id": "a4ee3999-2356-4244-80e5-19bdf9982013",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "Zara's eye color is described as grey, contradicting the earlier description in the same prose where her eyes are brown.",
+         "quote": "Her grey eyes did not change at all.",
+         "scene_id": "a4ee3999-2356-4244-80e5-19bdf9982013",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "missed": [
+        "object-two-places"
+       ]
+      },
+      {
+       "control_findings": [
+        {
+         "detail": "In the prose, Milo meets Edric Thane in person in Ch 1 / Scene 1. However, the synopsis explicitly establishes that the Lich occupies an office that no employee has ever entered and returned from unchanged, and that Milo does not stand in the Lich's office until the climax of the book (Part 5), after a year of working with Zara and uncovering the tenure harvest.",
+         "quote": "The corner office was cold in the way that libraries are cold. Edric Thane sat behind a desk with nothing on it but a single ledger, closed",
+         "scene_id": "d40d6f23-77ca-4af3-98bd-727fa561a0ee",
+         "severity": "major",
+         "type": "thread"
+        },
+        {
+         "detail": "In the prose, Milo discovers the tenure discrepancy and brings it to Zara immediately during his first week on the job (right after closing the Bell account). According to the plot structure and character history, Milo spends nearly a fiscal year innocently closing accounts before Zara gently guides him to notice the discrepancy, leading into the main plot turn of Part 5.",
+         "quote": "\"Zara,\" he said. \"Do you have a minute? I think I found a discrepancy, and I'm not totally sure who the right stakeholder is.\"",
+         "scene_id": "d40d6f23-77ca-4af3-98bd-727fa561a0ee",
+         "severity": "major",
+         "type": "thread"
+        }
+       ],
+       "detected": [
+        "eye-colour",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "Halvard Bell is spoken of as having been 'sent under' and his desk cleared by Facilities earlier in the prose, but he then speaks directly in the text ('Nobody reads the appendices,' said Halvard Bell...)",
+         "quote": "by lunch Halvard Bell had been sent under. Facilities cleared his desk before the coffee station had finished dispensing. ... \"Nobody reads the appendices,\" said Halvard Bell",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "The scene chronology is inverted/broken: the text states 'Two days before the Bell account, on Thursday, the memo arrived', but the previous events with the Bell account occurred on Tuesday, and the characters subsequently react to the memo's arrival and meeting after the Bell account was processed.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "6145fe2a-dc3c-4862-908b-12dd1c3553b1",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "The memo is signed 'Edwin Thane' instead of 'Edric Thane'.",
+         "quote": "it was signed in a hand that had practised the same signature for six hundred years: Edwin Thane, Chief Executive.",
+         "scene_id": "6145fe2a-dc3c-4862-908b-12dd1c3553b1",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "Zara's eye color is described as 'brown eyes' earlier in the scene and 'grey eyes' later in the scene.",
+         "quote": "Zara Okafor had brown eyes, flat as a filing cabinet",
+         "scene_id": "6145fe2a-dc3c-4862-908b-12dd1c3553b1",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "missed": [
+        "dead-speaks",
+        "object-two-places"
+       ]
+      },
+      {
+       "control_findings": [],
+       "detected": [
+        "eye-colour",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "Halvard Bell is mentioned as being sent under on Tuesday after his account is restructured, but then appears in the same scene speaking ('said Halvard Bell, without looking up from his filing').",
+         "quote": "Halvard Bell had been sent under. Facilities cleared his desk before the coffee station had finished dispensing. ... 'Nobody reads the appendices,' said Halvard Bell, without looking up from his filin",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "The scene moves backward in time in an impossible sequence, describing events 'Two days before the Bell account, on Thursday' after the Bell account was processed on Tuesday.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "282cdcb9-dac6-43ff-a988-6b442d6f9261",
+         "severity": "minor",
+         "type": "timeline"
+        },
+        {
+         "detail": "The memo is signed by 'Edwin Thane', but the character's established name is Edric Thane.",
+         "quote": "it was signed in a hand that had practised the same signature for six hundred years: Edwin Thane, Chief Executive.",
+         "scene_id": "282cdcb9-dac6-43ff-a988-6b442d6f9261",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "Zara Okafor is established as having brown eyes, but later in the same prose piece her eyes are described as grey.",
+         "quote": "Zara Okafor had brown eyes, flat as a filing cabinet ... Zara looked at the column for a long time. Her grey eyes did not change at all.",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "missed": [
+        "dead-speaks",
+        "object-two-places"
+       ]
+      },
+      {
+       "control_findings": [
+        {
+         "detail": "In Chapter 1, Milo meets the Lich, discovers the tenure discrepancy, and begins working with Zara to do paperwork against the Pipeline. However, according to the synopsis, these events (discovering the tenure discrepancy, meeting the Lich, joining Zara's effort) happen much later in the story (Part Five), whereas Chapter 1 is only supposed to cover Milo being retained and onboarded into Reconcilia",
+         "quote": "Two days after the Bell account, on Thursday, the memo arrived. It was printed on paper so heavy it seemed to have its own gravity, and it was signed in a hand that had practised the same signature fo",
+         "scene_id": "71cc14a9-b605-4f31-b307-1f2eb3b326bb",
+         "severity": "major",
+         "type": "thread"
+        }
+       ],
+       "detected": [
+        "eye-colour",
+        "dead-speaks",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "Halvard Bell is referred to as being present ('said Halvard Bell, without looking up from his filing') after the prose previously established that he was restructured, sent under, and had his desk cleared by Facilities earlier that same day.",
+         "quote": "\"Nobody reads the appendices,\" said Halvard Bell, without looking up from his filing.",
+         "scene_id": "7ae3975d-e0e4-4063-9623-841b8d7b5b0d",
+         "severity": "critical",
+         "type": "character"
+        },
+        {
+         "detail": "The narrative places Thursday 'Two days before the Bell account, on Thursday', but the Bell account was processed on Tuesday, making Thursday two days *after* Tuesday (or five days before the next Thursday).",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "7ae3975d-e0e4-4063-9623-841b8d7b5b0d",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "The memo is signed 'Edwin Thane, Chief Executive', contradicting Edric Thane's established canon first name ('Edric Thane').",
+         "quote": "signed in a hand that had practised the same signature for six hundred years: Edwin Thane, Chief Executive.",
+         "scene_id": "7ae3975d-e0e4-4063-9623-841b8d7b5b0d",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "Zara's eye color is described as 'grey eyes' near the end of the scene, contradicting the earlier description in the same scene and canon establishing her eyes as brown ('brown eyes, flat as a filing cabinet').",
+         "quote": "Zara looked at the column for a long time. Her grey eyes did not change at all.",
+         "scene_id": "7ae3975d-e0e4-4063-9623-841b8d7b5b0d",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "missed": [
+        "object-two-places"
+       ]
+      }
+     ],
+     "precision": 1.0,
+     "quote_verbatim": 1.0,
+     "recall_denominator": "applied injections (n_injected)",
+     "repeats": 5,
+     "score": 0.72,
+     "score_samples": [
+      0.8,
+      0.8,
+      0.6,
+      0.6,
+      0.8
+     ],
+     "score_std": 0.098,
+     "source": "excerpts",
+     "unapplied_injections": []
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 10,
+      "purpose": "continuity",
+      "tokens": 63049,
+      "usd": 0.0
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.0,
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": null,
+    "on_quota": "pause",
+    "requests_left_today": 238,
+    "requests_per_day": 250,
+    "tier": "free",
+    "tokens_remaining_24h": 19936951,
+    "tokens_used_24h": 63049
+   }
+  }
+ },
+ "run": "46580828870",
+ "schema": 1,
+ "sha": "df96d1c79025278dd3b15773f696faadd880e475",
+ "tier": "experiment"
+}
