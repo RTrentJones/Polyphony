@@ -175,6 +175,10 @@ def _aggregate(passes: list[dict]) -> dict:
         merged["score_std"] = round(statistics.pstdev(vals), 4)
         merged["score_samples"] = [round(s, 4) for s in vals]
         merged["repeats"] = len(vals)
+        # A step's `per_pass` block (the continuity checker's answers) is kept
+        # for every scored pass, in pass order, rather than only the last.
+        if any("per_pass" in r for r in scored):
+            merged["per_pass"] = [r.get("per_pass") for r in scored]
         books = [r["book"] for r in scored if isinstance(r.get("book"), dict)]
         if books:  # W18-6/7: the `book` block's numbers are averaged too
             merged["book"] = dict(books[-1])

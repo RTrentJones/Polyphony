@@ -1778,6 +1778,33 @@ async def test_continuity_step_credits_only_findings_on_the_injected_span(tmp_pa
     assert out["detected"] == ["broken-alias"] and out["precision"] == 1.0
 
 
+async def test_continuity_step_keeps_what_the_checker_answered(tmp_path):
+    # A miss must be readable: the report holds the findings themselves, on the
+    # injected and the control text, cut to a bounded length.
+    missed = [{"detail": "x" * 900, "quote": "Edric Thane", "location": {"a": 1}}]
+    out = await pipeline.step_continuity(
+        _cel_ctx(tmp_path, _continuity_client(missed, [{"detail": "fp"}]))
+    )
+    kept = out["per_pass"]
+    assert kept["detected"] == [] and "broken-alias" in kept["missed"]
+    assert kept["findings"] == [{"detail": "x" * 400, "quote": "Edric Thane"}]
+    assert kept["control_findings"] == [{"detail": "fp"}]
+
+
+def test_repeat_fold_keeps_every_pass_of_a_per_pass_block():
+    from evals.run import _aggregate
+
+    passes = [
+        {"continuity": {"score": s, "per_pass": {"detected": d}}}
+        for s, d in ((0.4, ["a", "b"]), (0.2, ["a"]))
+    ]
+    out = _aggregate(passes)["continuity"]
+    assert out["score"] == 0.3 and out["repeats"] == 2
+    assert out["per_pass"] == [{"detected": ["a", "b"]}, {"detected": ["a"]}]
+    # A step without the block is folded as before.
+    assert "per_pass" not in _aggregate([{"s": {"score": 1.0}}] * 2)["s"]
+
+
 async def test_continuity_step_reports_false_positives_per_1000_control_words(
     tmp_path,
 ):

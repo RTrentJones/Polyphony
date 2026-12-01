@@ -976,6 +976,17 @@ def _finding_quote(finding: dict) -> str:
     return str(q).strip().strip("\"'“”‘’").strip()
 
 
+def _finding_record(finding: dict) -> dict:
+    """A finding as the report keeps it: its scalar fields, strings cut to 400
+    characters (the report is published; the checked prose is a corpus
+    excerpt, not an author's)."""
+    return {
+        k: (v[:400] if isinstance(v, str) else v)
+        for k, v in finding.items()
+        if isinstance(v, (str, int, float, bool))
+    }
+
+
 def quote_verbatim_rate(findings: list[dict], prose: str) -> float | None:
     """Fraction of findings whose quote appears verbatim in the checked prose
     (whitespace-normalised); None when no finding quotes anything."""
@@ -1049,6 +1060,15 @@ async def step_continuity(ctx: StepContext) -> dict:
         "n_findings": len(injected),
         "precision": round(on_target / len(injected), 4) if injected else None,
         "quote_verbatim": quote_verbatim_rate(injected, injected_text),
+        # What the checker answered, kept so a miss can be read (did it say
+        # nothing, or say something the matcher did not credit?). Under
+        # --repeat the fold keeps every pass's (`run._aggregate`).
+        "per_pass": {
+            "detected": list(score.detected),
+            "missed": list(score.missed),
+            "findings": [_finding_record(f) for f in injected],
+            "control_findings": [_finding_record(f) for f in control],
+        },
     }
 
 
