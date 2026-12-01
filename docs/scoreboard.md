@@ -53,4 +53,35 @@ comparison.
 2. Make the attribution step tolerate a corpus without `voice_situation`, so the holdout measures it.
 3. Rerun Frankenstein's development column on a day with quota.
 All three waited for wave 22's last judge run, which was on 2026-12-01 (SPEC-99, Result); the pin on the eval and app
-paths has lifted. Item 2 is the first to land.
+paths has lifted. Item 2 has landed. Item 1 is answered below.
+
+### Continuity on `cel`, measured (2026-12-01; follow-up 1)
+
+Five draws each, free tier, the same harness (df96d1c) and the same day. The report now keeps the checker's findings
+for every draw, so a miss can be read (`per_pass` in the continuity step).
+
+| app under test | writer behind the checker | planted errors found, per draw (of 5) | findings on the clean control |
+|---|---|---|---|
+| current (df96d1c), run 46580564253 | Flash-Lite, the app's free default | 3, 3, 3, 1, 3 | none in 5 draws |
+| wave 11 (875e129), run 46580828870 | the free tier's stronger Flash, that app's default | 4, 4, 3, 3, 4 as graded; 4 in every draw as read | 5 findings over 3 of 5 draws |
+| current (df96d1c) with the stronger Flash, run 46581569946 | the stronger Flash, by dispatch input | 4, 4, 4, 4 (the fifth draw ran out of that model's daily quota) | 2 findings in 1 of 4 draws |
+
+- **The fall is the model, not the checker's code.** The dead character who speaks is found in 0 of 5 draws with
+  Flash-Lite and in all 9 draws with the stronger model, at either code (Fisher exact, two-sided, p 0.0005). Between
+  the two commits the checker gained only a deterministic date ledger; its prompt is unchanged. What changed is the
+  app's free default model, after the stronger model's free quota fell to 20 requests a day.
+- **Wave 11's 1.00 does not reproduce.** The object in two places is found in none of the 14 draws, by either model.
+  The recorded 5 of 5 was one draw; the checker's level on this corpus was about 4 of 5 then and is about 3 of 5 on
+  the free default now.
+- **The grader under-credits.** In two wave 11 draws the checker reported the dead character speaking and quoted the
+  earlier side of the contradiction ("had been sent under"), away from the planted span, and the matcher gave it no
+  credit. Read by hand, those draws found 4, not 3.
+- **The stronger model is noisier on clean text.** Its control findings are all of one kind: that the excerpt covers
+  more of the plot than a first chapter should. Flash-Lite raised none.
+- The three runs show as failed in Actions because the `cel` gate asks for the outline step, which these runs did not
+  include; the continuity results are complete.
+
+What this leaves open, for the user: whether the continuity check should ask for the stronger model while its daily
+quota lasts and fall back to the default after (a check is one call per chunk, and the quota is 20 a day), and a
+grader fix so a finding that quotes the other side of a planted contradiction is credited. Neither is made here.
+
