@@ -1,0 +1,97 @@
+{
+ "attempt": 1,
+ "ceiling": {
+  "ceiling": 4.0
+ },
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-frankenstein.json": {
+   "ablation": null,
+   "app_sha": "efbd508e8fa1b74b1c25efcb6a8b9d1c75defe89",
+   "book": "frankenstein",
+   "generator": {
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "efbd508e8fa1b74b1c25efcb6a8b9d1c75defe89",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "requested": "anthropic",
+    "requested_mode": "strict",
+    "self": false
+   },
+   "judge_cost_usd": 0.0,
+   "mode": "boot",
+   "model": "gemini-3.5-flash-lite",
+   "relogin": 0,
+   "repeat": 1,
+   "run": null,
+   "steps": {
+    "arms_compare": {
+     "arms": {
+      "app_sha": "ebed0aa1a0c5b1e28da30b927ac294f88aa70cd8",
+      "book": "frankenstein",
+      "counts": {
+       "eligible": 0,
+       "excluded": 0,
+       "pairs": 0,
+       "rated": 0
+      },
+      "days_digest": "51f4775230ab4bd32fa66a8c941ff470c82ce4b2a32f3a9b71005b6427f9ad2e",
+      "judge": "strict",
+      "judge_provider": "anthropic",
+      "pairs": [],
+      "report_id": "379a100268c0",
+      "resumed_from": [],
+      "run": "46559275814",
+      "seed": 20261201,
+      "stopped": null,
+      "strict_model": "claude-opus-5-5"
+     },
+     "judge_explanation": "arms_compare: 0/0 pairs rated",
+     "score": null
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.0,
+    "models": {
+     "gemini-3.5-flash-lite": {
+      "left": 500,
+      "per_day": 500
+     },
+     "gemini-3.6-flash": {
+      "left": 20,
+      "per_day": 20
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": 4.0,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 20000000,
+    "tokens_used_24h": 0,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "46559275814",
+ "schema": 1,
+ "sha": "efbd508e8fa1b74b1c25efcb6a8b9d1c75defe89",
+ "tier": "experiment"
+}
