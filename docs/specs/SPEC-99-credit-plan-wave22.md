@@ -190,6 +190,46 @@ The plan's line for "more pairs for a close contrast" is not taken up as written
 whose two judges agree on 53% of pairs buys precision on an instrument that is not anchored. The better use of the
 remaining credit is the anchor itself and the items that do not depend on this instrument (items 3 to 5).
 
+## The credit push (2026-12-09, directed by the user: "We need to use the credit fast")
+
+About $72 of the credit and six days remained, with $65 spendable inside the budget lines (gate $30, release $20,
+experiment $10.40, calibration $5). The lines are not raised. Written before any outcome of these runs is read;
+generation of the first run had started, nothing had been judged. Until each analysis only counts and costs are read.
+
+**The sha is a label here, not a code difference.** Commits 350a49a, 9c8a91a and 56a9549 hold the same `app`,
+`alembic`, `alembic.ini` and `requirements.txt` trees (checked by tree hash). `chapters_compare` pairs two runs by app
+sha and refuses two runs at one sha, so runs of the same code are told apart by which of the three they were booted
+with: Claude-written at 350a49a ("A1") and at 56a9549 ("A2"), Flash-Lite-written at 9c8a91a ("F"). All use the frozen
+outlines of E4 and wave 21 (Dracula 40651541095, Wuthering 41125885372, Frankenstein 40651268575), chapters 1 to 6,
+one replicate. Every run carries a per-run cap.
+
+| Work | Line | What it answers |
+|---|---|---|
+| **A/A** (item 4): A1 against A2, three books, Sonnet both orders | gate | The preference compare's null on the paid path: what a comparison of the same code with itself returns |
+| **Writer** (item 3, reduced): F against A2, three books | experiment | Whether Sonnet and the free chain prefer Claude-written chapters to Flash-Lite-written ones at the same code |
+| Claude-written row: holdout from `holdout-v1`, then Dracula, Frankenstein and Wuthering from `main` | release | The scoreboard's steps on the paid writer, holdout beside development |
+| Holdout row repeated twice, free writer | release | Whether the first row's holdout gaps exceed draw-to-draw noise |
+| Dracula, every step, Claude-written, two passes | gate | A first noise band for the paid path's step scores |
+| Sonnet and strict retests of P2's set; strict and Sonnet on the S4 set | calibration | Test-retest agreement of each judge with itself |
+
+**A/A, registered.** Statistic: `evals.chapters.analyze` with `--old 350a49a --new 56a9549`, Sonnet's P(new over
+old) pooled over the three books' pairs, cluster bootstrap 95% interval. The expected value is 0.5. The A/A **passes**
+if the interval contains 0.5. If it does not, the compare has a bias or the two runs differ in something other than
+code, and no preference result from this instrument is read until that is explained. The interval's half-width is the
+other result: it is the smallest difference a compare of this size can see, and it is reported whatever the outcome.
+About 17 pairs are expected (Frankenstein's outline chapter 3 fails on both sides, D98-5).
+
+**Writer, registered.** Same statistic with `--old 9c8a91a --new 56a9549`: P(Claude-written over Flash-Lite-written).
+One-sided reading is refused: the result is "Claude preferred" if the interval lies above 0.5, "Flash-Lite preferred"
+if below, otherwise "no difference detectable at this size". Sonnet judging Claude's prose is a same-family judge, so
+the free chain's verdict is reported beside it and a disagreement in sign reads "judge-dependent". The analyzer's
+decision line names waves 17 and 18; it is disregarded. Exploratory, development corpora, not human-anchored, feeds
+no gate. The Claude-written side is the A/A's A2 run, so the two results share those chapters and are not independent.
+
+**The rest is descriptive.** The release rows and noise bands are recorded in `docs/scoreboard.md` as measured; the
+holdout is recorded and never tuned against (SPEC-94). The calibration retests are read as counts by this session;
+scoring against the reader's key is for whoever may read the key.
+
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;
 `judge=strict` may run `arms_compare` or `calibration_answers` alone. Runs publish to the `eval-results` branch under
