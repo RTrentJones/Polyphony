@@ -1,0 +1,697 @@
+{
+ "attempt": 1,
+ "ceiling": null,
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-wuthering.json": {
+   "ablation": null,
+   "app_sha": "9c8a91a795e6435cc59876a4e322aaf1f153c562",
+   "book": "wuthering",
+   "generator": {
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "ecf6243bc135e05584bad1465a0e86e56e33a14a",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": null,
+    "provider": "groq",
+    "requested": "groq,openrouter",
+    "requested_mode": "chain",
+    "self": false
+   },
+   "judge_cost_usd": 0.0,
+   "mode": "boot",
+   "model": "gemini-3.5-flash-lite",
+   "relogin": 0,
+   "repeat": 1,
+   "run": null,
+   "steps": {
+    "chapters": {
+     "batch": "a15b612b35d1",
+     "chapters": [
+      {
+       "calls": 8,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Pembury"
+         ],
+         "title": "Arrival at Fallowmere"
+        },
+        {
+         "characters": [
+          "Pembury",
+          "Varrick",
+          "Wendell Ashdown"
+         ],
+         "title": "Ascent to Blackmoss Heights"
+        }
+       ],
+       "position": 1,
+       "pov": "Pembury",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The heavy oak door of Fallowmere Grange swung inward with a dry, protesting shriek, and I stepped across the threshold into a darkness that smelled of damp stone and forgotten years. A vicious draft followed close upon my heels, sweeping through the narrow hallway with enough force to lift the tails of my travelling coat and remind me most sharply of the precipitancy with which I had fled the town and its unending demands upon my patience. The rooms that opened before me were timbered in black oak, low-ceiled and heavy with gloom, appearing to mock the very notion of a retreat. Every shadow lurking in the corners seemed to whisper of the haste that had driven me to seek out this remote quarter of the world, far from the artificial civilities I had left behind. There was no welcoming warmth in the air, only the chill breath of a place that had stood untouched by company for too long. I pulled the heavy door shut against the mounting wind, listening to the iron latch drop into place with a hollow, echoing finality, and stood for a moment in the gathering dusk, taking measure of the solitary habitation that was henceforth to shelter me from the stir of society.\n\nI set my valise upon the trestle table and drew forth my travelling gear, shaking out the folds of three several coats cut in the finest fashion of the capital\u2014garments whose superfine cloth and elegant tailoring appeared absurdly fragile against the rough timber of the walls and the smell of ancient peat smoke. As I smoothed the velvet lapels and disposed them within the dark maw of the cupboard, I paused to observe the day expiring beyond the glass. Through the small, leaded quarries of the casement, the moors stretched away in vast, featureless swells of grey and purple, offering no landmark to the eye nor any sign of habitation save for the darkening sweep of the hills. The last bruised light of the afternoon hung low upon the horizon, a sickly smear of orange and ash that lingered only to mock the desolation beneath it, before the heavy mantle of night descended prematurely to swallow the landscape whole. The flat, unending waste pressed close against the stone foundation of the house, seeming to breathe a cold, damp air through the very joins of the casement. Every vestige of the civilised world I had abandoned seemed immeasurably distant, reduced to a faint memory as I watched the bleak prospect fade into an absolute obscurity, leaving nothing visible upon the glass save the reflection of my own solitary figure moving within the unlighted chamber.\n\nI dragged a heavy wooden settle nearer to the hearth and set about coaxing a flame from the damp, stubborn logs, watching the meager sparks struggle and die against the surrounding gloom before at last catching upon a scrap of dry peat. The fire cast a flickering, jaundiced light across the uneven flags of the floor, yet failed utterly to warm the wide, cavernous expanse of the chimney or to drive the dampness from the stone walls. Outside, the rising gale hurled itself against the eaves with a persistent, mournful shriek, rattling the casements as though some unseen hand sought desperately for entrance against the night. Seated thus in the semi-darkness, with no voice to break the oppressive stillness save the howling of the wind and the sullen crackle of the turf, I felt a singular, penetrating chill detach itself from the very masonry and settle with deliberate weight into my bones. It was a coldness wholly distinct from the mere frost of the season, partaking rather of the absolute solitude of the moors, creeping inward from the extremities until it possessed my very blood. No refinement of the capital, no acquired detachment of the mind, could avail against the dead, unheeding vacancy of the place; I found myself listening intently to the void, half-expecting some sound of human habitation, only to be reminded by the renewed roaring of the gale that there was nothing between me and the desolate winter night. I drew my traveling cloak tighter about my shoulders, staring fixedly into the failing embers, and realized with a stark, unbidden clarity how completely the wilderness had claimed me for its own.",
+         "error": null,
+         "id": "2e656479-6c57-4880-a6d1-db451b7fc2d0",
+         "planned_beat_id": "58b4bf78-263e-45b2-846f-d567a82d88d7",
+         "status": "completed"
+        },
+        {
+         "content": "The storm had mounted to a relentless fury by the time I mounted the beast and turned its head toward the upper moors, setting out to seek my landlord in his own desolate habitation. The track\u2014if track it could be called where the turf merged seamlessly with the leaden sky\u2014was obliterated beneath an advancing tide of powder and drift, driven hard upon the wind until the very air was reduced to a blinding white cataract. Every yard of the ascent demanded a stubborn, punishing contest against the gale, which seized upon the horse\u2019s flanks and drove horse and rider sideways with the force of a physical blow. The brute staggered and snorted, its breath rising in ragged plumes of steam that were instantly whipped away and lost in the roaring void. No landmark remained to guide my course; the world had narrowed to the frantic beating of my heart, the laboured straining of the animal beneath me, and the ceaseless, driving hiss of frozen particles scouring the surface of the fell. I bent low over the saddle, clutching the reins with numb fingers, feeling the frost bite deep into my cheeks while the horse plunged blindly onward through the mounting drifts. And then, as if summoned out of the chaos by some malignant design, a darker mass detached itself from the whirling veil\u2014a stark, uncompromising pile of gritstone whose grim silhouette loomed suddenly above the slope, blotting out the snow-swept horizon and marking the bitter termination of my journey at Blackmoss Heights.\n\nI checked my horse against the freezing wall of the porch, reached out a gloved hand to the iron latch, and struck the heavy timber with three resounding blows. For a space the tempest drowned any answering sound, while the beast shifted restlessly beneath me, its hooves crunching the packed crust of the drift. Then the bolts grated within, a heavy hand wrenched the storm-lashed portal back upon its hinges, and a man of thick, unlettered build stood in the gap. He did not step aside to ease my entrance, but planted himself squarely across the threshold, his uncultivated brown curls roughened by the draft and his dark eyes fixing me with a sullen, unmoving hostility. His dress and bearing lacked the stamp of any domestic service, yet he barred my passage as resolutely as a sentinel set to guard a fort against assault. I opened my mouth to announce my quality and business, but before the words could leave my stiffened lips, an older, harder master emerged from the dimness of the inner passage. A man of dark, spare aspect and vigilant eye, he cast a sharp look upon the intruder, then signed with a brief, ungracious motion that I should cross the sill out of the biting drift.\n\nI suffered myself to be directed toward a settle placed near the chimney, where a heap of damp peats smouldered behind a narrow grate, throwing out a thin, acrid smoke but no perceptible heat to thaw my stiffened limbs. The apartment was meagrely furnished and smelled faintly of peat-ash and unwashed wool; its low-beamed ceiling seemed to press down upon the stone flags, shutting out every cheerful circumstance of the world above. Without, the blizzard had settled into a steady, suffocating roar, heaping white drifts high against the casements and sealing off the solitary outlet as effectively as an iron vault. I sat rubbing my benumbed hands together, conscious of the two figures moving silently in the shadows cast by the flickering turf. The younger man leaned his broad shoulders against the chimney-piece, his shaggy head lowered, staring down at me from under his brows with a fixed, heavy malice that betokened some unavenged grievance waiting upon an opportunity. Beside him, the dark-skinned master of the house stood motionless, his arms folded across his breast in an attitude of haughty reserve, watching me with a vigilant, glittering eye that betrayed neither welcome nor charity. Not a word passed between them, nor was any hospitable offer made to relieve my discomfort; their silence was more oppressive than overt insolence, a heavy, circling watchfulness that seemed to contract the very air of the chamber until I felt myself hemmed in upon every side by an ancient and impenetrable hostility.",
+         "error": null,
+         "id": "6fe783a8-19d1-4f47-8329-9e9f4ef19f73",
+         "planned_beat_id": "1f621a17-aa36-49eb-9778-2d8fad06525c",
+         "status": "completed"
+        }
+       ],
+       "summary": "Pembury rents Fallowmere Grange and ventures up to Blackmoss Heights in a storm, encountering the hostile household of Varrick and Wendell Ashdown.",
+       "title": "The Tenant of Fallowmere Grange",
+       "total": 2,
+       "words": 1425
+      },
+      {
+       "calls": 9,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Pembury",
+          "Rosalind Ashdown"
+         ],
+         "title": "The Scratched Names"
+        },
+        {
+         "characters": [
+          "Pembury",
+          "Varrick",
+          "Rosalind Ashdown"
+         ],
+         "title": "Reading the Dead"
+        }
+       ],
+       "position": 2,
+       "pov": "Pembury",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "I quitted the hearth and the lowering company below, retiring with my candle into the narrow berth assigned me for the night, where the whole furniture consisted of a chair, a clothes-press, and a large oak case with squares cut out near the top resembling coach windows. The bitter chill of the moorland gale pressed sharply against the small, leaded panes, which rattled in their frames as though the storm sought admission to the very bed-recess. I stepped within the structure, finding it to be a singular sort of old-fashioned couch, very conveniently designed to obviate the necessity for every member of the family having a room to himself. Indeed, it formed a little closet, enclosing a deep window whose ledge served for a table, and upon which I set my solitary light. The atmosphere within the dark timber walls struck damp and heavy, laden with the ancient smells of peat-smoke and rotting thatch, while the wind without shrieked across the bleak heights with a fury that made the solid timbers groan. I stood for a moment within my narrow enclosure, listening to the driving sleet lash the glass, feeling the draught whistle through the ill-joined boards and strike a freezing chill through my coat.\n\nRaising the light from where it rested upon the sill, I brought the flame closer to the dark, panelled timber wall that formed the inner boundary of my berth. The illumination chased the dancing shadows away from the grain, revealing that the old oak ledge, worn smooth by generations of use, was scarred by irregular, shallow incisions. I stooped slightly within the confined space, my gaze arrested by the peculiar texture of the wood, where the surface had been deliberately scored with a sharp point. Uneven grooves, traced with a stubborn and unskilful hand, ran haphazardly along the dark timber, cutting through the accumulated dust and dry paint of years. The light flickered against these jagged indentations, which bore all the marks of a solitary inmate striving to beguile a tedious hour by biting into the solid oak with some forgotten implement. As I shifted my position to examine the carving more closely, the wax guttered in the draught that whistled through the joinery, casting a wavering glare over the mysterious markings that seemed to press upon the silence of the gloomy chamber with an odd, insistent gravity.\n\nExtending my fingers, I traced the irregular hollows of the letters where the wood had been worn grey by time and friction, spelling out the repetitions that crowded the sill. The inscription was nothing more than a single Christian name varied through three different designations, as though some restless inhabitant had sought to record an identity shifting through the seasons of a life. Here the hand had bitten deep into the oak to form Ashdown, with all the bold irregularity of unformed youth; a little further along, the same blunt implement had traced Varrick with a harsher stroke, before finally concluding in the rounded, less certain curves of Penhale. I bent closer, letting my thumb follow the minute ridges of the grain where the scratching crossed the paint, wondering what solitary hours had driven someone to carve these memorials into the fabric of a chamber so little fitted for gentle occupant. The flickering flame cast long, wavering gleams across the scored timber, illuminating the names as if they were lines of an old ledger kept by a ghost, each surname marking a distinct passage of existence within these bleak, enclosing walls while the storm raged unchecked against the lattice without.\n\nStaring down at those repeated designations, traced by the very same erratic implement through every shift of fortune, I felt the character of the chamber alter entirely about me. What had seemed merely a rude, inhospitable contrivance to cheat the cold\u2014a damp berth cobbled together from old oak boards to spare the trouble of a chamber\u2014now declared itself something far heavier and more desolate. The crude incisions were not the idle work of a tedious afternoon, but the desperate record of a spirit imprisoned within walls too narrow for its burden, turning over the same few syllables as a miser counts a lost inheritance through the long, solitary watches of the years. The bitter wind shrieking against the lattice and the heavy reek of peat-smoke ceased to be mere discomforts of a moorland night; they became part of an enduring habitation of sorrow, wherein these three surnames stood like headstones carved indoors. As the tallow dripped and guttered in the draught, the silent timber seemed heavy with the weight of an unyielding grief, guarding the memory of a vanished occupant whose restless ghost appeared to linger in every fibre of the grain.",
+         "error": null,
+         "id": "455edab8-7c90-45e3-a7ef-8968498aecdb",
+         "planned_beat_id": "87f06c36-6097-4f46-81e9-5bf3b18d392d",
+         "status": "completed"
+        },
+        {
+         "content": "Turning from the dismal timber, I let my glance fall upon the small, calfskin-bound volume that lay neglected upon the bedside table among a scattering of dust and tallow-droppings. I took it up, curious to see what manner of reading matter had been abandoned in such a berth, and upon parting the covers I discovered a closely handwritten journal filling the yellowed leaves from edge to edge. It was the personal record of the dead girl whose names were scarred into the paint outside\u2014Rosalind\u2014set down in a hand that varied between an unsteady, youthful scrawl and passages of bitter, deliberate clarity. I sat myself down upon the edge of the pallet, the candle throwing a faint, yellow circle over the leather binding, and began forthwith to decipher her faded hieroglyphics.\n\nThe intimate confessions inscribed upon those fragile pages laid bare the entire economy of wretchedness that had governed the household under the tyrannical rule of her brother Brandon. He appeared throughout the earlier entries as a coarse and domineering taskmaster, whose casual cruelties and unyielding temper had turned the bleak moorland dwelling into a cage of perpetual constraint. Yet what riveted my attention even more than the brother\u2019s domestic despotism was the singular, consuming place occupied within the diary by the foster-brother Varrick. Towards him the writer\u2019s heart betrayed a deep, conflicted devotion that ran through every line like a hidden fault-line, balanced precariously between desperate affection and a haunting dread of what he might become under the heavy pressure of their shared isolation.\n\nI turned the brittle leaves further, following her hand as it passed from the wretched tyranny of her brother into the pale, quiet prospect of deliverance. She wrote of the Grange, and of the gentle Aubrey Penhale, whose mild disposition and steady kindness offered a natural refuge from the perpetual tempest of Blackmoss Heights. It was a calculated escape, set down with a melancholy resignation; she had chosen him, not because her soul caught fire at his approach, but because any shore was preferable to the breakers of her home. Yet, for all her sensible reliance upon the master of the Grange, the ink grew thick and blurred whenever she named Varrick. Her heart remained hopelessly, inextricably bound to him, torn between the terror of his dark, unyielding nature and a fierce, unspoken loyalty that no marriage could dissolve nor distance cool. \n\nI was absorbed in tracing these subterranean agonies through the fading characters when a sudden, ragged sob from the hallway shattered the midnight silence. \n\nIt came with a sharp, involuntary violence that pierced the thin timber partition of my closet, cutting through the monotonous howling of the gale like a blade. I lifted my head, the candle guttering in the draught that crept beneath the warped door, and listened as the sound repeated\u2014a deep, convulsed indrawing of breath followed by weeping so desolate and uncomforted that it seemed scarcely human, yet fraught with a lifetime of bitter endurance.\n\nI sat motionless upon the mattress, straining my ears against the partition as the tempest beat with redoubled fury against the masonry outside, driving the sleet in stinging handfuls at the leaded panes. The grief that laboured in the dark beyond my door had nothing in it of the theatrical; it was the heavy, dragging despair of a man whose heart had been wrenched out by the roots and left to bleed upon the barren stone. Every indrawing of his breath seemed to catch in a throat parched by long years of solitary brooding, a sound so utterly bereft of hope that the howling of the wind sank into an insignificant accompaniment. \n\nMy gaze dropped once more to the open leaves upon my knee, where the candlelight flickered across the final, jagged sentences of the dead girl\u2019s record. The ink there was paler, written with a hand that had plainly trembled beneath the weight of an approaching doom, trailing off into an unfinished phrase that broke off in the middle of the line as if life itself had been plucked abruptly from her fingers. There were no spectral visitations in this wretched pile, no restless phantoms of the damp and dark to trouble the midnight hours; the only ghosts that stalked these ancient chambers were made of flesh and blood, chained to their memories by bonds far stronger than any grave could hold. I closed the calfskin cover slowly, feeling the chill of the unyielding walls strike through my garments, and wondered how a human spirit could endure so prolonged a torture without shattering entirely against the cold realities of its own undoing.",
+         "error": null,
+         "id": "ef59dcc7-2bf2-4560-8449-47b0fbd5adb8",
+         "planned_beat_id": "16032f9d-e088-4be6-97b5-5b358112f4b7",
+         "status": "completed"
+        }
+       ],
+       "summary": "Trapped by the snow for the night, Pembury sleeps in an old closet bearing scratched names of the dead Rosalind and reads her tragic diary while Varrick weeps in the storm.",
+       "title": "The Oak Closet",
+       "total": 2,
+       "words": 1552
+      },
+      {
+       "calls": 8,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Martha Bryce",
+          "Pembury",
+          "Varrick",
+          "Brandon",
+          "Rosalind Ashdown"
+         ],
+         "title": "Reminiscence by the Hearth"
+        },
+        {
+         "characters": [
+          "Martha Bryce",
+          "Pembury",
+          "Rosalind Ashdown",
+          "Aubrey Penhale",
+          "Varrick"
+         ],
+         "title": "The Misunderstood Vow"
+        }
+       ],
+       "position": 3,
+       "pov": "Martha Bryce",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The wind drove the sleet against the casements of the Grange with a violence that made the stout sashes rattle in their frames, but by the parlor hearth the warmth was very grateful after my morning\u2019s wandering through the drifts. I sat there with my hands occupied among the cups and the heavy silver pot, measuring out the black infusion while Mr. Pembury dried his damp cuffs at the blaze and watched the dark water darken further in his china. He had come down from his chamber looking somewhat shaken by the night he had spent across the moor, and though he had breakfasted with a tolerable appetite, his thoughts remained manifestly tethered to that dismal dwelling among the stones where he had taken shelter from the storm.\n\n\u201cIt is a singular society to maintain upon those heights,\u201d he said, drawing his chair a little closer to the fender and accepting the saucer from my hand with a brief inclination of his head. \u201cA household composed entirely of surliness and scowling brows. The master of the place, and that great, unlettered fellow Wendell who speaks as though his tongue were too heavy for his mouth, and Mrs. Varrick moving among them like a ghost that has forgotten why it walks. Surely they were not always such a colony of wild creatures?\u201d\n\nI set the teapot down upon the small stand and looked into the red coals, feeling that chill come over me which the mere recollection of those years never failed to stir. \u201cIndeed, sir, they were not,\u201d I returned, keeping my eyes fixed upon the fire. \u201cOr at least, there was a time when other sorts of blood ran under that roof, though the bitterness grew so deep and thick that nothing wholesome could well survive the planting of it. It began long before you ever set foot in these parts, Mr. Pembury\u2014in the days when the place was full of other names and other passions altogether.\u201d\n\nIt was when we were all much younger, and the stone walls of the heights sheltered a very different company, that the master of the place brought home a little creature found wandering in the snows near the high gate, half-frozen and with no more account of his parentage than a stray lamb dropped by a drover's cart. The old gentleman took a sudden fancy to rear him among the family, though the house was ill-fitted for charity of that sort; but it was the young master, Brandon, who took upon himself the bitter task of teaching the foundling his proper place upon the hearth. He was a boy of a fierce and unmanageable temper, full of dark humors and a pride that could brook no equal where he considered he reigned absolute lord, and from the very first hour the strange child set foot across the threshold, Brandon treated him with a calculated brutality that made the blood run cold in any honest servant who witnessed it. Every slight offense real or imagined was visited with blows and harsh usage, keeping the lad crouched in corners like an ill-treated hound that dares not snap yet bides its time with a red eye and a sullen jaw. I have seen the young master strike him to the flags for no greater crime than standing too near the wainscot or breathing too loud while his betters sat at meat, and yet the boy took every stripe without a tear, growing up under that iron rod with a dark spirit that promised no good for the days to come.\n\nYet for all the harshness that hung about the rooms and the constant shadow of the young master\u2019s displeasure, there grew up between the outcast boy and Miss Rosalind a companionship so close and singular that it puzzled wiser heads than mine to account for it. They were seldom apart when the day's tasks were done, roaming the high moors together like two wild things that had found a common refuge from the whip. She had a spirit as high as Brandon\u2019s own, yet she never turned it against the lad as the others did; rather, she would stand between him and the blow with a flash in her dark eyes that even her brother learned to hesitate before crossing. I have watched them sitting together on the stone bench by the garden wall when the weather was fair, she reading from some old book she had begged from the library while he listened with that fixed, heavy stare of his, drinking in every word as though she were the only creature on God's earth who spoke a language he could understand. It was more than common pity, for she would follow him into the very teeth of Brandon's wrath when the mood was upon him, braving curses and locked doors just to slip a crust or a kindly word to the corner where he crouched. They grew together like two saplings twisted by the same bitter wind, drawing strength from one another until the bond between them became a thing too deep for either to shake off, however much the years might try to tear it asunder.",
+         "error": null,
+         "id": "3fc26f49-341e-4b9d-b0f4-122c63306793",
+         "planned_beat_id": "a720f9c5-f31d-4dc8-90d7-55a0091f013c",
+         "status": "completed"
+        },
+        {
+         "content": "\u201cIt was in the third summer after she had come to her full growth,\u201d I returned, setting my cup down upon the small stand with a sharp click that made the gentleman start from his musing, \u201cwhen the matter took that crooked turn from which neither of them ever rightly recovered. Miss Rosalind had a heart that would have drawn her through fire for the lad, yet she was mortal enough to fear the rough life and the black cloud that hung over the Heights while Brandon held the reins. She walked one afternoon down by the lower meadows where the white thorn hedges were in full blow, and there she chanced upon Mr. Aubrey Penhale, a young gentleman of such mild carriage and quiet manners that he seemed like a creature from another parish altogether when set beside the rough stock we were bred among. He had come on a proper errand from the Grange, with a fair speech and a countenance as smooth as a peeled willow wand, and he stayed her with discourse that had no salt in it perhaps, but none of the gall she was used to swallowing day after day at her brother's board. She told me herself, not two nights after, when we were sitting alone by the embers in her chamber, that she looked upon him as a shelter against the storm she saw gathering for her future; she knew his house was respectable, and his temper such as a woman might live beside without trembling at every footstep on the floor, even while she confessed\u2014and that with a sigh that came from the very roots of her heart\u2014that the foundling was more truly a part of her own soul than ever the young master from the Grange could be.\u201d\n\nEre this speech ended I became sensible of Varrick\u2019s presence, though how long he had stood among the clustering briers beyond the wicket none of us could tell. Having noticed a slight movement in the shadow of the leaves, I turned my head, and saw him rise from the stone bench where he had been lingering, and steal out noiselessly into the lane. He had listened till he heard Rosalind say it would degrade her to marry him, and then he stayed to hear no further. My companion, sitting on the ground with her sewing fallen in her lap, was prevented by the high wooden settle from remarking his presence or his departure; but I started, and bade her hush, feeling such a coldness creep through my marrow as I have never known since that bitter afternoon. He had caught the one phrase that poisoned all the rest, letting the gentler part of her confession vanish into the wind while that single word burned into his soul like molten iron. He went forth with his head bowed and his hands clenched deep in his pockets, bearing away a heart turned suddenly to stone, never pausing to ask for the truth that lay behind her troubled fancies. I watched him cross the stile at the lower corner of the field, his broad shoulders squared against the light like a man walking into a battle from which he had no mind to return whole, and I knew then that the peace of the Heights was shattered beyond any power of ours to mend.\n\nFor three long years no tidings came back to the moorland to tell whether he had found an early grave in some strange city or merely cast off the dust of his upbringing from his feet forever. During that span the world turned on its accustomed axis while we lived under the shadow of his absence, though none dared utter his name within the walls of the house where Brandon ruled with a heavy hand and a spirit as unbending as the iron grates. When at last he crossed the threshold once more, it was as if a stranger of high station and relentless purpose had arrived to claim what the years had ripened for his hand; his fortune was grown ample, but his heart had hardened into something cold and implacable, bent upon a reckoning that nothing could turn aside. He walked through the old familiar rooms with his brow dark and his fists buried deep in his pockets, looking upon the place not with the eyes of the lad who had eaten dry crusts by the chimney corner, but as a master who knew his hour had struck at last. I saw the change in him from the first moment he stood beneath the lintel, and the terror that crept over me then was ten times worse than any fear we had known while he was wandering across the face of the earth, for I knew that the bitterness stored up through thirty-six months of silence would demand a heavy price from those who had wronged him.",
+         "error": null,
+         "id": "6d349247-796f-47ed-8ae0-b89e039403e4",
+         "planned_beat_id": "9ddf630e-d0c3-4c0c-acfe-c03a269113f9",
+         "status": "completed"
+        }
+       ],
+       "summary": "Back at the Grange, Mattie recounts to Pembury how a young Varrick was degraded by Brandon, loved Rosalind, and vanished after overhearing a crushing misunderstanding.",
+       "title": "The Housekeeper's Tale",
+       "total": 2,
+       "words": 1681
+      },
+      {
+       "calls": 8,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Martha Bryce",
+          "Ottilie Penhale",
+          "Penhale Varrick",
+          "Varrick"
+         ],
+         "title": "The Hidden Tokens"
+        },
+        {
+         "characters": [
+          "Martha Bryce",
+          "Ottilie Penhale"
+         ],
+         "title": "Consuming the Past"
+        }
+       ],
+       "position": 4,
+       "pov": "Martha Bryce",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "Time wore on at the Grange with a quiet regularity that left me ample leisure to observe the small mutations in my young mistress\u2019s deportment. Miss Ottilie had attained an age when the spirited freedom of childhood commonly gives place to a more settled temper; yet her customary pursuits seemed now to be followed with a divided mind, as though her thoughts were perpetually lured toward some unseen interest beyond the park walls. I marked how she would lay aside her book while yet the page was scarce perused, her gaze resting vacantly upon the stone mullions of the window while the silent hours slipped by unheeded. There was a constraint upon her movements that had no natural root in her cheerful disposition; she walked less frequently in the gardens, and when she sat at her embroidery, her fingers moved mechanically, halting often as if she listened for a sound that never came up from the drive. It was not the wholesome pensiveness of a healthy spirit, but rather the guarded watchfulness of one who carries a secret burden and fears to betray its weight by a sudden word or an unguarded look. I questioned her once concerning her morning ride, asking if the wind upon the heights had proved too chill, but she answered me with a quick, defensive lightness that did little to reassure my observation. Her very silence seemed charged with an import that demanded vigilance, and I found myself studying her countenance with a growing apprehension, well knowing how easily a young and sheltered creature may be snared by the subtle designs of those whose heritage is one of bitterness and unforgotten wrong.\n\nAn opportunity presented itself sooner than I might have expected, while the master was occupied with his accounts in the library and the house lay wrapped in that afternoon stillness which invites to homely labour. Taking up my cloth and feather-brush, I betook myself to the parlour with the ostensible design of cleansing the waincotings and giving a proper finish to the less frequented corners where dust loves to accumulate. My young mistress had retired to her chamber on some light pretext, leaving the room vacant and unguarded, though the air of it seemed yet to retain the impress of her restless movements. I proceeded with my task systematically, shifting the smaller chairs and passing the brush carefully along the baseboards until I reached the massive walnut writing desk that stood against the shadowed recess near the inner wall. It was a heavy piece of furniture, old-fashioned and clumsy, resting upon short, thick legs that left but a narrow span of shadow between its under-plank and the floorboards. As I knelt to sweep the space beneath it, my hand encountered something unusual\u2014a small, solid bulk wedged firmly into the dark angle where the backboard joined the leg, quite out of the reach of any casual glance. I drew it forth into the light, and found it to be a compact bundle of papers, folded with exceeding care and secured round with a bit of faded ribbon. My heart gave a sudden, sharp bound against my ribs, for I knew at once that this was no innocent memorandum or neglected fragment of schoolroom exercise, but the very nest wherein her clandestine correspondence had been laid.\n\nI untied the faded ribbon with fingers that trembled slightly despite my years of disciplined service in this house, spreading the uppermost sheet upon my knee where the broad afternoon light fell through the lattice. The character of the penmanship was singularly irresolute, formed by a hand unused to steady labour or sustained design, yet tracing each sentence with an eager, feverish precision that betrayed the sickly youth who dwelt in lonely neglect upon the heights. It was an awkward, sprawling script, very different from the round, accomplished hand my young mistress had acquired under her instructors, yet filled with a redundancy of protestation that bespoke an unhealthy absorption in fancies bred beyond the moor. As I turned sheet after sheet, observing how her brief, impulsive communications had called forth these rambling, passionate rejoinders, I could trace the gradual deepening of their intimacy from distant constraint into a desperate, mutual reliance. There were phrases scattered through the pages that had clearly been caught from older, more bitter lips\u2014echoes of a relentless spirit operating through a fragile instrument to draw the innocent child into the ancient snare. The realization pressed upon me with a heavy, sickening weight, confirming all my darkest forebodings concerning the unbroken malice that still watched from Blackmoss Heights, seeking to bind the two houses together by an alliance forged in deception. I sat for a space among the quiet shadows of the parlour, the noxious bundle held tightly in my lap, while the full peril of my young mistress's position opened before me like a pitfall dug across an unwary path.",
+         "error": null,
+         "id": "fc8de8bd-a5bf-424f-a03a-4a639b5f7bee",
+         "planned_beat_id": "bb3736be-23c9-432b-98d9-232944908769",
+         "status": "completed"
+        },
+        {
+         "content": "I pressed the sheaf of noxious pages against my breast, feeling the stiff folds press through my apron as though they were a living weight that struck time with my own pulses. How often had I watched another generation drift toward that selfsame precipice, beguiled by the hollow music of a tongue that knew only how to demand and to destroy? The very script upon those wretched leaves seemed imbued with the dark, unquiet spirit that had haunted my youth, whispering of old wrongs and unslaked vengeance bred upon the cold heather. It was the father\u2019s hand laid upon the son, moving the puppet through these foolish, ardent phrases to accomplish what the former enmity had failed to seize by open force. My young mistress, innocent of the coil wound about her unheeding steps, had given her heart to a snare fashioned by hands grown grey in malice, believing herself the object of a simple boyish devotion while the shadow of the Heights lengthened over her path. I could see the whole dismal machinery of that design laid bare before me, tracing the dark thread that linked the bitter triumphs of the past to this fresh victim, helpless and unsuspecting within the quiet security of the Grange. The silence of the room grew oppressive, heavy with the sense of impending ruin, and my spirit rose in sudden, fierce rebellion against the doom they had prepared for her.\n\nI crossed the floor, my feet falling heavy upon the oak boards, and drew near to the wide, stone-faced hearth where a cheerful warmth radiated from the embers. The red coals glowed with a steady, amber light beneath a pale film of ash, offering their quiet service to this desperate act. Unknotting the stiff folds of my apron, I detached the first of the folded sheets from the sheaf, my fingers shaking against the parchment with a cold agitation that denied all my endeavours at composure. I let the paper drop straight down into the heart of the red glow, watching the dry edges catch instantly upon the heat. Another followed immediately, and then another, the small package diminishing page by page as I committed each stolen pledge to the consuming fire. There was no hesitation left in me, nor any pity for the fond, foolish words written upon those surfaces; the peril was too near, the snare too cunningly laid by those dark hands upon the moors to suffer any weak relenting. Every leaf fell away from my hold with a faint, rustling sigh, descending into the warmth until the entire store of secret vows lay scattered across the burning mass. I stood watching the transformation, my breath coming short and quick while the papers darkened under the first touch of the flame, curling inward as if they possessed a sudden, sentient agony of their own before the redness swallowed them whole.\n\nI unknotted the handkerchief, and commenced dropping them in from an angle, and the flame curled up the chimney, seizing upon the eager words and secret pledges with a ravenous fury that left nothing behind. The ink-stained lines blackened, twisted in their torment, and dissolved into a light gray ash that drifted up the flue upon the rising current of the heat. Every scrap of that pernicious correspondence vanished before my eyes, swallowed by the red embers until the very memory of their tender vows was blotted out in smoke. I stood motionless beside the mantel, my hands still trembling from the struggle, offering up a silent and fervent petition that the devouring element might utterly consume the dark inheritance of vengeance before it could lay hold upon another generation and drag them down into the selfsame pit. It was a miserable inheritance, bred upon the bitter moor and nurtured in malice, and I prayed that this sacrifice might stay the hand that moved the pieces from the heights above. The warmth beat back against my face, driving away the chill that had crept into my marrow ever since I first beheld those ominous pages brought beneath our roof. I watched the last faint spark wink out among the gray dust, leaving only the quiet hearth and the steady, uneventful ticking of the clock to measure the safety of the moment, while the shadow of the past seemed to draw back, baffled for a little space, from the innocent threshold of the Grange.",
+         "error": null,
+         "id": "0e032203-6336-48e9-9e4c-f994e5b35687",
+         "planned_beat_id": "38119775-fffd-48fa-8361-37397d7613c0",
+         "status": "completed"
+        }
+       ],
+       "summary": "Mattie discovers and burns the secret letters passing between sheltered young Ottilie Penhale and the sickly Penhale Varrick, trying to sever the growing generational trap.",
+       "title": "Ashes on the Hearth",
+       "total": 2,
+       "words": 1548
+      },
+      {
+       "calls": 9,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Varrick"
+         ],
+         "title": "The Foggy Encounter"
+        },
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Varrick",
+          "Penhale Varrick"
+         ],
+         "title": "The Dying Boy's Plea"
+        }
+       ],
+       "position": 5,
+       "pov": "Ottilie Penhale",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The gate at the lower paddock had long since ceased to latch properly, swinging on its rusted pintle with a dull, iron groan whenever the wind stirred from the ridge. Beyond it lay the open rise where the turf gave way to coarse heather and the grey, weeping sponge of the moss. Ottilie lifted her skirts an inch above the soaked tips of the fern, feeling a small, sharp pulse of satisfaction in the mere stillness of the morning. There was no sound behind her now\u2014neither the distant clatter of the dairy pails nor the housekeeper\u2019s anxious footfall on the flags of the yard. Fallowmere Grange and its sheltered chimneys were swallowed entirely by the wool-white vapour that came rolling down from the higher fells, blotting out the boundary wall before she had taken a dozen paces into the open.\n\nAt first the solitude had the taste of an indulgence, a secret liberty won from the long, dull hours indoors where the rain beat against the panes and the silence was only broken by the turning of a leaf or the tick of the hall clock. She walked with her head high, drawing the damp, peaty air deep into her lungs, letting her pride in outwitting the restriction of the grounds overcome any faint tremor of unease. But as the track grew fainter beneath her soles, swallowed by the wet turf and the encroaching white, the character of the silence altered. The mist did not merely surround; it pressed against her temples with a heavy, muffling damp, sealing off the world until there was nothing left but the grey wall of the fog a yard before her face and the muffled thud of her own boots. The vast moor, usually so wide and free under the open sky, shrank inward until it felt like a low-ceilinged room, narrow and airless and strangely watched.\n\nA heavier curdling of the vapour directly ahead arrested her stride before her brain had fairly interpreted the shape. The grey wall did not thin; rather, it condensed into a solid lump that possessed neither the soft contour of a turf-stack nor the angular line of a boundary stone. A man stood squarely across the track, his dark coat absorbing the moisture of the air until the wool looked nearly black against the bleached white of the fog. He had come upon her without the crack of a twig or the squelch of boot-leather, standing stock-still as though he had grown from the bog-earth itself to bar the passage back toward the Grange. The suddenness of the impediment struck her with the force of a physical blow; her breath hitched in her throat, catching short and dry, while her feet remained rooted to the spongy turf. There was no room to turn aside without plunging hip-deep into the treacherous mire that bordered the track, and the space between his shoulder and the grey wall of the mist was too narrow for a bird to pass. He did not speak or offer any customary greeting of the road, but simply filled the path with his unmoving height, converting the quiet liberty of the morning into a narrow, suffocating corridor from which all exit had been quietly and permanently withdrawn.\n\nShe knew him then, by the dark, stubborn line of the cheek and the set of the shoulders beneath the wet cloth, though her heart hammered too wildly against her ribs to frame the name before it died upon her lips. He remained motionless, his tall figure shutting out the track behind him as effectively as a cliff-side, his dark eyes fixing her with a slow, heavy deliberation that seemed to strip away the slight defense of her morning pride and leave her exposed to the damp chill of the upland air. There was no warmth in his gaze, nor any sign of the usual civility of the road; rather, he surveyed her with the grim absorption of a creditor who had waited long for a reckoning and found his debtor cornered at last in a desolate place. A shiver, sharp as frost, crept down from her throat into her breast, freezing her limbs where they stood upon the spongy peat. She tried to lift her chin, to summon some remnant of the haughty defiance with which she had broken past the housekeeper\u2019s anxious eye at the gate, but her pride found nothing to rest against before that dark, unblinking scrutiny. The silence between them grew heavy, laden with an unspoken weight that felt more menacing than any spoken threat, until the grey mist swirling round their feet seemed to draw tighter still, binding her to the spot where he watched her with his secret, motionless intent.",
+         "error": null,
+         "id": "c3f1414d-d717-421d-85c5-4856f7ee2478",
+         "planned_beat_id": "bada0907-293f-4f08-a044-81216601a391",
+         "status": "completed"
+        },
+        {
+         "content": "\"Ottilie Penhale,\" he said.\n\nThe sound of her full name, dropped into the damp solitude of the moor with a distinct and level gravity, struck her with the force of an actual blow. It was not the mere greeting of a passing stranger, nor the rough hail of a shepherd across the bogs; it was spoken with the absolute, settled certainty of one who had turned the syllables over in his mind a thousand times in the dark. The low, resonant timbre of his voice seemed to possess the very air around them, vibrating against the wet wool of her cloak and leaving no corner of the narrow path untouched. Her breath caught tight and dry behind her teeth. How should he know her? She had never crossed his threshold, nor ever stood within his sight upon these high, lonely hills where he dwelt apart from the world with his strange household. Yet he pronounced the syllables with a terrible familiarity, as though her name were written upon the very stones of the track or kept like a reckoning in his coat. Her limbs locked hard in the peat, every vestige of her morning courage dissolving before the realization that she was entirely known to him\u2014her name, her blood, her very presence mapped and awaited in the desolate waste.\n\nHe did not move from his posture against the stones, but his dark gaze lingered upon her with a heavy, deliberate scrutiny, tracing the pale line of her jaw and the tremor in her hands. His voice, when it dropped again into the stillness, carried no anger, only a flat and terrible record of decay. He spoke of the chamber above the stones where the sun rarely reached through the small, deep-set panes, and of a frame that had grown too slight for the clothes that hung upon it. The lad would not rise from his pallet; day by day the color left his cheeks and his breath grew shallow as he turned his face toward the wall, listening for a step upon the path that never came. It was a wasting away, slow and certain as the frost biting into the late stubble of the moor, fed entirely by a longing that consumed him from within. The sickness had no name the physicians knew, save for the absence of the one thing he craved above all else\u2014an unfulfilled desire that drained his life as a wound drains the heart.\n\nThe name dropped into the gray air between them like a stone let down into a dark well. Penhale Varrick. The syllables sounded strange and alien upon the bleak hillside, yet they seemed to anchor themselves instantly to the soil beneath her boots, heavy with an inexplicable weight that she had done nothing to gather and yet could not now cast away. A cold shiver ran through her blood, not of simple terror now, but of an immense, creeping accountability that settled across her shoulders. The boy who lay in the dim room above the moss was linked to her by a thread she had never meant to spin, yet the telling of it made the air around her feel suddenly thin and suffocating. It was as though the silence of the moor had found a tongue, and the voice belonged to her own inadvertent cruelty. She stood motionless upon the track, her fingers clenched so hard into the wool of her shawl that the coarse threads bit into her palms, while the man before her watched the effect of his words with the cold, immovable patience of a rock carved into the hillside.\n\nThe terror that had held her limbs so stiffly rooted in the track did not vanish into the damp wind; it merely turned, shifting its weight until it settled upon her heart with the heavy, unyielding pressure of a stone. She saw him as he must lie within that desolate house, his breath growing too faint to stir the coverlet, fading away because she had turned her face from him and walked upon the hills in her careless ignorance. How could she turn back toward the valley now, leaving that slow extinction behind her upon the heather? Her pride, which had risen so often against the bitter tongue of the housekeeper at home and the harsh rule of her father, gave way before the sudden, sickening thought that a human spirit was slipping from the earth for want of a kindness she alone could give. Her fingers loosened their fierce clutch upon her shawl, and she stood staring up at the dark figure before her with eyes wide and stricken, her conscience taking up the burden as if she had driven the iron into the boy's breast with her own hands. It was not enough to say she had never meant it; the wrong was done, and the reckoning was hers to pay.",
+         "error": null,
+         "id": "df17995f-10ee-4110-af32-63e5b2dc7089",
+         "planned_beat_id": "156da7e0-d9b9-4cf0-8f68-e304137b1727",
+         "status": "completed"
+        }
+       ],
+       "summary": "Varrick intercepts Ottilie as she wanders the moors and manipulates her empathy, telling her that his son is dying for love of her.",
+       "title": "Waylaid on the Moor",
+       "total": 2,
+       "words": 1604
+      },
+      {
+       "calls": 9,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Martha Bryce"
+         ],
+         "title": "Leaving the Shelter"
+        },
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Varrick",
+          "Penhale Varrick"
+         ],
+         "title": "The Threshold of Blackmoss"
+        }
+       ],
+       "position": 6,
+       "pov": "Ottilie Penhale",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The heavy wool cloak was drawn across her shoulders with a quiet, deliberate movement that suffered no hesitation, its coarse folds falling heavily against her skirt as her fingers secured the silver clasp beneath her chin. Martha Bryce stood beside the low casement, her hands wringing the corner of an apron with an anxious tremor, her voice pitched to that familiar note of warning that had long since lost its power to check a petted will. The walls of the Grange were stout and the hearth within burned bright and clear, yet every timber seemed to speak of a narrow safety that felt less like protection than a prison. To stay within these familiar chambers while the high places called with an insistence that silenced every fear was a surrender she could no longer brook. The housekeeper\u2019s entreaties drifted past like the idle shifting of the air, unheeded and dismissed by the hardening resolve within her chest. Let the storm threaten or the mist gather thick upon the boundary; the safe enclosures of the valley held nothing for her now. Every pulse beat time to a different measure, one forged in secret exchanges and left incomplete until the moorland winds claimed her steps. Turning from the warm shelter of the room, she met the troubled gaze of the woman who watched her with such sorrowful foreboding, her own countenance fixed in a still, unyielding quiet that brooked no further argument.\n\nThe white vapour comes rolling down from the ridge to swallow the sheep-tracks, and no foot of stranger or kinsman may find the path when the low cloud settles upon the heather. Think on the black moss where the old hatred lies festering like a dead thing in the bog-water, and the grey stones that remember every curse spoken across the sheep-folds. It is not for nought that the families have kept their distance through the years, nor shall any good come of seeking out those whose hearts are hardened against us by a debt unpaid. You know well enough how the wind sets from the heights when the storm brews, and how little mercy is found in the stone house where the master sits brooding upon his wrongs.\n\nThe quiet stubbornness in her breast remained untouched by the long recital of ancient spites and perilous paths. Her chin stayed lifted against the heavy wool, her eyes fixed upon the narrow gap of the door where the grey light drifted in from the porch.\n\nI sha'n't stay for your fables of the moor, Martha. Mr. Varrick told me I might come when it pleased me, and the boy is waiting yonder in the mist. Papa is too far away at his books to hinder us, and you have no call to bar my path with stories that concern folks dead and gone before we were born.\n\nThe latch lifted with a dry, sharp click that broke the long silence of the hall, and without another glance toward the hearth where the flames still flickered against the chimney-back, she crossed the sill. The damp air of the evening struck cold across her temples, smelling of wet turf and decaying leaves from the moorland edge, yet it brought no shrinking to her limbs. Before her lay the stone-paved path leading down from the porch, bordered by boxwood hedges that soon dissolved into the grey, featureless expanse where the sheep-tracks disappeared. Every step forward carried her further from the sheltered rooms and the quiet security of her father\u2019s library, drawing her toward that high, lonely region where the dark house stood among the rocks. The mist was settling heavily now, clinging to the wool of her cloak and blurring the distant line of the ridge until earth and sky seemed melted into one vast, grey shadow. Yet through the chill and the gathering gloom she felt a strange, steady pulse beating against her own, calling her name across the heather with an insistence that silenced every fear. Let the road be steep and the shadows deep upon the moss; she would not turn back now, nor suffer any voice from the valley to stay her feet from the path.",
+         "error": null,
+         "id": "d8e8ab56-d4d2-4b59-8527-189ae87fc626",
+         "planned_beat_id": "27351ef9-f888-4e9e-97d6-ef599ae21dea",
+         "status": "completed"
+        },
+        {
+         "content": "The track vanished beneath a crust of rime that splintered crisply under her soles with every advance, the sound sharp and solitary against the vast, breathing hush of the heath. She pressed onward through the grey vapour, her breath rising in short plumes that dissolved into the damp air before they could touch the wool of her collar. Around her, the moor stretched away in undulating sweeps of black peat and grey sedge, featureless and indifferent, hemmed in by the low-hanging sky that pressed down upon the ridge like a leaden weight. There was no landmark left to guide the eye save the stubborn line of the old stone walls, half-drowned in the encroaching moss, and the dark bulk of the house itself emerging slowly from the mist. Blackmoss Heights stood square and uncompromising against the incline, its narrow windows reflecting nothing of the wan daylight, its slate roof crusted with the grey lichen of forgotten years. Every step brought the heavy masonry into sharper relief\u2014the grim porch with its weather-beaten timbers, the lintels scored by wind and rain, and the stark, unbroken angles that spoke of a dwelling built to withstand both the elemental fury of the uplands and the passage of human charity.\n\nShe mounted the two shallow steps of gritstone, her fingers gloved against the bitter cold, and paused beneath the heavy lintel of the porch. The oak of the door before her was scarred and blackened by winters beyond counting, banded with rusted iron straps that had no care for grace or welcome. Raising her hand against the chill, she gripped the heavy ring of the knocker and let it fall once, twice, against the plate. The blow struck iron and wood with a sharp, hollow crack that fractured the vast stillness of the courtyard, bounding away off the low stone walls and dying instantly among the drifts of dead heather. No wind stirred to carry the echo; the silence closed in again at once, thicker and heavier than before, pressing upon her shoulders with the steady, mute insistence of the moor. Her heart beat against her ribs with a flutter like a trapped bird, yet her fingers remained steady as she let them fall back to the folds of her cloak, waiting upon the threshold for the timber to yield.\n\nThe latch lifted with a dry, iron rattle, and the heavy panel swung inward on stiff hinges, admitting a draught of cold, stagnant air from the passage beyond. Ottilie drew her breath inward as the shadow cleared, her gaze falling upon the figure that stood in the aperture. He was slight, his shoulders narrow beneath a coat that hung too loosely upon his frame, with a complexion the colour of unbleached linen and dark eyes that seemed too large for the hollows in which they rested. There was an unmistakable fragility in the curve of his throat and the slight tremor in the hand he raised to steady the door against the wind\u2014a wasted grace that belonged neither to the rough masonry of the place nor to the bitter world outside. He looked upon her with a silent, consuming intensity, as though he had stood upon that very spot through the endless grey hours awaiting her footstep upon the stone.\n\n\"Penhale Varrick,\" he murmured, the breath slipping from his lips so softly it scarce stirred the air between them.\n\nBeyond him stretched the long, narrow passage, swallowed by a dimness that the feeble light of the doorway failed to pierce, smelling faintly of ancient dust and peat smoke. The silence of the interior was not the clean, salt-scented stillness of the open fell, but something dense and stagnant, steeped in the unforgotten grudges of the past. It seemed to reach out from the dark wainscoting and the flagged floor, wrapping its cold fingers around her throat, heavy with the invisible burdens of houses divided against themselves before her breath had even quickened within these walls. Every beam and stone muttered of old wrongs and bitter inheritances, yet her pulse beat only with a strange, quiet triumph as her pride rose up to overmaster every whisper of alarm. She had broken the strictures that sought to cage her, had forced her path through the very barriers erected to keep her safe, and now the threshold lay open before her feet. Stepping past him into the shadow, she surrendered her freedom with a light, unfaltering foot, choosing the enclosure of the trap as if it were a sanctuary she had spent her life seeking.",
+         "error": null,
+         "id": "e0c0be10-eecc-4f96-99b0-f11a916e84ad",
+         "planned_beat_id": "14d6ce9b-7ebd-400c-a278-42428c28e761",
+         "status": "completed"
+        }
+       ],
+       "summary": "Drawn by Varrick's design, Ottilie moves toward Blackmoss Heights to bind the rival families through her union with Penhale Varrick.",
+       "title": "The Union of the Houses",
+       "total": 2,
+       "words": 1453
+      }
+     ],
+     "chapters_asked": 6,
+     "judge_explanation": "chapters: 6/6 chapters written (outline /home/runner/work/Polyphony/Polyphony/prior-reports/41125885372/eval-report-41125885372/eval-report-wuthering.json, 1 replicate(s)); judge with chapters_compare",
+     "outline": [
+      {
+       "act_index": 0,
+       "characters": [
+        "Pembury",
+        "Varrick",
+        "Wendell Ashdown"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Pembury"
+         ],
+         "children": [],
+         "node_id": "58b4bf78-263e-45b2-846f-d567a82d88d7",
+         "secondary_names": [],
+         "setting": "Fallowmere Grange",
+         "summary": "Pembury establishes himself as the new tenant of Fallowmere Grange, shedding his urban detachment as the bleak moorland winter closes in around him.",
+         "title": "Arrival at Fallowmere",
+         "tone": "Isolated"
+        },
+        {
+         "characters": [
+          "Pembury",
+          "Varrick",
+          "Wendell Ashdown"
+         ],
+         "children": [],
+         "node_id": "1f621a17-aa36-49eb-9778-2d8fad06525c",
+         "secondary_names": [],
+         "setting": "Blackmoss Heights",
+         "summary": "Seeking his landlord, Pembury braves a rising blizzard to reach Blackmoss Heights, transitioning from a curious visitor into an intruder stranded in a hostile domain.",
+         "title": "Ascent to Blackmoss Heights",
+         "tone": "Menacing"
+        }
+       ],
+       "node_id": "c72fedea-91b7-49d6-9c4e-57ad7ac213ed",
+       "pov": "Pembury",
+       "secondary_names": [],
+       "summary": "Pembury rents Fallowmere Grange and ventures up to Blackmoss Heights in a storm, encountering the hostile household of Varrick and Wendell Ashdown.",
+       "threads": [
+        "Pembury's arrival in the moorland community"
+       ],
+       "title": "The Tenant of Fallowmere Grange"
+      },
+      {
+       "act_index": 0,
+       "characters": [
+        "Pembury",
+        "Varrick",
+        "Rosalind Ashdown"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Pembury",
+          "Rosalind Ashdown"
+         ],
+         "children": [],
+         "node_id": "87f06c36-6097-4f46-81e9-5bf3b18d392d",
+         "secondary_names": [],
+         "setting": "An oak closet at Blackmoss Heights",
+         "summary": "Pembury discovers the faded names of Rosalind Ashdown carved into the oak ledge of his chamber, shifting his view of the house from a rough shelter to a monument of past grief.",
+         "title": "The Scratched Names",
+         "tone": "Somber"
+        },
+        {
+         "characters": [
+          "Pembury",
+          "Varrick",
+          "Rosalind Ashdown"
+         ],
+         "children": [],
+         "node_id": "16032f9d-e088-4be6-97b5-5b358112f4b7",
+         "secondary_names": [],
+         "setting": "An oak closet at Blackmoss Heights",
+         "summary": "Pembury reads the private diary of Rosalind Ashdown, uncovering the emotional fault lines of the household as Varrick's midnight grief echoes through the storm outside.",
+         "title": "Reading the Dead",
+         "tone": "Haunting"
+        }
+       ],
+       "node_id": "b45f7e69-2eca-4604-9d08-c319e7c50c39",
+       "pov": "Pembury",
+       "secondary_names": [],
+       "summary": "Trapped by the snow for the night, Pembury sleeps in an old closet bearing scratched names of the dead Rosalind and reads her tragic diary while Varrick weeps in the storm.",
+       "threads": [
+        "Discovery of Rosalind's diary"
+       ],
+       "title": "The Oak Closet"
+      },
+      {
+       "act_index": 1,
+       "characters": [
+        "Martha Bryce",
+        "Pembury",
+        "Varrick",
+        "Rosalind Ashdown",
+        "Brandon",
+        "Aubrey Penhale"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Martha Bryce",
+          "Pembury",
+          "Varrick",
+          "Brandon",
+          "Rosalind Ashdown"
+         ],
+         "children": [],
+         "node_id": "a720f9c5-f31d-4dc8-90d7-55a0091f013c",
+         "secondary_names": [],
+         "setting": "Fallowmere Grange",
+         "summary": "Mattie reveals to Pembury the bitter origins of the household at Blackmoss Heights, detailing how the foundling Varrick suffered under Brandon's cruelty while sharing a deep bond with Rosalind Ashdown.",
+         "title": "Reminiscence by the Hearth",
+         "tone": "Melancholic"
+        },
+        {
+         "characters": [
+          "Martha Bryce",
+          "Pembury",
+          "Rosalind Ashdown",
+          "Aubrey Penhale",
+          "Varrick"
+         ],
+         "children": [],
+         "node_id": "9ddf630e-d0c3-4c0c-acfe-c03a269113f9",
+         "secondary_names": [],
+         "setting": "Fallowmere Grange",
+         "summary": "Mattie explains how Rosalind chose the gentle Aubrey Penhale, inadvertently leading Varrick to overhear a fragment that convinced him he was a degradation to her, prompting his three-year disappearance and vengeful return.",
+         "title": "The Misunderstood Vow",
+         "tone": "Tragic"
+        }
+       ],
+       "node_id": "b0ea36e0-1be5-4dc6-b3db-321571f7c26c",
+       "pov": "Martha Bryce",
+       "secondary_names": [],
+       "summary": "Back at the Grange, Mattie recounts to Pembury how a young Varrick was degraded by Brandon, loved Rosalind, and vanished after overhearing a crushing misunderstanding.",
+       "threads": [
+        "Unraveling the history of Varrick and Rosalind"
+       ],
+       "title": "The Housekeeper's Tale"
+      },
+      {
+       "act_index": 1,
+       "characters": [
+        "Martha Bryce",
+        "Ottilie Penhale",
+        "Penhale Varrick",
+        "Varrick"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Martha Bryce",
+          "Ottilie Penhale",
+          "Penhale Varrick",
+          "Varrick"
+         ],
+         "children": [],
+         "node_id": "bb3736be-23c9-432b-98d9-232944908769",
+         "secondary_names": [],
+         "setting": "Fallowmere Grange",
+         "summary": "Mattie uncovers a cache of clandestine love letters exchanged between Ottilie Penhale and the sickly Penhale Varrick, revealing Varrick's lingering design to entangle the next generation.",
+         "title": "The Hidden Tokens",
+         "tone": "Apprehensive"
+        },
+        {
+         "characters": [
+          "Martha Bryce",
+          "Ottilie Penhale"
+         ],
+         "children": [],
+         "node_id": "38119775-fffd-48fa-8361-37397d7613c0",
+         "secondary_names": [],
+         "setting": "Fallowmere Grange",
+         "summary": "Determined to break the cycle of vengeance and prevent the union of the houses, Mattie casts the secret correspondence into the fire, destroying the letters to ashes.",
+         "title": "Consuming the Past",
+         "tone": "Desperate"
+        }
+       ],
+       "node_id": "3f69dfae-a564-4da4-bf2c-c12c7fc20342",
+       "pov": "Martha Bryce",
+       "secondary_names": [],
+       "summary": "Mattie discovers and burns the secret letters passing between sheltered young Ottilie Penhale and the sickly Penhale Varrick, trying to sever the growing generational trap.",
+       "threads": [
+        "The secret correspondence of the second generation"
+       ],
+       "title": "Ashes on the Hearth"
+      },
+      {
+       "act_index": 2,
+       "characters": [
+        "Ottilie Penhale",
+        "Varrick",
+        "Penhale Varrick"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Varrick"
+         ],
+         "children": [],
+         "node_id": "bada0907-293f-4f08-a044-81216601a391",
+         "secondary_names": [],
+         "setting": "The desolate moorland near Blackmoss Heights",
+         "summary": "Ottilie wanders past the boundaries of Fallowmere Grange and finds her path blocked by Varrick, shifting her isolation into a trap.",
+         "title": "The Foggy Encounter",
+         "tone": "Ominous"
+        },
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Varrick",
+          "Penhale Varrick"
+         ],
+         "children": [],
+         "node_id": "156da7e0-d9b9-4cf0-8f68-e304137b1727",
+         "secondary_names": [],
+         "setting": "The moor path",
+         "summary": "Varrick reveals that Penhale Varrick is perishing from unrequited affection, transforming Ottilie's fear into a profound, guilt-ridden obligation.",
+         "title": "The Dying Boy's Plea",
+         "tone": "Manipulative"
+        }
+       ],
+       "node_id": "38d1fd8a-b178-4c33-b7d1-d0a150654015",
+       "pov": "Ottilie Penhale",
+       "secondary_names": [],
+       "summary": "Varrick intercepts Ottilie as she wanders the moors and manipulates her empathy, telling her that his son is dying for love of her.",
+       "threads": [
+        "Varrick's scheme to lure Ottilie to the Heights"
+       ],
+       "title": "Waylaid on the Moor"
+      },
+      {
+       "act_index": 2,
+       "characters": [
+        "Ottilie Penhale",
+        "Varrick",
+        "Penhale Varrick",
+        "Martha Bryce"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Martha Bryce"
+         ],
+         "children": [],
+         "node_id": "27351ef9-f888-4e9e-97d6-ef599ae21dea",
+         "secondary_names": [],
+         "setting": "Fallowmere Grange",
+         "summary": "Ottilie defies the protective warnings of Martha Bryce, shifting her allegiance from the Grange's safety to the moor's dark pull.",
+         "title": "Leaving the Shelter",
+         "tone": "Resolved"
+        },
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Varrick",
+          "Penhale Varrick"
+         ],
+         "children": [],
+         "node_id": "14d6ce9b-7ebd-400c-a278-42428c28e761",
+         "secondary_names": [],
+         "setting": "Blackmoss Heights doorstep",
+         "summary": "Ottilie reaches the doors of Blackmoss Heights to meet Penhale Varrick, fulfilling Varrick's generational design to bind the rival houses.",
+         "title": "The Threshold of Blackmoss",
+         "tone": "Fateful"
+        }
+       ],
+       "node_id": "8ae90865-b0f7-4b52-bf10-f1485b0f06ae",
+       "pov": "Ottilie Penhale",
+       "secondary_names": [],
+       "summary": "Drawn by Varrick's design, Ottilie moves toward Blackmoss Heights to bind the rival families through her union with Penhale Varrick.",
+       "threads": [
+        "The final realization of Varrick's vengeance"
+       ],
+       "title": "The Union of the Houses"
+      }
+     ],
+     "outline_digest": "0b15bd10cbe29317fdea0b49fabac24aaad9304832f046d135c0474e47eecde9",
+     "outline_source": "/home/runner/work/Polyphony/Polyphony/prior-reports/41125885372/eval-report-41125885372/eval-report-wuthering.json",
+     "replicates_asked": 1,
+     "requests": {
+      "left_today_at_end": 438,
+      "per_chapter": [
+       8,
+       9,
+       8,
+       8,
+       9,
+       9
+      ],
+      "setup": 7
+     },
+     "score": null,
+     "started_at": "2026-12-10T03:41:08+00:00",
+     "stopped": null,
+     "voice_indexed": true
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 39,
+      "purpose": "beat_prose",
+      "tokens": 137202,
+      "usd": 0.0
+     },
+     {
+      "calls": 4,
+      "purpose": "extraction_map",
+      "tokens": 48080,
+      "usd": 0.0
+     },
+     {
+      "calls": 12,
+      "purpose": "plan_beats",
+      "tokens": 18546,
+      "usd": 0.0
+     },
+     {
+      "calls": 2,
+      "purpose": "extraction_reduce",
+      "tokens": 8109,
+      "usd": 0.0
+     },
+     {
+      "calls": 1,
+      "purpose": "extraction_synopsis",
+      "tokens": 1385,
+      "usd": 0.0
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.0,
+    "models": {
+     "gemini-3.5-flash-lite": {
+      "left": 438,
+      "per_day": 500
+     },
+     "gemini-3.6-flash": {
+      "left": 20,
+      "per_day": 20
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": null,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 19786678,
+    "tokens_used_24h": 213322,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "48466112058",
+ "schema": 1,
+ "sha": "ecf6243bc135e05584bad1465a0e86e56e33a14a",
+ "tier": "experiment"
+}
