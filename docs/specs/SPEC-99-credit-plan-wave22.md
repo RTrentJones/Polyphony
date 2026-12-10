@@ -232,6 +232,34 @@ no gate. The Claude-written side is the A/A's A2 run, so the two results share t
 holdout is recorded and never tuned against (SPEC-94). The calibration retests are read as counts by this session;
 scoring against the reader's key is for whoever may read the key.
 
+### Extension (2026-12-10, directed by the user: "Continue, still have $40 credit")
+
+Written with 19 of the queue's runs complete and four still to run, before any judged outcome of the credit push has
+been read (costs, counts and run conclusions only). The month's ledger stood at about $58 of $100, and the lines had
+about $10 (gate), $9 (experiment), $1 (release, after the two rows still queued) and $3 (calibration) left. The lines
+are still not raised, so about $23 of the remaining credit is spendable; the rest needs the owner to change
+`EVAL_CLAUDE_LINES`. Because nothing has been read, these additions are not chosen by outcome.
+
+| Work | Line | What it answers |
+|---|---|---|
+| **Writer, second draw**: fresh Flash-Lite chapters ("F2", booted at 9c8a91a) against the A/A's other Claude run (A1, 350a49a), three books | experiment | Whether the Writer result repeats on chapters that share nothing with the first comparison |
+| Continuity on `cel` with the checker on Claude, five passes | experiment | Whether the paid model detects the planted contradictions the free default misses (scoreboard, "Continuity on `cel`, measured") |
+| Wuthering and Frankenstein, every step, Claude-written, two passes each | gate | Noise bands for the other two development books on the paid path |
+| Sonnet and strict answer P2's set a third time | calibration | A third draw for each judge's agreement with itself |
+
+**Writer, second draw, registered.** Same statistic and the same three-way reading as "Writer, registered", with
+`--old 9c8a91a --new 350a49a`, over the three new compare reports only. It shares no chapter with the first Writer
+comparison, so the two are independent draws of the same question. The replication **agrees** if both readings fall
+in the same one of the three classes, per judge. A pooled estimate over both draws may be reported beside them and is
+labelled as pooled; it replaces neither. Exploratory, as before.
+
+**Continuity on Claude, descriptive.** Detected plants of five per pass and control findings per pass, set beside the
+recorded Flash-Lite and stronger-Flash runs. Five passes of five plants cannot carry a test worth registering; the
+per-plant counts are reported as counts. It informs the open routing decision and does not make it.
+
+The two calibration retests of the S4 set each stopped after three of four books (the app limits registration to
+three users an hour and the harness registers one per book); the fourth book is run on its own for each judge.
+
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;
 `judge=strict` may run `arms_compare` or `calibration_answers` alone. Runs publish to the `eval-results` branch under
