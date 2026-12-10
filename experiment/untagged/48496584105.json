@@ -1,0 +1,381 @@
+{
+ "attempt": 1,
+ "ceiling": {
+  "ceiling": 1.5
+ },
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-wuthering.json": {
+   "ablation": null,
+   "app_sha": "1820a68e7f5ec80706ea2fecf9aeb5080b2689f3",
+   "book": "wuthering",
+   "generator": {
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "1820a68e7f5ec80706ea2fecf9aeb5080b2689f3",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "requested": "anthropic,groq,openrouter",
+    "requested_mode": "claude",
+    "self": false
+   },
+   "judge_cost_usd": 0.0,
+   "mode": "boot",
+   "model": "gemini-3.5-flash-lite",
+   "relogin": 0,
+   "repeat": 1,
+   "run": null,
+   "steps": {
+    "chapters_compare": {
+     "compare": {
+      "batch": "445a5b67356e+c4a73d9511cd",
+      "book": "wuthering",
+      "counts": {
+       "excluded": 1,
+       "forfeits": 0,
+       "pairs": 6,
+       "unrated_sonnet": 0
+      },
+      "judges": {
+       "free": "openrouter",
+       "sonnet": "anthropic"
+      },
+      "outline_digest": "0b15bd10cbe29317fdea0b49fabac24aaad9304832f046d135c0474e47eecde9",
+      "pairs": [
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "9c8a91a795e6435cc59876a4e322aaf1f153c562": null
+        },
+        "forfeit": null,
+        "judges": {
+         "free": {
+          "orders": [
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "9c8a91a795e6435cc59876a4e322aaf1f153c562",
+            1,
+            "ok",
+            "groq"
+           ],
+           [
+            "9c8a91a795e6435cc59876a4e322aaf1f153c562",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            null,
+            "unavailable",
+            "openrouter"
+           ]
+          ],
+          "outcome": null,
+          "provider": "openrouter"
+         },
+         "sonnet": {
+          "orders": [
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "9c8a91a795e6435cc59876a4e322aaf1f153c562",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "9c8a91a795e6435cc59876a4e322aaf1f153c562",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            2,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+          "provider": "anthropic"
+         }
+        },
+        "position": 1,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.8,
+           "trimmed": false
+          },
+          "9c8a91a795e6435cc59876a4e322aaf1f153c562": {
+           "score": 0.36,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 1,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1815,
+         "9c8a91a795e6435cc59876a4e322aaf1f153c562": 1497
+        }
+       },
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "9c8a91a795e6435cc59876a4e322aaf1f153c562": null
+        },
+        "forfeit": null,
+        "judges": {
+         "sonnet": {
+          "orders": [
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "9c8a91a795e6435cc59876a4e322aaf1f153c562",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "9c8a91a795e6435cc59876a4e322aaf1f153c562",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            2,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+          "provider": "anthropic"
+         }
+        },
+        "position": 2,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.7,
+           "trimmed": false
+          },
+          "9c8a91a795e6435cc59876a4e322aaf1f153c562": {
+           "score": 0.4,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 1,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1770,
+         "9c8a91a795e6435cc59876a4e322aaf1f153c562": 1374
+        }
+       },
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "9c8a91a795e6435cc59876a4e322aaf1f153c562": null
+        },
+        "forfeit": null,
+        "judges": {
+         "sonnet": {
+          "orders": [
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "9c8a91a795e6435cc59876a4e322aaf1f153c562",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "9c8a91a795e6435cc59876a4e322aaf1f153c562",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            2,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+          "provider": "anthropic"
+         }
+        },
+        "position": 3,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.72,
+           "trimmed": false
+          },
+          "9c8a91a795e6435cc59876a4e322aaf1f153c562": {
+           "score": 0.55,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 1,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1788,
+         "9c8a91a795e6435cc59876a4e322aaf1f153c562": 1624
+        }
+       },
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "9c8a91a795e6435cc59876a4e322aaf1f153c562": null
+        },
+        "forfeit": null,
+        "judges": {
+         "sonnet": {
+          "orders": [
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "9c8a91a795e6435cc59876a4e322aaf1f153c562",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "9c8a91a795e6435cc59876a4e322aaf1f153c562",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            2,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+          "provider": "anthropic"
+         }
+        },
+        "position": 4,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.68,
+           "trimmed": false
+          },
+          "9c8a91a795e6435cc59876a4e322aaf1f153c562": {
+           "score": 0.4,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 1,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1848,
+         "9c8a91a795e6435cc59876a4e322aaf1f153c562": 1165
+        }
+       },
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "9c8a91a795e6435cc59876a4e322aaf1f153c562": null
+        },
+        "forfeit": null,
+        "judges": {
+         "sonnet": {
+          "orders": [
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "9c8a91a795e6435cc59876a4e322aaf1f153c562",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "9c8a91a795e6435cc59876a4e322aaf1f153c562",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            2,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+          "provider": "anthropic"
+         }
+        },
+        "position": 5,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.68,
+           "trimmed": false
+          },
+          "9c8a91a795e6435cc59876a4e322aaf1f153c562": {
+           "score": 0.55,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 1,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1820,
+         "9c8a91a795e6435cc59876a4e322aaf1f153c562": 1530
+        }
+       },
+       {
+        "excluded": "quota",
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "9c8a91a795e6435cc59876a4e322aaf1f153c562": "quota"
+        },
+        "forfeit": null,
+        "judges": {},
+        "position": 6,
+        "quota": [
+         "9c8a91a795e6435cc59876a4e322aaf1f153c562"
+        ],
+        "rc": {},
+        "replicate": 1,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1868,
+         "9c8a91a795e6435cc59876a4e322aaf1f153c562": 0
+        }
+       }
+      ],
+      "releases": [
+       "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+       "9c8a91a795e6435cc59876a4e322aaf1f153c562"
+      ],
+      "report_id": "1689512ea20e",
+      "resumed_from": null,
+      "seed": 20251027,
+      "stopped": null
+     },
+     "judge_explanation": "chapters_compare: 6 chapter pairs",
+     "score": null
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.257356,
+    "models": {
+     "gemini-3.5-flash-lite": {
+      "left": 500,
+      "per_day": 500
+     },
+     "gemini-3.6-flash": {
+      "left": 20,
+      "per_day": 20
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": 1.5,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 20000000,
+    "tokens_used_24h": 0,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "48496584105",
+ "schema": 1,
+ "sha": "1820a68e7f5ec80706ea2fecf9aeb5080b2689f3",
+ "tier": "experiment"
+}
