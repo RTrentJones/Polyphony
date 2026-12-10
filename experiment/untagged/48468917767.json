@@ -1,0 +1,678 @@
+{
+ "attempt": 1,
+ "ceiling": null,
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-frankenstein.json": {
+   "ablation": null,
+   "app_sha": "9c8a91a795e6435cc59876a4e322aaf1f153c562",
+   "book": "frankenstein",
+   "generator": {
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "ecf6243bc135e05584bad1465a0e86e56e33a14a",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": null,
+    "provider": "groq",
+    "requested": "groq,openrouter",
+    "requested_mode": "chain",
+    "self": false
+   },
+   "judge_cost_usd": 0.0,
+   "mode": "boot",
+   "model": "gemini-3.5-flash-lite",
+   "relogin": 0,
+   "repeat": 1,
+   "run": null,
+   "steps": {
+    "chapters": {
+     "batch": "189eb47f084c",
+     "chapters": [
+      {
+       "calls": 8,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "The Crucible of Experiment"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "The First Pulse"
+        }
+       ],
+       "position": 1,
+       "pov": "Emeric Vandel",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "It was on a dreary night of November that I beheld the accomplishment of my toils. My limbs were stiffened with a cold that penetrated to my very marrow, and my eyes ached with a dull, persistent throbbing from days of unremitting vigilance. With an anxiety that almost amounted to agony, I collected the instruments of life around me, that I might infuse a spark of being into the lifeless thing that lay at my feet. The rain pattered dismally against the panes, and my candle was nearly burnt out, when, by the glimmer of the half-extinguished light, I bent over the narrow table to measure the final drops of the volatile compound.\n\nMy hands shook with a violence that threatened to spill the precious amber fluid; every sinew in my arms strained beneath the weight of utter physical exhaustion. Yet I dared not pause. The silence of the laboratory pressed upon my senses with the crushing weight of lead, broken only by the steady, hollow ticking of the clock in the corner and the laboured, irregular sound of my own respiration. I drew the small glass vial closer to the wavering flame, watching the dark liquid level itself with agonizing precision against the etched graduation marks. One drop more\u2014no, less\u2014the margin between triumph and irredeemable failure hung upon the trembling of a finger. My heart beat with a rapid, tumultuous motion that seemed to shake my entire frame, and a cold sweat stood upon my forehead as I completed the measurement and prepared for the final, irrevocable trial.\n\nMy fingers closed upon the cold metal of the lever with an instinctive, desperate firmness. Without allowing myself a moment for hesitation\u2014for fear might yet unnerve my hand and compel me to desist from an enterprise so fraught with terrifying uncertainty\u2014I forced the bar down. The heavy copper wires, coiled in serpentine thickness along the stone floor and over the iron scaffolding, emitted a sudden, prolonged hiss, like the warning of some coiled serpent roused from its slumber. \n\nAn instant later, a sharp, blinding arc of current leapt from the zinc plates and tore through the assembled framework of dead tissue. The glare filled the gloomy chamber with a ghastly, flickering brilliance that momentarily outshone the dying candle, casting jagged, leaping shadows against the damp walls. I averted my eyes for a fraction of a second, blinded by the intensity of the electric flash and deafened by the crackle of discharged energy as it surged violently into the silent mass. The air itself seemed to split under the force of the galvanic discharge, vibrating with an immense, latent power that made every hair upon my arms stand erect. I stood fixed to the spot, breathless and paralyzed with a mingled sense of dread and expectation, watching the blue-white flame envelop the stillness of the table.\n\nAmidst the acrid smell of ozone and heated chemicals that now hung heavy and suffocating upon the damp air of the laboratory, a sudden, violent spasm ripped through the lifeless limbs upon the narrow table, shattering the oppressive silence of the room. I beheld the dull yellow eye of the creature open; it breathed hard, and a convulsive motion agitated its limbs, sending a shudder of unutterable horror through my frame. How can I describe my emotions at this catastrophe, or how delineate the wretch whom with such infinite pains and care I had endeavoured to form? His limbs were in proportion, and I had selected his features as beautiful. Beautiful! Great God! His yellow skin scarcely covered the work of muscles and arteries beneath; his hair was of a lustrous black, and flowing; his teeth of a pearly whiteness; but these luxuriances only formed a more horrid contrast with his watery eyes, that seemed almost of the same colour as the dun-white sockets in which they were set, his shrivelled complexion and straight black lips. I trembled excessively; I could not endure to think of, and far less to allude to, the occurrences of that dreadful moment. My pulse beat so quickly and hardly that I felt the palpitation of every artery, and for a space I nearly sank to the ground through languor and extreme weakness, gazing upon the living abomination that I had conjured into being.",
+         "error": null,
+         "id": "09ce63d6-f075-4f08-b922-5a2c3495be57",
+         "planned_beat_id": "03be41b2-2904-478a-beb3-7dcf7dadb8af",
+         "status": "completed"
+        },
+        {
+         "content": "At length the frantic contortions and the terrifying twitching of the limbs began to abate, subsiding slowly into an exhausted stillness that seemed scarce less dreadful than the motion itself. I stared into the impenetrable gloom that gathered above the operating table, my eyes straining against the dim shadows while I struggled for breath in the dense atmosphere. My chest heaved with a labored, painful rhythm in the heavy, ozone-scented air, every respiration burning my throat with the acrid taint of discharged electricity and heated metal. The silence returned to the laboratory, deep and oppressive, broken only by the sound of my own gasping breath and the steady dripping of rain against the darkened windowpanes. How wretched was that interval of quiet, when the tumult of the experiment had died away and left me standing alone with the monstrosity of my own creation! The shadows seemed to lengthen and press in upon me from the damp corners of the room, wrapping the iron scaffolding and the silent, assembled mass in a shroud of impenetrable obscurity. I could scarce persuade myself that the waking horror upon the table was real, yet the lingering sting of the galvanic current and the heavy, sulfurous stench remaining in the chamber denied me any refuge of disbelief.\n\nI approached the couch where the form lay outstretched, my limbs shaking with a sudden and uncontrollable palsy as I moved through the dimness of the chamber. How can I describe the terror that possessed my soul at that moment, or the dreadful uncertainty that froze my blood while I bent over the work of my own hands? The stillness was profound, yet my heart beat with such excessive violence that its motion seemed to echo against the walls of the room. Slowly, with an infinite dread that made every muscle strain, I extended my arm and pressed my palm directly against the cold, unyielding ribs that lay exposed beneath the harsh light of the flickering lamp. The skin was stiff and discolored where the heavy black thread had drawn the edges together, yet beneath that barrier of dead matter I fancied I could perceive a faint, scarcely perceptible vibration. I held my breath, terrified lest the very sound of my lungs should obscure the marvel I sought to detect, and pressed my fingers harder into the icy hollows of the chest. The cold struck through my palm with a numbing chill, but I would not withdraw my hand, nor suffer my attention to waver from the surface of that lifeless frame. Every nerve in my body was stretched to an agonizing pitch as I strained every sense to discover whether the spark I had cast into the gloom had truly taken root within the fabric of mortality, or if the stillness of death still reigned supreme over the creation I had formed.\n\nAnd then\u2014O! with what an agony of mortal suspense did I await the confirmation of my labours\u2014there struck against the hollow of my trembling palm a sudden, fluttering thud. It was faint at first, scarce heavier than the falling of a leaf upon frozen earth, yet it repeated itself with a slow, undeniable regularity that arrested every faculty of my soul. I could not move; I could scarcely draw the breath into my lungs, so profound was the astonishment and terror that seized upon me as I felt that tiny, labouring thud beat upward against my flesh. It gathered strength beneath my hand, an irregular and halting stroke at first, yet distinct enough to send a thrill of horror through every vein. Life\u2014vile, wondrous, and unspeakable\u2014had stolen into the assembled frame; a dull, rhythmic throb was establishing itself within the damp bosom of the creature I had fashioned from the relics of the grave. Every impulse of my nature cried out against the monstrous reality, yet there it remained, asserting its newborn existence with each successive tremor that passed from the cold ribs into my trembling fingers. I withdrew my hand as if I had touched a viper, recoiling into the heavy shadows of the laboratory while my limbs shook beneath me, unable to look upon the work I had accomplished, yet knowing that the spark had taken root and that the dead thing had begun to beat with the terrible pulse of mortality.",
+         "error": null,
+         "id": "93e63ca8-4d41-4676-93c8-c1700fc217e8",
+         "planned_beat_id": "359549e2-065b-4047-b5f6-e4a7f902fe01",
+         "status": "completed"
+        }
+       ],
+       "summary": "Emeric Vandel works in feverish isolation, finally unlocking the secret to animating lifeless tissue in his laboratory.",
+       "title": "The Spark of Life",
+       "total": 2,
+       "words": 1432
+      },
+      {
+       "calls": 9,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "Awakening Gaze"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "Flight into Isolation"
+        }
+       ],
+       "position": 2,
+       "pov": "Emeric Vandel",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "It was past the middle of the night when I beheld the accomplishment of my toils. With a sensation of dread that almost amounted to agony, I gathered the apparatus of life around me, desiring only to infuse a spark of being into the inanimate mass that lay before my eyes upon the slab. The rain pattered dismally against the glass, and my candle was nearly burnt out, when, by the glimmer of the half-extinguished light, I saw the assembled body stir. \n\nI stood motionless, scarcely daring to draw breath, staring in silence as the stitched tissue shifted beneath the coarse linen. A tremor ran through the bulk of it, and the newly fashioned muscles twitched with the first violent surge of borrowed life. The change was hideous to behold; the sinews beneath that sallow skin contracted with a sharp, mechanical jerking, as if an unseen hand were pulling at cords buried deep within the flesh. I watched the chest heave once, heavily, and then again, the dead matter laboring under an influence it had never known nor was ever meant to bear.\n\nWith a sudden, convulsive shudder that shook the very table, the lids of the creature's eyes parted. Dull yellow orbs, watery and devoid of any human comprehension, forced themselves open against the feeble light of the dying candle. I recoiled in horror as that unnatural gaze locked instantly upon me, holding me fixed where I stood with an empty, searching intensity. Those hideous eyes surveyed me not with gratitude for the gift of existence, nor with the mild wonder of a newly awakened soul, but with a vacancy so profound and terrible that my blood ran cold within my veins. The skin around the sockets, stretched tight and parchment-dry over the bone, twitched with every labored breath the monster drew. No thought animated that heavy gaze, yet it sought me out through the gloom of the laboratory with a dreadful certainty, fixing upon my person as if binding me to its own wretched being by invisible chains. I tried to look away, to avert my sight from the spectacle I had wrought with such infinite and agonizing labor, but the force of that fixed, unblinking stare paralyzed my limbs.\n\nSlowly, with a dreadful and clumsy heaviness, one of the creature's arms detached itself from the side of its body and rose from the coarse linen of the table. The fingers, disproportionately long and tipped with nails of a dun white, twitched before they extended in a clumsy, uncertain arc. That malformed hand groped through the dim air between us, its joints cracking with a dull, dry sound as it reached outward, fumbling blindly in the direction of my person. It moved with the pathetic, unthinking groping of an infant, yet carried in every clumsy tremor a weight of pure, instinctual need that seemed to demand my very soul. The gesture was at once pitiable and monstrous, a silent supplication cast into the dark by a being that knew neither its own origin nor the extent of its wretchedness. I could see the thick blue veins standing out upon the back of that enormous hand, pulsing with the sluggish current of life I had imparted to it, craving something\u2014anything\u2014to anchor its newly awakened existence to the creator who had cast it forth into the void.\n\nHow can I describe the sudden tempest that overthrew my reason at that dread spectacle? All the high-wrought anticipations of my youth, the midnight toils that had consumed my health and drawn me onward through months of solitary labor, vanished in a single instant, annihilated by the hideous reality before me. The ambition that had sustained my soul through every obstacle now appeared a monstrous error, a blasphemous usurpation of powers reserved for the Creator alone. My pulse beat with a frantic violence, and a cold sweat bedewed my forehead as I gazed upon the creature of my own hands\u2014a thing so foul and unnatural that the very air seemed poisoned by its breath. I felt the foundations of my mind give way, the vast and orderly fabric of my philosophy shattering into chaos under the weight of an unutterable horror. Darkness rushed upon my sight, and fleeing from the presence of the being I had cursed with existence, I abandoned the laboratory, my soul possessed by a despair too deep for human utterance.",
+         "error": null,
+         "id": "9be864d9-cf35-4b7a-9485-fefe173764fb",
+         "planned_beat_id": "9aa7bea1-8abe-41d9-8878-473015f50b03",
+         "status": "completed"
+        },
+        {
+         "content": "Stumbling backward with a sudden cry that died away in my throat, I tore my gaze from that abominable appendage and turned my steps toward the threshold with the frantic haste of one pursued by a demon. My feet caught upon the boards, and for an agonizing moment I feared I should precipitate myself to the floor within arm's reach of the wretch, but a desperate effort restored my balance and urged me onward. I reached the portal, my trembling fingers clutching wildly at the iron latch, and threw my weight against the heavy timber of the door with all the remaining strength of my exhausted frame. It grated upon its hinges, moving with a sluggishness that drove me nigh to madness, before I drew it violently to with a resounding shock that echoed through the empty chambers of my dwelling. I shot the massive bolt into its socket, turning the iron key with trembling haste, as if that frail barrier might forever exclude the horror I had called into being. I leaned my forehead against the cold wood, gasping for breath while my heart throbbed with a violence that shook my entire frame, utterly abandoned to the tumultuous dread that overwhelmed my soul.\n\nI turned from the barrier and plunged into the obscurity of the corridor, my breath coming in short, ragged gasps that tore at my throat. Every shadow cast by the feeble sconces assumed a monstrous shape, and my heart beat against my ribs with a violence that threatened to suffocate me. I dared not pause, nor cast a single glance behind, for the dread that the creature might have forced the timber and followed hard upon my steps possessed me entirely. My limbs trembled excessively, yet a desperate energy propelled me forward through the gloom, eager only to place an impassable space between my person and that abhorred chamber. The cold air of the stone passage struck damply against my forehead, yet I burned with an unquenchable fever, my spirit crushed by the enormity of what my unhallowed toils had brought forth. I stumbled once against the wainscot, recovering my footing with a stifled cry of terror, and renewed my precipitate flight through the winding corridors. To remain within those walls seemed impossible; every breath I drew felt polluted by the presence of the wretch I had animated from the dust. I hurried onward with a quick pace, my mind a prey to the most agonizing reflections, dwelling solely upon the hideous image of those watery eyes and the convulsive motion of those limbs. I could not endure to think of, and far less to allude to, the occurrences of that wretched hour.\n\nAt length I gained the threshold of my bedchamber and precipitated myself within, instantly closing the portal with a violence that made the wainscot jar. I secured the bolt with frantic haste, turning the key until the mechanism grated harshly in the quiet, as though I might thereby build an impenetrable barrier between my tortured spirit and the dreadful object of my labours. My limbs could no longer support my weight, and I sank helplessly upon the floor beside the bed, my frame convulsed by a tremor so violent that my teeth chattered within my jaws. I buried my face in my trembling hands, striving with a desperate energy to shut out the hideous phantom that pursued me through the chambers of my brain. Yet no effort of my will could banish that vision; wherever I directed my tortured imagination, those dull yellow eyes seemed to stare upon me from the encompassing darkness, watery and expressionless within their dun-white sockets, surveying their maker with a horrid intelligence. The rain continued to patter dismally against the windowpanes, mingling with the frantic beating of my heart, while I crouched upon the boards like a criminal condemned to an unutterable doom. Every pulse in my temples throbbed with a feverish intensity, and I wept aloud in the bitterness of my despair, cursing the day of my birth and the unhallowed ambition that had lured me to this precipice. I dared not stir, nor even raise my eyes to the familiar objects of my chamber, lest some new horror should start from the shadows to greet me.",
+         "error": null,
+         "id": "32a110d5-ceb3-41d4-830f-6115966c5d92",
+         "planned_beat_id": "33fda5a0-00c2-4950-a66e-60c6d932babb",
+         "status": "completed"
+        }
+       ],
+       "summary": "The artificial man opens its eyes and reaches for its maker, driving a terrified Emeric to flee his workshop and abandon his creation.",
+       "title": "Horror in the Dark",
+       "total": 2,
+       "words": 1441
+      },
+      {
+       "calls": 0,
+       "error": "generate-planned failed (422): {\"detail\":{\"message\":\"Pick at least one character from the cast.\"}}",
+       "failure": "product",
+       "planned_beats": [
+        {
+         "characters": [],
+         "title": "The Hidden Observer"
+        },
+        {
+         "characters": [],
+         "title": "Letters in the Dark"
+        }
+       ],
+       "position": 3,
+       "pov": null,
+       "replicate": 1,
+       "scenes": [],
+       "summary": "Cast out into the wilderness, the creature secretly observes a poor family, teaching itself human speech and reading.",
+       "title": "Shadows and Letters"
+      },
+      {
+       "calls": 8,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Emeric Vandel",
+          "Soraya",
+          "Fenwick"
+         ],
+         "title": "Shattered Bonds"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "The Monstrous Ultimatum"
+        }
+       ],
+       "position": 4,
+       "pov": "Emeric Vandel",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The heavy oak doors of the estate stood unlatched, swinging slightly upon their hinges as I crossed the threshold into the interior. An unnatural chill pervaded the air, striking through my garments with a suddenness that made my blood run cold, though the evening was mild. I paused in the vast entrance hall, my pulse beating with an irregular and sickening rapidity. Every corner lay shrouded in a heavy, unnatural silence, unbroken by the usual stir of servants or the familiar voices of those who inhabited these rooms. \n\nInstead, a thick, coppery scent hung heavily upon the draft\u2014the unmistakable, iron-rich stench of fresh blood. I trembled excessively; I could not endure to think of, and far less to allude to, the horror that this token signified. My limbs felt leaden, yet an imperious dread drove me forward, compelling me to traverse the ransacked corridors without a clear conception of where my steps were leading. The wainscoting was scarred by deep, violent gouges, and porcelain ornaments lay shattered upon the marble flooring like winter ice. I walked with a quick, trembling pace, casting fearful glances into the gloom of each adjoining chamber, dreading at every turn to behold the author of this desolation standing in waiting for me. The weight upon my mind grew intolerable, a suffocation of the spirit that left me gasping for breath as I pressed deeper into the ruined house.\n\nMy trembling fingers closed upon the polished brass of the double doors that led into the inner study, and I threw them forcibly open, as children are accustomed to do when they expect a spectre to stand in waiting for them on the other side. The hinges gave a dry, protesting shriek that echoed hideously through the vaulted chamber, and then the full measure of my despair was laid bare before my straining eyes. \n\nUpon the dark oak flooring lay Fenwick, cold and motionless, stretched out in a posture of violent abandonment. I approached with steps that faltered and dragged, a cold shivering coming over me as I knelt beside the stillness of that once-gentle form. The garments were rent and stained with dark, coagulated pools that had long ceased to flow, and the countenance, once marked by that deep melancholy I had so often observed with a pang of fellow-feeling, was now distorted into a frozen grimace of mortal agony. \n\nI gazed down upon the mutilated limbs, and every vestige of hope that some sanctuary yet remained within these walls was instantaneously shattered. A suffocating weight pressed upon my chest, and I could hardly believe that so great a calamity could have befallen those under my roof, yet the undeniable proof lay stark and bleeding at my feet. My pulse beat with a frantic, sickening violence against my temples, and I pressed my hands over my eyes, as if by shutting out the sight I might erase the monstrous reality of what had been wrought here by my abandoned hand.\n\nI rose from that dreadful spot with limbs that barely supported my weight, driven by an unendurable terror that pierced my soul with sharper agony than any physical wound. I turned away from the chamber of death and staggered onward through the shattered antechambers, my breath coming in short, suffocating gasps that rattled in my chest. The floor was strewn with fragments of costly porcelain and splintered wood, the debris of a peaceful existence obliterated in a single night of unimaginable fury. \n\nBefore me, half-concealed beneath the fallen draperies of a velvet window-hanging, lay Soraya. \n\nI fell to my knees beside her with a cry that died away in a strangled whisper against my teeth. The gentle spirit that had once animated those features had fled forever, leaving behind only the cold, marred tenement of a life snuffed out by wanton brutality. The dark stains spread far across the polished grain of the floorboards, testifying to the same inhuman strength that had silenced Fenwick. As I gazed upon her motionless form, the full, crushing horror of my situation rushed upon my mind with a force that threatened to overturn my reason. \n\nIt was he. The miserable wretch whom I had endowed with life, whom I had fled in cowardly revulsion from that fateful chamber, had tracked me into the very sanctuary of my affections. He had sworn to be with me on my wedding night, yet his vengeance had anticipated that dark hour, reaching out with monstrous limbs to extinguish every soul that rendered existence dear to me. A cold dew covered my forehead, my teeth chattered, and every limb shook with an uncontrollable convulsion. I had brought forth a demon into the world, and now he was sweeping away all that I loved in a systematic, unsparing ruin.",
+         "error": null,
+         "id": "370a842f-6408-49e5-af32-509f2412a665",
+         "planned_beat_id": "2d3a196b-da84-4399-81fb-904e40942008",
+         "status": "completed"
+        },
+        {
+         "content": "I rushed from that house of slaughter and fled outward, impelled by a frantic desire to escape the very air that had been poisoned by such monstrous deeds. The night was wild and bitter, the sky above covered by heavy, racing clouds that cast a pale, uncertain glimmer over the steep and craggy paths. I climbed higher into the frozen solitudes, my footsteps crunching upon the hard-packed snow as I sought refuge among the desolate peaks where man had never trod. My breath came in ragged gasps that plumed into the freezing darkness, and every limb shook with an ague of terror and fatigue, yet I dared not pause or look behind me, haunted by the dreadful persuasion that the destroyer was treading close upon my heels.\n\nAt length I reached the narrow extremity of the pass, where a sheer precipice fell away into fathomless obscurity on either hand. I stepped out upon the exposed mountain ledge, intending to press forward along the treacherous granite, when a sudden terror arrested my steps and froze the very blood within my veins. A massive, unnatural shadow detached itself silently from the jagged face of the cliffside, looming immense and distorted against the pale snow to block my only path of retreat. The air grew instantly heavy and stifling with menace, charged with the palpable, suffocating dread of a hunted creature cornered by its own abomination. I shrank back against the unyielding stone, my heart hammering against my ribs with sickening violence, waiting in a stupor of helpless horror for the demon to advance.\n\n\n\nIt stood before me, the towering mass of its body blotting out the desolate horizon, and its mismatched eyes burned with a malignant and insatiable fire. I trembled excessively; I could not endure to think of, and far less to allude to, the occurrences of the preceding night. Yet the being suffered me not to sink into silence, but opened its straight black lips to utter words whose cruelty pierced my soul more sharply than the frozen wind. It demanded that I should instantly frame a companion of equal flesh and breath, a creature to share its hideous exile upon the mountains and alleviate the boundless solitude that consumed it.\n\n\u201cYou must create for me a female,\u201d the wretch cried, its voice echoing with a harsh and jarring resonance against the precipice, \u201cwith whom I may live in the interchange of those sympathies for which I am so deeply perishing. Consent to this, and I shall depart into the vast wilderness of South America, never more to vex the eyes of man; but if you refuse, know that I will glut my maw with the blood of your remaining friends, and leave not a single soul you cherish alive upon the earth.\u201d\n\nThe magnitude of the threat overwhelmed my senses, and every limb shook with a fresh convulsion of horror. I thought of the desolation already wrought, and the agonizing picture of future ruin paralyzed my tongue. Absolute ruin and endless bloodshed were promised for any remaining soul I held dear should I dare to reject this monstrous bargain. I stood speechless, pinned against the icy stone, unable to frame a denial or to yield to a compact so abominable.",
+         "error": null,
+         "id": "da5245a2-61d2-4ac9-a672-6ac9f414a3cb",
+         "planned_beat_id": "c15577ba-7619-4c9c-8b57-5a781e6f5116",
+         "status": "completed"
+        }
+       ],
+       "summary": "Revolving from wonder into deep rage over human cruelty, the creature slaughters Emeric's loved ones, including Soraya and Fenwick, and corners Emeric to demand a female companion.",
+       "title": "Blood and Demands",
+       "total": 2,
+       "words": 1334
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "Leaving the Ruins"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "Following the Tracks"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "Deep into the Glaciers"
+        }
+       ],
+       "position": 5,
+       "pov": "Emeric Vandel",
+       "queued": 3,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "Emeric stood amidst the charred timbers and shattered remnants of his once-proud laboratory, feeling the final, heavy anchors of his former life dissolve into ash. How can he describe the desolation that surrounded him, or delineate the blackened ruin where once he had pursued his fondest dreams with such infinite pains and care? The rafters had fallen inward, black and skeletal against the bleak morning sky, and the glass of the tall casements lay in jagged fragments upon the floor, crusted with the soot of a terrible combustion. Every instrument of his former toil, every vessel and crucible that had once held the secrets of existence, was now reduced to a shapeless heap of slag and cinders. \n\nHe gazed upon these relics with an emotion that almost amounted to agony, perceiving that the home which had sheltered his meditations was now as lifeless and desolate as the thing he had wrought within its walls. The heavy chains of habit, the sweet ties of memory and study, which had bound him to this place through all the long months of his labor, snapped now with a silent finality. A profound and terrible stillness brooded over the chamber, broken only by the melancholy stir of the wind through the charred doorframes. Here had begun the fatal passion that overthrew his happiness, and here, amidst the embers of his youth and his ambition, the last remnants of his hesitation turned to dust.\n\nTurning from the wreckage, he approached the iron chest that had miraculously escaped the devouring flame. Within lay the remnants of his travel gear: a heavy cloak of coarse wool, lined with thick furs that promised to exclude the bitterest frost, and a stock of dried provisions sufficient to sustain a man through several days of arduous wandering. He selected each item with a cold, mechanical precision, his hands neither trembling nor faltering as he rolled the coarse blankets and bound them with stout cord. Compass, tinder-box, and a short, heavy blade were stowed within the deep pockets of his leather belt, every movement purged of the hesitation that had hitherto paralyzed his soul.\n\nWhat remained of his former existence\u2014the books, the quiet studies, the gentle intercourse of kindred minds\u2014was dismissed from his memory with a stern indifference. To linger here was to invite madness; to weep over the ashes of his labor was a weakness unworthy of the doom he had provoked. He slung the heavy pack across his broad shoulders, adjusting the straps until the weight pressed evenly against his spine, and felt the iron resolve settle within his breast like a frozen weight. There was no room now for regret, nor for those fond ties of affection which he had once cherished above all earthly things. He was a wanderer now, bound by an oath more binding than life itself, set upon a path from which there could be no turning back until the creator and the creature stood face to face once more under the unpitying northern stars.\n\nI advanced towards the shattered entrance, my boots crunching upon the frozen debris that littered the threshold, and cast my eyes upon the vast, unyielding expanse of the northern frontier. Before me stretched the desolate plain of snow, blinding in its stark whiteness under the pale, malignant light of the morning, bounded only by the distant, jagged line of the frozen hills where no living thing could hope to find succour. The air that rushed to meet me was keen and biting, laden with the frost of those dreary regions towards which my pursuit must inevitably tend; yet I drew it into my lungs with a species of desperate satisfaction, feeling my spirit harden against the extremity of the cold as iron is tempered in the fire. Here was the theatre of my vengeance, spread out in all its terrifying magnitude, offering neither shelter nor pity to those who dared invade its solitudes. I paused for a single moment upon the very boundary of my ruined home, casting one last, comprehensive glance backward at the blackened stones that marked the sepulchre of my former peace, before I stepped forward onto the untrodden waste. No hesitation troubled my mind now, no weak compunction stayed my foot; my soul was steeled to a purpose as unbending as the ice that paved my path, and I hurried onward into the wilderness, driven by the fierce necessity of overtaking the fiend before my own strength should fail beneath the weight of my accumulated miseries.",
+         "error": null,
+         "id": "132c7eea-9781-4543-9b20-bc1e9974a726",
+         "planned_beat_id": "7bb0efff-442d-4991-8736-8aa375c49ff2",
+         "status": "completed"
+        },
+        {
+         "content": "I pursued my journey across the unbroken crust, my vision strained against the dazzling glare that struck upward from the drifts, until my attention was suddenly arrested by a singular interruption in the smooth surface of the snow before me. Deep, unnatural depressions marked the expanse, far exceeding in their measure the track of any ordinary traveler who might have braved these solitudes; they were spaced with a stride so vast and ponderous that my heart died within me at the sight. A cold sweat broke upon my forehead, and every artery in my frame throbbed with a sickening violence as the full horror of the realization rushed upon my mind. It was he; those monstrous impressions could belong to no other than the wretched handiwork of my own laboratory, whose enormous stature and unnatural proportions left a stamp as unmistakable upon the earth as the infamy of his deeds upon my soul. The shock of this discovery struck me motionless for a space, while the desolate wind howled across the plain like a mocking voice, reminding me of the intolerable burden I had unleashed upon the world. Every limb trembled with a mixture of loathing and fierce terror, yet amidst the tumult of my disordered senses, I knew that the quarry I sought was near, moving ever deeper into the frozen wastes with that tireless celerity that mocked my human weariness.\n\nCompelled by an agonizing fascination that mastered every faculty of my soul, I sank down upon the frozen crust, my knees striking the hard-packed crystals with a dull shock that scarcely penetrated my benumbed senses. I extended my trembling fingers toward the hardened indentation where the monstrous heel had compressed the drifting snow into an icy mold. The edges were sharp and glazed by the bitter wind, preserving with horrifying fidelity the very shape I had fashioned with such infinite, accursed toil in that dreadful laboratory so many months ago. As I pressed my palm into the depression, measuring the vast breadth and depth of the cavity against my own puny hand, every circumstance of his creation rushed back upon my memory with intolerable vividness: the huge stature I had so laboriously planned, the massive proportions of limbs designed with such monstrous error, and the hideous architecture of a frame that no natural law could govern. This was no ordinary traveler who had traversed these desolate wastes; the peculiar breadth of the tread and the disproportionate length of stride were too terribly familiar, bearing the undeniable signature of the wretch whom I had endowed with life only to abandon to the horrors of his own existence. A groan escaped my lips, mingling with the desolate shriek of the gale, as I gazed upon the frozen footprint that seemed to mock my remorse and challenge me to continue this hopeless pursuit across the frozen hell of the north.\n\nI forced my stiffened joints to rise from the ice, casting one final, lingering look upon the indelible mark before turning my face toward the vast and gleaming expanse of the northern ice fields. The track led onward, winding away into that desolate labyrinth of frozen ridges and blinding white horizons where the pale sun offered neither warmth nor comfort. Every muscle in my frame ached with a profound, consuming fatigue, and the breath that rattled in my chest felt cold and sharp as steel. Yet as I surveyed the endless, glittering waste stretching before me, a sudden and singular change operated within my soul; the trembling weakness that had lately paralyzed my limbs yielded to a hard, unyielding determination. The magnitude of my past errors and the wretchedness of my present condition were swallowed up by a fiercer passion\u2014an inflexible resolve to purge the earth of the monster I had brought into being, or perish in the attempt. No longer did I feel the creeping paralysis of despair that had weighed down my steps since the beginning of this dreadful enterprise. A strange, unnatural vigor sustained my flagging pulse, outweighing the bodily exhaustion that threatened to bind my feet to the snow. Gripping my staff with a firmer hold, I stepped out along the frozen trail, following the track as it wound deeper into the silent wilderness, determined that whatever agonies awaited me at the extremity of this pursuit, my hand should finally terminate the existence of the wretch who had blasted my peace and destroyed all that I held dear.",
+         "error": null,
+         "id": "500f03a8-4e82-4ec9-b44a-9e75c0d0d04e",
+         "planned_beat_id": "fcdb9c00-0a12-4f23-acbb-8854f870e51b",
+         "status": "completed"
+        },
+        {
+         "content": "I advanced across the endless, jagged expanse of blue ice, my frostbitten fingers clutching my coat tight as a howling gale stripped away my breath. The plain before me was a wilderness of jagged azure crests and fathomless crevasses, where the frozen billows of the deep sea seemed to have been arrested in the midst of their tumultuous agitation by some almighty spell. Every footstep demanded a painful exertion, for the surface was slippery as glass, and the fissures that intersected the path yawned like open sepulchres, threatening to swallow me should my balance fail. The wind blew with a stunning violence, sweeping over the unsheltered spaces with a force that staggered my weakened frame and drove the sharp ice-needles into my face until the skin was raw and bleeding. I drew my heavy woolen garments closer about my shivering limbs, yet the bitter frost penetrated every thread, congealing the very marrow within my bones. My breath rose in thick, white billows before my eyes, instantly freezing upon my collar in stiff rime, while my ears rang with the relentless howling of the tempest through the frozen pinnacles around me. How I sustained this unimaginable labor I know not, for my limbs were numbed by the cold and every pulse beat with a feverish irregularity that spoke of approaching dissolution; yet an unnatural energy sustained my steps. I stumbled forward over the uneven ridges, my eyes straining against the blinding glare of the snow-fields and the gathering shadows of the desolate northern sky, resolved to press onward through the desolation.\n\nBlinded by stinging ice crystals and overwhelming exhaustion, I forced my trembling legs forward, driven solely by the burning need to end my monstrous creation. My vision swam with dark spots and brilliant, blinding flares of white, until the vast expanse before me dissolved into a shifting chaos of glittering particles that pierced my eyelids with every agonized blink. My limbs were no longer obedient to my will, but rather heavy, sluggish instruments of torment that could scarce be lifted from the encumbering drifts; yet each shuddering breath brought with it a renewed fury, a bitter draught of hatred that animated my failing muscles long after nature had demanded their repose. To pause was to court death upon this frozen bier, and I could not perish before my great task was accomplished, before the wretch whose existence poisoned the earth was brought to reckoning by my hand. The gale shrieked its mockery in my ears, howling through the fissures of the glacier like a chorus of fiends rejoicing in my misery, yet I heeded it not, pressing onward through the stinging drift with a stubborn, frantic desperation that mocked my weakness. My heart throbbed against my ribs with a violence that threatened to burst them, and every pulse sent a wave of sickness through my frame; still I dragged myself forward over the uneven crust, my fingers dug deep into the palms of my hands as I cursed the weakness of the flesh that held me back from my vengeance.\n\nMy knees buckled beneath the accumulated weight of my exhaustion, and I fell heavily upon the frozen crust, the impact sending a sharp, agonizing shock up through my shattered joints. For a space I lay there upon the desolate plain, the breath crushed from my lungs, while the bitter cold began to sink its icy talons into my prostrate form, inviting me to yield to the sweet lethargy of slumber that promised an end to all my agonies. Yet as I raised my tear-blinded eyes from the glittering expanse of white, a dark, Brobdignagian shadow detached itself from the pale mists swirling across the distant ridge, moving with an unnatural, purposeful stride over the jagged hummocks of the glacier. A convulsive shudder of revulsion and malignant fury passed through my paralyzed frame, chasing away the numbness of death and rekindling the fires of vengeance within my breast with a sudden, overwhelming violence. It was _he_ \u2014 the wretch whose monstrous existence had cast an eternal blight upon my days, mocking my misery from afar as he fled across the untrodden wastes. With a hoarse cry that was instantly swallowed by the shrieking gale, I gathered together the final, desperate reserves of my ebbing strength and dragged my broken limbs from the ice, driven by an insatiable thirst for retribution to stagger forward once more in fierce, unrelenting pursuit.",
+         "error": null,
+         "id": "3c483611-eccc-49da-8423-f38e518e383a",
+         "planned_beat_id": "6e857a29-df35-4594-be10-338b5405e18c",
+         "status": "completed"
+        }
+       ],
+       "summary": "Refusing to create another monster, Emeric embarks on a desperate, relentless chase across the treacherous ice wastes to hunt down his creation.",
+       "title": "Across the Wasteland",
+       "total": 3,
+       "words": 2230
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Rowan Merrow",
+          "Emeric Vandel",
+          "Alina",
+          "Cosima Lorenzi",
+          "Hollis Crane"
+         ],
+         "title": "Rescue on the Ice"
+        },
+        {
+         "characters": [
+          "Rowan Merrow",
+          "Emeric Vandel"
+         ],
+         "title": "The Confession"
+        },
+        {
+         "characters": [
+          "Rowan Merrow",
+          "Emeric Vandel"
+         ],
+         "title": "The Final Breath"
+        }
+       ],
+       "position": 6,
+       "pov": "Rowan Merrow",
+       "queued": 3,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "How slowly the time passes here, encompassed as I am by frost and snow! Yet as I stood upon the deck of our vessel, wrapped in my thickest furs to stem the biting northern breath, my eyes were drawn once more to the vast, monotonous expanse of the ice floe that stretched before us in unbroken desolation. I raised the brass spyglass to my eye, adjusting the focus against the glaring, merciless white that had so long bounded our horizon, seeking some variation in the silent labyrinth of frozen ridges. Through the lenses, the distant field of ice sprang closer, revealing the sharp contours of broken floes and jagged hummocks cast into deep, purple shadows by the pale, northern sun. And there, moving with a labored, halting gait against that boundless sheet of white, appeared a dark and solitary shape that riveted my gaze at once, awakening within my breast a strange and sudden tumult of curiosity and wonder. No incidents have hitherto befallen us that would make a figure in a letter, but this singular apparition upon the barren ice filled me with an eager anticipation, as though some mystery of these untrodden solitudes was at last about to be unveiled before my sight. I kept the glass steady to my eye, watching the black speck toil across the frozen waste, uncertain whether what I beheld was the phantom of my own fervent daydreams or a living soul astray in this region of perpetual frost.\n\nI lowered the glass with a swift motion and immediately called upon the men to lower the small boat, desiring two of our stoutest sailors to accompany me across the treacherous lanes of slush and broken ice toward the spot where the dark figure had been observed. We rowed with desperate exertion through the freezing brine, our minds no longer occupied with the grand objects of geographical discovery that had hitherto filled our thoughts, but directed wholly to the preservation of a fellow creature whom we found stretched upon the desolate floe in a state of utter exhaustion and frost-bitten rigidity. Upon approaching the motionless form, we perceived that he was a man reduced to the most pitiable condition of emaciation, his limbs stiffened by the piercing frost and his garments stiff and crusted with ice. With infinite care and tenderness, we lifted his frail burden into the boat and pulled back to the vessel with all the speed our numbed arms could command. As soon as we reached the ship's side, I directed the crew to rig a tackle and haul him carefully over the railing, casting aside every thought of our former enterprise in order that our whole energy might be devoted to restoring the spark of life that yet flickered feebly within his frozen breast. We bore him immediately below deck into the warmth of the cabin, stripping away his icy coverings and surrounding him with heated blankets and restoratives, resolved that whatever perils surrounded our voyage, our first duty was now to snatch this wretched traveler from the very jaws of death.\n\nI sat beside the narrow berth where the rescued stranger lay, keeping a silent and anxious vigil while the warmth of the cabin slowly penetrated the deathly chill that had so long imprisoned his wasted frame. Hours had passed in this quiet watch before any sign of returning animation rewarded our ceaseless endeavors, and I observed every slight movement with a solicitude that absorbed my whole soul. At length, a faint shudder stirred his sunken eyelids, and he drew a long, shivering breath that seemed to labor upward from the very depths of his exhausted chest. His eyes unclosed at last, gazing about the unfamiliar surroundings with a dim and wandering expression until they rested upon me where I leaned close to catch the earliest token of returning consciousness. I reached out to offer a draught of cordial, moving with the utmost gentleness so as not to startle a spirit so newly returned from the borders of dissolution, and he swallowed the restorative with trembling eagerness. A slight tinge of warmth touched his ashen cheeks, and he made a feeble effort to raise his hand, as though seeking to detain me from leaving his side. When I spoke to him in a low and soothing accent, encouraging him to rest and assuring him of his present safety among friends who would tend his needs, he listened with a concentrated intensity that betokened a mind struggling back through layers of profound suffering. Then, parting his dry and colorless lips, he articulated his name in a voice so low and rasping that I was forced to bend my head quite near to catch the syllables. \n\nEmeric Vandel, he whispered.",
+         "error": null,
+         "id": "b4b37a85-4d4f-4c58-be30-7e4bc2edcaf1",
+         "planned_beat_id": "59c97000-dcba-47ce-9161-bf883ef8e8ae",
+         "status": "completed"
+        },
+        {
+         "content": "That name, uttered with such a painful effort, seemed to hang in the confined air of the cabin like a summons to some distant tribunal. I remained motionless beside him, my heart touched with a profound compassion for whatever sorrows had driven a human soul so far into the desolate wilderness of the pole. For a long while he lay silent, his gaze fixed upon the timbers of the ceiling above us as if he were reviewing scenes far removed from this frozen ocean. The lamp suspended from the beam swung gently with the rolling of the ship, casting flickering shadows across his hollow cheeks and sunken eyes. At length, gathering his scattered forces with a visible struggle of the will, he turned his face toward me and began to speak of things that froze my blood even as the cabin fire shed its warmth upon us. He told of a youthful mind consumed by an insatiable thirst for the hidden laws of nature, of long solitary hours spent in the pursuit of knowledge that ordinary men pass by in ignorance. He described how, driven by an unyielding ambition to penetrate the very mysteries of generation and decay, he had delved into the charnel-house and the anatomical vault. There, amidst the silence of the dead, he had collected the fragments of mortality, laboring through weary months until he had fashioned a human form. And then he spoke of that dreadful moment when, by the application of some secret spark of animation he had discovered, the lifeless clay began to stir, opening its dull watery eyes upon a world that was never meant to witness such a birth.\n\nThe stranger continued his narrative with a voice that seemed at times to sink into a hollow whisper, arrested by the very memory of what he uttered. He described the immediate terror that had seized him upon beholding the living abomination he had wrought, and how, fleeing in blind distraction from his own chamber, he had left the creature to wander forth into a world utterly unprepared for its reception. For months, while he himself lay stricken by a lingering fever, the deserted being had roamed the forests and the countryside, driven by instinct and a strange, nascent intelligence to seek shelter from the rigors of the season. In seclusion and utter loneliness, the outcast had secretly observed a family dwelling in a remote cottage, listening through chinks in the timber until it learned the use of human speech and read the scattered volumes it chanced to find. Yet every advance it made toward companionship was met with shrieks of abhorrence and stones cast by terrified peasants. Rebuffed by mankind at every turn, the wonder of its first awakening curdled into a deep and implacable rage against its maker. With calculated cruelty, the fiend had tracked down every soul dearest to his heart, striking them down one by one until not a single companion remained to share his existence. As I listened to these dreadful disclosures, my mind reeled before the monstrous enormity of the tale, unable to conceive how a single human intellect could have brought forth such an engine of destruction, or how a single breast could sustain the weight of such accumulated desolation.\n\nHis chest heaved with a violent spasm, and for a space I feared the thread of life would snap before he could utter another syllable to my bewildered ears. Raising a trembling hand, he checked the impulse of my charity and drew me closer by the rough wool of my jacket, his breath hot and fettered upon my cheek. He told how, when the last drop of domestic happiness had been drained from his cup, he had bound himself by a solemn oath to hunt the destroyer across the untrodden wastes of the north. Day after day, through blinding blizzards and over shifting fields of ice where no other living soul had ever ventured, he had followed the monstrous footprints left by his enemy. He spoke of months spent upon the frozen ocean, sustained only by a singular fury and the desperate hope of ridding the earth of his own dread handiwork. When the ice broke up beneath his feet and he drifted upon a solitary fragment toward these polar regions, he had never ceased his watch, scanning the white horizon for the towering shape of the fiend. And now, he whispered, as his fingers relaxed their fierce hold upon my sleeve and his head sank back upon the narrow pillow, the burden of this relentless pursuit and the terrible secret of his transgression were passed entirely into my keeping, leaving me alone in the silent cabin with the appalling legacy of a ruined life.",
+         "error": null,
+         "id": "7dca94c2-454f-4945-8036-735954cb8150",
+         "planned_beat_id": "52672cc6-3f32-4a15-a6bf-9e60ded4d3b9",
+         "status": "completed"
+        },
+        {
+         "content": "I sat motionless beside the narrow berth, my gaze fixed upon the hollowed features of the stranger whose extraordinary history had so lately filled my ears with wonder and dismay. His chest heaved with a slow and painful motion, each shallow expiration catching and hitching in his throat as if the shattered frame could scarce command the meagerest measure of air required to sustain its lingering spark. Around us, the small cabin remained plunged in a heavy, oppressive stillness, unbroken save for the dull, resonant groaning of the ship's timbers as they pressed against the immense weight of the surrounding pack ice. The walls seemed to close inward with the gathered cold of the desolate latitude, and the faint light of the oil lamp flickered upon the bulkhead, casting long, wavering shadows that danced in time with the dying man's labored respiration. I watched him thus, the magnitude of the disclosures he had left behind weighing heavily upon my spirit, conscious of how frail was the barrier between the living world and that eternal silence toward which he was now rapidly descending. The last tremors of speech had faded entirely from his lips, leaving behind only the rhythmic catch of breath and the mournful symphony of the frozen deep outside our vessel.\n\nThe fingers that had clung to mine with such desperate fervor began to uncurl by slow and imperceptible degrees, losing all that feverish tension until they lay quite still and heavy against my palm. A single, final shudder passed through his wasted frame, so slight that it scarcely disturbed the blankets that covered him, and then the last faint pulse that had fluttered beneath the thin skin of his wrist vanished entirely into the profound and untroubled quiet of the polar night. The silence that succeeded was of a different order from that which had gone before, heavy with the irrevocable finality of death, as though the very air within the narrow cabin had frozen in obedience to the spirit that had just departed. Outside the hull, the immense expanse of the frozen sea held the vessel in a rigid embrace, its limitless fields of white stretching away toward the horizon under a pale and indifferent sky. I sat motionless for a space, holding the cold hand of the man whose extraordinary sorrows had become bound up with my own destiny, feeling the last traces of his warmth dissipate into the surrounding chill. There was no sound now save for the faint, distant grinding of the ice against our wooden timbers, a slow and ceaseless pressure that reminded me with chilling force of the desolation we inhabited and of the frail barrier that separated our small company from the vast, freezing solitude beyond.\n\nI rose at length from my seat beside the berth, my joints stiffened with the long vigil, and stood alone in the dim and narrow confines of the cabin. The oil lamp guttered upon its gimbal, casting a sickly yellow hue over the lifeless form stretched out before me, yet my thoughts refused to remain within these timbered walls. They wandered outward, past the bolted door and through the frozen rigging, ranging across the boundless, glittering deserts of snow that encompassed our vessel on every side. I was struck with a sudden and overpowering dread, a conviction more certain than any mathematical demonstration, that the monstrous creation of this dead philosopher's genius was even now traversing those pathless solitudes. What boundless malice must animate a frame so wonderfully wrought, yet so entirely abandoned to despair and vengeance! To think that such a creature roamed free beneath this pale, indifferent sky, possessing a strength surpassing that of ordinary men and a cruelty schooled by its long rejection from human society, filled my soul with an apprehension more chilling than the polar winds. I gazed at the small porthole, through which nothing was visible save the pale glare of the ice fields stretching toward the horizon, and asked myself what security remained for us or for any living soul when such an abomination walked the earth. The burden of this dread seemed greater than my spirit could support, and I felt that the extraordinary tale I had heard was not merely the history of a tragic past, but an omen of some impending terror yet to be fulfilled upon the frozen deep.",
+         "error": null,
+         "id": "248b8ced-fdc7-4dd3-b2f6-3bb9a0cc717e",
+         "planned_beat_id": "4bdb31b4-0d75-47c6-9baf-7dc7c54924e3",
+         "status": "completed"
+        }
+       ],
+       "summary": "Polar explorer Rowan Merrow rescues a dying Emeric Vandel from the frozen sea, where Emeric recounts his tragic tale before passing away.",
+       "title": "The Frozen Sea",
+       "total": 3,
+       "words": 2302
+      }
+     ],
+     "chapters_asked": 6,
+     "judge_explanation": "chapters: 5/6 chapters written (outline /home/runner/work/Polyphony/Polyphony/prior-reports/40651268575/eval-report-40651268575/eval-report-frankenstein.json, 1 replicate(s)); judge with chapters_compare",
+     "outline": [
+      {
+       "act_index": 0,
+       "characters": [
+        "Emeric Vandel"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "03be41b2-2904-478a-beb3-7dcf7dadb8af",
+         "secondary_names": [],
+         "setting": "Emeric's laboratory",
+         "summary": "Emeric Vandel pushes past physical exhaustion as his chemical compounds and galvanic apparatus achieve a sudden, startling biological reaction.",
+         "title": "The Crucible of Experiment",
+         "tone": "Feverish and intense"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "359549e2-065b-4047-b5f6-e4a7f902fe01",
+         "secondary_names": [],
+         "setting": "Emeric's laboratory",
+         "summary": "Emeric Vandel witnesses the dead tissue transform into living matter as a faint heartbeat establishes itself within the constructed frame.",
+         "title": "The First Pulse",
+         "tone": "Awe-struck and breathless"
+        }
+       ],
+       "node_id": "1b10ae17-5f2e-4d52-b6f7-2fcd593d4fb1",
+       "pov": "Emeric Vandel",
+       "secondary_names": [],
+       "summary": "Emeric Vandel works in feverish isolation, finally unlocking the secret to animating lifeless tissue in his laboratory.",
+       "threads": [
+        "Emeric's obsession with creation"
+       ],
+       "title": "The Spark of Life"
+      },
+      {
+       "act_index": 0,
+       "characters": [
+        "Emeric Vandel"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "9aa7bea1-8abe-41d9-8878-473015f50b03",
+         "secondary_names": [],
+         "setting": "Emeric's laboratory",
+         "summary": "The artificial man opens dull yellow eyes and stretches out a clumsy hand toward Emeric Vandel, shattering Emeric's scientific triumph into sheer terror.",
+         "title": "Awakening Gaze",
+         "tone": "Terrifying and abrupt"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "33fda5a0-00c2-4950-a66e-60c6d932babb",
+         "secondary_names": [],
+         "setting": "The hallway outside the laboratory",
+         "summary": "Overwhelmed by repulsion and dread, Emeric Vandel flees his workshop, leaving the newly awakened creature alone in the dark.",
+         "title": "Flight into Isolation",
+         "tone": "Panicked and desperate"
+        }
+       ],
+       "node_id": "ff42d227-97d1-4164-8114-b926b56dd150",
+       "pov": "Emeric Vandel",
+       "secondary_names": [],
+       "summary": "The artificial man opens its eyes and reaches for its maker, driving a terrified Emeric to flee his workshop and abandon his creation.",
+       "threads": [
+        "Emeric's abandonment of the creature"
+       ],
+       "title": "Horror in the Dark"
+      },
+      {
+       "act_index": 1,
+       "characters": [],
+       "children": [
+        {
+         "characters": [],
+         "children": [],
+         "node_id": "64e1c746-92c5-49be-975a-ee31de9ba4c0",
+         "secondary_names": [],
+         "setting": "A remote forest edge near a small cottage",
+         "summary": "The creature discovers a secluded cottage, observing the daily struggles of a impoverished family from the shadows and beginning to comprehend human speech.",
+         "title": "The Hidden Observer",
+         "tone": "Desolate yet curious"
+        },
+        {
+         "characters": [],
+         "children": [],
+         "node_id": "dab7d297-3aa4-4fee-91e9-f85db7888190",
+         "secondary_names": [],
+         "setting": "The windowpane of the rustic cottage at night",
+         "summary": "Through secretive observation of the household's reading lessons, the creature successfully transitions from basic spoken words to literacy.",
+         "title": "Letters in the Dark",
+         "tone": "Fascinated and transformative"
+        }
+       ],
+       "node_id": "2dbc4e0b-5980-4d6b-bcd0-cb04075e41eb",
+       "secondary_names": [],
+       "summary": "Cast out into the wilderness, the creature secretly observes a poor family, teaching itself human speech and reading.",
+       "threads": [
+        "The creature's self-education"
+       ],
+       "title": "Shadows and Letters"
+      },
+      {
+       "act_index": 1,
+       "characters": [
+        "Emeric Vandel",
+        "Soraya",
+        "Fenwick"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Emeric Vandel",
+          "Soraya",
+          "Fenwick"
+         ],
+         "children": [],
+         "node_id": "2d3a196b-da84-4399-81fb-904e40942008",
+         "secondary_names": [],
+         "setting": "A secluded estate ravaged by violence",
+         "summary": "Emeric Vandel discovers the brutalized bodies of Soraya and Fenwick, realizing his abandoned creation has enacted a bloody campaign of total ruin.",
+         "title": "Shattered Bonds",
+         "tone": "Horrific and devastating"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "c15577ba-7619-4c9c-8b57-5a781e6f5116",
+         "secondary_names": [],
+         "setting": "A desolate mountain ledge",
+         "summary": "Emeric Vandel is cornered by his living creation, which demands the construction of a female companion under threat of further slaughter.",
+         "title": "The Monstrous Ultimatum",
+         "tone": "Menacing and tense"
+        }
+       ],
+       "node_id": "16228689-86bd-46d1-86d2-89a2cbdc69b6",
+       "pov": "Emeric Vandel",
+       "secondary_names": [],
+       "summary": "Revolving from wonder into deep rage over human cruelty, the creature slaughters Emeric's loved ones, including Soraya and Fenwick, and corners Emeric to demand a female companion.",
+       "threads": [
+        "The creature's campaign of vengeance",
+        "The demand for a companion"
+       ],
+       "title": "Blood and Demands"
+      },
+      {
+       "act_index": 2,
+       "characters": [
+        "Emeric Vandel"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "7bb0efff-442d-4991-8736-8aa375c49ff2",
+         "secondary_names": [],
+         "setting": "The ruined estate",
+         "summary": "Emeric abandons his destroyed home and commits fully to the hunt, shedding his remaining hesitation as he steps out onto the northern frontier.",
+         "title": "Leaving the Ruins",
+         "tone": "Grim"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "fcdb9c00-0a12-4f23-acbb-8854f870e51b",
+         "secondary_names": [],
+         "setting": "The snowy frontier",
+         "summary": "Emeric discovers unmistakable physical traces of his creation in the snow, confirming the monster's path toward the northern ice fields.",
+         "title": "Following the Tracks",
+         "tone": "Desperate"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "6e857a29-df35-4594-be10-338b5405e18c",
+         "secondary_names": [],
+         "setting": "The ice wastes",
+         "summary": "Emeric pushes his failing body past its limits into the frozen wastes, driven entirely by the necessity of destroying his living mistake.",
+         "title": "Deep into the Glaciers",
+         "tone": "Relentless"
+        }
+       ],
+       "node_id": "81d09943-37f9-4dd1-b890-5eeb819a2b7b",
+       "pov": "Emeric Vandel",
+       "secondary_names": [],
+       "summary": "Refusing to create another monster, Emeric embarks on a desperate, relentless chase across the treacherous ice wastes to hunt down his creation.",
+       "threads": [
+        "The pursuit across the ice"
+       ],
+       "title": "Across the Wasteland"
+      },
+      {
+       "act_index": 2,
+       "characters": [
+        "Rowan Merrow",
+        "Emeric Vandel",
+        "Alina",
+        "Cosima Lorenzi",
+        "Hollis Crane"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Rowan Merrow",
+          "Emeric Vandel",
+          "Alina",
+          "Cosima Lorenzi",
+          "Hollis Crane"
+         ],
+         "children": [],
+         "node_id": "59c97000-dcba-47ce-9161-bf883ef8e8ae",
+         "secondary_names": [],
+         "setting": "The deck of Merrow's ship",
+         "summary": "Rowan Merrow and crew pull a freezing, dying Emeric aboard the exploration ship from an ice floe, shifting the mission from exploration to preservation.",
+         "title": "Rescue on the Ice",
+         "tone": "Somber"
+        },
+        {
+         "characters": [
+          "Rowan Merrow",
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "52672cc6-3f32-4a15-a6bf-9e60ded4d3b9",
+         "secondary_names": [],
+         "setting": "The ship's cabin",
+         "summary": "Emeric confesses his entire sin and pursuit to Merrow, transferring the weight of his horrific legacy to a bewildered witness.",
+         "title": "The Confession",
+         "tone": "Tragic"
+        },
+        {
+         "characters": [
+          "Rowan Merrow",
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "4bdb31b4-0d75-47c6-9baf-7dc7c54924e3",
+         "secondary_names": [],
+         "setting": "The ship's infirmary",
+         "summary": "Emeric dies aboard the ship, leaving Rowan Merrow alone to bear the haunting knowledge of the monster still roaming the ice.",
+         "title": "The Final Breath",
+         "tone": "Hollow"
+        }
+       ],
+       "node_id": "227dc360-5f31-41ff-81c4-61a6e27c95c6",
+       "pov": "Rowan Merrow",
+       "secondary_names": [],
+       "summary": "Polar explorer Rowan Merrow rescues a dying Emeric Vandel from the frozen sea, where Emeric recounts his tragic tale before passing away.",
+       "threads": [
+        "Emeric's final confession",
+        "Merrow's discovery"
+       ],
+       "title": "The Frozen Sea"
+      }
+     ],
+     "outline_digest": "5b417a71a988066c0a4825ce937b195f4e089026fec7bd8b0a14b4113d8fb066",
+     "outline_source": "/home/runner/work/Polyphony/Polyphony/prior-reports/40651268575/eval-report-40651268575/eval-report-frankenstein.json",
+     "replicates_asked": 1,
+     "requests": {
+      "left_today_at_end": 445,
+      "per_chapter": [
+       8,
+       9,
+       0,
+       8,
+       12,
+       12
+      ],
+      "setup": 4
+     },
+     "score": null,
+     "started_at": "2026-12-10T04:03:31+00:00",
+     "stopped": null,
+     "voice_indexed": true
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 37,
+      "purpose": "beat_prose",
+      "tokens": 115065,
+      "usd": 0.0
+     },
+     {
+      "calls": 2,
+      "purpose": "extraction_map",
+      "tokens": 15889,
+      "usd": 0.0
+     },
+     {
+      "calls": 12,
+      "purpose": "plan_beats",
+      "tokens": 14514,
+      "usd": 0.0
+     },
+     {
+      "calls": 1,
+      "purpose": "extraction_reduce",
+      "tokens": 4341,
+      "usd": 0.0
+     },
+     {
+      "calls": 1,
+      "purpose": "extraction_synopsis",
+      "tokens": 845,
+      "usd": 0.0
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.0,
+    "models": {
+     "gemini-3.5-flash-lite": {
+      "left": 445,
+      "per_day": 500
+     },
+     "gemini-3.6-flash": {
+      "left": 20,
+      "per_day": 20
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": null,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 19849346,
+    "tokens_used_24h": 150654,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "48468917767",
+ "schema": 1,
+ "sha": "ecf6243bc135e05584bad1465a0e86e56e33a14a",
+ "tier": "experiment"
+}
