@@ -1,0 +1,154 @@
+{
+ "label": "E4, SPEC-95; exploratory unless the signed pre-registration says otherwise",
+ "new": "56a95493290d1dc014adcfffe735656094fb1175",
+ "old": "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+ "pairs": 18,
+ "books": [
+  "dracula",
+  "frankenstein",
+  "wuthering"
+ ],
+ "P(new>old) sonnet": {
+  "p": 0.4412,
+  "ci": [
+   0.2941,
+   0.5882
+  ],
+  "n": 17,
+  "pairs": 17,
+  "unrated": 0,
+  "forfeits": 0,
+  "both_empty": 1,
+  "excluded": {
+   "quota": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   },
+   "not_attempted": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   }
+  },
+  "per_book": {
+   "dracula": 0.4167,
+   "frankenstein": 0.5,
+   "wuthering": 0.4167
+  },
+  "order_consistent": "6/17"
+ },
+ "P(new>old) free": {
+  "p": null,
+  "ci": null,
+  "n": 0,
+  "pairs": 0,
+  "unrated": 17,
+  "forfeits": 0,
+  "both_empty": 1,
+  "excluded": {
+   "quota": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   },
+   "not_attempted": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   }
+  },
+  "per_book": {},
+  "order_consistent": "0/0"
+ },
+ "P(new>old) panel": {
+  "p": null,
+  "ci": null,
+  "n": 0,
+  "pairs": 0,
+  "unrated": 17,
+  "forfeits": 0,
+  "both_empty": 1,
+  "excluded": {
+   "quota": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   },
+   "not_attempted": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   }
+  },
+  "per_book": {}
+ },
+ "fleiss_kappa sonnet~free": null,
+ "P(new>old) sonnet, by book-day run (sensitivity)": {
+  "p": 0.4412,
+  "ci": [
+   0.4167,
+   0.5
+  ],
+  "n": 3,
+  "pairs": 17,
+  "unrated": 0,
+  "forfeits": 0,
+  "both_empty": 1,
+  "excluded": {
+   "quota": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   },
+   "not_attempted": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   }
+  },
+  "per_book": {
+   "dracula": 0.4167,
+   "frankenstein": 0.5,
+   "wuthering": 0.4167
+  },
+  "order_consistent": "6/17"
+ },
+ "RC sonnet": {
+  "new_mean": 0.7024,
+  "old_mean": 0.7206,
+  "new_minus_old": {
+   "p": -0.0182,
+   "ci": [
+    -0.0682,
+    0.0294
+   ],
+   "n": 17
+  },
+  "trimmed_chapters": 0
+ },
+ "RC free": {
+  "new_mean": null,
+  "old_mean": null,
+  "new_minus_old": {
+   "p": null,
+   "ci": null,
+   "n": 0
+  },
+  "trimmed_chapters": 0
+ },
+ "sonnet_flips": [
+  11,
+  17
+ ],
+ "free_providers": [
+  "groq",
+  "openrouter"
+ ],
+ "words per chapter": {
+  "new": 1824.9,
+  "old": 1800.6
+ },
+ "decision": "undetermined: Sonnet is order-driven on these chapters",
+ "n": "17 pairs (Sonnet-rated plus forfeits) over 17 outline chapters"
+}

@@ -166,3 +166,30 @@ two more. They are consistent enough that the control text may really disagree w
 free models' silence on it was a miss, not a clean bill. Reading the control against the canon is the next step,
 and it is not done here. At about $0.06 a call, routing continuity to the paid model is affordable per chapter;
 the decision is the owner's.
+
+## 2026-12-10 — the free writer on the development books (SPEC-99, second extension)
+
+Run 48581607927 at 0bb9641, the free default writing, Sonnet judging ($0.47). Two passes were asked of every step
+on three books in one run, which exhausted the free tiers part-way: this is an incomplete row, kept because the
+cells that were scored are real.
+
+| step | Dracula | Frankenstein | Wuthering |
+|---|---|---|---|
+| extraction | 0.74, 0.67 | 0.63, 0.82 | not scored |
+| ingestion | 0.69 (one pass) | 0.50, 0.55 | not scored |
+| retrieval | 0.82, 0.82 | 0.81, 0.81 | 0.50, 0.50 |
+| outline | 0.30, 0.45 | 0.23, 0.23 | not scored |
+| continuity | 0.00, 0.00 | 0.00, 0.00 | not scored |
+| prose | 0.32 (one pass) | 0.00 (one pass) | not scored |
+| revise | 0.70 (one pass) | 0.53 (one pass) | not scored |
+| attribution | 0.53, 0.40 | 0.63 (one pass) | not scored |
+
+- Beside the paid rows above at nearby code: extraction and retrieval sit in the same range with either writer;
+  ingestion is lower on Frankenstein (0.50, 0.55 against 0.67 to 0.77) and level on Dracula; outline is 0.23 to 0.45 free against 0.58 to 0.82 paid on the same two books; continuity is 0.00 free
+  against 1.00 paid, as on the holdout; revise and prose are lower on the free writer, on one pass each.
+- The outline difference is the one new reading: the free holdout rows (0.26 to 0.53) looked like a holdout gap
+  beside paid development scores, and the free writer scores as low on development books. The gap follows the
+  writer and not the corpus.
+- No ensemble score, and nothing for Wuthering beyond retrieval. The row is to be re-run one book per run
+  (SPEC-99, Result: the second extension).
+
