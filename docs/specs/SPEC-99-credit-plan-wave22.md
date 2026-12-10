@@ -2,7 +2,7 @@
 **Depends on**: SPEC-95 (E4), SPEC-96 and SPEC-97 (wave 21's chapters and results), SPEC-98 (tiers, P2's judge table, the
 candidate gate). **Directed** by the user on 2026-11-28: "I have a budget of $98 on Claude platform to use by December
 15. Help me create a plan to use that most effectively here". **Status**: wave 22 is analysed (Result, 2026-12-01)
-and the credit push is analysed (Result, 2026-12-10).
+and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension).
 
 ## Why
 E4 found Sonnet preferring wave 17's chapters to wave 18's about 3 times in 10. Wave 21 could not say which wave 18
@@ -372,6 +372,101 @@ with A1 and with A2: 12 new same-code pairs, Sonnet in both orders. Registered: 
 flipped, and for held pairs which run they favour, reported beside the first A/A's 3 held of 17. The two compares
 share A3's chapters and are not independent. A pooled P over all 29 pairs may be reported, labelled as pooled and
 as Dracula-heavy; the first A/A's registered statistic and its pass stand as recorded.
+
+## Result (2026-12-10): the second extension
+
+Fourteen runs, all finished. Analyzer outputs are in `docs/specs/results/credit-push/`.
+
+**The A/A's 17 pairs, judged three times by Sonnet.** The chapters are the first A/A's; only the judging is new.
+
+| Judging | Compare runs | P(A2 over A1) | Held in both orders |
+|---|---|---|---|
+| first (registered A/A) | 48438868558, 48451749264, 48461811142 | 0.41 [0.32, 0.50] | 3 of 17 |
+| second | 48565145619, 48567994385, 48570906859 | 0.47 [0.35, 0.59] | 5 of 17 |
+| third | 48572997477, 48575953363, 48578576098 | 0.44 [0.29, 0.59] | 6 of 17 |
+
+Twelve of the 17 pairs have the same outcome in all three judgings: ten flipped with order every time and two were
+held for A1 every time. The other five:
+
+| Pair | first | second | third |
+|---|---|---|---|
+| Frankenstein 5 | A1 | A1 | flipped |
+| Frankenstein 6 | A1 | A1 | A1 |
+| Wuthering 3 | A1 | A1 | A1 |
+| Dracula 4 | flipped | A2 | A2 |
+| Frankenstein 1 | flipped | A2 | A2 |
+| Dracula 1 | flipped | flipped | A1 |
+| Dracula 6 | flipped | flipped | A1 |
+
+(The first three rows are the pairs held in the first judging; two of them are among the twelve.) Frankenstein's
+third chapter was empty on both sides in every judging and is excluded as before.
+
+*Reading, as registered.* Two of the three first-held pairs are held for the same run in both re-judgings, so the
+held answers are a property of the chapters: two draws of one code can differ enough for this judge to prefer one
+in either order, and the first A/A's lean toward A1 is draw-to-draw variation in the writing. Not registered, and
+reported as observation: the judge's own draw also moves pairs across the held line (five of 17 pairs changed
+outcome between judgings), no pair was ever held for A1 in one judging and A2 in another, and the two pairs held
+for A2 in both re-judgings mean the first judging's "all three held pairs favour A1" was partly the draw of the
+judge. Across the three judgings the held pairs split 10 for A1 and 4 for A2. The free judge was unavailable in
+both re-judgings and rated nothing.
+
+**Third A/A, Dracula (chapters written by run 48557639954, $2.25).** Twelve new same-code pairs, Sonnet in both
+orders.
+
+| Compare | Run | Held | Held for | Flipped | P(A3 over the other) |
+|---|---|---|---|---|---|
+| A3 with A1 | 48560269573 | 3 of 6 | A3, A3, A1 | 3 | 0.58 [0.33, 0.83] |
+| A3 with A2 | 48562974871 | 2 of 6 | A3, A2 | 4 | 0.50 [0.25, 0.75] |
+
+Five of 12 held, beside the first A/A's 3 of 17. The two compares share A3's chapters and are not independent.
+Pooled over all 29 pairs, later-written run over earlier, the rate is 0.47; this is pooled across three compares
+and Dracula-heavy (18 of the 29 pairs), and is not a registered statistic. Mean words per chapter were 1,853 (A3),
+1,843 (A1) and 1,829 (A2). The first A/A's registered statistic and its pass stand as recorded.
+
+**What the two together say.** On same-code chapters this judge holds its answer in both orders for somewhere
+between a fifth and two fifths of pairs, and the held answers point both ways. A held pair is therefore weak
+evidence about code: the preference compare's unit of evidence is the rate over many pairs, and a contrast needs
+to clear the same-code held rate (8 of 29 here, first judgings only) and its two-way split before it is read as an
+effect. The Writer contrast (33 of 33 held, one direction) does; nothing smaller measured so far does.
+
+**Free-writer development row (run 48581607927, release line, $0.47).** Incomplete. The run wrote on the free
+tiers for three hours and forty minutes and exhausted them: Dracula has every step but the ensemble, Frankenstein
+lacks the ensemble and has one pass of several steps, and Wuthering has retrieval only (its other steps timed out
+waiting on the free quota or were refused with the app's quota message). What was scored is in
+`docs/scoreboard.md`; the row has no band for Wuthering and is not a complete free-writer row at the paid row's
+code. Three books at two passes in one run is more than a day's free quota; one book per run is the size that fits.
+
+**The S4 set a second time, as counts.** No answer was scored against the reader's key. 33 items, one order.
+
+| Judge | Same answer in both draws |
+|---|---|
+| Sonnet | 30 of 33 |
+| strict | 32 of 33 |
+
+The two judges agree with each other on 26 items in the first draw and 28 in the second, and all four answer sets
+agree on 25. On the 13 attribution items (81 attributed lines) strict gave the same line-by-line answer both times
+and Sonnet differed on one line.
+
+### Conduct notes
+- **Nine dispatches were rejected before doing anything.** The first attempt passed an `experiment` name to
+  experiment-tier runs dispatched from `main`; the workflow requires such a run to come from its harness tag
+  (SPEC-98 D98-1) and failed each at the guard (runs 48554828090 through 48557450882). Nothing was generated,
+  judged or spent. The name was dropped from the inputs, so these runs are experiment-tier by line and carry no
+  experiment name in their reports.
+- **Two calibration runs show as failed** (48625946329, 48628149782) for the reason recorded above: the `cel` gate
+  expects an outline step. Their answers are complete.
+- **The free-writer run shows as failed** for the quota exhaustion described above.
+- **Spend.** The second extension cost $6.41: experiment $4.91 (the third A/A's chapters $2.25, eight compares
+  $2.66), release $0.47, calibration $1.04. December's ledger stands at about $81.4 of $100: gate $29.87 of $30,
+  experiment $31.80 of $35, release $17.05 of $20, calibration $2.70 of $5. No line was raised and no run reached
+  its ceiling.
+
+### What follows
+1. A same-code held rate is now measured (8 of 29) and belongs in the compare's reading rule: the next wave's
+   pre-registration should state it and require a contrast to exceed it in one direction.
+2. The free-writer development row is still owed, one book per run.
+3. Still open with the owner: routing the continuity check, the control text's three recurring findings, and
+   `EVAL_CLAUDE_LINES`.
 
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;
