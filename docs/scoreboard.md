@@ -85,3 +85,84 @@ What this leaves open, for the user: whether the continuity check should ask for
 quota lasts and fall back to the default after (a check is one call per chunk, and the quota is 20 a day), and a
 grader fix so a finding that quotes the other side of a planted contradiction is credited. Neither is made here.
 
+
+## 2026-12-10 — the paid writer beside the free one (SPEC-99, the credit push)
+
+Claude-written rows: holdout at tag `holdout-v1` (run 48441774785, $6.23), Dracula and Frankenstein at ecf6243 (run
+48453242307, $5.73), Wuthering at 1820a68 (run 48481595504, $3.52). One pass each, Sonnet-judged. The development
+rows ran at later commits of `main` than the tag, so the holdout and development columns are not one code.
+
+| step | holdout-a | holdout-b | Dracula (dev) | Frankenstein (dev) | Wuthering (dev) |
+|---|---|---|---|---|---|
+| extraction (cast F1) | 0.60 | 0.49 | 0.52 | 0.70 | 0.67 |
+| ingestion (voices grounded) | 0.62 | 0.53 | 0.67 | 0.67 | 0.67 |
+| retrieval (voice separation) | 0.53 | 0.50 | 0.82 | 0.81 | 0.50 |
+| outline | 0.48 | 0.50 | 0.68 | 0.77 | 0.74 |
+| continuity (planted errors found) | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
+| prose (one planned chapter) | 0.30 | 0.67 | 0.78 | 0.57 | 0.74 |
+| revise | 0.80 | 0.85 | 0.77 | 0.82 | 0.87 |
+| attribution | step error | step error | 0.43 | 0.70 | 0.70 |
+
+The free writer's holdout row again, two passes (run 48477593489, $1.10), beside the first row's single pass:
+
+| step | holdout-a: 2026-11-28, then two passes | holdout-b: 2026-11-28, then two passes |
+|---|---|---|
+| extraction | 0.56; 0.78, 0.67 | 0.42; 0.49, 0.44 |
+| ingestion | 0.79; 0.53, 0.64 | 0.47; 0.52, 0.61 |
+| retrieval | 0.53; 0.53, 0.53 | 0.50; 0.50, 0.50 |
+| outline | 0.44; 0.43, 0.53 | 0.26; 0.40, 0.32 |
+| continuity | 0.00; 0.00, 0.00 | 0.00; 0.00, 0.00 |
+| prose | 0.00; 0.00, 0.26 | 0.53; 0.22, 0.39 |
+| revise | 0.76; 0.69, 0.69 | 0.80; 0.78, 0.68 |
+
+### What these rows say
+- **Continuity is the model.** The free default finds none of the planted contradictions on the holdout in three
+  passes; Claude finds all of them on all five books, and five of five in each of five passes on `cel` (below).
+- **The retrieval gap is stable and is not a holdout effect.** 0.53 and 0.50 in every draw, with either writer (the
+  step is deterministic given the cast). Wuthering, a development book, scores 0.50 too, so the first row's "the
+  holdout gap is in voice" is better read as two of three development books separating voices well and the other
+  three books not.
+- **The first row's extraction gap on holdout-a was one draw.** Three free draws span 0.56 to 0.78, which covers the
+  development books' range. Holdout-b's 0.42 to 0.49 stays below it.
+- **Outline is where the paid writer and development differ from the holdout**: 0.48 and 0.50 on the holdout against
+  0.68 to 0.77 on development with the same writer. One pass per book; see the bands below before reading it as a
+  gap.
+- **Prose on one chapter is too noisy to rank anything.** Holdout-a's free draws are 0.00, 0.00 and 0.26, and the
+  bands below show the same code moving by 0.3 between passes.
+
+### Noise bands, paid writer, two passes of the same code
+
+| step | Dracula (48472627665) | Wuthering (48504611816) | Frankenstein (48516085877) |
+|---|---|---|---|
+| extraction | 0.64, 0.61 | 0.69, 0.67 | 0.70, 0.61 |
+| ingestion | 0.67, 0.69 | 0.68, 0.65 | 0.77, 0.69 |
+| retrieval | 0.82, 0.82 | 0.50, 0.50 | 0.81, 0.81 |
+| outline | 0.73, 0.78 | 0.68 (one pass) | 0.58, 0.82 |
+| continuity | 1.00, 1.00 | 1.00 (one pass) | 1.00, 1.00 |
+| prose | 0.71, 0.39 | 0.74 (one pass) | 0.17, 0.18 |
+| revise | 0.79, 0.82 | 0.80 (one pass) | 0.83, then starved |
+| attribution | 0.53, 0.60 | 0.70 (one pass) | 0.73 (one pass) |
+
+- With the release rows above, each development book has three paid draws of prose: Dracula 0.78, 0.71, 0.39;
+  Frankenstein 0.57, 0.17, 0.18; Wuthering 0.74, 0.74. Frankenstein's low draws carry the deterministic cast cap (three of four scenes capped
+  in the reported pass), which is not a judged fall in quality. A single-chapter prose score
+  cannot gate a release at this spread; a gate on it needs the cap reported apart from the judged rubrics.
+- Outline moves by up to 0.24 between passes (Frankenstein). The holdout's 0.2 to 0.3 deficit in the paid row is
+  larger than Dracula's band and about the size of Frankenstein's, so it is suggestive only.
+- Extraction, ingestion, revise and attribution hold within about 0.1; retrieval and continuity do not move.
+- The Wuthering and Frankenstein runs ran into their own cost ceilings before the ensemble step, which is why some
+  cells hold one pass and no band has an ensemble score (SPEC-99, Result 2026-12-10, conduct notes).
+
+### Continuity on `cel` with the checker on Claude (run 48486113846, $0.62)
+
+| writer behind the checker | planted errors found, per draw (of 5) | findings on the control |
+|---|---|---|
+| Claude, by dispatch input, at 1820a68 | 5, 5, 5, 5, 5 | 3, 3, 5, 3, 4 |
+
+Every plant is found in every draw, including the object in two places, which neither free model found in 14 draws
+(table of 2026-12-01 above). The control findings are the same three in each draw (two characters placed in rooms
+the canon summary does not put them in, and a timeline faster than the synopsis states) plus, in two draws, one or
+two more. They are consistent enough that the control text may really disagree with the canon summary; if so the
+free models' silence on it was a miss, not a clean bill. Reading the control against the canon is the next step,
+and it is not done here. At about $0.06 a call, routing continuity to the paid model is affordable per chapter;
+the decision is the owner's.

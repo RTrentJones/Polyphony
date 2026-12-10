@@ -1,0 +1,167 @@
+{
+ "label": "E4, SPEC-95; exploratory unless the signed pre-registration says otherwise",
+ "new": "56a95493290d1dc014adcfffe735656094fb1175",
+ "old": "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+ "pairs": 18,
+ "books": [
+  "dracula",
+  "frankenstein",
+  "wuthering"
+ ],
+ "P(new>old) sonnet": {
+  "p": 0.4118,
+  "ci": [
+   0.3235,
+   0.5
+  ],
+  "n": 17,
+  "pairs": 17,
+  "unrated": 0,
+  "forfeits": 0,
+  "both_empty": 1,
+  "excluded": {
+   "quota": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   },
+   "not_attempted": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   }
+  },
+  "per_book": {
+   "dracula": 0.5,
+   "frankenstein": 0.3,
+   "wuthering": 0.4167
+  },
+  "order_consistent": "3/17"
+ },
+ "P(new>old) free": {
+  "p": 0.5,
+  "ci": [
+   0.5,
+   0.5
+  ],
+  "n": 17,
+  "pairs": 17,
+  "unrated": 0,
+  "forfeits": 0,
+  "both_empty": 1,
+  "excluded": {
+   "quota": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   },
+   "not_attempted": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   }
+  },
+  "per_book": {
+   "dracula": 0.5,
+   "frankenstein": 0.5,
+   "wuthering": 0.5
+  },
+  "order_consistent": "0/17"
+ },
+ "P(new>old) panel": {
+  "p": 0.5,
+  "ci": [
+   0.5,
+   0.5
+  ],
+  "n": 17,
+  "pairs": 17,
+  "unrated": 0,
+  "forfeits": 0,
+  "both_empty": 1,
+  "excluded": {
+   "quota": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   },
+   "not_attempted": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   }
+  },
+  "per_book": {
+   "dracula": 0.5,
+   "frankenstein": 0.5,
+   "wuthering": 0.5
+  }
+ },
+ "fleiss_kappa sonnet~free": -0.0968,
+ "P(new>old) sonnet, by book-day run (sensitivity)": {
+  "p": 0.4118,
+  "ci": [
+   0.3,
+   0.5
+  ],
+  "n": 3,
+  "pairs": 17,
+  "unrated": 0,
+  "forfeits": 0,
+  "both_empty": 1,
+  "excluded": {
+   "quota": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   },
+   "not_attempted": {
+    "pairs": 0,
+    "new": 0,
+    "old": 0
+   }
+  },
+  "per_book": {
+   "dracula": 0.5,
+   "frankenstein": 0.3,
+   "wuthering": 0.4167
+  },
+  "order_consistent": "3/17"
+ },
+ "RC sonnet": {
+  "new_mean": 0.6882,
+  "old_mean": 0.7265,
+  "new_minus_old": {
+   "p": -0.0382,
+   "ci": [
+    -0.0794,
+    0.0112
+   ],
+   "n": 17
+  },
+  "trimmed_chapters": 0
+ },
+ "RC free": {
+  "new_mean": null,
+  "old_mean": null,
+  "new_minus_old": {
+   "p": null,
+   "ci": null,
+   "n": 0
+  },
+  "trimmed_chapters": 0
+ },
+ "sonnet_flips": [
+  14,
+  17
+ ],
+ "free_providers": [
+  "groq"
+ ],
+ "words per chapter": {
+  "new": 1824.9,
+  "old": 1800.6
+ },
+ "decision": "undetermined: Sonnet is order-driven on these chapters",
+ "n": "17 pairs (Sonnet-rated plus forfeits) over 17 outline chapters"
+}
