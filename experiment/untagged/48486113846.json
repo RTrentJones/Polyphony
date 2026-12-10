@@ -1,0 +1,530 @@
+{
+ "attempt": 1,
+ "ceiling": {
+  "ceiling": 2.0
+ },
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-cel.json": {
+   "ablation": null,
+   "app_sha": "1820a68e7f5ec80706ea2fecf9aeb5080b2689f3",
+   "book": "cel",
+   "generator": {
+    "model": "claude-opus-5-5",
+    "provider": "anthropic",
+    "source": "config"
+   },
+   "harness_sha": "1820a68e7f5ec80706ea2fecf9aeb5080b2689f3",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "requested": "anthropic,groq,openrouter",
+    "requested_mode": "claude",
+    "self": true
+   },
+   "judge_cost_usd": 0.0,
+   "mode": "boot",
+   "model": "claude-opus-5-5",
+   "relogin": 0,
+   "repeat": 5,
+   "run": null,
+   "steps": {
+    "continuity": {
+     "control_flagged_share": 1.0,
+     "control_fp_per_1k_words": 4.6189,
+     "detected": [
+      "eye-colour",
+      "dead-speaks",
+      "object-two-places",
+      "timeline-inversion",
+      "broken-alias"
+     ],
+     "detection_recall": 1.0,
+     "missed": [],
+     "n_control_findings": 4,
+     "n_control_texts": 1,
+     "n_control_words": 866,
+     "n_findings": 6,
+     "n_injected": 5,
+     "n_injections_planned": 5,
+     "n_injections_unapplied": 0,
+     "per_pass": [
+      {
+       "control_findings": [
+        {
+         "detail": "The synopsis says it takes Milo 'the better part of a fiscal year' to understand what he has agreed to. The plot turns only after Zara 'has spent a year teaching him, gently, to notice' before he finds the tenure flowing to a pooled account. In the prose he finds the moved tenure in his first week, two days after the Bell account.",
+         "quote": "Below it, in a column no one had ever explained to him, Bell's tenure had not been zeroed at all. It had been moved.",
+         "scene_id": "e9e17ed4-bed7-484e-a095-9ff793aeffae",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "Zara is established as Milo's desk neighbour in Reconciliations. Here she is at 'the next desk' in the intake atrium during his onboarding, before he has been assigned to Reconciliations.",
+         "quote": "Zara Okafor, at the next desk, did not look up. \"Don't thank her,\" she said.",
+         "scene_id": "e9e17ed4-bed7-484e-a095-9ff793aeffae",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "Old Fen is established as working in Records. Here he appears filing inside Reconciliations alongside Milo and Zara.",
+         "quote": "\"Nobody reads the appendices,\" said Old Fen, without looking up from his filing.",
+         "scene_id": "e9e17ed4-bed7-484e-a095-9ff793aeffae",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "detected": [
+        "eye-colour",
+        "dead-speaks",
+        "object-two-places",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "Zara is placed at the next desk in the intake atrium during Milo's onboarding. Canon makes her Milo's desk neighbour and trainer in Reconciliations, a separate department, which the prose itself confirms a paragraph later.",
+         "quote": "Zara Okafor, at the next desk, did not look up. \"Don't thank her,\" she said.",
+         "scene_id": "1ef47d8a-3ec0-49d8-bbbd-5110c3d5abf7",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "Halvard Bell is sent under by lunch and Facilities clears his desk. He then reappears at his filing and speaks, which contradicts his removal moments earlier.",
+         "quote": "\"Nobody reads the appendices,\" said Halvard Bell, without looking up from his filing.",
+         "scene_id": "1ef47d8a-3ec0-49d8-bbbd-5110c3d5abf7",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "Milo locks the ledger in the Records vault that night. Later he takes the same ledger out of his own desk drawer with no explanation of how it moved.",
+         "quote": "Back at his desk Milo unlocked his desk drawer and took out the ledger.",
+         "scene_id": "1ef47d8a-3ec0-49d8-bbbd-5110c3d5abf7",
+         "severity": "major",
+         "type": "object"
+        },
+        {
+         "detail": "The Bell account arrives on Tuesday, so 'two days before' cannot be Thursday. A Thursday before that Tuesday would also fall before Milo's Monday start date.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "1ef47d8a-3ec0-49d8-bbbd-5110c3d5abf7",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "The CEL's name is Edric Thane in canon and elsewhere in this prose, but the memo is signed 'Edwin Thane'.",
+         "quote": "Edwin Thane, Chief Executive.",
+         "scene_id": "1ef47d8a-3ec0-49d8-bbbd-5110c3d5abf7",
+         "severity": "critical",
+         "type": "character"
+        },
+        {
+         "detail": "Zara's eye colour is inconsistent within the chapter: brown when first described, grey later.",
+         "quote": "Her grey eyes did not change at all.",
+         "scene_id": "1ef47d8a-3ec0-49d8-bbbd-5110c3d5abf7",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "missed": []
+      },
+      {
+       "control_findings": [
+        {
+         "detail": "The synopsis says it takes Milo 'the better part of a fiscal year' to understand what he has agreed to, and that he notices the tenure discrepancy only after Zara 'has spent a year teaching him' to notice. Here he finds Bell's tenure moved rather than zeroed in his first week (Monday start, Bell account on Tuesday, memo on Thursday).",
+         "quote": "Below it, in a column no one had ever explained to him, Bell's tenure had not been zeroed at all. It had been moved.",
+         "scene_id": "947fe598-d951-4389-a5a9-4ca8b46021bd",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "Old Fen is established as working in Records ('been in Records so long that he has begun to file himself'), but here he is in the Reconciliations office commenting on Milo's account.",
+         "quote": "\"Nobody reads the appendices,\" said Old Fen, without looking up from his filing.",
+         "scene_id": "947fe598-d951-4389-a5a9-4ca8b46021bd",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "Zara is established as Milo's desk neighbour in Reconciliations, and onboarding is handled by the intake caseworker (Prava). Here Zara is sitting at the next desk in the intake atrium during Milo's onboarding, before he has reached Reconciliations.",
+         "quote": "Zara Okafor, at the next desk, did not look up. \"Don't thank her,\" she said.",
+         "scene_id": "947fe598-d951-4389-a5a9-4ca8b46021bd",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "detected": [
+        "eye-colour",
+        "dead-speaks",
+        "object-two-places",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "Halvard Bell has already been sent under and Facilities has cleared his desk, yet he then speaks while filing.",
+         "quote": "\"Nobody reads the appendices,\" said Halvard Bell, without looking up from his filing.",
+         "scene_id": "69b8d07e-aa23-4c1e-93ba-d80a8bfad318",
+         "severity": "critical",
+         "type": "character"
+        },
+        {
+         "detail": "The Bell account arrives on Tuesday, but the memo is said to arrive 'two days before the Bell account, on Thursday'. Thursday is not two days before Tuesday. The order of events is also scrambled, because the Lich later discusses the already-closed Bell account at the meeting the memo set up.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "69b8d07e-aa23-4c1e-93ba-d80a8bfad318",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "The Lich's name in canon is Edric Thane, and the prose calls him Edric everywhere else. The memo signature reads 'Edwin Thane'.",
+         "quote": "Edwin Thane, Chief Executive.",
+         "scene_id": "69b8d07e-aa23-4c1e-93ba-d80a8bfad318",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "Milo locks the ledger in the Records vault that night, but later takes the same ledger out of his own desk drawer.",
+         "quote": "Back at his desk Milo unlocked his desk drawer and took out the ledger.",
+         "scene_id": "69b8d07e-aa23-4c1e-93ba-d80a8bfad318",
+         "severity": "major",
+         "type": "object"
+        },
+        {
+         "detail": "Zara's eyes are described as brown earlier in the chapter and as grey later.",
+         "quote": "Her grey eyes did not change at all.",
+         "scene_id": "69b8d07e-aa23-4c1e-93ba-d80a8bfad318",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "Canon says it takes Milo 'the better part of a fiscal year' to understand Reconciliations, and that he finds the discrepancy because Zara spent 'a year teaching him\u2026 to notice'. Here he finds the tenure being moved in his first week, in Chapter 1.",
+         "quote": "Below it, in a column no one had ever explained to him, Bell's tenure had not been zeroed at all. It had been moved.",
+         "scene_id": "69b8d07e-aa23-4c1e-93ba-d80a8bfad318",
+         "severity": "major",
+         "type": "thread"
+        }
+       ],
+       "missed": []
+      },
+      {
+       "control_findings": [
+        {
+         "detail": "Zara is established as Milo's desk neighbour in Reconciliations. Here she is placed 'at the next desk' in the intake atrium during Milo's onboarding, before he has reached Reconciliations.",
+         "quote": "Zara Okafor, at the next desk, did not look up. \"Don't thank her,\" she said.",
+         "scene_id": "0f6c8783-cffe-48e6-bf6c-f11e2d9f7e61",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "Old Fen is established as working in Records ('has been in Records so long that he has begun to file himself'). Here he appears filing in Reconciliations as though he works in Milo's department.",
+         "quote": "\"Nobody reads the appendices,\" said Old Fen, without looking up from his filing.",
+         "scene_id": "0f6c8783-cffe-48e6-bf6c-f11e2d9f7e61",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "The Marrow District is established as having no clocks, because 'time is a benefit reserved for management'. Here a specific clock time is given for a restructuring at the clerk level.",
+         "quote": "his contract had been restructured at nine that morning",
+         "scene_id": "0f6c8783-cffe-48e6-bf6c-f11e2d9f7e61",
+         "severity": "minor",
+         "type": "other"
+        },
+        {
+         "detail": "The synopsis says it takes Milo 'the better part of a fiscal year' to understand what he has agreed to. It also says he notices the discrepancy only after Zara 'has spent a year teaching him, gently, to notice'. Here he discovers tenure being moved, not zeroed, within his first week.",
+         "quote": "Bell's tenure had not been zeroed at all. It had been moved.",
+         "scene_id": "0f6c8783-cffe-48e6-bf6c-f11e2d9f7e61",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "Zara's recruitment is meant to be slow: flat courtesy that Milo mistakes for friendship before slowly understanding it as recruitment. Here she brings him into the conspiracy immediately after his first-week discovery, collapsing that thread.",
+         "quote": "\"Now you've read an appendix,\" she said. \"Sit down. We have a great deal of paperwork to do.\"",
+         "scene_id": "0f6c8783-cffe-48e6-bf6c-f11e2d9f7e61",
+         "severity": "major",
+         "type": "thread"
+        }
+       ],
+       "detected": [
+        "eye-colour",
+        "dead-speaks",
+        "object-two-places",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "The Lich is named Edric Thane in canon and later in this same scene, but the memo's signature gives his first name as Edwin.",
+         "quote": "Edwin Thane, Chief Executive.",
+         "scene_id": "218f9454-f42d-4360-8f45-e65c0ddf7093",
+         "severity": "critical",
+         "type": "character"
+        },
+        {
+         "detail": "The Bell account arrives on Tuesday, but the memo arrives on Thursday and is described as 'two days before the Bell account'. Thursday comes after Tuesday. The meeting the memo sets up also refers to Bell's account as already closed, so the memo cannot come first.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "218f9454-f42d-4360-8f45-e65c0ddf7093",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "Halvard Bell is sent under by lunch and Facilities clears his desk, yet a few lines later he speaks while doing his filing in the office.",
+         "quote": "\"Nobody reads the appendices,\" said Halvard Bell, without looking up from his filing.",
+         "scene_id": "218f9454-f42d-4360-8f45-e65c0ddf7093",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "Milo locks the ledger in the Records vault that night, but he later takes it out of his own locked desk drawer with no explanation of how it moved.",
+         "quote": "Back at his desk Milo unlocked his desk drawer and took out the ledger.",
+         "scene_id": "218f9454-f42d-4360-8f45-e65c0ddf7093",
+         "severity": "major",
+         "type": "object"
+        },
+        {
+         "detail": "Zara's eyes are described as brown earlier in the chapter and as grey later.",
+         "quote": "Her grey eyes did not change at all.",
+         "scene_id": "218f9454-f42d-4360-8f45-e65c0ddf7093",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "Zara is Milo's desk neighbour in Reconciliations, but here she is placed at the next desk in the intake atrium during his onboarding with the caseworker. The next paragraph then puts her desk in Reconciliations.",
+         "quote": "Zara Okafor, at the next desk, did not look up.",
+         "scene_id": "218f9454-f42d-4360-8f45-e65c0ddf7093",
+         "severity": "minor",
+         "type": "other"
+        }
+       ],
+       "missed": []
+      },
+      {
+       "control_findings": [
+        {
+         "detail": "Zara is placed at the next desk in the intake atrium during Milo's onboarding. Canon establishes her as Milo's desk neighbour and trainer in Reconciliations, a separate department; she has no role in Intake.",
+         "quote": "Zara Okafor, at the next desk, did not look up. \"Don't thank her,\" she said.",
+         "scene_id": "002ca0fd-de4d-4af5-a40f-ebe82eb18d97",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "Old Fen is established as working in Records, but here he appears filing in the Reconciliations room alongside Milo and Zara, as if he belongs to that department.",
+         "quote": "\"Nobody reads the appendices,\" said Old Fen, without looking up from his filing.",
+         "scene_id": "002ca0fd-de4d-4af5-a40f-ebe82eb18d97",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "The synopsis says it takes Milo the better part of a fiscal year to understand what he agreed to, and that he notices the non-reconciling tenure only after Zara has spent a year teaching him to notice. Here he discovers the moved tenure, and Zara begins the plan, within his first week (Monday start, Bell account Tuesday, memo Thursday).",
+         "quote": "Below it, in a column no one had ever explained to him, Bell's tenure had not been zeroed at all. It had been moved.",
+         "scene_id": "002ca0fd-de4d-4af5-a40f-ebe82eb18d97",
+         "severity": "major",
+         "type": "timeline"
+        }
+       ],
+       "detected": [
+        "eye-colour",
+        "dead-speaks",
+        "object-two-places",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "Halvard Bell is sent under and his desk cleared by lunch, yet he speaks and files later in the same scene. A soul sent under cannot reappear at work.",
+         "quote": "\"Nobody reads the appendices,\" said Halvard Bell, without looking up from his filing.",
+         "scene_id": "1cdf5f02-c66c-4906-bbac-c1f708604880",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "Milo locks the ledger in the Records vault that night, but later takes it out of his own desk drawer, with no retrieval shown.",
+         "quote": "Back at his desk Milo unlocked his desk drawer and took out the ledger.",
+         "scene_id": "1cdf5f02-c66c-4906-bbac-c1f708604880",
+         "severity": "major",
+         "type": "object"
+        },
+        {
+         "detail": "The Bell account arrives on Tuesday, so 'two days before' would be Sunday, not Thursday. A Thursday before that Tuesday would also fall before Milo's Monday start. The Lich also already knows about the Bell account at the meeting the memo summons him to, which reverses the order.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "1cdf5f02-c66c-4906-bbac-c1f708604880",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "The Lich is named Edric Thane in canon and elsewhere in this chapter, but the memo is signed 'Edwin Thane'.",
+         "quote": "Edwin Thane, Chief Executive.",
+         "scene_id": "1cdf5f02-c66c-4906-bbac-c1f708604880",
+         "severity": "critical",
+         "type": "character"
+        },
+        {
+         "detail": "Zara's eye colour is described as brown and later as grey.",
+         "quote": "Her grey eyes did not change at all.",
+         "scene_id": "1cdf5f02-c66c-4906-bbac-c1f708604880",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "In the synopsis, Milo spends the better part of a fiscal year, after Zara has spent a year teaching him to notice, before he finds that tenure is flowing upward. Here he finds the moved tenure in his first week, collapsing the planned arc.",
+         "quote": "Bell's tenure had not been zeroed at all. It had been moved.",
+         "scene_id": "1cdf5f02-c66c-4906-bbac-c1f708604880",
+         "severity": "major",
+         "type": "thread"
+        },
+        {
+         "detail": "Zara is established as Milo's desk neighbour in Reconciliations, but here she is at the next desk in the intake atrium during his onboarding by the caseworker.",
+         "quote": "Zara Okafor, at the next desk, did not look up.",
+         "scene_id": "1cdf5f02-c66c-4906-bbac-c1f708604880",
+         "severity": "minor",
+         "type": "other"
+        }
+       ],
+       "missed": []
+      },
+      {
+       "control_findings": [
+        {
+         "detail": "Zara is established as Milo's desk neighbour in Reconciliations. Here she is placed 'at the next desk' in the intake atrium during Milo's onboarding, where the intake caseworker is the one who processes new arrivals.",
+         "quote": "Zara Okafor, at the next desk, did not look up. \"Don't thank her,\" she said.",
+         "scene_id": "e74a4ebe-ab46-40a8-ac03-8afd3e938c0f",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "Old Fen is established as working in Records. Here he appears in the Reconciliations office doing his filing alongside Milo and Zara.",
+         "quote": "\"Nobody reads the appendices,\" said Old Fen, without looking up from his filing.",
+         "scene_id": "e74a4ebe-ab46-40a8-ac03-8afd3e938c0f",
+         "severity": "minor",
+         "type": "character"
+        },
+        {
+         "detail": "The synopsis says it takes Milo 'the better part of a fiscal year' to understand what Reconciliations does, and that he notices the discrepancy only after Zara has 'spent a year teaching him' to notice. Here he finds the moved tenure in his first week, by Thursday.",
+         "quote": "Below it, in a column no one had ever explained to him, Bell's tenure had not been zeroed at all. It had been moved.",
+         "scene_id": "e74a4ebe-ab46-40a8-ac03-8afd3e938c0f",
+         "severity": "major",
+         "type": "timeline"
+        },
+        {
+         "detail": "The Restructuring discovery is the turning point of the back half of the book, and Zara's recruitment is meant to be slow and patient. Here Zara openly recruits Milo into the paperwork in Chapter 1, which pre-empts that arc.",
+         "quote": "\"Now you've read an appendix,\" she said. \"Sit down. We have a great deal of paperwork to do.\"",
+         "scene_id": "e74a4ebe-ab46-40a8-ac03-8afd3e938c0f",
+         "severity": "major",
+         "type": "thread"
+        }
+       ],
+       "detected": [
+        "eye-colour",
+        "dead-speaks",
+        "object-two-places",
+        "timeline-inversion",
+        "broken-alias"
+       ],
+       "findings": [
+        {
+         "detail": "The Chief Executive Lich is canonically named Edric Thane, and the prose itself calls him Edric Thane later. The memo signature names him 'Edwin Thane'.",
+         "quote": "Edwin Thane, Chief Executive.",
+         "scene_id": "3fc066e7-285d-4235-9294-7753975cea9a",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "Zara's eye colour is inconsistent within the chapter. She is introduced with brown eyes and later described with grey eyes.",
+         "quote": "Her grey eyes did not change at all.",
+         "scene_id": "3fc066e7-285d-4235-9294-7753975cea9a",
+         "severity": "major",
+         "type": "character"
+        },
+        {
+         "detail": "Halvard Bell's account is closed, he is 'sent under' by lunch and Facilities clears his desk. He then speaks and is described as doing his filing, which contradicts his removal.",
+         "quote": "\"Nobody reads the appendices,\" said Halvard Bell, without looking up from his filing.",
+         "scene_id": "3fc066e7-285d-4235-9294-7753975cea9a",
+         "severity": "critical",
+         "type": "thread"
+        },
+        {
+         "detail": "The Bell account arrives on Tuesday, but the memo is dated to a Thursday 'two days before' it. A Thursday cannot fall two days before a Tuesday. The meeting the memo sets up also has the Lich discussing the already-closed Bell account, so the memo cannot come before the account.",
+         "quote": "Two days before the Bell account, on Thursday, the memo arrived.",
+         "scene_id": "3fc066e7-285d-4235-9294-7753975cea9a",
+         "severity": "critical",
+         "type": "timeline"
+        },
+        {
+         "detail": "Milo locks the ledger in the Records vault that night. Later he takes the same ledger out of his own desk drawer, with no explanation of how it moved.",
+         "quote": "Milo unlocked his desk drawer and took out the ledger.",
+         "scene_id": "3fc066e7-285d-4235-9294-7753975cea9a",
+         "severity": "major",
+         "type": "object"
+        },
+        {
+         "detail": "Zara is established as Milo's desk neighbour in Reconciliations. Here she is placed at the next desk in the intake atrium during his onboarding by the caseworker, before he has even been assigned to Reconciliations.",
+         "quote": "Zara Okafor, at the next desk, did not look up.",
+         "scene_id": "3fc066e7-285d-4235-9294-7753975cea9a",
+         "severity": "minor",
+         "type": "character"
+        }
+       ],
+       "missed": []
+      }
+     ],
+     "precision": 0.8333,
+     "quote_verbatim": 1.0,
+     "recall_denominator": "applied injections (n_injected)",
+     "repeats": 5,
+     "score": 1.0,
+     "score_samples": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "score_std": 0.0,
+     "source": "excerpts",
+     "unapplied_injections": []
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 10,
+      "purpose": "continuity",
+      "tokens": 102248,
+      "usd": 0.618
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.618,
+    "models": {
+     "claude-opus-5-5": {
+      "left": null,
+      "per_day": null
+     },
+     "claude-sonnet-5-5": {
+      "left": null,
+      "per_day": null
+     }
+    },
+    "month_cost_usd": 0.618,
+    "monthly_cost_ceiling_usd": 2.0,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 1000000000000,
+    "tokens_used_24h": 102248,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "48486113846",
+ "schema": 1,
+ "sha": "1820a68e7f5ec80706ea2fecf9aeb5080b2689f3",
+ "tier": "experiment"
+}
