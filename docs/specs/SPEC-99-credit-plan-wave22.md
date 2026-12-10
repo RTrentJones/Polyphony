@@ -487,10 +487,13 @@ from the frozen outline at 9c8a91a as a label ("A3"; same code) and compared wit
 orders. Registered: the count of pairs held and flipped and, for held pairs, which run they favour. A chapter empty
 on either side is excluded or forfeited by the analyzer's existing rule and reported as such (Frankenstein's third
 chapter was empty in both earlier draws). Also reported: the same-code held rate over first judgings pooled across
-the first A/A, Dracula's third and this one, labelled as pooled and as sharing chapters between compares. Stated
-before the runs: the second extension's 8 of 29 is the reference, and this run is read as agreeing with it if the
-pooled rate stays between a fifth and two fifths; outside that, the held rate is reported as book-dependent and no
-single figure is carried into a later pre-registration. The first A/A's registered statistic and pass stand.
+the first A/A, Dracula's third and this one, labelled as pooled and as sharing chapters between compares. The pooled
+rate is descriptive. Stated before the runs: the second extension's 8 of 29 is the reference, and the rule is
+applied to this run's pairs alone. The run agrees with the reference if its held count lies in the central 90
+percent of a binomial at 8/29 for the number of rated pairs: 1 to 5 of 10, 1 to 6 of 11 or of 12. Outside that,
+the held rate is reported as book-dependent and no single figure is carried into a later pre-registration. At
+this size the rule can only reject a large difference (no held pair, or more than half held), and agreement is
+reported as "not shown to differ", not as a confirmed rate. The first A/A's registered statistic and pass stand.
 
 **The rest is descriptive**: the free row goes into `docs/scoreboard.md` beside the incomplete one, run one book at
 a time after the free tiers' daily reset and repeated on a later day for any book the quota starves again; the
