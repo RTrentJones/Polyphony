@@ -1,0 +1,2624 @@
+{
+ "attempt": 1,
+ "ceiling": {
+  "ceiling": 3.0
+ },
+ "done": true,
+ "experiment": "",
+ "ref": "refs/tags/holdout-v1",
+ "reports": {
+  "eval-report-holdout-a.json": {
+   "ablation": null,
+   "app_sha": "570e4df3f7831dcfe39d73b6b2ed206659f06b81",
+   "book": "holdout-a",
+   "generator": {
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "570e4df3f7831dcfe39d73b6b2ed206659f06b81",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "requested": "anthropic,groq,openrouter",
+    "requested_mode": "claude",
+    "self": false
+   },
+   "judge_cost_usd": 0.50388,
+   "mode": "boot",
+   "model": "gemini-3.5-flash-lite",
+   "relogin": 0,
+   "repeat": 2,
+   "run": null,
+   "steps": {
+    "attribution": {
+     "error": "KeyError: 'voice_situation'"
+    },
+    "continuity": {
+     "control_flagged_share": 0.0,
+     "control_fp_per_1k_words": 0.0,
+     "detected": [],
+     "detection_recall": 0.0,
+     "missed": [
+      "hour-flip",
+      "dress-flip"
+     ],
+     "n_control_findings": 0,
+     "n_control_texts": 1,
+     "n_control_words": 2221,
+     "n_findings": 0,
+     "n_injected": 2,
+     "n_injections_planned": 2,
+     "n_injections_unapplied": 0,
+     "precision": null,
+     "quote_verbatim": null,
+     "recall_denominator": "applied injections (n_injected)",
+     "repeats": 2,
+     "score": 0.0,
+     "score_samples": [
+      0.0,
+      0.0
+     ],
+     "score_std": 0.0,
+     "source": "corpus",
+     "unapplied_injections": []
+    },
+    "ensemble": {
+     "reason": "the tier ran ensemble as prose (set LLM_TIER=paid)",
+     "skipped": true
+    },
+    "extraction": {
+     "canonical_names_ok": null,
+     "commit_faithful": true,
+     "f1": 0.6667,
+     "f1_selected": 0.8421,
+     "missed": [
+      "Lionel Wendover"
+     ],
+     "precision": 0.5333,
+     "precision_selected": 0.8,
+     "predicted": [
+      "Harriet Lisle",
+      "Sir Roderick Ashby",
+      "Edwin Calloway",
+      "Mr. Hollins",
+      "Count Morandi",
+      "Gaspard",
+      "Mr. Wendover",
+      "Bessie",
+      "Ellen Pryor",
+      "Mr. and Mrs. Gerald Wendover",
+      "Beatrice Wendover",
+      "Mr. Tansley",
+      "Mrs. Danby",
+      "Bella",
+      "Sir Roderick Ashby\u2019s solicitor"
+     ],
+     "principal_fields": "2/3",
+     "principal_fields_missing": {
+      "Edwin Calloway": [
+       "voice_characteristics"
+      ]
+     },
+     "principal_fields_rate": 0.6667,
+     "principal_mentions": {
+      "Clara Wendover": 139,
+      "Edwin Calloway": 25,
+      "Harriet Lisle": 139
+     },
+     "principal_mentions_min": 25,
+     "recall": 0.8889,
+     "recall_selected": 0.8889,
+     "repeats": 2,
+     "score": 0.7246,
+     "score_samples": [
+      0.7826,
+      0.6667
+     ],
+     "score_std": 0.058,
+     "secondary_found": [],
+     "selected": [
+      "Harriet Lisle",
+      "Sir Roderick Ashby",
+      "Edwin Calloway",
+      "Mr. Hollins",
+      "Count Morandi",
+      "Gaspard",
+      "Mr. Wendover",
+      "Bessie",
+      "Ellen Pryor",
+      "Mr. and Mrs. Gerald Wendover"
+     ],
+     "spurious": [
+      "Bessie",
+      "Mr. and Mrs. Gerald Wendover",
+      "Beatrice Wendover",
+      "Mr. Tansley",
+      "Mrs. Danby",
+      "Bella",
+      "Sir Roderick Ashby\u2019s solicitor"
+     ],
+     "true_positives": [
+      "Edwin Calloway",
+      "Harriet Lisle",
+      "Clara Wendover",
+      "Roderick Ashby",
+      "Count Morandi",
+      "Matthew Hollins",
+      "Ellen Pryor",
+      "Gaspard"
+     ],
+     "windows": 3
+    },
+    "ingestion": {
+     "avg_chunks": 14.36,
+     "detail": [
+      {
+       "chunks": 18,
+       "name": "Beatrice Wendover"
+      },
+      {
+       "chunks": 0,
+       "name": "Bella"
+      },
+      {
+       "chunks": 12,
+       "name": "Bessie"
+      },
+      {
+       "chunks": 9,
+       "name": "Count Morandi"
+      },
+      {
+       "chunks": 8,
+       "name": "Edwin Calloway"
+      },
+      {
+       "chunks": 1,
+       "name": "Ellen Pryor"
+      },
+      {
+       "chunks": 22,
+       "name": "Gaspard"
+      },
+      {
+       "chunks": 2,
+       "name": "Gerald"
+      },
+      {
+       "chunks": 67,
+       "name": "Harriet Lisle"
+      },
+      {
+       "chunks": 26,
+       "name": "Lady Ashby"
+      },
+      {
+       "chunks": 3,
+       "name": "Mr. Hollins"
+      },
+      {
+       "chunks": 0,
+       "name": "Mrs. Danby"
+      },
+      {
+       "chunks": 1,
+       "name": "Mr. Tansley"
+      },
+      {
+       "chunks": 32,
+       "name": "Sir Roderick Ashby"
+      }
+     ],
+     "grounded": 9,
+     "n_characters": 14,
+     "repeats": 2,
+     "score": 0.5861,
+     "score_samples": [
+      0.5294,
+      0.6429
+     ],
+     "score_std": 0.0568
+    },
+    "outline": {
+     "app_warnings": [],
+     "chapters_target": 6,
+     "deterministic_failures": {},
+     "judge": 0.7067,
+     "judge_explanation": "R1: Every principal the plan names (Edwin, Clara, Harriet, Lionel, Hollins, Roderick, Morandi, Ellen) appears where the plan places them, with exact names and no invented characters, and actions are mostly canon-consistent; minor flaws are that Gaspard from the canon cast never appears, and Ellen's 'des | R6: The outline stays faithful to the premise, hits the requested six chapters, and each act turn is realised (Edwin leaves; Harriet frees Clara; Morandi's confession and restoration), but several chapter summaries are static or compressed \u2014 ch. 3 is mostly recorded observation, the Ch. 4 asylum rescue  | R3: All six planned chapters are realised in order, but the text moves some details across chapter boundaries (Edwin's return to England appears in Ch. 4 rather than Ch. 5, and the Count's death abroad is not shown), and it adds unplanned elements (a lantern, Harriet breaching the asylum, a wedding at T",
+     "n_nodes": 6,
+     "outline_names_synopsis_secondaries": null,
+     "outline_secondaries_named": [],
+     "outline_source_conflicts": [],
+     "people_mismatches": [],
+     "plan_status": "ready",
+     "premise_edited": false,
+     "repeats": 2,
+     "rubrics": {
+      "R1": {
+       "explanation": "Every principal the plan names (Edwin, Clara, Harriet, Lionel, Hollins, Roderick, Morandi, Ellen) appears where the plan places them, with exact names and no invented characters, and actions are mostly canon-consistent; minor flaws are that Gaspard from the canon cast never appears, and Ellen's 'des",
+       "score": 0.8
+      },
+      "R3": {
+       "explanation": "All six planned chapters are realised in order, but the text moves some details across chapter boundaries (Edwin's return to England appears in Ch. 4 rather than Ch. 5, and the Count's death abroad is not shown), and it adds unplanned elements (a lantern, Harriet breaching the asylum, a wedding at T",
+       "score": 0.6
+      },
+      "R6": {
+       "explanation": "The outline stays faithful to the premise, hits the requested six chapters, and each act turn is realised (Edwin leaves; Harriet frees Clara; Morandi's confession and restoration), but several chapter summaries are static or compressed \u2014 ch. 3 is mostly recorded observation, the Ch. 4 asylum rescue ",
+       "score": 0.72
+      }
+     },
+     "score": 0.48,
+     "score_samples": [
+      0.432,
+      0.528
+     ],
+     "score_std": 0.048,
+     "source": null,
+     "structural_ok": true,
+     "title_reuse": [],
+     "unknown_canon": [],
+     "unknown_rate_canon": 0.0,
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     }
+    },
+    "prose": {
+     "beat_seam_max_overlap": 0,
+     "book": {
+      "narrator_sampled": "Edwin Calloway",
+      "narrator_samples": 3,
+      "rc": 0.56,
+      "rc_explanation": "It reads as one chapter with a clear morning transition, a consistent first-person past narrator, and the planned change landing in the Clara reveal; but small continuity slips (a blue silk dress becomes a \"blue cloak\", she gripped his sleeve yet he \"held her trembling hand\", \"London fog\" for a turn",
+      "rc_scored_passes": 2,
+      "rc_trimmed_passes": 0,
+      "rn_eligible_total": 4,
+      "rn_mean": 0.53,
+      "rn_scored_total": 4,
+      "unscored": {
+       "claimed_empty": 0,
+       "items": 0,
+       "rubrics": 0,
+       "unavailable": 0,
+       "unparseable": 0
+      }
+     },
+     "cast_from_beat": 1.0,
+     "cast_named": 1.0,
+     "chapter": "The Fugitive of the Night Road",
+     "deferred": 0,
+     "estimate_over_actual": 2.0396,
+     "judge_explanation": "scene 1 R1: Only Edwin and Ellen appear, both behaving per canon and plan (the woman in blue, an asylum fugitive pursued by men), with no invented principals; the only slight deductions are that Ellen is unnamed (naturally) and one line of her dialogue is a bit off in tone. | scene 1 R3: All three beats occur in order (the approach and panting, the blue-clad woman's warnings, the pursuit and her flight), but Edwin's attempt to calm her is slightly shown, and the lantern light and his lingering aftermath are minor additions with no major unplanned events. | scene 1 R4: The first-person past-tense POV is consistent and the suspenseful, Victorian-pastiche tone is well sustained with concrete sensory detail, but there are small slips: the awkward phrase 'scraped from raw throat-lining', repeated 'silence' and 'desperate' wording, 'gray'/'grey' inconsistency, the Amer | scene 1 R5: The scene keeps to the canon (Edwin walking to London after midnight, a terrified woman in blue fleeing an asylum, pursuers, her flight), but his musing on lodgings and quills for 'the coming week' sits slightly oddly with the Thornholm post he takes up the next day, which is one minor tension. | scene 1 R2: not applicable: under two cast speakers with voice samples have attributed lines | scene 2 R1: All four planned principals appear with exact names and behave consistently with canon (reclusive, hypochondriac Lionel; elder Harriet, younger Clara), with only a minor functional unnamed servant, though Lionel's calling both girls his 'nieces' is a slight stretch of the half-sister relationship. | scene 2 R2: The lines are attributable mainly from content cues (who is addressed, who is the employer), not voice: Wendover's caps emphasis, parentheticals, exclamations and self-pitying whimsy are absent, Edwin's long periodic cadence is missing, line 5 is ambiguous and contains '[name]' placeholders, and all | scene 2 R3: All three planned beats occur in order with their stated changes landing (admission, engagement by Lionel, introduction and Edwin's shock of recognition), with only trivial embellishments and no pre-empted or major unplanned events. | scene 2 R4: First-person past-tense POV is consistent and the Victorian gothic tone matches the prior text, with concrete detail and the beats rendered as scene, but there are small slips (\"two thumb and forefinger\", the redundant second bell/hand-raise stitching, the 'London fog' / 'held her trembling hand' co | scene 2 R5: The scene keeps to the planned beats and names, but it has a few minor slips: Lionel calls both girls \"my nieces\" although Harriet is only Clara's half-sister, Edwin recalls holding Ellen's hand when the prior text shows only her gripping his sleeve, and the baize-covered desk sits oddly with the ma",
+     "n_scenes": 2,
+     "path": "planned",
+     "planned_beats": [
+      {
+       "cast_ids": [
+        "060e35f6-0556-405a-9bcf-031a1e84b603",
+        "671d8d0c-936b-4572-aea8-19d0dce0c194"
+       ],
+       "character_ids": [
+        "060e35f6-0556-405a-9bcf-031a1e84b603",
+        "671d8d0c-936b-4572-aea8-19d0dce0c194"
+       ],
+       "characters": [
+        "Edwin Calloway",
+        "Ellen Pryor"
+       ],
+       "node_id": "fcfc0d25-5ec0-40e0-acb6-a6c062f9d8bb",
+       "secondary_names": [],
+       "setting": "London road after midnight",
+       "summary": "Edwin Calloway encounters the frightened asylum escapee Ellen Pryor on the dark road to London, leaving him shaken by her desperate warnings before she flees into the shadows.",
+       "title": "Midnight Encounter",
+       "tone": "Suspenseful"
+      },
+      {
+       "cast_ids": [
+        "060e35f6-0556-405a-9bcf-031a1e84b603",
+        "a2a93e66-661d-4309-8737-02e36eb8dcf5",
+        "5c244600-abed-42bc-a959-fdd77d790989",
+        "e23932bd-295b-409d-84c0-4ebcf3ae64c8"
+       ],
+       "character_ids": [
+        "060e35f6-0556-405a-9bcf-031a1e84b603",
+        "a2a93e66-661d-4309-8737-02e36eb8dcf5",
+        "5c244600-abed-42bc-a959-fdd77d790989",
+        "e23932bd-295b-409d-84c0-4ebcf3ae64c8"
+       ],
+       "characters": [
+        "Edwin Calloway",
+        "Lionel Wendover",
+        "Harriet Lisle",
+        "Clara Wendover"
+       ],
+       "node_id": "e75c6359-2b86-4dc7-86d6-d612eb717ab8",
+       "secondary_names": [],
+       "setting": "Thornholm House in Fellshire",
+       "summary": "Edwin assumes his new teaching post at Thornholm House under the reclusive Lionel Wendover, where he meets the half-sisters Harriet Lisle and Clara Wendover and is stunned to find Clara possesses an exact likeness to Ellen Pryor.",
+       "title": "Arrival at Thornholm House",
+       "tone": "Uneasy"
+      }
+     ],
+     "prose_chapter": 1,
+     "queued": 2,
+     "r1_capped_scenes": 1,
+     "r2_applicable": 0.5,
+     "r2_lines": 5,
+     "reason": null,
+     "repeats": 2,
+     "rubric_means": {
+      "R1": 0.41,
+      "R2": 0.3,
+      "R3": 0.865,
+      "R4": 0.69,
+      "R5": 0.71
+     },
+     "scene_seam_max_overlap": 0,
+     "scene_status": [
+      "completed",
+      "completed"
+     ],
+     "scenes": [
+      {
+       "beat_seam_max_overlap": 0,
+       "beat_seams_dirty": 0,
+       "borrowed_phrase": [],
+       "cast": [
+        "Edwin Calloway"
+       ],
+       "cast_from_beat": true,
+       "cast_recall": 0.0,
+       "deterministic_failures": {
+        "R1": "none of the scene's cast is on the page"
+       },
+       "deterministic_warnings": [
+        "Edwin Calloway is in the plan but never named"
+       ],
+       "n_beats": 3,
+       "name_warnings": [
+        "God"
+       ],
+       "planned_beat": {
+        "cast_ids": [
+         "060e35f6-0556-405a-9bcf-031a1e84b603",
+         "671d8d0c-936b-4572-aea8-19d0dce0c194"
+        ],
+        "character_ids": [
+         "060e35f6-0556-405a-9bcf-031a1e84b603",
+         "671d8d0c-936b-4572-aea8-19d0dce0c194"
+        ],
+        "characters": [
+         "Edwin Calloway",
+         "Ellen Pryor"
+        ],
+        "node_id": "fcfc0d25-5ec0-40e0-acb6-a6c062f9d8bb",
+        "secondary_names": [],
+        "setting": "London road after midnight",
+        "summary": "Edwin Calloway encounters the frightened asylum escapee Ellen Pryor on the dark road to London, leaving him shaken by her desperate warnings before she flees into the shadows.",
+        "title": "Midnight Encounter",
+        "tone": "Suspenseful"
+       },
+       "r2_source": "judge",
+       "rubrics": {
+        "R1": {
+         "capped": "none of the scene's cast is on the page",
+         "explanation": "Only Edwin and Ellen appear, both behaving per canon and plan (the woman in blue, an asylum fugitive pursued by men), with no invented principals; the only slight deductions are that Ellen is unnamed (naturally) and one line of her dialogue is a bit off in tone.",
+         "score": 0.0
+        },
+        "R2": {
+         "explanation": "not applicable: under two cast speakers with voice samples have attributed lines",
+         "not_applicable": true,
+         "score": null
+        },
+        "R3": {
+         "explanation": "All three beats occur in order (the approach and panting, the blue-clad woman's warnings, the pursuit and her flight), but Edwin's attempt to calm her is slightly shown, and the lantern light and his lingering aftermath are minor additions with no major unplanned events.",
+         "score": 0.8
+        },
+        "R4": {
+         "explanation": "The first-person past-tense POV is consistent and the suspenseful, Victorian-pastiche tone is well sustained with concrete sensory detail, but there are small slips: the awkward phrase 'scraped from raw throat-lining', repeated 'silence' and 'desperate' wording, 'gray'/'grey' inconsistency, the Amer",
+         "score": 0.7
+        },
+        "R5": {
+         "explanation": "The scene keeps to the canon (Edwin walking to London after midnight, a terrified woman in blue fleeing an asylum, pursuers, her flight), but his musing on lodgings and quills for 'the coming week' sits slightly oddly with the Thornholm post he takes up the next day, which is one minor tension.",
+         "score": 0.8
+        },
+        "RN": {
+         "explanation": "POV (first person) and past tense match the samples, but the narration is more ornate and generic-Gothic than Collins's plain, measured voice (e.g. 'phantom startled from the hedge', 'bone-crushing strength', 'lung-ache'), with rhythm that leans toward purple description and a few modern or American",
+         "score": 0.5
+        }
+       },
+       "scene_id": "45f7c601-4472-48a2-aeb8-2853dded7e88",
+       "scene_seam_overlap": 0,
+       "score": 0.0,
+       "spoken_lines": [
+        {
+         "line": "You must not let them find me, They are behind me in the dark. They have the lanterns out, and they mean to take me back to that place. If you have any pity in your soul, do not let them touch me!",
+         "speaker": "Ellen Pryor"
+        },
+        {
+         "line": "My good woman, you are safe enough here. Calm yourself\u2014",
+         "speaker": "Edwin Calloway"
+        },
+        {
+         "line": "You do not know what they do there! They watch through the glass. They call it medicine, but it is only the dark and the locked doors, over and over until the mind breaks. They are coming now. Listen\u2014can you not hear them on the gravel?",
+         "speaker": "Ellen Pryor"
+        },
+        {
+         "line": "They are here, May God forgive you if you speak of this.",
+         "speaker": "Ellen Pryor"
+        }
+       ],
+       "unknown_canon": [
+        "God"
+       ],
+       "unknown_rate_canon": 0.1667,
+       "words": 847
+      },
+      {
+       "beat_seam_max_overlap": 0,
+       "beat_seams_dirty": 0,
+       "borrowed_phrase": [],
+       "cast": [
+        "Edwin Calloway",
+        "Harriet Lisle",
+        "Clara Wendover"
+       ],
+       "cast_from_beat": true,
+       "cast_recall": 1.0,
+       "deterministic_failures": {},
+       "deterministic_warnings": [],
+       "n_beats": 3,
+       "name_warnings": [],
+       "planned_beat": {
+        "cast_ids": [
+         "060e35f6-0556-405a-9bcf-031a1e84b603",
+         "a2a93e66-661d-4309-8737-02e36eb8dcf5",
+         "5c244600-abed-42bc-a959-fdd77d790989",
+         "e23932bd-295b-409d-84c0-4ebcf3ae64c8"
+        ],
+        "character_ids": [
+         "060e35f6-0556-405a-9bcf-031a1e84b603",
+         "a2a93e66-661d-4309-8737-02e36eb8dcf5",
+         "5c244600-abed-42bc-a959-fdd77d790989",
+         "e23932bd-295b-409d-84c0-4ebcf3ae64c8"
+        ],
+        "characters": [
+         "Edwin Calloway",
+         "Lionel Wendover",
+         "Harriet Lisle",
+         "Clara Wendover"
+        ],
+        "node_id": "e75c6359-2b86-4dc7-86d6-d612eb717ab8",
+        "secondary_names": [],
+        "setting": "Thornholm House in Fellshire",
+        "summary": "Edwin assumes his new teaching post at Thornholm House under the reclusive Lionel Wendover, where he meets the half-sisters Harriet Lisle and Clara Wendover and is stunned to find Clara possesses an exact likeness to Ellen Pryor.",
+        "title": "Arrival at Thornholm House",
+        "tone": "Uneasy"
+       },
+       "r2_source": "mixed",
+       "rubrics": {
+        "R1": {
+         "explanation": "All four planned principals appear with exact names and behave consistently with canon (reclusive, hypochondriac Lionel; elder Harriet, younger Clara), with only a minor functional unnamed servant, though Lionel's calling both girls his 'nieces' is a slight stretch of the half-sister relationship.",
+         "score": 0.82
+        },
+        "R2": {
+         "explanation": "The lines are attributable mainly from content cues (who is addressed, who is the employer), not voice: Wendover's caps emphasis, parentheticals, exclamations and self-pitying whimsy are absent, Edwin's long periodic cadence is missing, line 5 is ambiguous and contains '[name]' placeholders, and all",
+         "score": 0.3
+        },
+        "R3": {
+         "explanation": "All three planned beats occur in order with their stated changes landing (admission, engagement by Lionel, introduction and Edwin's shock of recognition), with only trivial embellishments and no pre-empted or major unplanned events.",
+         "score": 0.93
+        },
+        "R4": {
+         "explanation": "First-person past-tense POV is consistent and the Victorian gothic tone matches the prior text, with concrete detail and the beats rendered as scene, but there are small slips (\"two thumb and forefinger\", the redundant second bell/hand-raise stitching, the 'London fog' / 'held her trembling hand' co",
+         "score": 0.68
+        },
+        "R5": {
+         "explanation": "The scene keeps to the planned beats and names, but it has a few minor slips: Lionel calls both girls \"my nieces\" although Harriet is only Clara's half-sister, Edwin recalls holding Ellen's hand when the prior text shows only her gripping his sleeve, and the baize-covered desk sits oddly with the ma",
+         "score": 0.62
+        },
+        "RN": {
+         "explanation": "First-person past tense matches the samples, and the period register is largely right (Collins-like 'bespoke', 'calf-bound', 'turnpike'-era diction), but the narration is heavier with stacked adjectives and atmospheric ornament than the samples' plain, balanced sentences, and it includes a few slips",
+         "score": 0.62
+        }
+       },
+       "scene_id": "f5b5353f-9ec5-4048-b48f-172897da6546",
+       "scene_seam_overlap": 0,
+       "score": 0.5187,
+       "spoken_lines": [
+        {
+         "line": "I am, Mr. Calloway. I have a letter of introduction from the agency in London regarding the post here.",
+         "speaker": "Edwin Calloway"
+        },
+        {
+         "line": "You have the recommendation from London, Mr. Calloway, is it not? I am Wendover. My health, sir, does not permit of lengthy interviews or idle ceremonies, but my nieces require instruction in the arts, and I am assured of your competence in this matter.",
+         "speaker": "Lionel Wendover"
+        },
+        {
+         "line": "I am entirely at your service, sir, I trust I shall give satisfaction to both young ladies.",
+         "speaker": "Edwin Calloway"
+        },
+        {
+         "line": "Quite so. Quite so, The terms have been agreed with the agency. You will find the duties straightforward, provided you maintain discretion and do not trouble yourself with matters outside the schoolroom.",
+         "speaker": "Lionel Wendover"
+        },
+        {
+         "line": "Harriet, and Clara. Mr. Calloway has come from town to oversee your drawing.",
+         "speaker": "Lionel Wendover"
+        }
+       ],
+       "unknown_canon": [],
+       "unknown_rate_canon": 0.0,
+       "words": 1041
+      }
+     ],
+     "score": 0.1297,
+     "score_samples": [
+      0.0,
+      0.2594
+     ],
+     "score_std": 0.1297,
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     },
+     "voice": {
+      "chunks": {
+       "Clara Wendover": 1,
+       "Count Morandi": 9,
+       "Edwin Calloway": 4,
+       "Ellen Pryor": 0,
+       "Gaspard": 22,
+       "Harriet Lisle": 41,
+       "Lionel Wendover": 0,
+       "Matthew Hollins": 0,
+       "Roderick Ashby": 8
+      },
+      "indexed": true,
+      "movement": {
+       "Clara Wendover": [],
+       "Count Morandi": [
+        "His manner and his command of our language may also have assisted him,\nin some degree, to establish himself in my good opinion. He has that\nquiet deference, that look of pleased, attentive interest in listening\nto a woman, and that secret gentleness in his voice in speaking to a\nwoman, which, say what we may, we can none of us resist. Here, too,\nhis unusual command of the English language necessarily helps him.\nI had often heard of the extraordinary aptitude which many Italians\nshow in mastering our strong, hard, Northern speech; but, until I\nsaw Count Morandi, I had never supposed it possible that any foreigner\ncould have spoken English as he speaks it. There are times when it is\nalmost impossible to detect by his accent that he is not a countryman\nof our own, and as for fluency, there are very few born Englishmen who\ncan talk with as few stoppages and repetitions as the Count. He may\nconstruct his sentences more or less in the foreign way, but I have\nnever yet heard him use a wrong expression, or hesitate for a moment in\nhis choice of a word.",
+        "For example, he is immensely fat. Before this time I have always\nespecially disliked corpulent humanity. I have always maintained\nthat the popular notion of connecting excessive grossness of size\nand excessive good-humour as inseparable allies was equivalent to\ndeclaring, either that no people but amiable people ever get fat,\nor that the accidental addition of so many pounds of flesh has a\ndirectly favourable influence over the disposition of the person on\nwhose body they accumulate. I have invariably combated both these\nabsurd assertions by quoting examples of fat people who were as mean,\nvicious, and cruel as the leanest and the worst of their neighbours. I\nhave asked whether Henry the Eighth was an amiable character? Whether\nPope Alexander the Sixth was a good man? Whether Mr. Murderer and Mrs.\nMurderess Manning were not both unusually stout people? Whether hired\nnurses, proverbially as cruel a set of women as are to be found in\nall England, were not, for the most part, also as fat a set of women\nas are to be found in all England?\u2014and so on, through dozens of other\nexamples, modern and ancient, native and foreign, high and low. Holding\nthese strong opinions on the subject with might and main as I do at\nthis moment, here, nevertheless, is Count Morandi, as fat as Henry the\nEighth himself, established in my favour, at one day\u2019s notice, without\nlet or hindrance from his own odious corpulence. Marvellous indeed!",
+        "I joined Clara at the foot of the stairs. The thought in her mind was\nthe same as the thought in mine, which Count Morandi had surprised, and\nwhen she spoke her words were almost the echo of his. She, too, said to\nme secretly that she was afraid something had happened.",
+        "with unnecessary foreign fierceness.",
+        "How much I seem to have written about Count Morandi! And what does it all\namount to?\u2014as poor, dear Mr. Hollins would ask, in his impenetrable\nbusiness-like way I can only repeat that I do assuredly feel, even\non this short acquaintance, a strange, half-willing, half-unwilling\nliking for the Count. He seems to have established over me the same\nsort of ascendency which he has evidently gained over Sir Roderick.\nFree, and even rude, as he may occasionally be in his manner towards\nhis fat friend, Sir Roderick is nevertheless afraid, as I can plainly\nsee, of giving any serious offence to the Count. I wonder whether I am\nafraid too? I certainly never saw a man, in all my experience, whom I\nshould be so sorry to have for an enemy. Is this because I like him, or\nbecause I am afraid of him? Chi sa?\u2014as Count Morandi might say in his own\nlanguage. Who knows?",
+        "Gracious Heaven! my tiresome sister\u2019s foreign husband, Count Morandi."
+       ],
+       "Edwin Calloway": [
+        "We set our faces towards London, and walked on together in the first\nstill hour of the new day\u2014I, and this woman, whose name, whose\ncharacter, whose story, whose objects in life, whose very presence by\nmy side, at that moment, were fathomless mysteries to me. It was like\na dream. Was I Edwin Calloway? Was this the well-known, uneventful\nroad, where holiday people strolled on Sundays? Had I really left,\nlittle more than an hour since, the quiet, decent, conventionally\ndomestic atmosphere of my mother\u2019s cottage? I was too bewildered\u2014too\nconscious also of a vague sense of something like self-reproach\u2014to\nspeak to my strange companion for some minutes. It was her voice again\nthat first broke the silence between us.",
+        "I write these lines at the request of my friend, Mr. Edwin Calloway.\nThey are intended to convey a description of certain events which\nseriously affected Miss Wendover\u2019s interests, and which took place after\nthe period of Mr. Calloway\u2019s departure from Thornholm House.",
+        "It absolutely startles me, now he is in my mind, to find how plainly I\nsee him!\u2014how much more plainly than I see Sir Roderick, or Mr. Wendover,\nor Edwin Calloway, or any other absent person of whom I think, with\nthe one exception of Clara herself! I can hear his voice, as if he was\nspeaking at this moment. I know what his conversation was yesterday,\nas well as if I was hearing it now. How am I to describe him? There\nare peculiarities in his personal appearance, his habits, and his\namusements, which I should blame in the boldest terms, or ridicule in\nthe most merciless manner, if I had seen them in another man. What is\nit that makes me unable to blame them, or to ridicule them in HIM?",
+        "The third day\u2019s post brought me a most impertinent letter from a\nperson with whom I was totally unacquainted. He described himself as\nthe acting partner of our man of business\u2014our dear, pig-headed old\nHollins\u2014and he informed me that he had lately received, by the post, a\nletter addressed to him in Miss Lisle\u2019s handwriting. On opening the\nenvelope, he had discovered, to his astonishment, that it contained\nnothing but a blank sheet of note-paper. This circumstance appeared\nto him so suspicious (as suggesting to his restless legal mind that\nthe letter had been tampered with) that he had at once written to\nMiss Lisle, and had received no answer by return of post. In this\ndifficulty, instead of acting like a sensible man and letting things\ntake their proper course, his next absurd proceeding, on his own\nshowing, was to pester me by writing to inquire if I knew anything\nabout it. What the deuce should I know about it? Why alarm me as well\nas himself? I wrote back to that effect. It was one of my keenest\nletters. I have produced nothing with a sharper epistolary edge to it\nsince I tendered his dismissal in writing to that extremely troublesome\nperson, Mr. Edwin Calloway."
+       ],
+       "Ellen Pryor": [],
+       "Gaspard": [
+        "I have asked Gaspard. He is not quite such an ass as I have hitherto\nsupposed. He remembers the date of the event, within a week or\ntwo\u2014and I remember the name of the person. The date was towards the\nend of June, or the beginning of July, and the name (in my opinion a\nremarkably vulgar one) was Bessie.",
+        "Left by herself, she had felt in her bosom (I regret the necessity of\nreferring to this part of the subject a second time), and had found\nthe two letters there quite safe, but strangely crumpled. She had\nbeen giddy in the night, but had got up well enough to travel in the\nmorning. She had put the letter addressed to that obtrusive stranger,\nthe gentleman in London into the post, and had now delivered the other\nletter into my hands as she was told. This was the plain truth, and\nthough she could not blame herself for any intentional neglect, she\nwas sadly troubled in her mind, and sadly in want of a word of advice.\nAt this point Gaspard thinks the secretions appeared again. Perhaps they\ndid, but it is of infinitely greater importance to mention that at this\npoint also I lost my patience, opened my eyes, and interfered.",
+        "The last annoyance that has assailed me is the annoyance of being\ncalled upon to write this Narrative. Is a man in my state of nervous\nwretchedness capable of writing narratives? When I put this extremely\nreasonable objection, I am told that certain very serious events\nrelating to my niece have happened within my experience, and that I am\nthe fit person to describe them on that account. I am threatened if I\nfail to exert myself in the manner required, with consequences which I\ncannot so much as think of without perfect prostration. There is really\nno need to threaten me. Shattered by my miserable health and my family\ntroubles, I am incapable of resistance. If you insist, you take your\nunjust advantage of me, and I give way immediately. I will endeavour\nto remember what I can (under protest), and to write what I can (also\nunder protest), and what I can\u2019t remember and can\u2019t write, Gaspard must\nremember and write for me. He is an ass, and I am an invalid, and we\nare likely to make all sorts of mistakes between us. How humiliating!",
+        "However, there I was, reclining, with my art-treasures about me, and\nwanting a quiet morning. Because I wanted a quiet morning, of course\nGaspard came in. It was perfectly natural that I should inquire what the\ndeuce he meant by making his appearance when I had not rung my bell.\nI seldom swear\u2014it is such an ungentlemanlike habit\u2014but when Gaspard\nanswered by a grin, I think it was also perfectly natural that I should\ndamn him for grinning. At any rate, I did.",
+        "I rang for Gaspard, and retired to my bathroom. Tepid water, strengthened\nwith aromatic vinegar, for myself, and copious fumigation for my study,\nwere the obvious precautions to take, and of course I adopted them. I\nrejoice to say they proved successful. I enjoyed my customary siesta. I\nawoke moist and cool.",
+        "My idea is that she began by telling me (through Gaspard) that her master\nhad dismissed her from her mistress\u2019s service. (Observe, throughout,\nthe strange irrelevancy of the Young Person. Was it my fault that she\nhad lost her place?) On her dismissal, she had gone to the inn to\nsleep. (I don\u2019t keep the inn\u2014why mention it to ME?) Between six o\u2019clock\nand seven Miss Lisle had come to say good-bye, and had given her\ntwo letters, one for me, and one for a gentleman in London. (I am not\na gentleman in London\u2014hang the gentleman in London!) She had carefully\nput the two letters into her bosom (what have I to do with her bosom?);\nshe had been very unhappy, when Miss Lisle had gone away again;\nshe had not had the heart to put bit or drop between her lips till it\nwas near bedtime, and then, when it was close on nine o\u2019clock, she\nhad thought she should like a cup of tea. (Am I responsible for any\nof these vulgar fluctuations, which begin with unhappiness and end\nwith tea?) Just as she was WARMING THE POT (I give the words on the\nauthority of Gaspard, who says he knows what they mean, and wishes to\nexplain, but I snub him on principle)\u2014just as she was warming the pot\nthe door opened, and she was STRUCK OF A HEAP (her own words again, and\nperfectly unintelligible this time to Gaspard, as well as to myself) by\nthe appearance in the inn parlour of her ladyship the Countess. I give\nmy niece\u2019s maid\u2019s description of my sister\u2019s title with a sense of the\nhighest relish. My poor dear sister is a tiresome woman who married\na foreigner. To resume: the door opened, her ladyship the Countess\nappeared in the parlour, and the Young Person was struck of a heap.\nMost remarkable!",
+        "I received no answer. The Young Person\u2019s face became more unfinished\nthan ever, and I think she began to cry. I certainly saw something\nmoist about her eyes. Tears or perspiration? Gaspard (whom I have just\nconsulted) is inclined to think, tears. He is in her class of life, and\nhe ought to know best. Let us say, tears.",
+        "Something outside or inside this singular girl suddenly creaked. Gaspard,\nwho was looking at her (which I was not), says she creaked when she\ncurtseyed. Curious. Was it her shoes, her stays, or her bones? Gaspard\nthinks it was her stays. Most extraordinary!",
+        "Gaspard looked quite shocked. He surprised me inexpressibly by declaring\nthat my sister\u2019s foreign husband was dressed superbly, and looked the\npicture of prosperity. Under these circumstances my first impression\naltered to a certain extent. I now took it for granted that the Count\nhad matrimonial difficulties of his own to contend with, and that he\nhad come, like the rest of the family, to cast them all on my shoulders.",
+        "Except when the refining process of Art judiciously removes from\nthem all resemblance to Nature, I distinctly object to tears. Tears\nare scientifically described as a Secretion. I can understand that a\nsecretion may be healthy or unhealthy, but I cannot see the interest of\na secretion from a sentimental point of view. Perhaps my own secretions\nbeing all wrong together, I am a little prejudiced on the subject. No\nmatter. I behaved, on this occasion, with all possible propriety and\nfeeling. I closed my eyes and said to Gaspard\u2014",
+        "No. I am able to proceed, but not to sit up. I will recline and\ndictate. Gaspard has a horrid accent, but he knows the language, and can\nwrite. How very convenient!",
+        "Gaspard affirmed distinctly that her shoes were to be depended upon.\nI waved my hand. He introduced her. Is it necessary to say that she\nexpressed her sense of embarrassment by shutting up her mouth and\nbreathing through her nose? To the student of female human nature in\nthe lower orders, surely not.",
+        "This perhaps was not altogether surprising. But it was certainly a\nremarkable circumstance that no second letter reached me from Harriet,\nand that no warning signs appeared of her arrival. Her unexpected\nabsence did me amazing good. It was so very soothing and pleasant to\ninfer (as I did of course) that my married connections had made it\nup again. Five days of undisturbed tranquillity, of delicious single\nblessedness, quite restored me. On the sixth day I felt strong enough\nto send for my photographer, and to set him at work again on the\npresentation copies of my art-treasures, with a view, as I have already\nmentioned, to the improvement of taste in this barbarous neighbourhood.\nI had just dismissed him to his workshop, and had just begun coquetting\nwith my coins, when Gaspard suddenly made his appearance with a card in\nhis hand.",
+        "I opened my eyes and looked at him. Was he very yellow when he came in,\nor had he turned very yellow in the last minute or two? I really can\u2019t\nsay, and I can\u2019t ask Gaspard, because he was not in the room at the time.",
+        "He waved his horrid hand at me\u2014he struck his infectious breast\u2014he\naddressed me oratorically, as if I was laid up in the House of Commons.\nIt was high time to take a desperate course of some sort. It was also\nhigh time to send for Gaspard, and adopt the precaution of fumigating the\nroom.",
+        "Why\u2014I ask everybody\u2014why worry ME? Nobody answers that question, and\nnobody lets me alone. Relatives, friends, and strangers all combine\nto annoy me. What have I done? I ask myself, I ask my servant, Gaspard,\nfifty times a day\u2014what have I done? Neither of us can tell. Most\nextraordinary!",
+        "Gaspard endeavoured and translated. In other words, he descended\nimmediately into a bottomless pit of confusion, and the Young Person\nfollowed him down. I really don\u2019t know when I have been so amused. I\nleft them at the bottom of the pit as long as they diverted me. When\nthey ceased to divert me, I exerted my intelligence, and pulled them up\nagain.",
+        "Am I expected to say anything more? I believe not. I believe I have\nreached the limits assigned to me. The shocking circumstances which\nhappened at a later period did not, I am thankful to say, happen in my\npresence. I do beg and entreat that nobody will be so very unfeeling\nas to lay any part of the blame of those circumstances on me. I did\neverything for the best. I am not answerable for a deplorable calamity,\nwhich it was quite impossible to foresee. I am shattered by it\u2014I have\nsuffered under it, as nobody else has suffered. My servant, Gaspard\n(who is really attached to me in his unintelligent way), thinks I\nshall never get over it. He sees me dictating at this moment, with my\nhandkerchief to my eyes. I wish to mention, in justice to myself, that\nit was not my fault, and that I am quite exhausted and heartbroken.\nNeed I say more?",
+        "Gaspard endeavoured, and the Young Person endeavoured. They succeeded\nin confusing each other to such an extent that I am bound in common\ngratitude to say, they really amused me. I think I shall send for them\nagain when I am in low spirits. I have just mentioned this idea to\nGaspard. Strange to say, it seems to make him uncomfortable. Poor devil!",
+        "I looked at him\u2014merely looked at him\u2014with my sense of his amazing\nassurance, and my dawning resolution to ring for Gaspard and have him\nshown out of the room expressed in every line of my face. It is\nperfectly incredible, but quite true, that my face did not appear to\nproduce the slightest impression on him. Born without nerves\u2014evidently\nborn without nerves.",
+        "I must really rest a little before I can get on any farther. When I\nhave reclined for a few minutes, with my eyes closed, and when Gaspard\nhas refreshed my poor aching temples with a little eau-de-Cologne, I\nmay be able to proceed.",
+        "This rigorous mode of treatment, I have observed, invariably brings\npersons in the lower class of life to their senses. It brought Gaspard to\nHIS senses. He was so obliging as to leave off grinning, and inform me\nthat a Young Person was outside wanting to see me. He added (with the\nodious talkativeness of servants), that her name was Bessie."
+       ],
+       "Harriet Lisle": [
+        "I have already referred to the small annoyances which appear to have\ntroubled him since his return. Much of the alteration for the worse\nwhich I have noticed in him may be due to these. I try to persuade\nmyself that it is so, because I am anxious not to be disheartened\nalready about the future. It is certainly trying to any man\u2019s temper to\nbe met by a vexation the moment he sets foot in his own house again,\nafter a long absence, and this annoying circumstance did really happen\nto Sir Roderick in my presence.",
+        "I am almost afraid to confess it, even to these secret pages. The man\nhas interested me, has attracted me, has forced me to like him. In two\nshort days he has made his way straight into my favourable estimation,\nand how he has worked the miracle is more than I can tell.",
+        "On the evening of their arrival the housekeeper followed me into\nthe hall to receive her master and mistress and their guests. The\ninstant he saw her, Sir Roderick asked if any one had called lately.\nThe housekeeper mentioned to him, in reply, what she had previously\nmentioned to me, the visit of the strange gentleman to make inquiries\nabout the time of her master\u2019s return. He asked immediately for the\ngentleman\u2019s name. No name had been left. The gentleman\u2019s business?\nNo business had been mentioned. What was the gentleman like? The\nhousekeeper tried to describe him, but failed to distinguish the\nnameless visitor by any personal peculiarity which her master could\nrecognise. Sir Roderick frowned, stamped angrily on the floor, and\nwalked on into the house, taking no notice of anybody. Why he should\nhave been so discomposed by a trifle I cannot say\u2014but he was seriously\ndiscomposed, beyond all doubt.",
+        "I think I must begin by putting down an odd remark which has suggested\nitself to me since Clara came back.",
+        "The interest which I really cannot help feeling in this strangely\noriginal man has led me to question Sir Roderick about his past life.",
+        "The Count, attentive as usual, advanced from the corner in which he had\nbeen feeding his cockatoo, with the bird still perched on his shoulder,\nand opened the door for us. Clara and Madame Morandi went out first. Just\nas I was on the point of following them he made a sign with his hand,\nand spoke to me, before I passed him, in the oddest manner.",
+        "This in two words: He looks like a man who could tame anything. If he\nhad married a tigress, instead of a woman, he would have tamed the\ntigress. If he had married me, I should have made his cigarettes, as\nhis wife does\u2014I should have held my tongue when he looked at me, as she\nholds hers.",
+        "She should not have asked those questions. She should have remembered\nher own resolution, on the morning when Sir Roderick held her to her\nmarriage engagement, and when she resigned the book of Calloway\u2019s\ndrawings into my hands for ever. But, ah me! where is the faultless\nhuman creature who can persevere in a good resolution, without\nsometimes failing and falling back? Where is the woman who has ever\nreally torn from her heart the image that has been once fixed in it\nby a true love? Books tell us that such unearthly creatures have\nexisted\u2014but what does our own experience say in answer to books?",
+        "When two members of a family or two intimate friends are separated, and\none goes abroad and one remains at home, the return of the relative\nor friend who has been travelling always seems to place the relative\nor friend who has been staying at home at a painful disadvantage when\nthe two first meet. The sudden encounter of the new thoughts and new\nhabits eagerly gained in the one case, with the old thoughts and old\nhabits passively preserved in the other, seems at first to part the\nsympathies of the most loving relatives and the fondest friends, and\nto set a sudden strangeness, unexpected by both and uncontrollable\nby both, between them on either side. After the first happiness of\nmy meeting with Clara was over, after we had sat down together hand\nin hand to recover breath enough and calmness enough to talk, I felt\nthis strangeness instantly, and I could see that she felt it too. It\nhas partially worn away, now that we have fallen back into most of\nour old habits, and it will probably disappear before long. But it\nhas certainly had an influence over the first impressions that I have\nformed of her, now that we are living together again\u2014for which reason\nonly I have thought fit to mention it here.",
+        "I can see already that he means to live on excellent terms with all of\nus during the period of his sojourn in this place. He has evidently\ndiscovered that Clara secretly dislikes him (she confessed as much to\nme when I pressed her on the subject)\u2014but he has also found out that\nshe is extravagantly fond of flowers. Whenever she wants a nosegay he\nhas got one to give her, gathered and arranged by himself, and greatly\nto my amusement, he is always cunningly provided with a duplicate,\ncomposed of exactly the same flowers, grouped in exactly the same\nway, to appease his icily jealous wife before she can so much as\nthink herself aggrieved. His management of the Countess (in public)\nis a sight to see. He bows to her, he habitually addresses her as\n\u201cmy angel,\u201d he carries his canaries to pay her little visits on his\nfingers and to sing to her, he kisses her hand when she gives him his\ncigarettes; he presents her with sugar-plums in return, which he puts\ninto her mouth playfully, from a box in his pocket. The rod of iron\nwith which he rules her never appears in company\u2014it is a private rod,\nand is always kept upstairs.",
+        "Others, who do not look at her with my eyes and my recollections, would\nprobably think her improved. There is more colour and more decision and\nroundness of outline in her face than there used to be, and her figure\nseems more firmly set and more sure and easy in all its movements\nthan it was in her maiden days. But I miss something when I look at\nher\u2014something that once belonged to the happy, innocent life of Clara\nWendover, and that I cannot find in Lady Ashby. There was in the old\ntimes a freshness, a softness, an ever-varying and yet ever-remaining\ntenderness of beauty in her face, the charm of which it is not possible\nto express in words, or, as poor Calloway used often to say, in\npainting either. This is gone. I thought I saw the faint reflection of\nit for a moment when she turned pale under the agitation of our sudden\nmeeting on the evening of her return, but it has never reappeared\nsince. None of her letters had prepared me for a personal change in\nher. On the contrary, they had led me to expect that her marriage had\nleft her, in appearance at least, quite unaltered. Perhaps I read her\nletters wrongly in the past, and am now reading her face wrongly in the\npresent? No matter! Whether her beauty has gained or whether it has\nlost in the last six months, the separation either way has made her own\ndear self more precious to me than ever, and that is one good result of\nher marriage, at any rate!",
+        "I made no attempt to remonstrate with her: perhaps, because I sincerely\nappreciated the fearless candour which let me see, what other women\nin her position might have had reasons for concealing even from\ntheir dearest friends\u2014perhaps, because I felt, in my own heart and\nconscience, that in her place I should have asked the same questions\nand had the same thoughts. All I could honestly do was to reply that I\nhad not written to him or heard from him lately, and then to turn the\nconversation to less dangerous topics.",
+        "Clara was certainly not chargeable with any exaggeration, in writing me\nword that I should hardly recognise her aunt again when we met. Never\nbefore have I beheld such a change produced in a woman by her marriage\nas has been produced in Madame Morandi.",
+        "There is only one consolation to set against them\u2014a consolation that\nought to comfort me, and that does comfort me. All the graces and\ngentleness of her character\u2014all the frank affection of her nature\u2014all\nthe sweet, simple, womanly charms which used to make her the darling\nand delight of every one who approached her, have come back to me with\nherself. Of my other impressions I am sometimes a little inclined to\ndoubt. Of this last, best, happiest of all impressions, I grow more and\nmore certain every hour in the day.",
+        "It seems hardly credible while I am writing it down, but it is\ncertainly true, that this same man, who has all the fondness of an old\nmaid for his cockatoo, and all the small dexterities of an organ-boy\nin managing his white mice, can talk, when anything happens to rouse\nhim, with a daring independence of thought, a knowledge of books in\nevery language, and an experience of society in half the capitals of\nEurope, which would make him the prominent personage of any assembly in\nthe civilised world. This trainer of canary-birds, this architect of\na pagoda for white mice, is (as Sir Roderick himself has told me) one\nof the first experimental chemists living, and has discovered, among\nother wonderful inventions, a means of petrifying the body after death,\nso as to preserve it, as hard as marble, to the end of time. This\nfat, indolent, elderly man, whose nerves are so finely strung that he\nstarts at chance noises, and winces when he sees a house-spaniel get a\nwhipping, went into the stable-yard on the morning after his arrival,\nand put his hand on the head of a chained bloodhound\u2014a beast so savage\nthat the very groom who feeds him keeps out of his reach. His wife and\nI were present, and I shall not forget the scene that followed, short\nas it was.",
+        "Most men show something of their disposition in their own houses, which\nthey have concealed elsewhere, and Sir Roderick has already displayed\na mania for order and regularity, which is quite a new revelation of\nhim, so far as my previous knowledge of his character is concerned. If\nI take a book from the library and leave it on the table, he follows\nme and puts it back again. If I rise from a chair, and let it remain\nwhere I have been sitting, he carefully restores it to its proper\nplace against the wall. He picks up stray flower-blossoms from the\ncarpet, and mutters to himself as discontentedly as if they were hot\ncinders burning holes in it, and he storms at the servants if there is\na crease in the tablecloth, or a knife missing from its place at the\ndinner-table, as fiercely as if they had personally insulted him.",
+        "His manner and his command of our language may also have assisted him,\nin some degree, to establish himself in my good opinion. He has that\nquiet deference, that look of pleased, attentive interest in listening\nto a woman, and that secret gentleness in his voice in speaking to a\nwoman, which, say what we may, we can none of us resist. Here, too,\nhis unusual command of the English language necessarily helps him.\nI had often heard of the extraordinary aptitude which many Italians\nshow in mastering our strong, hard, Northern speech; but, until I\nsaw Count Morandi, I had never supposed it possible that any foreigner\ncould have spoken English as he speaks it. There are times when it is\nalmost impossible to detect by his accent that he is not a countryman\nof our own, and as for fluency, there are very few born Englishmen who\ncan talk with as few stoppages and repetitions as the Count. He may\nconstruct his sentences more or less in the foreign way, but I have\nnever yet heard him use a wrong expression, or hesitate for a moment in\nhis choice of a word.",
+        "All the smallest characteristics of this strange man have something\nstrikingly original and perplexingly contradictory in them. Fat as he\nis and old as he is, his movements are astonishingly light and easy.\nHe is as noiseless in a room as any of us women, and more than that,\nwith all his look of unmistakable mental firmness and power, he is as\nnervously sensitive as the weakest of us. He starts at chance noises as\ninveterately as Clara herself. He winced and shuddered yesterday, when\nSir Roderick beat one of the spaniels, so that I felt ashamed of my own\nwant of tenderness and sensibility by comparison with the Count.",
+        "June 16th.\u2014Something to chronicle to-day besides my own ideas and\nimpressions. A visitor has arrived\u2014quite unknown to Clara and to me,\nand apparently quite unexpected by Sir Roderick.",
+        "Changed in person, and in one respect changed in character. I cannot\nabsolutely say that she is less beautiful than she used to be\u2014I can\nonly say that she is less beautiful to me.",
+        "It absolutely startles me, now he is in my mind, to find how plainly I\nsee him!\u2014how much more plainly than I see Sir Roderick, or Mr. Wendover,\nor Edwin Calloway, or any other absent person of whom I think, with\nthe one exception of Clara herself! I can hear his voice, as if he was\nspeaking at this moment. I know what his conversation was yesterday,\nas well as if I was hearing it now. How am I to describe him? There\nare peculiarities in his personal appearance, his habits, and his\namusements, which I should blame in the boldest terms, or ridicule in\nthe most merciless manner, if I had seen them in another man. What is\nit that makes me unable to blame them, or to ridicule them in HIM?",
+        "The two guests\u2014the Count and Countess Morandi\u2014come next in my catalogue.\nI will dispose of the Countess first, so as to have done with the woman\nas soon as possible.",
+        "As Beatrice Wendover (aged seven-and-thirty), she was always talking\npretentious nonsense, and always worrying the unfortunate men with\nevery small exaction which a vain and foolish woman can impose on\nlong-suffering male humanity. As Madame Morandi (aged three-and-forty),\nshe sits for hours together without saying a word, frozen up in the\nstrangest manner in herself. The hideously ridiculous love-locks which\nused to hang on either side of her face are now replaced by stiff\nlittle rows of very short curls, of the sort one sees in old-fashioned\nwigs. A plain, matronly cap covers her head, and makes her look,\nfor the first time in her life since I remember her, like a decent\nwoman. Nobody (putting her husband out of the question, of course)\nnow sees in her, what everybody once saw\u2014I mean the structure of the\nfemale skeleton, in the upper regions of the collar-bones and the\nshoulder-blades. Clad in quiet black or grey gowns, made high round the\nthroat\u2014dresses that she would have laughed at, or screamed at, as the\nwhim of the moment inclined her, in her maiden days\u2014she sits speechless\nin corners; her dry white hands (so dry that the pores of her skin look\nchalky) incessantly engaged, either in monotonous embroidery work or in\nrolling up endless cigarettes for the Count\u2019s own particular smoking.\nOn the few occasions when her cold blue eyes are off her work, they\nare generally turned on her husband, with the look of mute submissive\ninquiry which we are all familiar with in the eyes of a faithful dog.\nThe only approach to an inward thaw which I have yet detected under her\nouter covering of icy constraint, has betrayed itself, once or twice,\nin the form of a suppressed tigerish jealousy of any woman in the house\n(the maids included) to whom the Count speaks, or on whom he looks with\nanything approaching to special interest or attention. Except in this\none particular, she is always, morning, noon, and night, indoors and\nout, fair weather or foul, as cold as a statue, and as impenetrable as\nthe stone out of which it is cut. For the common purposes of society\nthe extraordinary change thus produced in her is, beyond all doubt,\na change for the better, seeing that it has transformed her into a\ncivil, silent, unobtrusive woman, who is never in the way. How far\nshe is really reformed or deteriorated in her secret self, is another\nquestion. I have once or twice seen sudden changes of expression on her\npinched lips, and heard sudden inflexions of tone in her calm voice,\nwhich have led me to suspect that her present state of suppression\nmay have sealed up something dangerous in her nature, which used\nto evaporate harmlessly in the freedom of her former life. It is\nquite possible that I may be altogether wrong in this idea. My own\nimpression, however, is, that I am right. Time will show.",
+        "She has found me unaltered, but I have found her changed.",
+        "We were all at lunch, in the room with the new French windows that open\ninto the verandah, and the Count (who devours pastry as I have never\nyet seen it devoured by any human beings but girls at boarding-schools)\nhad just amused us by asking gravely for his fourth tart\u2014when the\nservant entered to announce the visitor.",
+        "Sir Roderick either knows little, or will tell me little, about it. He\nand the Count first met many years ago, at Rome, under the dangerous\ncircumstances to which I have alluded elsewhere. Since that time they\nhave been perpetually together in London, in Paris, and in Vienna\u2014but\nnever in Italy again; the Count having, oddly enough, not crossed\nthe frontiers of his native country for years past. Perhaps he has\nbeen made the victim of some political persecution? At all events,\nhe seems to be patriotically anxious not to lose sight of any of his\nown countrymen who may happen to be in England. On the evening of his\narrival he asked how far we were from the nearest town, and whether we\nknew of any Italian gentlemen who might happen to be settled there. He\nis certainly in correspondence with people on the Continent, for his\nletters have all sorts of odd stamps on them, and I saw one for him\nthis morning, waiting in his place at the breakfast-table, with a huge,\nofficial-looking seal on it. Perhaps he is in correspondence with his\ngovernment? And yet, that is hardly to be reconciled either with my\nother idea that he may be a political exile.",
+        "Clara and I sat silent at the table for a quarter of an hour or more,\nwondering uneasily what had happened, and waiting for the chance of Sir\nRoderick\u2019s speedy return. There were no signs of his return, and we\nrose to leave the room.",
+        "Let me turn, now, from her to her travelling companions. Her husband\nmust engage my attention first. What have I observed in Sir Roderick,\nsince his return, to improve my opinion of him?",
+        "How much I seem to have written about Count Morandi! And what does it all\namount to?\u2014as poor, dear Mr. Hollins would ask, in his impenetrable\nbusiness-like way I can only repeat that I do assuredly feel, even\non this short acquaintance, a strange, half-willing, half-unwilling\nliking for the Count. He seems to have established over me the same\nsort of ascendency which he has evidently gained over Sir Roderick.\nFree, and even rude, as he may occasionally be in his manner towards\nhis fat friend, Sir Roderick is nevertheless afraid, as I can plainly\nsee, of giving any serious offence to the Count. I wonder whether I am\nafraid too? I certainly never saw a man, in all my experience, whom I\nshould be so sorry to have for an enemy. Is this because I like him, or\nbecause I am afraid of him? Chi sa?\u2014as Count Morandi might say in his own\nlanguage. Who knows?",
+        "The relation of this last incident reminds me of one of his most\ncurious peculiarities, which I have not yet mentioned\u2014his extraordinary\nfondness for pet animals.",
+        "June 15th.\u2014The confusion of their arrival has had time to subside. Two\ndays have elapsed since the return of the travellers, and that interval\nhas sufficed to put the new machinery of our lives at Greymere Park\nin fair working order. I may now return to my journal, with some little\nchance of being able to continue the entries in it as collectedly as\nusual.",
+        "The second change, the change that I have observed in her character,\nhas not surprised me, because I was prepared for it in this case by the\ntone of her letters. Now that she is at home again, I find her just as\nunwilling to enter into any details on the subject of her married life\nas I had previously found her all through the time of our separation,\nwhen we could only communicate with each other by writing. At the first\napproach I made to the forbidden topic she put her hand on my lips with\na look and gesture which touchingly, almost painfully, recalled to my\nmemory the days of her girlhood and the happy bygone time when there\nwere no secrets between us.",
+        "It may be his face. He is a most remarkable likeness, on a large\nscale, of the great Napoleon. His features have Napoleon\u2019s magnificent\nregularity\u2014his expression recalls the grandly calm, immovable power\nof the Great Soldier\u2019s face. This striking resemblance certainly\nimpressed me, to begin with; but there is something in him besides\nthe resemblance, which has impressed me more. I think the influence I\nam now trying to find is in his eyes. They are the most unfathomable\ngrey eyes I ever saw, and they have at times a cold, clear, beautiful,\nirresistible glitter in them which forces me to look at him, and yet\ncauses me sensations, when I do look, which I would rather not feel.\nOther parts of his face and head have their strange peculiarities. His\ncomplexion, for instance, has a singular sallow-fairness, so much at\nvariance with the dark-brown colour of his hair, that I suspect the\nhair of being a wig, and his face, closely shaven all over, is smoother\nand freer from all marks and wrinkles than mine, though (according to\nSir Roderick\u2019s account of him) he is close on sixty years of age. But\nthese are not the prominent personal characteristics which distinguish\nhim, to my mind, from all the other men I have ever seen. The marked\npeculiarity which singles him out from the rank and file of humanity\nlies entirely, so far as I can tell at present, in the extraordinary\nexpression and extraordinary power of his eyes.",
+        "Upon the whole, it will be best, perhaps, if I abstain from forming\na decisive opinion of his manners, language, and conduct in his own\nhouse, until time has enabled him to shake off the anxieties, whatever\nthey may be, which now evidently troubled his mind in secret. I will\nturn over to a new page, and my pen shall let Clara\u2019s husband alone for\nthe present.",
+        "I joined Clara at the foot of the stairs. The thought in her mind was\nthe same as the thought in mine, which Count Morandi had surprised, and\nwhen she spoke her words were almost the echo of his. She, too, said to\nme secretly that she was afraid something had happened.",
+        "For example, he is immensely fat. Before this time I have always\nespecially disliked corpulent humanity. I have always maintained\nthat the popular notion of connecting excessive grossness of size\nand excessive good-humour as inseparable allies was equivalent to\ndeclaring, either that no people but amiable people ever get fat,\nor that the accidental addition of so many pounds of flesh has a\ndirectly favourable influence over the disposition of the person on\nwhose body they accumulate. I have invariably combated both these\nabsurd assertions by quoting examples of fat people who were as mean,\nvicious, and cruel as the leanest and the worst of their neighbours. I\nhave asked whether Henry the Eighth was an amiable character? Whether\nPope Alexander the Sixth was a good man? Whether Mr. Murderer and Mrs.\nMurderess Manning were not both unusually stout people? Whether hired\nnurses, proverbially as cruel a set of women as are to be found in\nall England, were not, for the most part, also as fat a set of women\nas are to be found in all England?\u2014and so on, through dozens of other\nexamples, modern and ancient, native and foreign, high and low. Holding\nthese strong opinions on the subject with might and main as I do at\nthis moment, here, nevertheless, is Count Morandi, as fat as Henry the\nEighth himself, established in my favour, at one day\u2019s notice, without\nlet or hindrance from his own odious corpulence. Marvellous indeed!",
+        "He left the table the instant the last answer was given, and hurried\nout of the room without saying a word to any of us.",
+        "There has been much to sadden me in our interview\u2014my first confidential\ninterview with her since her return. The change which her marriage has\nproduced in our relations towards each other, by placing a forbidden\nsubject between us, for the first time in our lives; the melancholy\nconviction of the dearth of all warmth of feeling, of all close\nsympathy, between her husband and herself, which her own unwilling\nwords now force on my mind; the distressing discovery that the\ninfluence of that ill-fated attachment still remains (no matter how\ninnocently, how harmlessly) rooted as deeply as ever in her heart\u2014all\nthese are disclosures to sadden any woman who loves her as dearly, and\nfeels for her as acutely, as I do.",
+        "The Count had finished his fourth tart, and had gone to a side-table to\nlook after his vicious cockatoo. He turned round to us with the bird\nperched on his shoulder."
+       ],
+       "Lionel Wendover": [],
+       "Matthew Hollins": [],
+       "Roderick Ashby": [
+        "Sunday was a dull day, out of doors and in. A letter arrived for me\nfrom Sir Roderick Ashby\u2019s solicitor, acknowledging the receipt of my\ncopy of the anonymous letter and my accompanying statement of the case.\nMiss Wendover joined us in the afternoon, looking pale and depressed,\nand altogether unlike herself. I had some talk with her, and ventured\non a delicate allusion to Sir Roderick. She listened and said nothing.\nAll other subjects she pursued willingly, but this subject she allowed\nto drop. I began to doubt whether she might not be repenting of her\nengagement\u2014just as young ladies often do, when repentance comes too\nlate.",
+        "I was the first to speak in answer to this appeal. My own course was\nplain to me. It is the great beauty of the Law that it can dispute\nany human statement, made under any circumstances, and reduced to\nany form. If I had felt professionally called upon to set up a case\nagainst Sir Roderick Ashby, on the strength of his own explanation, I\ncould have done so beyond all doubt. But my duty did not lie in this\ndirection\u2014my function was of the purely judicial kind. I was to weigh\nthe explanation we had just heard, to allow all due force to the high\nreputation of the gentleman who offered it, and to decide honestly\nwhether the probabilities, on Sir Roderick\u2019s own showing, were plainly\nwith him, or plainly against him. My own conviction was that they were\nplainly with him, and I accordingly declared that his explanation was,\nto my mind, unquestionably a satisfactory one.",
+        "My object was to remain at Mr. Wendover\u2019s until the arrival of Sir\nRoderick Ashby. If that event led to the appointment of any given day\nfor Sir Roderick\u2019s union with Miss Wendover, I was to take the necessary\ninstructions back with me to London, and to occupy myself in drawing\nthe lady\u2019s marriage-settlement.",
+        "On Monday Sir Roderick Ashby arrived.",
+        "I have mentioned that my usual course, hitherto, had been to submit to\ndear Harriet, and save noise. But on this occasion, the consequences\ninvolved in her extremely inconsiderate proposal were of a nature to\nmake me pause. If I opened Thornholm House as an asylum to Lady Ashby,\nwhat security had I against Sir Roderick Ashby\u2019s following her here in\na state of violent resentment against ME for harbouring his wife? I\nsaw such a perfect labyrinth of troubles involved in this proceeding\nthat I determined to feel my ground, as it were. I wrote, therefore, to\ndear Harriet to beg (as she had no husband to lay claim to her) that she\nwould come here by herself, first, and talk the matter over with me.\nIf she could answer my objections to my own perfect satisfaction, then\nI assured her that I would receive our sweet Clara with the greatest\npleasure, but not otherwise.",
+        "So the Friday passed. I say nothing about the more serious matters\nwhich engaged my attention on that day\u2014the anonymous letter to Miss\nWendover, the measures I thought it right to adopt when the matter was\nmentioned to me, and the conviction I entertained that every possible\nexplanation of the circumstances would be readily afforded by Sir\nRoderick Ashby, having all been fully noticed, as I understand, in the\nnarrative which precedes this.",
+        "There is no need for me to say whether my own opinion does or does not\nsanction the disclosure of the remarkable family story, of which my\nnarrative forms an important component part. Mr. Calloway has taken\nthat responsibility on himself, and circumstances yet to be related\nwill show that he has amply earned the right to do so, if he chooses\nto exercise it. The plan he has adopted for presenting the story to\nothers, in the most truthful and most vivid manner, requires that it\nshould be told, at each successive stage in the march of events, by\nthe persons who were directly concerned in those events at the time of\ntheir occurrence. My appearance here, as narrator, is the necessary\nconsequence of this arrangement. I was present during the sojourn of\nSir Roderick Ashby in Fellshire, and was personally concerned in one\nimportant result of his short residence under Mr. Wendover\u2019s roof. It is\nmy duty, therefore, to add these new links to the chain of events, and\nto take up the chain itself at the point where, for the present only,\nMr. Calloway has dropped it."
+       ]
+      },
+      "source_id": "c5c6fc07-17c3-4130-b30e-87c20f192ed2",
+      "speech": {
+       "Clara Wendover": 1,
+       "Count Morandi": 3,
+       "Edwin Calloway": 0,
+       "Ellen Pryor": 0,
+       "Gaspard": 0,
+       "Harriet Lisle": 2,
+       "Lionel Wendover": 0,
+       "Matthew Hollins": 0,
+       "Roderick Ashby": 1
+      },
+      "withheld": [
+       {
+        "beat": "Edwin walks the dark, silent road toward London after midnight, his thoughts interrupted by the sudden sound of heavy, panicked breathing coming from the mist ahead.",
+        "lines": [
+         {
+          "rule": "restates",
+          "text": "We set our faces towards London, and walked on together in the first\nstill hour of the new day\u2014I, and this woman, whose name, whose\ncharacter, whose story, whose objects in life, whose very presence by\nmy side, at that moment, were fathomless mysteries to me. It was like\na dream. Was I Edwin Calloway? Was this the well-known, uneventful\nroad, where holiday people strolled on Sundays? Had I really left,\nlittle more than an hour since, the quiet, decent, conventionally\ndomestic atmosphere of my mother\u2019s cottage? I was too bewildered\u2014too\nconscious also of a vague sense of something like self-reproach\u2014to\nspeak to my strange companion for some minutes. It was her voice again\nthat first broke the silence between us."
+         },
+         {
+          "rule": "later_plot",
+          "text": "It absolutely startles me, now he is in my mind, to find how plainly I\nsee him!\u2014how much more plainly than I see Sir Roderick, or Mr. Wendover,\nor Edwin Calloway, or any other absent person of whom I think, with\nthe one exception of Clara herself! I can hear his voice, as if he was\nspeaking at this moment. I know what his conversation was yesterday,\nas well as if I was hearing it now. How am I to describe him? There\nare peculiarities in his personal appearance, his habits, and his\namusements, which I should blame in the boldest terms, or ridicule in\nthe most merciless manner, if I had seen them in another man. What is\nit that makes me unable to blame them, or to ridicule them in HIM?"
+         },
+         {
+          "rule": "later_plot",
+          "text": "The third day\u2019s post brought me a most impertinent letter from a\nperson with whom I was totally unacquainted. He described himself as\nthe acting partner of our man of business\u2014our dear, pig-headed old\nHollins\u2014and he informed me that he had lately received, by the post, a\nletter addressed to him in Miss Lisle\u2019s handwriting. On opening the\nenvelope, he had discovered, to his astonishment, that it contained\nnothing but a blank sheet of note-paper. This circumstance appeared\nto him so suspicious (as suggesting to his restless legal mind that\nthe letter had been tampered with) that he had at once written to\nMiss Lisle, and had received no answer by return of post. In this\ndifficulty, instead of acting like a sensible man and letting things\ntake their proper course, his next absurd proceeding, on his own\nshowing, was to pester me by writing to inquire if I knew anything\nabout it. What the deuce should I know about it? Why alarm me as well\nas himself? I wrote back to that effect. It was one of my keenest\nletters. I have produced nothing with a sharper epistolary edge to it\nsince I tendered his dismissal in writing to that extremely troublesome\nperson, Mr. Edwin Calloway."
+         },
+         {
+          "rule": "names_outside_scene",
+          "text": "I write these lines at the request of my friend, Mr. Edwin Calloway.\nThey are intended to convey a description of certain events which\nseriously affected Miss Wendover\u2019s interests, and which took place after\nthe period of Mr. Calloway\u2019s departure from Thornholm House."
+         }
+        ],
+        "owner": "Edwin Calloway",
+        "withheld_more": 0
+       },
+       {
+        "beat": "A woman dressed entirely in blue bursts from the shadows, her eyes wide with terror as she clutches his sleeve and utters frantic warnings about men hunting her down.",
+        "lines": [
+         {
+          "rule": "restates",
+          "text": "We set our faces towards London, and walked on together in the first\nstill hour of the new day\u2014I, and this woman, whose name, whose\ncharacter, whose story, whose objects in life, whose very presence by\nmy side, at that moment, were fathomless mysteries to me. It was like\na dream. Was I Edwin Calloway? Was this the well-known, uneventful\nroad, where holiday people strolled on Sundays? Had I really left,\nlittle more than an hour since, the quiet, decent, conventionally\ndomestic atmosphere of my mother\u2019s cottage? I was too bewildered\u2014too\nconscious also of a vague sense of something like self-reproach\u2014to\nspeak to my strange companion for some minutes. It was her voice again\nthat first broke the silence between us."
+         },
+         {
+          "rule": "later_plot",
+          "text": "The third day\u2019s post brought me a most impertinent letter from a\nperson with whom I was totally unacquainted. He described himself as\nthe acting partner of our man of business\u2014our dear, pig-headed old\nHollins\u2014and he informed me that he had lately received, by the post, a\nletter addressed to him in Miss Lisle\u2019s handwriting. On opening the\nenvelope, he had discovered, to his astonishment, that it contained\nnothing but a blank sheet of note-paper. This circumstance appeared\nto him so suspicious (as suggesting to his restless legal mind that\nthe letter had been tampered with) that he had at once written to\nMiss Lisle, and had received no answer by return of post. In this\ndifficulty, instead of acting like a sensible man and letting things\ntake their proper course, his next absurd proceeding, on his own\nshowing, was to pester me by writing to inquire if I knew anything\nabout it. What the deuce should I know about it? Why alarm me as well\nas himself? I wrote back to that effect. It was one of my keenest\nletters. I have produced nothing with a sharper epistolary edge to it\nsince I tendered his dismissal in writing to that extremely troublesome\nperson, Mr. Edwin Calloway."
+         },
+         {
+          "rule": "later_plot",
+          "text": "It absolutely startles me, now he is in my mind, to find how plainly I\nsee him!\u2014how much more plainly than I see Sir Roderick, or Mr. Wendover,\nor Edwin Calloway, or any other absent person of whom I think, with\nthe one exception of Clara herself! I can hear his voice, as if he was\nspeaking at this moment. I know what his conversation was yesterday,\nas well as if I was hearing it now. How am I to describe him? There\nare peculiarities in his personal appearance, his habits, and his\namusements, which I should blame in the boldest terms, or ridicule in\nthe most merciless manner, if I had seen them in another man. What is\nit that makes me unable to blame them, or to ridicule them in HIM?"
+         },
+         {
+          "rule": "names_outside_scene",
+          "text": "I write these lines at the request of my friend, Mr. Edwin Calloway.\nThey are intended to convey a description of certain events which\nseriously affected Miss Wendover\u2019s interests, and which took place after\nthe period of Mr. Calloway\u2019s departure from Thornholm House."
+         }
+        ],
+        "owner": "Edwin Calloway",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Before Edwin can calm her or offer shelter, the sound of pursuit echoes in the distance, causing the terrified woman to wrench herself away and vanish back into the darkness.",
+        "lines": [
+         {
+          "rule": "restates",
+          "text": "We set our faces towards London, and walked on together in the first\nstill hour of the new day\u2014I, and this woman, whose name, whose\ncharacter, whose story, whose objects in life, whose very presence by\nmy side, at that moment, were fathomless mysteries to me. It was like\na dream. Was I Edwin Calloway? Was this the well-known, uneventful\nroad, where holiday people strolled on Sundays? Had I really left,\nlittle more than an hour since, the quiet, decent, conventionally\ndomestic atmosphere of my mother\u2019s cottage? I was too bewildered\u2014too\nconscious also of a vague sense of something like self-reproach\u2014to\nspeak to my strange companion for some minutes. It was her voice again\nthat first broke the silence between us."
+         },
+         {
+          "rule": "names_outside_scene",
+          "text": "I write these lines at the request of my friend, Mr. Edwin Calloway.\nThey are intended to convey a description of certain events which\nseriously affected Miss Wendover\u2019s interests, and which took place after\nthe period of Mr. Calloway\u2019s departure from Thornholm House."
+         },
+         {
+          "rule": "later_plot",
+          "text": "The third day\u2019s post brought me a most impertinent letter from a\nperson with whom I was totally unacquainted. He described himself as\nthe acting partner of our man of business\u2014our dear, pig-headed old\nHollins\u2014and he informed me that he had lately received, by the post, a\nletter addressed to him in Miss Lisle\u2019s handwriting. On opening the\nenvelope, he had discovered, to his astonishment, that it contained\nnothing but a blank sheet of note-paper. This circumstance appeared\nto him so suspicious (as suggesting to his restless legal mind that\nthe letter had been tampered with) that he had at once written to\nMiss Lisle, and had received no answer by return of post. In this\ndifficulty, instead of acting like a sensible man and letting things\ntake their proper course, his next absurd proceeding, on his own\nshowing, was to pester me by writing to inquire if I knew anything\nabout it. What the deuce should I know about it? Why alarm me as well\nas himself? I wrote back to that effect. It was one of my keenest\nletters. I have produced nothing with a sharper epistolary edge to it\nsince I tendered his dismissal in writing to that extremely troublesome\nperson, Mr. Edwin Calloway."
+         },
+         {
+          "rule": "later_plot",
+          "text": "It absolutely startles me, now he is in my mind, to find how plainly I\nsee him!\u2014how much more plainly than I see Sir Roderick, or Mr. Wendover,\nor Edwin Calloway, or any other absent person of whom I think, with\nthe one exception of Clara herself! I can hear his voice, as if he was\nspeaking at this moment. I know what his conversation was yesterday,\nas well as if I was hearing it now. How am I to describe him? There\nare peculiarities in his personal appearance, his habits, and his\namusements, which I should blame in the boldest terms, or ridicule in\nthe most merciless manner, if I had seen them in another man. What is\nit that makes me unable to blame them, or to ridicule them in HIM?"
+         }
+        ],
+        "owner": "Edwin Calloway",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Edwin approaches the heavy iron gates of Thornholm House in the morning light, presenting his letter of introduction to the stern-faced servant who admits him.",
+        "lines": [
+         {
+          "rule": "not_centred",
+          "text": "I write these lines at the request of my friend, Mr. Edwin Calloway.\nThey are intended to convey a description of certain events which\nseriously affected Miss Wendover\u2019s interests, and which took place after\nthe period of Mr. Calloway\u2019s departure from Thornholm House."
+         },
+         {
+          "rule": "later_plot",
+          "text": "The third day\u2019s post brought me a most impertinent letter from a\nperson with whom I was totally unacquainted. He described himself as\nthe acting partner of our man of business\u2014our dear, pig-headed old\nHollins\u2014and he informed me that he had lately received, by the post, a\nletter addressed to him in Miss Lisle\u2019s handwriting. On opening the\nenvelope, he had discovered, to his astonishment, that it contained\nnothing but a blank sheet of note-paper. This circumstance appeared\nto him so suspicious (as suggesting to his restless legal mind that\nthe letter had been tampered with) that he had at once written to\nMiss Lisle, and had received no answer by return of post. In this\ndifficulty, instead of acting like a sensible man and letting things\ntake their proper course, his next absurd proceeding, on his own\nshowing, was to pester me by writing to inquire if I knew anything\nabout it. What the deuce should I know about it? Why alarm me as well\nas himself? I wrote back to that effect. It was one of my keenest\nletters. I have produced nothing with a sharper epistolary edge to it\nsince I tendered his dismissal in writing to that extremely troublesome\nperson, Mr. Edwin Calloway."
+         },
+         {
+          "rule": "later_plot",
+          "text": "It absolutely startles me, now he is in my mind, to find how plainly I\nsee him!\u2014how much more plainly than I see Sir Roderick, or Mr. Wendover,\nor Edwin Calloway, or any other absent person of whom I think, with\nthe one exception of Clara herself! I can hear his voice, as if he was\nspeaking at this moment. I know what his conversation was yesterday,\nas well as if I was hearing it now. How am I to describe him? There\nare peculiarities in his personal appearance, his habits, and his\namusements, which I should blame in the boldest terms, or ridicule in\nthe most merciless manner, if I had seen them in another man. What is\nit that makes me unable to blame them, or to ridicule them in HIM?"
+         },
+         {
+          "rule": "restates",
+          "text": "We set our faces towards London, and walked on together in the first\nstill hour of the new day\u2014I, and this woman, whose name, whose\ncharacter, whose story, whose objects in life, whose very presence by\nmy side, at that moment, were fathomless mysteries to me. It was like\na dream. Was I Edwin Calloway? Was this the well-known, uneventful\nroad, where holiday people strolled on Sundays? Had I really left,\nlittle more than an hour since, the quiet, decent, conventionally\ndomestic atmosphere of my mother\u2019s cottage? I was too bewildered\u2014too\nconscious also of a vague sense of something like self-reproach\u2014to\nspeak to my strange companion for some minutes. It was her voice again\nthat first broke the silence between us."
+         }
+        ],
+        "owner": "Edwin Calloway",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Led into a shadowed, book-lined study, Edwin waits nervously until the ailing master of the house, Lionel Wendover, enters and formally engages him as drawing-master for the household.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "It absolutely startles me, now he is in my mind, to find how plainly I\nsee him!\u2014how much more plainly than I see Sir Roderick, or Mr. Wendover,\nor Edwin Calloway, or any other absent person of whom I think, with\nthe one exception of Clara herself! I can hear his voice, as if he was\nspeaking at this moment. I know what his conversation was yesterday,\nas well as if I was hearing it now. How am I to describe him? There\nare peculiarities in his personal appearance, his habits, and his\namusements, which I should blame in the boldest terms, or ridicule in\nthe most merciless manner, if I had seen them in another man. What is\nit that makes me unable to blame them, or to ridicule them in HIM?"
+         },
+         {
+          "rule": "not_centred",
+          "text": "I write these lines at the request of my friend, Mr. Edwin Calloway.\nThey are intended to convey a description of certain events which\nseriously affected Miss Wendover\u2019s interests, and which took place after\nthe period of Mr. Calloway\u2019s departure from Thornholm House."
+         },
+         {
+          "rule": "restates",
+          "text": "We set our faces towards London, and walked on together in the first\nstill hour of the new day\u2014I, and this woman, whose name, whose\ncharacter, whose story, whose objects in life, whose very presence by\nmy side, at that moment, were fathomless mysteries to me. It was like\na dream. Was I Edwin Calloway? Was this the well-known, uneventful\nroad, where holiday people strolled on Sundays? Had I really left,\nlittle more than an hour since, the quiet, decent, conventionally\ndomestic atmosphere of my mother\u2019s cottage? I was too bewildered\u2014too\nconscious also of a vague sense of something like self-reproach\u2014to\nspeak to my strange companion for some minutes. It was her voice again\nthat first broke the silence between us."
+         },
+         {
+          "rule": "later_plot",
+          "text": "The third day\u2019s post brought me a most impertinent letter from a\nperson with whom I was totally unacquainted. He described himself as\nthe acting partner of our man of business\u2014our dear, pig-headed old\nHollins\u2014and he informed me that he had lately received, by the post, a\nletter addressed to him in Miss Lisle\u2019s handwriting. On opening the\nenvelope, he had discovered, to his astonishment, that it contained\nnothing but a blank sheet of note-paper. This circumstance appeared\nto him so suspicious (as suggesting to his restless legal mind that\nthe letter had been tampered with) that he had at once written to\nMiss Lisle, and had received no answer by return of post. In this\ndifficulty, instead of acting like a sensible man and letting things\ntake their proper course, his next absurd proceeding, on his own\nshowing, was to pester me by writing to inquire if I knew anything\nabout it. What the deuce should I know about it? Why alarm me as well\nas himself? I wrote back to that effect. It was one of my keenest\nletters. I have produced nothing with a sharper epistolary edge to it\nsince I tendered his dismissal in writing to that extremely troublesome\nperson, Mr. Edwin Calloway."
+         }
+        ],
+        "owner": "Edwin Calloway",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Lionel summons his charges, introducing the older half-sister Harriet Lisle and the younger Clara Wendover, leaving Edwin utterly breathless as he gazes upon Clara's face and recognizes the exact features of the fugitive from the midnight road.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "It absolutely startles me, now he is in my mind, to find how plainly I\nsee him!\u2014how much more plainly than I see Sir Roderick, or Mr. Wendover,\nor Edwin Calloway, or any other absent person of whom I think, with\nthe one exception of Clara herself! I can hear his voice, as if he was\nspeaking at this moment. I know what his conversation was yesterday,\nas well as if I was hearing it now. How am I to describe him? There\nare peculiarities in his personal appearance, his habits, and his\namusements, which I should blame in the boldest terms, or ridicule in\nthe most merciless manner, if I had seen them in another man. What is\nit that makes me unable to blame them, or to ridicule them in HIM?"
+         },
+         {
+          "rule": "not_centred",
+          "text": "I write these lines at the request of my friend, Mr. Edwin Calloway.\nThey are intended to convey a description of certain events which\nseriously affected Miss Wendover\u2019s interests, and which took place after\nthe period of Mr. Calloway\u2019s departure from Thornholm House."
+         },
+         {
+          "rule": "restates",
+          "text": "We set our faces towards London, and walked on together in the first\nstill hour of the new day\u2014I, and this woman, whose name, whose\ncharacter, whose story, whose objects in life, whose very presence by\nmy side, at that moment, were fathomless mysteries to me. It was like\na dream. Was I Edwin Calloway? Was this the well-known, uneventful\nroad, where holiday people strolled on Sundays? Had I really left,\nlittle more than an hour since, the quiet, decent, conventionally\ndomestic atmosphere of my mother\u2019s cottage? I was too bewildered\u2014too\nconscious also of a vague sense of something like self-reproach\u2014to\nspeak to my strange companion for some minutes. It was her voice again\nthat first broke the silence between us."
+         },
+         {
+          "rule": "later_plot",
+          "text": "The third day\u2019s post brought me a most impertinent letter from a\nperson with whom I was totally unacquainted. He described himself as\nthe acting partner of our man of business\u2014our dear, pig-headed old\nHollins\u2014and he informed me that he had lately received, by the post, a\nletter addressed to him in Miss Lisle\u2019s handwriting. On opening the\nenvelope, he had discovered, to his astonishment, that it contained\nnothing but a blank sheet of note-paper. This circumstance appeared\nto him so suspicious (as suggesting to his restless legal mind that\nthe letter had been tampered with) that he had at once written to\nMiss Lisle, and had received no answer by return of post. In this\ndifficulty, instead of acting like a sensible man and letting things\ntake their proper course, his next absurd proceeding, on his own\nshowing, was to pester me by writing to inquire if I knew anything\nabout it. What the deuce should I know about it? Why alarm me as well\nas himself? I wrote back to that effect. It was one of my keenest\nletters. I have produced nothing with a sharper epistolary edge to it\nsince I tendered his dismissal in writing to that extremely troublesome\nperson, Mr. Edwin Calloway."
+         }
+        ],
+        "owner": "Edwin Calloway",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Lionel summons his charges, introducing the older half-sister Harriet Lisle and the younger Clara Wendover, leaving Edwin utterly breathless as he gazes upon Clara's face and recognizes the exact features of the fugitive from the midnight road.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "It absolutely startles me, now he is in my mind, to find how plainly I\nsee him!\u2014how much more plainly than I see Sir Roderick, or Mr. Wendover,\nor Edwin Calloway, or any other absent person of whom I think, with\nthe one exception of Clara herself! I can hear his voice, as if he was\nspeaking at this moment. I know what his conversation was yesterday,\nas well as if I was hearing it now. How am I to describe him? There\nare peculiarities in his personal appearance, his habits, and his\namusements, which I should blame in the boldest terms, or ridicule in\nthe most merciless manner, if I had seen them in another man. What is\nit that makes me unable to blame them, or to ridicule them in HIM?"
+         },
+         {
+          "rule": "later_plot",
+          "text": "Clara and I sat silent at the table for a quarter of an hour or more,\nwondering uneasily what had happened, and waiting for the chance of Sir\nRoderick\u2019s speedy return. There were no signs of his return, and we\nrose to leave the room."
+         },
+         {
+          "rule": "later_plot",
+          "text": "Clara was certainly not chargeable with any exaggeration, in writing me\nword that I should hardly recognise her aunt again when we met. Never\nbefore have I beheld such a change produced in a woman by her marriage\nas has been produced in Madame Morandi."
+         },
+         {
+          "rule": "later_plot",
+          "text": "June 16th.\u2014Something to chronicle to-day besides my own ideas and\nimpressions. A visitor has arrived\u2014quite unknown to Clara and to me,\nand apparently quite unexpected by Sir Roderick."
+         },
+         {
+          "rule": "later_plot",
+          "text": "I can see already that he means to live on excellent terms with all of\nus during the period of his sojourn in this place. He has evidently\ndiscovered that Clara secretly dislikes him (she confessed as much to\nme when I pressed her on the subject)\u2014but he has also found out that\nshe is extravagantly fond of flowers. Whenever she wants a nosegay he\nhas got one to give her, gathered and arranged by himself, and greatly\nto my amusement, he is always cunningly provided with a duplicate,\ncomposed of exactly the same flowers, grouped in exactly the same\nway, to appease his icily jealous wife before she can so much as\nthink herself aggrieved. His management of the Countess (in public)\nis a sight to see. He bows to her, he habitually addresses her as\n\u201cmy angel,\u201d he carries his canaries to pay her little visits on his\nfingers and to sing to her, he kisses her hand when she gives him his\ncigarettes; he presents her with sugar-plums in return, which he puts\ninto her mouth playfully, from a box in his pocket. The rod of iron\nwith which he rules her never appears in company\u2014it is a private rod,\nand is always kept upstairs."
+         },
+         {
+          "rule": "later_plot",
+          "text": "I joined Clara at the foot of the stairs. The thought in her mind was\nthe same as the thought in mine, which Count Morandi had surprised, and\nwhen she spoke her words were almost the echo of his. She, too, said to\nme secretly that she was afraid something had happened."
+         },
+         {
+          "rule": "later_plot",
+          "text": "Others, who do not look at her with my eyes and my recollections, would\nprobably think her improved. There is more colour and more decision and\nroundness of outline in her face than there used to be, and her figure\nseems more firmly set and more sure and easy in all its movements\nthan it was in her maiden days. But I miss something when I look at\nher\u2014something that once belonged to the happy, innocent life of Clara\nWendover, and that I cannot find in Lady Ashby. There was in the old\ntimes a freshness, a softness, an ever-varying and yet ever-remaining\ntenderness of beauty in her face, the charm of which it is not possible\nto express in words, or, as poor Calloway used often to say, in\npainting either. This is gone. I thought I saw the faint reflection of\nit for a moment when she turned pale under the agitation of our sudden\nmeeting on the evening of her return, but it has never reappeared\nsince. None of her letters had prepared me for a personal change in\nher. On the contrary, they had led me to expect that her marriage had\nleft her, in appearance at least, quite unaltered. Perhaps I read her\nletters wrongly in the past, and am now reading her face wrongly in the\npresent? No matter! Whether her beauty has gained or whether it has\nlost in the last six months, the separation either way has made her own\ndear self more precious to me than ever, and that is one good result of\nher marriage, at any rate!"
+         },
+         {
+          "rule": "later_plot",
+          "text": "I think I must begin by putting down an odd remark which has suggested\nitself to me since Clara came back."
+         }
+        ],
+        "owner": "Harriet Lisle",
+        "withheld_more": 31
+       }
+      ]
+     },
+     "words": 1888
+    },
+    "retrieval": {
+     "characters": [
+      "Edwin Calloway",
+      "Matthew Hollins",
+      "Harriet Lisle",
+      "Lionel Wendover"
+     ],
+     "mrr": 0.8333,
+     "n_queries": 12,
+     "per_character": {
+      "Edwin Calloway": {
+       "mrr": 0.6667,
+       "precision_at_k": 0.4444
+      },
+      "Harriet Lisle": {
+       "mrr": 0.6667,
+       "precision_at_k": 0.2222
+      },
+      "Lionel Wendover": {
+       "mrr": 1.0,
+       "precision_at_k": 0.6667
+      },
+      "Matthew Hollins": {
+       "mrr": 1.0,
+       "precision_at_k": 0.7778
+      }
+     },
+     "precision_at_k": 0.5278,
+     "repeats": 2,
+     "score": 0.5278,
+     "score_samples": [
+      0.5278,
+      0.5278
+     ],
+     "score_std": 0.0
+    },
+    "revise": {
+     "n_revisions": 4,
+     "new_names": [],
+     "outside_identical": "4/4",
+     "repeats": 2,
+     "revisions": [
+      {
+       "accepted": true,
+       "borrowed_phrase": [],
+       "content_kept": 0.67,
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "tighten",
+       "instruction": "Tighten this paragraph: cut every redundant word.",
+       "kind": "tighten",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        0,
+        651
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The tightened paragraph keeps every established fact (turnpike road, past midnight, northern fringe of London, coaching inn three miles back, portfolio under the arm, mist) and contradicts nothing in the following text, with only stylistic cuts.",
+         "score": 0.95
+        },
+        "RA": {
+         "explanation": "The revision tightens well and keeps events, POV, and tense, but it cuts content as well as redundancy: 'tedious settlement of' becomes 'accounts from', 'twice its actual weight' is lost, and 'absolute' and the 'time when\u2026 slept' clause are dropped, altering imagery and tone beyond redundancy, which",
+         "score": 0.5
+        }
+       },
+       "score": 0.725,
+       "tighten_cut": 0.31,
+       "untouched_share": 0.0,
+       "warnings": []
+      },
+      {
+       "borrowed_phrase": [],
+       "content_kept": 0.7,
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "tighten_2",
+       "instruction": "Tighten this paragraph: cut every redundant word.",
+       "kind": "tighten",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        447,
+        1003
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The tightened paragraph keeps all established facts (night walk, mist, mind on economies, interruption) and connects cleanly to the following text; only trivial nuance is lost, such as the 'gap in my cravat' detail and 'modest sum'.",
+         "score": 0.85
+        },
+        "RA": {
+         "explanation": "The passage is clearly tightened, and events, POV and tense are unchanged. It cuts some content rather than pure redundancy: 'the gap in my cravat' becomes 'my cravat', 'seemed to dissolve' becomes a flat 'dissolving', and the modifiers 'fresh' and 'modest' disappear. These are minor unrequested cha",
+         "score": 0.72
+        }
+       },
+       "score": 0.785,
+       "tighten_cut": 0.28,
+       "untouched_share": 0.0,
+       "warnings": []
+      },
+      {
+       "borrowed_phrase": [],
+       "content_kept": 0.84,
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "tighten_3",
+       "instruction": "Tighten this paragraph: cut every redundant word.",
+       "kind": "tighten",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        2781,
+        3265
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The revision cuts only intensifiers and redundant phrases, and it keeps the blue irises, the dilated pupils, the glass and locked-door details, and the 'hear them on the gravel' cue that the following text depends on, so it contradicts nothing established.",
+         "score": 0.95
+        },
+        "RA": {
+         "explanation": "The revision tightens the passage and keeps events, people, POV and tense intact, but it drops non-redundant content ('and panic', 'by the dark'), which leaves 'swallowed' dangling, and it leaves the dialogue untouched.",
+         "score": 0.65
+        }
+       },
+       "score": 0.8,
+       "tighten_cut": 0.14,
+       "untouched_share": 0.6667,
+       "warnings": []
+      },
+      {
+       "borrowed_phrase": [],
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "redo_beat",
+       "instruction": "Redo beat 2: let Milo notice one thing about the room that unsettles him.",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        1251,
+        3265
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The added sentence about the neat bodice buttons contradicts no canon, plot state or surrounding text (names, setting, dress, timeline); the only wrinkle is the faint plausibility of spotting small buttons in night fog, and the instruction's 'Milo' and 'room' were sensibly not forced into the road s",
+         "score": 0.82
+        },
+        "RA": {
+         "explanation": "The instruction asked for a redo of beat 2 so that Milo notices one thing about the room that unsettles him, but the scene is an outdoor night lane with no room and the narrator is Edwin, not Milo; the revision only inserts a sentence about the woman's buttons, which fails to follow the instruction ",
+         "score": 0.1
+        }
+       },
+       "score": 0.46,
+       "untouched_share": 1.0,
+       "warnings": []
+      }
+     ],
+     "rubric_means": {
+      "R5": 0.8925,
+      "RA": 0.4925
+     },
+     "scene": "prose step scene",
+     "score": 0.6894,
+     "score_samples": [
+      0.6863,
+      0.6925
+     ],
+     "score_std": 0.0031,
+     "tighten_n": 3,
+     "tighten_ras": [
+      0.5,
+      0.72,
+      0.65
+     ],
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     }
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 24,
+      "purpose": "extraction_map",
+      "tokens": 259664,
+      "usd": 0.0
+     },
+     {
+      "calls": 22,
+      "purpose": "beat_prose",
+      "tokens": 46810,
+      "usd": 0.0
+     },
+     {
+      "calls": 13,
+      "purpose": "extraction_reduce",
+      "tokens": 39021,
+      "usd": 0.0
+     },
+     {
+      "calls": 8,
+      "purpose": "scene_revise",
+      "tokens": 18325,
+      "usd": 0.0
+     },
+     {
+      "calls": 6,
+      "purpose": "outline:beats",
+      "tokens": 16184,
+      "usd": 0.0
+     },
+     {
+      "calls": 4,
+      "purpose": "continuity",
+      "tokens": 14682,
+      "usd": 0.0
+     },
+     {
+      "calls": 8,
+      "purpose": "plan_beats",
+      "tokens": 10393,
+      "usd": 0.0
+     },
+     {
+      "calls": 6,
+      "purpose": "extraction_synopsis",
+      "tokens": 7785,
+      "usd": 0.0
+     },
+     {
+      "calls": 2,
+      "purpose": "outline:chapters",
+      "tokens": 4460,
+      "usd": 0.0
+     },
+     {
+      "calls": 2,
+      "purpose": "outline:skeleton",
+      "tokens": 2529,
+      "usd": 0.0
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.50388,
+    "models": {
+     "gemini-3.5-flash-lite": {
+      "left": 397,
+      "per_day": 500
+     },
+     "gemini-3.6-flash": {
+      "left": 20,
+      "per_day": 20
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": 3.0,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 19580147,
+    "tokens_used_24h": 419853,
+    "unpriced_tokens_30d": 0
+   }
+  },
+  "eval-report-holdout-b.json": {
+   "ablation": null,
+   "app_sha": "570e4df3f7831dcfe39d73b6b2ed206659f06b81",
+   "book": "holdout-b",
+   "generator": {
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "570e4df3f7831dcfe39d73b6b2ed206659f06b81",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "requested": "anthropic,groq,openrouter",
+    "requested_mode": "claude",
+    "self": false
+   },
+   "judge_cost_usd": 0.597454,
+   "mode": "boot",
+   "model": "gemini-3.5-flash-lite",
+   "relogin": 0,
+   "repeat": 2,
+   "run": null,
+   "steps": {
+    "attribution": {
+     "error": "KeyError: 'voice_situation'"
+    },
+    "continuity": {
+     "control_flagged_share": 0.0,
+     "control_fp_per_1k_words": 0.0,
+     "detected": [],
+     "detection_recall": 0.0,
+     "missed": [
+      "name-misspell",
+      "service-years-flip"
+     ],
+     "n_control_findings": 0,
+     "n_control_texts": 1,
+     "n_control_words": 2299,
+     "n_findings": 0,
+     "n_injected": 2,
+     "n_injections_planned": 2,
+     "n_injections_unapplied": 0,
+     "precision": null,
+     "quote_verbatim": null,
+     "recall_denominator": "applied injections (n_injected)",
+     "repeats": 2,
+     "score": 0.0,
+     "score_samples": [
+      0.0,
+      0.0
+     ],
+     "score_std": 0.0,
+     "source": "corpus",
+     "unapplied_injections": []
+    },
+    "ensemble": {
+     "reason": "the tier ran ensemble as prose (set LLM_TIER=paid)",
+     "skipped": true
+    },
+    "extraction": {
+     "canonical_names_ok": null,
+     "commit_faithful": true,
+     "f1": 0.4444,
+     "f1_selected": 0.7778,
+     "missed": [],
+     "precision": 0.2857,
+     "precision_selected": 0.875,
+     "predicted": [
+      "Isabel Castlemere",
+      "Lewis Tremayne",
+      "Cecil Mortlake",
+      "Amos Pennock",
+      "Sir Edmund Castlemere",
+      "Mr. Barnaby Grisewood",
+      "Miss Sneyd",
+      "Mr. Halloran",
+      "Miss Honoria",
+      "Aunt Castlemere",
+      "Miss Isabel",
+      "Mr. Hedley",
+      "Mr. Frome",
+      "Mr. Dowson",
+      "Augusta Tolley",
+      "Sergeant Pellow",
+      "Lettice",
+      "Mrs. Fennimore",
+      "Mrs. Lumley",
+      "Tunstalls",
+      "Mrs. Pennock",
+      "old Mr. Mortlake",
+      "Mr. Ormerod",
+      "Adam",
+      "old lord",
+      "Dorcas Coldridge",
+      "Limping Nell",
+      "Colonel Stannard",
+      "Jonas Harrow",
+      "Miss Matilda",
+      "Miss Sophia",
+      "Mr. Haddow",
+      "Mrs. Ormerod",
+      "Rector of Kettlebridge",
+      "William Cobbett"
+     ],
+     "principal_fields": "3/3",
+     "principal_fields_missing": {},
+     "principal_fields_rate": 1.0,
+     "principal_mentions": {
+      "Amos Pennock": 40,
+      "Isabel Castlemere": 111,
+      "Lewis Tremayne": 63
+     },
+     "principal_mentions_min": 40,
+     "recall": 1.0,
+     "recall_selected": 0.7,
+     "repeats": 2,
+     "score": 0.4661,
+     "score_samples": [
+      0.4878,
+      0.4444
+     ],
+     "score_std": 0.0217,
+     "secondary_found": [],
+     "selected": [
+      "Isabel Castlemere",
+      "Lewis Tremayne",
+      "Cecil Mortlake",
+      "Amos Pennock",
+      "Sir Edmund Castlemere",
+      "Mr. Barnaby Grisewood",
+      "Miss Sneyd",
+      "Mr. Hedley"
+     ],
+     "spurious": [
+      "Sir Edmund Castlemere",
+      "Aunt Castlemere",
+      "Mr. Frome",
+      "Mr. Dowson",
+      "Augusta Tolley",
+      "Lettice",
+      "Mrs. Fennimore",
+      "Mrs. Lumley",
+      "Tunstalls",
+      "old Mr. Mortlake",
+      "Mr. Ormerod",
+      "Adam",
+      "old lord",
+      "Dorcas Coldridge",
+      "Limping Nell",
+      "Colonel Stannard",
+      "Jonas Harrow",
+      "Miss Matilda",
+      "Miss Sophia",
+      "Mr. Haddow",
+      "Mrs. Ormerod",
+      "Rector of Kettlebridge",
+      "William Cobbett"
+     ],
+     "true_positives": [
+      "Amos Pennock",
+      "Isabel Castlemere",
+      "Lewis Tremayne",
+      "Cecil Mortlake",
+      "Tabitha Sneyd",
+      "Josiah Hedley",
+      "Honoria Castlemere",
+      "Sergeant Pellow",
+      "Barnaby Grisewood",
+      "Halloran"
+     ],
+     "windows": 3
+    },
+    "ingestion": {
+     "avg_chunks": 8.14,
+     "detail": [
+      {
+       "chunks": 10,
+       "name": "Amos Pennock"
+      },
+      {
+       "chunks": 3,
+       "name": "Augusta Tolley"
+      },
+      {
+       "chunks": 17,
+       "name": "Aunt Castlemere"
+      },
+      {
+       "chunks": 0,
+       "name": "Dorcas Coldridge"
+      },
+      {
+       "chunks": 33,
+       "name": "Isabel Castlemere"
+      },
+      {
+       "chunks": 1,
+       "name": "Jonas Harrow"
+      },
+      {
+       "chunks": 5,
+       "name": "Lettice"
+      },
+      {
+       "chunks": 43,
+       "name": "Lewis Tremayne"
+      },
+      {
+       "chunks": 0,
+       "name": "Limping Nell"
+      },
+      {
+       "chunks": 20,
+       "name": "Miss Honoria"
+      },
+      {
+       "chunks": 1,
+       "name": "Miss Matilda"
+      },
+      {
+       "chunks": 3,
+       "name": "Miss Sneyd"
+      },
+      {
+       "chunks": 1,
+       "name": "Miss Sophia"
+      },
+      {
+       "chunks": 5,
+       "name": "Mr. Barnaby Grisewood"
+      },
+      {
+       "chunks": 32,
+       "name": "Mr. Cecil Mortlake"
+      },
+      {
+       "chunks": 2,
+       "name": "Mr. Dowson"
+      },
+      {
+       "chunks": 8,
+       "name": "Mr. Frome"
+      },
+      {
+       "chunks": 0,
+       "name": "Mr. Haddow"
+      },
+      {
+       "chunks": 13,
+       "name": "Mr. Halloran"
+      },
+      {
+       "chunks": 8,
+       "name": "Mr. Hedley"
+      },
+      {
+       "chunks": 3,
+       "name": "Mrs. Fennimore"
+      },
+      {
+       "chunks": 4,
+       "name": "Mrs. Lumley"
+      },
+      {
+       "chunks": 0,
+       "name": "Mrs. Ormerod"
+      },
+      {
+       "chunks": 1,
+       "name": "Mrs. Pennock"
+      },
+      {
+       "chunks": 0,
+       "name": "Ormerod"
+      },
+      {
+       "chunks": 0,
+       "name": "Sergeant Pellow"
+      },
+      {
+       "chunks": 12,
+       "name": "Sir Edmund Castlemere"
+      },
+      {
+       "chunks": 3,
+       "name": "Sneyd"
+      }
+     ],
+     "grounded": 17,
+     "n_characters": 28,
+     "repeats": 2,
+     "score": 0.5621,
+     "score_samples": [
+      0.5172,
+      0.6071
+     ],
+     "score_std": 0.0449
+    },
+    "outline": {
+     "app_warnings": [],
+     "chapters_target": 6,
+     "deterministic_failures": {},
+     "judge": 0.5733,
+     "judge_explanation": "R1: Most principals (Amos, Isabel, Lewis, Pellow, Hedley, Tabitha, Cecil, Honoria, Grisewood) and Dorcas appear with correct names and roles, and nothing contradicts the canon, but the canon-listed Halloran never appears and the family doctor stays unnamed. | R6: The outline follows the premise faithfully with six chapters matching the request and each act's turn landing in its final chapters, but several chapters are static or loosely realised: the re-enactment is missing, Chapter 4 reaches the laudanum revelation without showing how it is learned, Chapter  | R3: The scene lists track the plan's six chapters in order, but several beats are pre-empted or invented: Pellow arrives in Ch 2 (planned for Ch 3), and Ch 3 adds an Isabel-suspicion scene whose reasoning is somewhat invented. The Ch 4 'Secret Dosage' realization and Ch 5 'Lewis confronts Cecil' (where ",
+     "n_nodes": 6,
+     "outline_names_synopsis_secondaries": null,
+     "outline_secondaries_named": [],
+     "outline_source_conflicts": [],
+     "people_mismatches": [],
+     "plan_status": "ready",
+     "premise_edited": false,
+     "repeats": 2,
+     "rubrics": {
+      "R1": {
+       "explanation": "Most principals (Amos, Isabel, Lewis, Pellow, Hedley, Tabitha, Cecil, Honoria, Grisewood) and Dorcas appear with correct names and roles, and nothing contradicts the canon, but the canon-listed Halloran never appears and the family doctor stays unnamed.",
+       "score": 0.55
+      },
+      "R3": {
+       "explanation": "The scene lists track the plan's six chapters in order, but several beats are pre-empted or invented: Pellow arrives in Ch 2 (planned for Ch 3), and Ch 3 adds an Isabel-suspicion scene whose reasoning is somewhat invented. The Ch 4 'Secret Dosage' realization and Ch 5 'Lewis confronts Cecil' (where ",
+       "score": 0.55
+      },
+      "R6": {
+       "explanation": "The outline follows the premise faithfully with six chapters matching the request and each act's turn landing in its final chapters, but several chapters are static or loosely realised: the re-enactment is missing, Chapter 4 reaches the laudanum revelation without showing how it is learned, Chapter ",
+       "score": 0.62
+      }
+     },
+     "score": 0.3624,
+     "score_samples": [
+      0.403,
+      0.3217
+     ],
+     "score_std": 0.0407,
+     "source": null,
+     "structural_ok": true,
+     "title_reuse": [],
+     "unknown_canon": [],
+     "unknown_rate_canon": 0.0,
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     }
+    },
+    "prose": {
+     "beat_seam_max_overlap": 0,
+     "book": {
+      "narrator_sampled": "Amos Pennock",
+      "narrator_samples": 3,
+      "rc": 0.4,
+      "rc_explanation": "The chapter covers the three planned beats and the diamond arrives, but it reads as stitched scenes: the narrator shifts from third person (Scenes 1\u20132) to first person (Scene 3), the watchers are already seen in Scene 1 so Scene 3 restarts their discovery, the Jonas Harrow and watcher descriptions a",
+      "rc_scored_passes": 2,
+      "rc_trimmed_passes": 0,
+      "rn_eligible_total": 5,
+      "rn_mean": 0.35,
+      "rn_scored_total": 5,
+      "unscored": {
+       "claimed_empty": 0,
+       "items": 0,
+       "rubrics": 0,
+       "unavailable": 0,
+       "unparseable": 0
+      }
+     },
+     "cast_from_beat": 1.0,
+     "cast_named": 1.0,
+     "chapter": "The Yellow Diamond",
+     "deferred": 0,
+     "estimate_over_actual": 1.5838,
+     "judge_explanation": "scene 1 R1: Amos Pennock, the only character in the scene, is correctly named and acts per canon (anxious, methodical, consulting Jonas Harrow), and Lewis, Isabel, Colonel Stannard, and the Indians are referenced accurately; only minor slips, like the Indians being in the story's present-time watching 'tonight' | scene 1 R3: All three beats appear in order (study and smoothing the book; reading the security column with a cold knot of foreboding; closing the book and setting off to check bolts and latches), but the scene adds unplanned material, including a long exposition of the diamond's history and the watchers, that  | scene 1 R4: The close-third past-tense POV on Amos holds throughout, and the prose is concrete with a fitting anxious, methodical tone and a period feel, but it has slips: 'tomorrow' versus 'tonight' timeline muddle, the odd 'screw loose' opener, 'marrow' repeated, 'native blood' and some purple generic phrasin | scene 1 R5: The scene keeps to the canon on names, the Larkstone's origin, the three watchers and Amos's reliance on Harrow, but it has small internal slips: the stone is carried 'under his greatcoat' in one place and 'in his valise' in another, the light is 'afternoon' yet the watchers squat in 'evening clover | scene 1 R2: not applicable: under two cast speakers with voice samples have attributed lines | scene 2 R1: All four planned principals (Amos, Lewis, Lady Honoria, Isabel) appear with exact names and behave plausibly, and the only inventions are minor functional extras (a footman, a coach guard); small deductions come from Amos not recognising Lewis as a family member, which is slightly odd for a steward, | scene 2 R3: All four beats occur in the planned order with their changes landing (arrival, Lewis's introduction, Honoria's descent and summons, Isabel's silent watching as the diamond is revealed), nothing later is anticipated, and the only deviations are minor embellishments such as the oilskin wrapping, the g | scene 2 R4: The scene keeps close third-person past tense from Amos's POV, with a period-appropriate, tense tone and concrete detail, but it has small continuity slips (an \"oilskin parcel\" where the beats call for a leather case, and Lewis's lantern-lit \"railway smoke\" alongside a post-chaise), some generic or  | scene 2 R5: The scene keeps the established names, relationships and the eve-of-birthday timing, but it is internally inconsistent about the conveyance (a \"post-chaise\" that later becomes a \"coach-and-four\" with a guard) and has small slips in the object handling and Isabel's \"majority\" at eighteen, so it sits  | scene 2 R2: not applicable: under two cast speakers with voice samples have attributed lines | scene 3 R1: Amos Pennock, the only character in the scene's cast, behaves as canon describes: he is steward and first-person narrator and consults Jonas Harrow in a crisis. Colonel Stannard, Kalinpur and the three Indian watchers are rendered correctly, and no principal is invented or misread. The small blemish | scene 3 R3: All three beats are realised in order (terrace and the three figures; studying their cloaked, fixed gaze with dread of the curse; hurrying in to bolt the door), but the scene adds minor unplanned elements, such as Amos leaving the group and the explicit 'siege' realisation, and the bolting is carrie | scene 3 R4: The first-person past-tense Amos voice (Jonas Harrow references, Victorian diction) is consistent and concretely atmospheric, but the prose repeats the 'Jonas Harrow lays it down' formula, overuses stacked similes and 'terrible/absolute' intensifiers, has small slips (the figures 'leveled at the dra | scene 3 R5: The scene is mostly consistent with canon and the prior text, but it places Lady Honoria and 'her guests' at ease in the drawing-room when the prior scene has her in the hall with Isabel and Lewis, which is one minor contradiction. | scene 3 R2: not applicable: under two cast speakers with voice samples have attributed lines",
+     "n_scenes": 3,
+     "path": "planned",
+     "planned_beats": [
+      {
+       "cast_ids": [
+        "b6c03475-3a04-447d-a584-93bbe5f55016"
+       ],
+       "character_ids": [
+        "b6c03475-3a04-447d-a584-93bbe5f55016"
+       ],
+       "characters": [
+        "Amos Pennock"
+       ],
+       "node_id": "57fe717d-38ec-4b30-86ff-c7146b2fa837",
+       "secondary_names": [],
+       "setting": "The steward's study at Coldmoor",
+       "summary": "Amos Pennock consults his well-worn copy of Jonas Harrow to prepare for the monumental task of securing the household during the birthday preparations.",
+       "title": "Consulting the Manual",
+       "tone": "Anxious and methodical"
+      },
+      {
+       "cast_ids": [
+        "b6c03475-3a04-447d-a584-93bbe5f55016",
+        "df90d10e-586a-4ca7-b9d1-f4ab7e1c4353",
+        "142246c4-78f3-41eb-81ff-b85a618c1bf1",
+        "105e71ec-2d03-443c-a626-2ca9fcf065a1"
+       ],
+       "character_ids": [
+        "b6c03475-3a04-447d-a584-93bbe5f55016",
+        "df90d10e-586a-4ca7-b9d1-f4ab7e1c4353",
+        "142246c4-78f3-41eb-81ff-b85a618c1bf1",
+        "105e71ec-2d03-443c-a626-2ca9fcf065a1"
+       ],
+       "characters": [
+        "Amos Pennock",
+        "Lewis Tremayne",
+        "Honoria Castlemere",
+        "Isabel Castlemere"
+       ],
+       "node_id": "1ccdeb37-004d-4c9a-ae39-b3d1f744e623",
+       "secondary_names": [],
+       "setting": "The grand entrance hall at Coldmoor",
+       "summary": "Lewis Tremayne arrives at Coldmoor carrying the legendary Larkstone diamond, presenting the cursed jewel to Lady Honoria Castlemere and Isabel Castlemere for her eighteenth birthday.",
+       "title": "The Arrival of Lewis and the Gem",
+       "tone": "Tense and expectant"
+      },
+      {
+       "cast_ids": [
+        "b6c03475-3a04-447d-a584-93bbe5f55016"
+       ],
+       "character_ids": [
+        "b6c03475-3a04-447d-a584-93bbe5f55016"
+       ],
+       "characters": [
+        "Amos Pennock"
+       ],
+       "node_id": "acaccafc-8fc7-4c10-9fc9-95236e68b7f1",
+       "secondary_names": [],
+       "setting": "The grounds outside Coldmoor",
+       "summary": "Amos observes three mysterious Indians taking up a vigil outside the perimeter of the Coldmoor estate, establishing a looming sense of foreign threat.",
+       "title": "The Watchers at the Gate",
+       "tone": "Ominous and foreboding"
+      }
+     ],
+     "prose_chapter": 1,
+     "queued": 3,
+     "r1_capped_scenes": 1,
+     "r2_applicable": 0.0,
+     "r2_lines": 0,
+     "reason": null,
+     "repeats": 2,
+     "rubric_means": {
+      "R1": 0.5667,
+      "R2": null,
+      "R3": 0.8,
+      "R4": 0.62,
+      "R5": 0.6633
+     },
+     "scene_seam_max_overlap": 0,
+     "scene_status": [
+      "completed",
+      "completed",
+      "completed"
+     ],
+     "scenes": [
+      {
+       "beat_seam_max_overlap": 0,
+       "beat_seams_dirty": 0,
+       "borrowed_phrase": [],
+       "cast": [
+        "Amos Pennock"
+       ],
+       "cast_from_beat": true,
+       "cast_recall": 1.0,
+       "deterministic_failures": {},
+       "deterministic_warnings": [],
+       "n_beats": 3,
+       "name_warnings": [
+        "Interloping",
+        "Repulse of Malefactors",
+        "Safeguarding of Precious Chattels"
+       ],
+       "planned_beat": {
+        "cast_ids": [
+         "b6c03475-3a04-447d-a584-93bbe5f55016"
+        ],
+        "character_ids": [
+         "b6c03475-3a04-447d-a584-93bbe5f55016"
+        ],
+        "characters": [
+         "Amos Pennock"
+        ],
+        "node_id": "57fe717d-38ec-4b30-86ff-c7146b2fa837",
+        "secondary_names": [],
+        "setting": "The steward's study at Coldmoor",
+        "summary": "Amos Pennock consults his well-worn copy of Jonas Harrow to prepare for the monumental task of securing the household during the birthday preparations.",
+        "title": "Consulting the Manual",
+        "tone": "Anxious and methodical"
+       },
+       "r2_source": "tags",
+       "rubrics": {
+        "R1": {
+         "explanation": "Amos Pennock, the only character in the scene, is correctly named and acts per canon (anxious, methodical, consulting Jonas Harrow), and Lewis, Isabel, Colonel Stannard, and the Indians are referenced accurately; only minor slips, like the Indians being in the story's present-time watching 'tonight'",
+         "score": 0.85
+        },
+        "R2": {
+         "explanation": "not applicable: under two cast speakers with voice samples have attributed lines",
+         "not_applicable": true,
+         "score": null
+        },
+        "R3": {
+         "explanation": "All three beats appear in order (study and smoothing the book; reading the security column with a cold knot of foreboding; closing the book and setting off to check bolts and latches), but the scene adds unplanned material, including a long exposition of the diamond's history and the watchers, that ",
+         "score": 0.72
+        },
+        "R4": {
+         "explanation": "The close-third past-tense POV on Amos holds throughout, and the prose is concrete with a fitting anxious, methodical tone and a period feel, but it has slips: 'tomorrow' versus 'tonight' timeline muddle, the odd 'screw loose' opener, 'marrow' repeated, 'native blood' and some purple generic phrasin",
+         "score": 0.62
+        },
+        "R5": {
+         "explanation": "The scene keeps to the canon on names, the Larkstone's origin, the three watchers and Amos's reliance on Harrow, but it has small internal slips: the stone is carried 'under his greatcoat' in one place and 'in his valise' in another, the light is 'afternoon' yet the watchers squat in 'evening clover",
+         "score": 0.68
+        },
+        "RN": {
+         "explanation": "The scene uses third-person past tense, whereas the samples are Betteredge's first-person, chatty, conversational address to the reader ('let me tell you', 'I suppose'), so the POV is wrong and the dry wit, direct address and humorous asides are missing; the diction is period-flavored but the ornate",
+         "score": 0.3
+        }
+       },
+       "scene_id": "abb3ceaa-7a3d-4a89-8778-96b4a3ba481d",
+       "scene_seam_overlap": 0,
+       "score": 0.5723,
+       "spoken_lines": [],
+       "unknown_canon": [
+        "Interloping",
+        "Repulse of Malefactors",
+        "Safeguarding of Precious Chattels"
+       ],
+       "unknown_rate_canon": 0.1579,
+       "words": 791
+      },
+      {
+       "beat_seam_max_overlap": 0,
+       "beat_seams_dirty": 0,
+       "borrowed_phrase": [],
+       "cast": [
+        "Amos Pennock",
+        "Lewis Tremayne",
+        "Isabel Castlemere"
+       ],
+       "cast_from_beat": true,
+       "cast_recall": 1.0,
+       "deterministic_failures": {},
+       "deterministic_warnings": [],
+       "n_beats": 4,
+       "name_warnings": [
+        "Aunt",
+        "Turkey"
+       ],
+       "planned_beat": {
+        "cast_ids": [
+         "b6c03475-3a04-447d-a584-93bbe5f55016",
+         "df90d10e-586a-4ca7-b9d1-f4ab7e1c4353",
+         "142246c4-78f3-41eb-81ff-b85a618c1bf1",
+         "105e71ec-2d03-443c-a626-2ca9fcf065a1"
+        ],
+        "character_ids": [
+         "b6c03475-3a04-447d-a584-93bbe5f55016",
+         "df90d10e-586a-4ca7-b9d1-f4ab7e1c4353",
+         "142246c4-78f3-41eb-81ff-b85a618c1bf1",
+         "105e71ec-2d03-443c-a626-2ca9fcf065a1"
+        ],
+        "characters": [
+         "Amos Pennock",
+         "Lewis Tremayne",
+         "Honoria Castlemere",
+         "Isabel Castlemere"
+        ],
+        "node_id": "1ccdeb37-004d-4c9a-ae39-b3d1f744e623",
+        "secondary_names": [],
+        "setting": "The grand entrance hall at Coldmoor",
+        "summary": "Lewis Tremayne arrives at Coldmoor carrying the legendary Larkstone diamond, presenting the cursed jewel to Lady Honoria Castlemere and Isabel Castlemere for her eighteenth birthday.",
+        "title": "The Arrival of Lewis and the Gem",
+        "tone": "Tense and expectant"
+       },
+       "r2_source": "mixed",
+       "rubrics": {
+        "R1": {
+         "explanation": "All four planned principals (Amos, Lewis, Lady Honoria, Isabel) appear with exact names and behave plausibly, and the only inventions are minor functional extras (a footman, a coach guard); small deductions come from Amos not recognising Lewis as a family member, which is slightly odd for a steward,",
+         "score": 0.85
+        },
+        "R2": {
+         "explanation": "not applicable: under two cast speakers with voice samples have attributed lines",
+         "not_applicable": true,
+         "score": null
+        },
+        "R3": {
+         "explanation": "All four beats occur in the planned order with their changes landing (arrival, Lewis's introduction, Honoria's descent and summons, Isabel's silent watching as the diamond is revealed), nothing later is anticipated, and the only deviations are minor embellishments such as the oilskin wrapping, the g",
+         "score": 0.88
+        },
+        "R4": {
+         "explanation": "The scene keeps close third-person past tense from Amos's POV, with a period-appropriate, tense tone and concrete detail, but it has small continuity slips (an \"oilskin parcel\" where the beats call for a leather case, and Lewis's lantern-lit \"railway smoke\" alongside a post-chaise), some generic or ",
+         "score": 0.62
+        },
+        "R5": {
+         "explanation": "The scene keeps the established names, relationships and the eve-of-birthday timing, but it is internally inconsistent about the conveyance (a \"post-chaise\" that later becomes a \"coach-and-four\" with a guard) and has small slips in the object handling and Isabel's \"majority\" at eighteen, so it sits ",
+         "score": 0.66
+        },
+        "RN": {
+         "explanation": "The narration is third-person past with an omniscient, ornate Gothic register (\"dark throat of the gallery,\" \"hard, concentrated spark that seemed to drink the light\"), whereas the samples are a first-person, chatty, humorous, wry, direct-address servant narrator (Betteredge); it lacks the personal ",
+         "score": 0.2
+        }
+       },
+       "scene_id": "2bae1da5-4e6e-4391-9088-dcbd3bdb18ab",
+       "scene_seam_overlap": 0,
+       "score": 0.612,
+       "spoken_lines": [
+        {
+         "line": "Pennock, I take it? A foul night for the lanes, and the horses nearly gave out at the turnoff. I am Lewis Tremayne.",
+         "speaker": "Lewis Tremayne"
+        },
+        {
+         "line": "Lewis, You have brought it through safely, then. The journey was... undisturbed?",
+         "speaker": "Honoria Castlemere"
+        },
+        {
+         "line": "As undisturbed as a coach-and-four through a bog can be, Aunt, Though I fancied the guard kept his thumb rather too close to his pistol-lock as we neared the park gates.",
+         "speaker": "Lewis Tremayne"
+        },
+        {
+         "line": "Isabel, Come down, child. Your cousin is here.",
+         "speaker": "Honoria Castlemere"
+        }
+       ],
+       "unknown_canon": [
+        "Aunt",
+        "Turkey"
+       ],
+       "unknown_rate_canon": 0.1667,
+       "words": 838
+      },
+      {
+       "beat_seam_max_overlap": 0,
+       "beat_seams_dirty": 0,
+       "borrowed_phrase": [],
+       "cast": [
+        "Amos Pennock"
+       ],
+       "cast_from_beat": true,
+       "cast_recall": 0.0,
+       "deterministic_failures": {
+        "R1": "none of the scene's cast is on the page"
+       },
+       "deterministic_warnings": [
+        "Amos Pennock is in the plan but never named"
+       ],
+       "n_beats": 3,
+       "name_warnings": [
+        "English",
+        "Indian"
+       ],
+       "planned_beat": {
+        "cast_ids": [
+         "b6c03475-3a04-447d-a584-93bbe5f55016"
+        ],
+        "character_ids": [
+         "b6c03475-3a04-447d-a584-93bbe5f55016"
+        ],
+        "characters": [
+         "Amos Pennock"
+        ],
+        "node_id": "acaccafc-8fc7-4c10-9fc9-95236e68b7f1",
+        "secondary_names": [],
+        "setting": "The grounds outside Coldmoor",
+        "summary": "Amos observes three mysterious Indians taking up a vigil outside the perimeter of the Coldmoor estate, establishing a looming sense of foreign threat.",
+        "title": "The Watchers at the Gate",
+        "tone": "Ominous and foreboding"
+       },
+       "r2_source": "tags",
+       "rubrics": {
+        "R1": {
+         "capped": "none of the scene's cast is on the page",
+         "explanation": "Amos Pennock, the only character in the scene's cast, behaves as canon describes: he is steward and first-person narrator and consults Jonas Harrow in a crisis. Colonel Stannard, Kalinpur and the three Indian watchers are rendered correctly, and no principal is invented or misread. The small blemish",
+         "score": 0.0
+        },
+        "R2": {
+         "explanation": "not applicable: under two cast speakers with voice samples have attributed lines",
+         "not_applicable": true,
+         "score": null
+        },
+        "R3": {
+         "explanation": "All three beats are realised in order (terrace and the three figures; studying their cloaked, fixed gaze with dread of the curse; hurrying in to bolt the door), but the scene adds minor unplanned elements, such as Amos leaving the group and the explicit 'siege' realisation, and the bolting is carrie",
+         "score": 0.8
+        },
+        "R4": {
+         "explanation": "The first-person past-tense Amos voice (Jonas Harrow references, Victorian diction) is consistent and concretely atmospheric, but the prose repeats the 'Jonas Harrow lays it down' formula, overuses stacked similes and 'terrible/absolute' intensifiers, has small slips (the figures 'leveled at the dra",
+         "score": 0.62
+        },
+        "R5": {
+         "explanation": "The scene is mostly consistent with canon and the prior text, but it places Lady Honoria and 'her guests' at ease in the drawing-room when the prior scene has her in the hall with Isabel and Lewis, which is one minor contradiction.",
+         "score": 0.65
+        },
+        "RN": {
+         "explanation": "The first-person past-tense POV matches Betteredge, and the *Jonas Harrow* quotation is a nice nod to his Robinson Crusoe habit, but the narration is overwrought gothic pastiche (\"blot of ink upon the grey parchment,\" \"ambuscade,\" \"boring into the very marrow of my back\") that lacks Betteredge's cha",
+         "score": 0.4
+        }
+       },
+       "scene_id": "cb5e8465-af6c-4ead-9742-da020d0f926c",
+       "scene_seam_overlap": 0,
+       "score": 0.0,
+       "spoken_lines": [],
+       "unknown_canon": [
+        "English",
+        "Indian"
+       ],
+       "unknown_rate_canon": 0.1818,
+       "words": 1015
+      }
+     ],
+     "score": 0.309,
+     "score_samples": [
+      0.2231,
+      0.3948
+     ],
+     "score_std": 0.0858,
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     },
+     "voice": {
+      "chunks": {
+       "Amos Pennock": 7,
+       "Barnaby Grisewood": 1,
+       "Cecil Mortlake": 9,
+       "Halloran": 13,
+       "Honoria Castlemere": 0,
+       "Isabel Castlemere": 3,
+       "Josiah Hedley": 0,
+       "Lewis Tremayne": 28,
+       "Sergeant Pellow": 0,
+       "Tabitha Sneyd": 0
+      },
+      "indexed": true,
+      "movement": {
+       "Amos Pennock": [
+        "shaking his forefinger at me sternly.",
+        "with an appearance of the utmost humility.",
+        "suddenly abandoning the crooked way, and taking the straight one,"
+       ],
+       "Barnaby Grisewood": [
+        "We had a meeting that evening of the Select Committee of the\nMothers\u2019-Small-Clothes-Conversion-Society. The object of this excellent\nCharity is\u2014as all serious people know\u2014to rescue unredeemed fathers\u2019\ntrousers from the pawnbroker, and to prevent their resumption, on the\npart of the irreclaimable parent, by abridging them immediately to suit\nthe proportions of the innocent son. I was a member, at that time, of\nthe select committee; and I mention the Society here, because my\nprecious and admirable friend, Mr. Cecil Mortlake, was associated\nwith our work of moral and material usefulness. I had expected to see\nhim in the boardroom, on the Monday evening of which I am now writing,\nand had proposed to tell him, when we met, of dear Aunt Castlemere\u2019s\narrival in London. To my great disappointment he never appeared. On my\nexpressing a feeling of surprise at his absence, my sisters of the\nCommittee all looked up together from their trousers (we had a great\npressure of business that night), and asked in amazement, if I had not\nheard the news. I acknowledged my ignorance, and was then told, for the\nfirst time, of an event which forms, so to speak, the starting-point of\nthis narrative. On the previous Friday, two gentlemen\u2014occupying\nwidely-different positions in society\u2014had been the victims of an\noutrage which had startled all London. One of the gentlemen was Mr.\nBarnaby Grisewood, of Lambeth. The other was Mr. Cecil Mortlake."
+       ],
+       "Cecil Mortlake": [
+        "Living in my present isolation, I have no means of introducing the\nnewspaper-account of the outrage into my narrative. I was also\ndeprived, at the time, of the inestimable advantage of hearing the\nevents related by the fervid eloquence of Mr. Cecil Mortlake. All I\ncan do is to state the facts as they were stated, on that Monday\nevening, to me; proceeding on the plan which I have been taught from\ninfancy to adopt in folding up my clothes. Everything shall be put\nneatly, and everything shall be put in its place. These lines are\nwritten by a poor weak woman. From a poor weak woman who will be cruel\nenough to expect more?",
+        "As the word passed her lips, a special providence occurred. The servant\nopened the door, and announced Mr. Cecil Mortlake.",
+        "With the view I already took of the case, the bare fact stated in the\nwords that I have underlined, revealed Mr. Cecil Mortlake\u2019s motive\nfor submission as plainly as if he had acknowledged it himself. He\nneeded a large sum of money; and he needed it by a given time. Isabel\u2019s\nincome, which would have helped him to anything else, would not help\nhim here; and Isabel had accordingly released herself, without\nencountering a moment\u2019s serious opposition on his part. If I am told\nthat this is a mere speculation, I ask, in my turn, what other theory\nwill account for his giving up a marriage which would have maintained\nhim in splendour for the rest of his life?",
+        "We had a meeting that evening of the Select Committee of the\nMothers\u2019-Small-Clothes-Conversion-Society. The object of this excellent\nCharity is\u2014as all serious people know\u2014to rescue unredeemed fathers\u2019\ntrousers from the pawnbroker, and to prevent their resumption, on the\npart of the irreclaimable parent, by abridging them immediately to suit\nthe proportions of the innocent son. I was a member, at that time, of\nthe select committee; and I mention the Society here, because my\nprecious and admirable friend, Mr. Cecil Mortlake, was associated\nwith our work of moral and material usefulness. I had expected to see\nhim in the boardroom, on the Monday evening of which I am now writing,\nand had proposed to tell him, when we met, of dear Aunt Castlemere\u2019s\narrival in London. To my great disappointment he never appeared. On my\nexpressing a feeling of surprise at his absence, my sisters of the\nCommittee all looked up together from their trousers (we had a great\npressure of business that night), and asked in amazement, if I had not\nheard the news. I acknowledged my ignorance, and was then told, for the\nfirst time, of an event which forms, so to speak, the starting-point of\nthis narrative. On the previous Friday, two gentlemen\u2014occupying\nwidely-different positions in society\u2014had been the victims of an\noutrage which had startled all London. One of the gentlemen was Mr.\nBarnaby Grisewood, of Lambeth. The other was Mr. Cecil Mortlake.",
+        "The first consideration which now naturally occurred to me was this.\nWould Mr. Cecil Mortlake hold to his engagement, after what his\nlawyer had discovered for him?",
+        "In the first place, I am in a position to throw the necessary light on\ncertain points of interest which have thus far been left in the dark.\nMiss Castlemere had her own private reason for breaking her marriage\nengagement\u2014and I was at the bottom of it. Mr. Cecil Mortlake had his\nown private reason for withdrawing all claim to the hand of his\ncharming cousin\u2014and I discovered what it was.",
+        "I was informed, of course, of all that had happened in my absence; in\nother words, of all that has been related here in continuation of\nPennock\u2019s narrative\u2014one circumstance only being excepted. Mr. Hedley\ndid not, at that time, feel himself at liberty to inform me of the\nmotives which had privately influenced Isabel and Cecil Mortlake in\nrecalling the marriage promise, on either side. I troubled him with no\nembarrassing questions on this delicate subject. It was relief enough\nto me, after the jealous disappointment caused by hearing that she had\never contemplated being Cecil\u2019s wife, to know that reflection had\nconvinced her of acting rashly, and that she had effected her own\nrelease from her marriage engagement.",
+        "Mr. Cecil Mortlake.",
+        "My doubts ended in my calling at the hotel in London, at which I knew\nMrs. Mortlake and Miss Castlemere to be staying. They informed me that\nthey were going to Brighton the next day, and that an unexpected\nobstacle prevented Mr. Cecil Mortlake from accompanying them. I at\nonce proposed to take his place. While I was only thinking of Isabel\nCastlemere, it was possible to hesitate. When I actually saw her, my mind\nwas made up directly, come what might of it, to tell her the truth."
+       ],
+       "Halloran": [
+        "Mr. Halloran answered me before Mr. Lewis could speak.",
+        "Going back by way of the shrubbery, I smelt tobacco, and found Mr.\nLewis and Mr. Halloran (the latter smoking a cheroot) walking\nslowly up and down among the trees. Mr. Lewis beckoned to me to join\nthem.",
+        "I expressed my opinion upon this, that they were a set of murdering\nthieves. Mr. Halloran expressed _his_ opinion that they were a\nwonderful people. Mr. Lewis, expressing no opinion at all, brought\nus back to the matter in hand.",
+        "Mr. Halloran took his cheroot out of his mouth, and leaned, in his\nweary way, against the trunk of a tree.",
+        "With this preface, he told the Indian traveller all that he had told me\nat the Sighing Shoal. Even the immovable Mr. Halloran was so\ninterested in what he heard, that he let his cheroot go out.",
+        "The strumming of the piano reached us from the drawing-room, as he\nfired that shot at me. He threw away his cheroot, and took Mr.\nLewis\u2019s arm, to go back to the ladies. I noticed that the sky was\nclouding over fast, as I followed them to the house. Mr. Halloran\nnoticed it too. He looked round at me, in his dry, droning way, and\nsaid:",
+        "If he had pricked them with a bayonet, I doubt if the Indians could\nhave started and turned on him with a more tigerish quickness than they\ndid, on hearing the first words that passed his lips. The next moment\nthey were bowing and salaaming to him in their most polite and snaky\nway. After a few words in the unknown tongue had passed on either side,\nMr. Halloran withdrew as quietly as he had approached. The chief\nIndian, who acted as interpreter, thereupon wheeled about again towards\nthe gentlefolks. I noticed that the fellow\u2019s coffee-coloured face had\nturned grey since Mr. Halloran had spoken to him. He bowed to my\nlady, and informed her that the exhibition was over. The Tunstalls,\nindescribably disappointed, burst out with a loud \u201cO!\u201d directed against\nMr. Halloran for stopping the performance. The chief Indian laid his\nhand humbly on his breast, and said a second time that the juggling was\nover. The little boy went round with the hat. The ladies withdrew to\nthe drawing-room; and the gentlemen (excepting Mr. Lewis and Mr.\nHalloran) returned to their wine. I and the footman followed the\nIndians, and saw them safe off the premises.",
+        "I was struck dumb. Mr. Halloran went on with his cheroot. Mr.\nLewis, after what looked to me like a little private veering about\nbetween the different sides of his character, broke the silence as\nfollows:",
+        "The other guest, who sat on my young lady\u2019s right hand, was an eminent\npublic character\u2014being no other than the celebrated Indian traveller,\nMr. Halloran, who, at risk of his life, had penetrated in disguise\nwhere no European had ever set foot before.",
+        "In the second place, it was my good or ill fortune, I hardly know\nwhich, to find myself personally involved\u2014at the period of which I am\nnow writing\u2014in the mystery of the Indian Diamond. I had the honour of\nan interview, at my own office, with an Oriental stranger of\ndistinguished manners, who was no other, unquestionably, than the chief\nof the three Indians. Add to this, that I met with the celebrated\ntraveller, Mr. Halloran, the day afterwards, and that I held a\nconversation with him on the subject of the Larkstone, which has a very\nimportant bearing on later events. And there you have the statement of\nmy claims to fill the position which I occupy in these pages.",
+        "I can\u2019t tell you what tricks they performed, or how they did it. What\nwith the vexation about the dinner, and what with the provocation of\nthe rogues coming back just in the nick of time to see the jewel with\ntheir own eyes, I own I lost my head. The first thing that I remember\nnoticing was the sudden appearance on the scene of the Indian\ntraveller, Mr. Halloran. Skirting the half-circle in which the\ngentlefolks stood or sat, he came quietly behind the jugglers and spoke\nto them on a sudden in the language of their own country."
+       ],
+       "Honoria Castlemere": [],
+       "Isabel Castlemere": [
+        "The first instinct of girls in general, on being told of anything which\ninterests them, is to ask a multitude of questions, and then to run\noff, and talk it all over with some favourite friend. Isabel Castlemere\u2019s\nfirst instinct, under similar circumstances, was to shut herself up in\nher own mind, and to think it over by herself. This absolute\nself-dependence is a great virtue in a man. In a woman it has a serious\ndrawback of morally separating her from the mass of her sex, and so\nexposing her to misconstruction by the general opinion. I strongly\nsuspect myself of thinking as the rest of the world think in this\nmatter\u2014except in the case of Isabel Castlemere. The self-dependence in\n_her_ character, was one of its virtues in my estimation; partly, no\ndoubt, because I sincerely admired and liked her; partly, because the\nview I took of her connexion with the loss of the Larkstone was based\non my own special knowledge of her disposition. Badly as appearances\nmight look, in the matter of the Diamond\u2014shocking as it undoubtedly was\nto know that she was associated in any way with the mystery of an\nundiscovered theft\u2014I was satisfied nevertheless that she had done\nnothing unworthy of her, because I was also satisfied that she had not\nstirred a step in the business, without shutting herself up in her own\nmind, and thinking it over first.",
+        "Let me state, then, in the fewest possible words, that Isabel Castlemere\nhad nothing but a life-interest in the property. Her mother\u2019s excellent\nsense, and my long experience, had combined to relieve her of all\nresponsibility, and to guard her from all danger of becoming the victim\nin the future of some needy and unscrupulous man. Neither she, nor her\nhusband (if she married), could raise sixpence, either on the property\nin land, or on the property in money. They would have the houses in\nLondon and in Coldmoor to live in, and they would have the handsome\nincome\u2014and that was all.",
+        "The execution of this second Will has been described by Miss Sneyd, who\nwas so obliging as to witness it. So far as regarded Isabel Castlemere\u2019s\npecuniary interests, it was, word for word, the exact counterpart of\nthe first Will. The only changes introduced related to the appointment\nof a guardian, and to certain provisions concerning that appointment,\nwhich were made under my advice. On Lady Castlemere\u2019s death, the Will was\nplaced in the hands of my proctor to be \u201cproved\u201d (as the phrase is) in\nthe usual way."
+       ],
+       "Josiah Hedley": [],
+       "Lewis Tremayne": [
+        "\u201cIt doesn\u2019t much matter,\u201d I said. \u201cI must do without Sergeant Pellow\u2019s\nhelp. And I must trust to you, at starting.\u201d",
+        "I had heard him talk of the late Mrs. Pennock pretty\noften\u2014invariably producing her as his one undeniable example of the\ninbred frailty and perversity of the other sex. In that capacity he\nexhibited her now.",
+        "\u201cIt\u2019s a lovely evening,\u201d I said. \u201cI shall walk to Kettlebridge, and stay\nat the hotel, and you must come tomorrow morning and breakfast with me.\nI have something to say to you.\u201d",
+        "I had expected him, naturally enough under the circumstances, to\noverwhelm me with questions. But no\u2014the hospitable impulse was the\nuppermost impulse in the old servant\u2019s mind, when a member of the\nfamily appeared (no matter how!) as a visitor at the house.",
+        "\u201cAre the rooms to let?\u201d I inquired.",
+        "Those words evidently put the case before him, as he had not seen it\nyet. He asked a question which satisfied me that I had shaken him.",
+        "We went back to the yard, in which I had left my travelling-bag. After\nputting a stick through the handle, and swinging the bag over his\nshoulder, Pennock appeared to relapse into the bewilderment which my\nsudden appearance had caused, when I surprised him in the beehive\nchair. He looked incredulously at the house, and then he wheeled about,\nand looked more incredulously still at me.",
+        "He struggled to his feet with my assistance, and stood for a moment,\nlooking backwards and forwards between _Jonas Harrow_ and me,\napparently at a loss to discover which of us had surprised him most.\nThe verdict ended in favour of the book. Holding it open before him in\nboth hands, he surveyed the wonderful volume with a stare of\nunutterable anticipation\u2014as if he expected to see Jonas Harrow\nhimself walk out of the pages, and favour us with a personal interview.",
+        "\u201cThere was some anger,\u201d I answered, \u201cwhen I left London. But that is\nall worn out now. I want to make Isabel come to an understanding with\nme\u2014and I want nothing more.\u201d",
+        "\u201cIt\u2019s no joke,\u201d I answered. \u201cI have come here to take up the inquiry\nwhich was dropped when I left England. I have come here to do what\nnobody has done yet\u2014to find out who took the Diamond.\u201d",
+        "It vexed me to disappoint him. But the house was Isabel\u2019s house, now.\nCould I eat in it, or sleep in it, after what had happened in London?\nThe commonest sense of self-respect forbade me\u2014properly forbade me\u2014to\ncross the threshold.",
+        "I remembered the place the moment Pennock mentioned it. The\nfarm-house stood in a sheltered inland valley, on the banks of the\nprettiest stream in that part of Coldmoor: and the farmer had a spare\nbedroom and parlour, which he was accustomed to let to artists,\nanglers, and tourists in general. A more agreeable place of abode,\nduring my stay in the neighbourhood, I could not have wished to find.",
+        "\u201cI expect you to help me,\u201d I said, \u201cin picking up the fragments of\nevidence which Sergeant Pellow has left behind him. I know you can do\nthat. Can you do no more?\u201d",
+        "I understood the jealous belief in his young mistress which prompted\nthose words.",
+        "\u201cI am as certain of her as you are,\u201d I answered. \u201cThe fullest\ndisclosure of her secret will reveal nothing that can alter her place\nin your estimation, or in mine.\u201d",
+        "Quite unanswerable! I could only assure my good friend that even _his_\npowers of persuasion were, in this case, thrown away on me.",
+        "We descended the path that led to the Farm.",
+        "The old man suddenly stood still, and looked at me in the grey twilight\nas if he suspected his own ears of deceiving him.",
+        "There was only one way to take with him. I appealed to his interest in\nIsabel, and his interest in me.",
+        "\u201cPennock!\u201d I said, pointing to the well-remembered book on his knee,\n\u201chas _Jonas Harrow_ informed you, this evening, that you might\nexpect to see Lewis Tremayne?\u201d",
+        "It was my turn to come to a standstill now. I tried vainly, in the\ngathering darkness, to see his face. In the surprise of the moment, I\nasked a little impatiently what he meant.",
+        "This stroke of sarcasm put him in a better humour with himself and with\nme. We left the house, and passed through the lodge gates. Once clear\nof the grounds, the duties of hospitality (in Pennock\u2019s code of\nmorals) ceased, and the privileges of curiosity began.",
+        "The tone in which he retorted, and a certain disturbance, after he had\nspoken, which I detected in his manner, suggested to me that he was\npossessed of some information which he hesitated to communicate.",
+        "I took Pennock by the arm, and led him out into the garden. There\nwas no help for it. I was obliged to tell him the truth. Between his\nattachment to Isabel, and his attachment to me, he was sorely puzzled\nand distressed at the turn things had taken. His opinion, when he\nexpressed it, was given in his usual downright manner, and was\nagreeably redolent of the most positive philosophy I know\u2014the\nphilosophy of the Pennock school.",
+        "In later life (alas!) the Hymn has been succeeded by sad and bitter\nmeditations; and the sweet sleep has been but ill exchanged for the\nbroken slumbers which haunt the uneasy pillow of care. On the other\nhand, I have continued to fold my clothes, and to keep my little diary.\nThe former habit links me to my happy childhood\u2014before papa was ruined.\nThe latter habit\u2014hitherto mainly useful in helping me to discipline the\nfallen nature which we all inherit from Adam\u2014has unexpectedly proved\nimportant to my humble interests in quite another way. It has enabled\npoor Me to serve the caprice of a wealthy member of the family into\nwhich my late uncle married. I am fortunate enough to be useful to Mr.\nLewis Tremayne.",
+        "In this retirement\u2014a Patmos amid the howling ocean of popery that\nsurrounds us\u2014a letter from England has reached me at last. I find my\ninsignificant existence suddenly remembered by Mr. Lewis Tremayne. My\nwealthy relative\u2014would that I could add my spiritually-wealthy\nrelative!\u2014writes, without even an attempt at disguising that he wants\nsomething of me. The whim has seized him to stir up the deplorable\nscandal of the Larkstone: and I am to help him by writing the account\nof what I myself witnessed while visiting at Aunt Castlemere\u2019s house in\nLondon. Pecuniary remuneration is offered to me\u2014with the want of\nfeeling peculiar to the rich. I am to re-open wounds that Time has\nbarely closed; I am to recall the most intensely painful\nremembrances\u2014and this done, I am to feel myself compensated by a new\nlaceration, in the shape of Mr. Tremayne\u2019s cheque. My nature is weak. It\ncost me a hard struggle, before Christian humility conquered sinful\npride, and self-denial accepted the cheque.",
+        "\u201cWhat brought me here before?\u201d I asked.",
+        "It is likely enough that I spoke rather carelessly."
+       ],
+       "Sergeant Pellow": [],
+       "Tabitha Sneyd": []
+      },
+      "source_id": "aa16ef96-88e6-4747-9ee2-5fc602ac924a",
+      "speech": {
+       "Amos Pennock": 4,
+       "Barnaby Grisewood": 0,
+       "Cecil Mortlake": 0,
+       "Halloran": 2,
+       "Honoria Castlemere": 0,
+       "Isabel Castlemere": 0,
+       "Josiah Hedley": 0,
+       "Lewis Tremayne": 0,
+       "Sergeant Pellow": 0,
+       "Tabitha Sneyd": 0
+      },
+      "withheld": [
+       {
+        "beat": "Amos Pennock sits in the quiet sanctuary of the steward's study, smoothing his hands over the dog-eared pages of Jonas Harrow's domestic guide as he steels himself for the anxieties of the impending birthday celebration.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "shaking his forefinger at me sternly."
+         },
+         {
+          "rule": "later_plot",
+          "text": "with an appearance of the utmost humility."
+         },
+         {
+          "rule": "later_plot",
+          "text": "suddenly abandoning the crooked way, and taking the straight one,"
+         }
+        ],
+        "owner": "Amos Pennock",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Running a finger down the column on household security, Amos notes the prescribed precautions for guarding valuable family plate against foreign and domestic threats, feeling a cold knot of foreboding tighten in his chest.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "shaking his forefinger at me sternly."
+         },
+         {
+          "rule": "later_plot",
+          "text": "with an appearance of the utmost humility."
+         },
+         {
+          "rule": "later_plot",
+          "text": "suddenly abandoning the crooked way, and taking the straight one,"
+         }
+        ],
+        "owner": "Amos Pennock",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Amos closes the heavy volume with a measured sigh, rising from his desk to survey the bustling corridors of Coldmoor and verify that every bolt and latch is secure against the coming trials.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "shaking his forefinger at me sternly."
+         },
+         {
+          "rule": "later_plot",
+          "text": "with an appearance of the utmost humility."
+         },
+         {
+          "rule": "later_plot",
+          "text": "suddenly abandoning the crooked way, and taking the straight one,"
+         }
+        ],
+        "owner": "Amos Pennock",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Amos Pennock hurries to the grand entrance hall as carriage wheels crunch on the gravel, drawing the heavy oak doors open to admit the young gentleman bearing the family's most fateful burden.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "suddenly abandoning the crooked way, and taking the straight one,"
+         },
+         {
+          "rule": "later_plot",
+          "text": "with an appearance of the utmost humility."
+         },
+         {
+          "rule": "later_plot",
+          "text": "shaking his forefinger at me sternly."
+         }
+        ],
+        "owner": "Amos Pennock",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Amos Pennock hurries to the grand entrance hall as carriage wheels crunch on the gravel, drawing the heavy oak doors open to admit the young gentleman bearing the family's most fateful burden.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "\u201cPennock!\u201d I said, pointing to the well-remembered book on his knee,\n\u201chas _Jonas Harrow_ informed you, this evening, that you might\nexpect to see Lewis Tremayne?\u201d"
+         },
+         {
+          "rule": "later_plot",
+          "text": "I took Pennock by the arm, and led him out into the garden. There\nwas no help for it. I was obliged to tell him the truth. Between his\nattachment to Isabel, and his attachment to me, he was sorely puzzled\nand distressed at the turn things had taken. His opinion, when he\nexpressed it, was given in his usual downright manner, and was\nagreeably redolent of the most positive philosophy I know\u2014the\nphilosophy of the Pennock school."
+         },
+         {
+          "rule": "later_plot",
+          "text": "We went back to the yard, in which I had left my travelling-bag. After\nputting a stick through the handle, and swinging the bag over his\nshoulder, Pennock appeared to relapse into the bewilderment which my\nsudden appearance had caused, when I surprised him in the beehive\nchair. He looked incredulously at the house, and then he wheeled about,\nand looked more incredulously still at me."
+         },
+         {
+          "rule": "later_plot",
+          "text": "This stroke of sarcasm put him in a better humour with himself and with\nme. We left the house, and passed through the lodge gates. Once clear\nof the grounds, the duties of hospitality (in Pennock\u2019s code of\nmorals) ceased, and the privileges of curiosity began."
+         },
+         {
+          "rule": "later_plot",
+          "text": "I had heard him talk of the late Mrs. Pennock pretty\noften\u2014invariably producing her as his one undeniable example of the\ninbred frailty and perversity of the other sex. In that capacity he\nexhibited her now."
+         },
+         {
+          "rule": "later_plot",
+          "text": "I had expected him, naturally enough under the circumstances, to\noverwhelm me with questions. But no\u2014the hospitable impulse was the\nuppermost impulse in the old servant\u2019s mind, when a member of the\nfamily appeared (no matter how!) as a visitor at the house."
+         },
+         {
+          "rule": "later_plot",
+          "text": "He struggled to his feet with my assistance, and stood for a moment,\nlooking backwards and forwards between _Jonas Harrow_ and me,\napparently at a loss to discover which of us had surprised him most.\nThe verdict ended in favour of the book. Holding it open before him in\nboth hands, he surveyed the wonderful volume with a stare of\nunutterable anticipation\u2014as if he expected to see Jonas Harrow\nhimself walk out of the pages, and favour us with a personal interview."
+         },
+         {
+          "rule": "later_plot",
+          "text": "\u201cIt\u2019s a lovely evening,\u201d I said. \u201cI shall walk to Kettlebridge, and stay\nat the hotel, and you must come tomorrow morning and breakfast with me.\nI have something to say to you.\u201d"
+         }
+        ],
+        "owner": "Lewis Tremayne",
+        "withheld_more": 20
+       },
+       {
+        "beat": "Lewis Tremayne steps into the warmth of the hall, shaking off the chill of the journey before drawing a small, heavy leather case from his breast pocket and introducing himself to the observing steward.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "shaking his forefinger at me sternly."
+         },
+         {
+          "rule": "later_plot",
+          "text": "suddenly abandoning the crooked way, and taking the straight one,"
+         },
+         {
+          "rule": "later_plot",
+          "text": "with an appearance of the utmost humility."
+         }
+        ],
+        "owner": "Amos Pennock",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Lewis Tremayne steps into the warmth of the hall, shaking off the chill of the journey before drawing a small, heavy leather case from his breast pocket and introducing himself to the observing steward.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "\u201cPennock!\u201d I said, pointing to the well-remembered book on his knee,\n\u201chas _Jonas Harrow_ informed you, this evening, that you might\nexpect to see Lewis Tremayne?\u201d"
+         },
+         {
+          "rule": "later_plot",
+          "text": "He struggled to his feet with my assistance, and stood for a moment,\nlooking backwards and forwards between _Jonas Harrow_ and me,\napparently at a loss to discover which of us had surprised him most.\nThe verdict ended in favour of the book. Holding it open before him in\nboth hands, he surveyed the wonderful volume with a stare of\nunutterable anticipation\u2014as if he expected to see Jonas Harrow\nhimself walk out of the pages, and favour us with a personal interview."
+         },
+         {
+          "rule": "later_plot",
+          "text": "In later life (alas!) the Hymn has been succeeded by sad and bitter\nmeditations; and the sweet sleep has been but ill exchanged for the\nbroken slumbers which haunt the uneasy pillow of care. On the other\nhand, I have continued to fold my clothes, and to keep my little diary.\nThe former habit links me to my happy childhood\u2014before papa was ruined.\nThe latter habit\u2014hitherto mainly useful in helping me to discipline the\nfallen nature which we all inherit from Adam\u2014has unexpectedly proved\nimportant to my humble interests in quite another way. It has enabled\npoor Me to serve the caprice of a wealthy member of the family into\nwhich my late uncle married. I am fortunate enough to be useful to Mr.\nLewis Tremayne."
+         },
+         {
+          "rule": "later_plot",
+          "text": "It was my turn to come to a standstill now. I tried vainly, in the\ngathering darkness, to see his face. In the surprise of the moment, I\nasked a little impatiently what he meant."
+         },
+         {
+          "rule": "later_plot",
+          "text": "In this retirement\u2014a Patmos amid the howling ocean of popery that\nsurrounds us\u2014a letter from England has reached me at last. I find my\ninsignificant existence suddenly remembered by Mr. Lewis Tremayne. My\nwealthy relative\u2014would that I could add my spiritually-wealthy\nrelative!\u2014writes, without even an attempt at disguising that he wants\nsomething of me. The whim has seized him to stir up the deplorable\nscandal of the Larkstone: and I am to help him by writing the account\nof what I myself witnessed while visiting at Aunt Castlemere\u2019s house in\nLondon. Pecuniary remuneration is offered to me\u2014with the want of\nfeeling peculiar to the rich. I am to re-open wounds that Time has\nbarely closed; I am to recall the most intensely painful\nremembrances\u2014and this done, I am to feel myself compensated by a new\nlaceration, in the shape of Mr. Tremayne\u2019s cheque. My nature is weak. It\ncost me a hard struggle, before Christian humility conquered sinful\npride, and self-denial accepted the cheque."
+         },
+         {
+          "rule": "later_plot",
+          "text": "This stroke of sarcasm put him in a better humour with himself and with\nme. We left the house, and passed through the lodge gates. Once clear\nof the grounds, the duties of hospitality (in Pennock\u2019s code of\nmorals) ceased, and the privileges of curiosity began."
+         },
+         {
+          "rule": "later_plot",
+          "text": "I had expected him, naturally enough under the circumstances, to\noverwhelm me with questions. But no\u2014the hospitable impulse was the\nuppermost impulse in the old servant\u2019s mind, when a member of the\nfamily appeared (no matter how!) as a visitor at the house."
+         },
+         {
+          "rule": "later_plot",
+          "text": "There was only one way to take with him. I appealed to his interest in\nIsabel, and his interest in me."
+         }
+        ],
+        "owner": "Lewis Tremayne",
+        "withheld_more": 20
+       },
+       {
+        "beat": "Lady Honoria Castlemere descends the sweeping staircase to greet her nephew, her expression taut with anxiety as she motions for her daughter to join them.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "suddenly abandoning the crooked way, and taking the straight one,"
+         },
+         {
+          "rule": "later_plot",
+          "text": "with an appearance of the utmost humility."
+         },
+         {
+          "rule": "later_plot",
+          "text": "shaking his forefinger at me sternly."
+         }
+        ],
+        "owner": "Amos Pennock",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Lady Honoria Castlemere descends the sweeping staircase to greet her nephew, her expression taut with anxiety as she motions for her daughter to join them.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "\u201cThere was some anger,\u201d I answered, \u201cwhen I left London. But that is\nall worn out now. I want to make Isabel come to an understanding with\nme\u2014and I want nothing more.\u201d"
+         },
+         {
+          "rule": "later_plot",
+          "text": "\u201cIt\u2019s a lovely evening,\u201d I said. \u201cI shall walk to Kettlebridge, and stay\nat the hotel, and you must come tomorrow morning and breakfast with me.\nI have something to say to you.\u201d"
+         },
+         {
+          "rule": "later_plot",
+          "text": "I had expected him, naturally enough under the circumstances, to\noverwhelm me with questions. But no\u2014the hospitable impulse was the\nuppermost impulse in the old servant\u2019s mind, when a member of the\nfamily appeared (no matter how!) as a visitor at the house."
+         },
+         {
+          "rule": "later_plot",
+          "text": "I understood the jealous belief in his young mistress which prompted\nthose words."
+         },
+         {
+          "rule": "later_plot",
+          "text": "In later life (alas!) the Hymn has been succeeded by sad and bitter\nmeditations; and the sweet sleep has been but ill exchanged for the\nbroken slumbers which haunt the uneasy pillow of care. On the other\nhand, I have continued to fold my clothes, and to keep my little diary.\nThe former habit links me to my happy childhood\u2014before papa was ruined.\nThe latter habit\u2014hitherto mainly useful in helping me to discipline the\nfallen nature which we all inherit from Adam\u2014has unexpectedly proved\nimportant to my humble interests in quite another way. It has enabled\npoor Me to serve the caprice of a wealthy member of the family into\nwhich my late uncle married. I am fortunate enough to be useful to Mr.\nLewis Tremayne."
+         },
+         {
+          "rule": "later_plot",
+          "text": "\u201cPennock!\u201d I said, pointing to the well-remembered book on his knee,\n\u201chas _Jonas Harrow_ informed you, this evening, that you might\nexpect to see Lewis Tremayne?\u201d"
+         },
+         {
+          "rule": "later_plot",
+          "text": "This stroke of sarcasm put him in a better humour with himself and with\nme. We left the house, and passed through the lodge gates. Once clear\nof the grounds, the duties of hospitality (in Pennock\u2019s code of\nmorals) ceased, and the privileges of curiosity began."
+         },
+         {
+          "rule": "later_plot",
+          "text": "\u201cI am as certain of her as you are,\u201d I answered. \u201cThe fullest\ndisclosure of her secret will reveal nothing that can alter her place\nin your estimation, or in mine.\u201d"
+         }
+        ],
+        "owner": "Lewis Tremayne",
+        "withheld_more": 20
+       },
+       {
+        "beat": "Isabel Castlemere approaches on the eve of her eighteenth birthday, watching in breathless silence as Lewis unlocks the case to reveal the great yellow diamond resting within its velvet bed.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "shaking his forefinger at me sternly."
+         },
+         {
+          "rule": "later_plot",
+          "text": "with an appearance of the utmost humility."
+         },
+         {
+          "rule": "later_plot",
+          "text": "suddenly abandoning the crooked way, and taking the straight one,"
+         }
+        ],
+        "owner": "Amos Pennock",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Isabel Castlemere approaches on the eve of her eighteenth birthday, watching in breathless silence as Lewis unlocks the case to reveal the great yellow diamond resting within its velvet bed.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "\u201cThere was some anger,\u201d I answered, \u201cwhen I left London. But that is\nall worn out now. I want to make Isabel come to an understanding with\nme\u2014and I want nothing more.\u201d"
+         },
+         {
+          "rule": "later_plot",
+          "text": "\u201cIt\u2019s a lovely evening,\u201d I said. \u201cI shall walk to Kettlebridge, and stay\nat the hotel, and you must come tomorrow morning and breakfast with me.\nI have something to say to you.\u201d"
+         },
+         {
+          "rule": "later_plot",
+          "text": "\u201cPennock!\u201d I said, pointing to the well-remembered book on his knee,\n\u201chas _Jonas Harrow_ informed you, this evening, that you might\nexpect to see Lewis Tremayne?\u201d"
+         },
+         {
+          "rule": "later_plot",
+          "text": "\u201cIt\u2019s no joke,\u201d I answered. \u201cI have come here to take up the inquiry\nwhich was dropped when I left England. I have come here to do what\nnobody has done yet\u2014to find out who took the Diamond.\u201d"
+         },
+         {
+          "rule": "later_plot",
+          "text": "He struggled to his feet with my assistance, and stood for a moment,\nlooking backwards and forwards between _Jonas Harrow_ and me,\napparently at a loss to discover which of us had surprised him most.\nThe verdict ended in favour of the book. Holding it open before him in\nboth hands, he surveyed the wonderful volume with a stare of\nunutterable anticipation\u2014as if he expected to see Jonas Harrow\nhimself walk out of the pages, and favour us with a personal interview."
+         },
+         {
+          "rule": "later_plot",
+          "text": "The old man suddenly stood still, and looked at me in the grey twilight\nas if he suspected his own ears of deceiving him."
+         },
+         {
+          "rule": "later_plot",
+          "text": "I took Pennock by the arm, and led him out into the garden. There\nwas no help for it. I was obliged to tell him the truth. Between his\nattachment to Isabel, and his attachment to me, he was sorely puzzled\nand distressed at the turn things had taken. His opinion, when he\nexpressed it, was given in his usual downright manner, and was\nagreeably redolent of the most positive philosophy I know\u2014the\nphilosophy of the Pennock school."
+         },
+         {
+          "rule": "later_plot",
+          "text": "It vexed me to disappoint him. But the house was Isabel\u2019s house, now.\nCould I eat in it, or sleep in it, after what had happened in London?\nThe commonest sense of self-respect forbade me\u2014properly forbade me\u2014to\ncross the threshold."
+         }
+        ],
+        "owner": "Lewis Tremayne",
+        "withheld_more": 20
+       },
+       {
+        "beat": "Isabel Castlemere approaches on the eve of her eighteenth birthday, watching in breathless silence as Lewis unlocks the case to reveal the great yellow diamond resting within its velvet bed.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "The first instinct of girls in general, on being told of anything which\ninterests them, is to ask a multitude of questions, and then to run\noff, and talk it all over with some favourite friend. Isabel Castlemere\u2019s\nfirst instinct, under similar circumstances, was to shut herself up in\nher own mind, and to think it over by herself. This absolute\nself-dependence is a great virtue in a man. In a woman it has a serious\ndrawback of morally separating her from the mass of her sex, and so\nexposing her to misconstruction by the general opinion. I strongly\nsuspect myself of thinking as the rest of the world think in this\nmatter\u2014except in the case of Isabel Castlemere. The self-dependence in\n_her_ character, was one of its virtues in my estimation; partly, no\ndoubt, because I sincerely admired and liked her; partly, because the\nview I took of her connexion with the loss of the Larkstone was based\non my own special knowledge of her disposition. Badly as appearances\nmight look, in the matter of the Diamond\u2014shocking as it undoubtedly was\nto know that she was associated in any way with the mystery of an\nundiscovered theft\u2014I was satisfied nevertheless that she had done\nnothing unworthy of her, because I was also satisfied that she had not\nstirred a step in the business, without shutting herself up in her own\nmind, and thinking it over first."
+         },
+         {
+          "rule": "later_plot",
+          "text": "Let me state, then, in the fewest possible words, that Isabel Castlemere\nhad nothing but a life-interest in the property. Her mother\u2019s excellent\nsense, and my long experience, had combined to relieve her of all\nresponsibility, and to guard her from all danger of becoming the victim\nin the future of some needy and unscrupulous man. Neither she, nor her\nhusband (if she married), could raise sixpence, either on the property\nin land, or on the property in money. They would have the houses in\nLondon and in Coldmoor to live in, and they would have the handsome\nincome\u2014and that was all."
+         },
+         {
+          "rule": "later_plot",
+          "text": "The execution of this second Will has been described by Miss Sneyd, who\nwas so obliging as to witness it. So far as regarded Isabel Castlemere\u2019s\npecuniary interests, it was, word for word, the exact counterpart of\nthe first Will. The only changes introduced related to the appointment\nof a guardian, and to certain provisions concerning that appointment,\nwhich were made under my advice. On Lady Castlemere\u2019s death, the Will was\nplaced in the hands of my proctor to be \u201cproved\u201d (as the phrase is) in\nthe usual way."
+         }
+        ],
+        "owner": "Isabel Castlemere",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Amos Pennock steps out onto the gravel terrace to inspect the evening perimeter, his gaze instantly caught by three motionless figures lingering near the estate gates. Subtext: a growing unease that the household's precautions are entirely inadequate against an unseen foreign peril.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "suddenly abandoning the crooked way, and taking the straight one,"
+         },
+         {
+          "rule": "later_plot",
+          "text": "shaking his forefinger at me sternly."
+         },
+         {
+          "rule": "later_plot",
+          "text": "with an appearance of the utmost humility."
+         }
+        ],
+        "owner": "Amos Pennock",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Shielding his eyes against the fading twilight, Amos studies the silent watchers wrapped in dark cloaks, noting how their unwavering attention remains fixed entirely upon the main house. Subtext: a creeping dread that the legendary curse associated with the yellow diamond has finally followed the jewel to Coldmoor.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "with an appearance of the utmost humility."
+         },
+         {
+          "rule": "later_plot",
+          "text": "shaking his forefinger at me sternly."
+         },
+         {
+          "rule": "later_plot",
+          "text": "suddenly abandoning the crooked way, and taking the straight one,"
+         }
+        ],
+        "owner": "Amos Pennock",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Amos turns away from the boundary wall and hurries back toward the safety of the lit interior, determined to double the heavy oak bolts before night fully descends. Subtext: an urgent realization that the threat at the gate is no longer a distant colonial memory, but an immediate siege.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "suddenly abandoning the crooked way, and taking the straight one,"
+         },
+         {
+          "rule": "later_plot",
+          "text": "shaking his forefinger at me sternly."
+         },
+         {
+          "rule": "later_plot",
+          "text": "with an appearance of the utmost humility."
+         }
+        ],
+        "owner": "Amos Pennock",
+        "withheld_more": 0
+       }
+      ]
+     },
+     "words": 2644
+    },
+    "retrieval": {
+     "characters": [
+      "Amos Pennock",
+      "Tabitha Sneyd",
+      "Josiah Hedley",
+      "Lewis Tremayne"
+     ],
+     "mrr": 0.625,
+     "n_queries": 12,
+     "per_character": {
+      "Amos Pennock": {
+       "mrr": 0.6667,
+       "precision_at_k": 0.6667
+      },
+      "Josiah Hedley": {
+       "mrr": 0.5,
+       "precision_at_k": 0.5556
+      },
+      "Lewis Tremayne": {
+       "mrr": 0.3333,
+       "precision_at_k": 0.2222
+      },
+      "Tabitha Sneyd": {
+       "mrr": 1.0,
+       "precision_at_k": 0.5556
+      }
+     },
+     "precision_at_k": 0.5,
+     "repeats": 2,
+     "score": 0.5,
+     "score_samples": [
+      0.5,
+      0.5
+     ],
+     "score_std": 0.0
+    },
+    "revise": {
+     "n_revisions": 4,
+     "new_names": [],
+     "outside_identical": "4/4",
+     "repeats": 2,
+     "revisions": [
+      {
+       "accepted": true,
+       "borrowed_phrase": [],
+       "content_kept": 0.75,
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "tighten",
+       "instruction": "Tighten this paragraph: cut every redundant word.",
+       "kind": "tighten",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        422,
+        1121
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The revision keeps every established fact: Larkstone, Kalinpur, Colonel Stannard, Master Lewis, the three watchers, Isabel turning eighteen tomorrow, and Jonas Harrow's fourth chapter. It contradicts nothing in the canon or the surrounding text, and its only slip is a minor tense shift from 'reached",
+         "score": 0.95
+        },
+        "RA": {
+         "explanation": "The revision tightens noticeably and keeps the same events, people, POV and tense, but it leaves redundancy and awkwardness in 'bringing the arrival... brought down', and it makes unrequested changes: 'inadequate' becomes 'light', and 'to the country house' and 'waiting' are dropped.",
+         "score": 0.6
+        }
+       },
+       "score": 0.775,
+       "tighten_cut": 0.24,
+       "untouched_share": 0.0,
+       "warnings": []
+      },
+      {
+       "borrowed_phrase": [],
+       "content_kept": 0.55,
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "tighten_2",
+       "instruction": "Tighten this paragraph: cut every redundant word.",
+       "kind": "tighten",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        3595,
+        4567
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The revision adds no new contradictions and keeps names, setting and the three watchers consistent, but it keeps the original's \"valise\" where the prior text says the bauble comes \"under his greatcoat\", a minor inconsistency, and \"rode down\" sits slightly oddly with the post-chaise.",
+         "score": 0.7
+        },
+        "RA": {
+         "explanation": "The paragraph is clearly tightened, and events, people, POV and tense stay the same, but it goes past cutting redundancy into dropping content (\"nervous energy\", \"trembling\", \"rattling\", \"silent\") and rewording (\"hummed with the eve of\", \"holland covers\" to \"linen\", \"was riding\" to \"rode\").",
+         "score": 0.66
+        }
+       },
+       "score": 0.68,
+       "tighten_cut": 0.34,
+       "untouched_share": 0.0,
+       "warnings": []
+      },
+      {
+       "borrowed_phrase": [],
+       "content_kept": 0.87,
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "tighten_3",
+       "instruction": "Tighten this paragraph: cut every redundant word.",
+       "kind": "tighten",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        2158,
+        3114
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The tightened paragraph introduces no new contradictions: Lewis, the three watchers, Harrow, the greatcoat and the timing (tonight, with the anniversary tomorrow) all stay consistent with the canon and surrounding text, and the cuts only drop minor details such as the post-chaise schedule, 'evening'",
+         "score": 0.92
+        },
+        "RA": {
+         "explanation": "The paragraph is tightened with POV, tense, events and people unchanged, but it also drops non-redundant details (\"as the post-chaise schedule promised\", \"a ghost or\", \"about the stables\", \"on their heels\", \"evening\") and changes \"known to\" to \"of\", which goes beyond cutting redundant words.",
+         "score": 0.6
+        }
+       },
+       "score": 0.76,
+       "tighten_cut": 0.13,
+       "untouched_share": 0.1667,
+       "warnings": []
+      },
+      {
+       "borrowed_phrase": [],
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "redo_beat",
+       "instruction": "Redo beat 2: let Milo notice one thing about the room that unsettles him.",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        1398,
+        3114
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The revision contradicts no canon fact, name or plot state, and the greasy smear fits the earlier 'grease-spotted leaves'; the one blemish is a lit candle-flame in a scene the prior text sets in cutting afternoon light, which is a minor inconsistency.",
+         "score": 0.7
+        },
+        "RA": {
+         "explanation": "The revision does not let Milo (the instruction's apparent name for the protagonist, Amos) notice an unsettling feature of the room; it merely rewrites the second paragraph's first sentence, adds a greasy thumb-smear and a draught-bent candle-flame (barely unsettling), and removes the 'cold knot... ",
+         "score": 0.3
+        }
+       },
+       "score": 0.5,
+       "untouched_share": 0.9,
+       "warnings": []
+      }
+     ],
+     "rubric_means": {
+      "R5": 0.8175,
+      "RA": 0.54
+     },
+     "scene": "prose step scene",
+     "score": 0.7312,
+     "score_samples": [
+      0.7838,
+      0.6787
+     ],
+     "score_std": 0.0526,
+     "tighten_n": 3,
+     "tighten_ras": [
+      0.6,
+      0.66,
+      0.6
+     ],
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     }
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 18,
+      "purpose": "extraction_map",
+      "tokens": 209237,
+      "usd": 0.0
+     },
+     {
+      "calls": 29,
+      "purpose": "beat_prose",
+      "tokens": 65290,
+      "usd": 0.0
+     },
+     {
+      "calls": 23,
+      "purpose": "extraction_reduce",
+      "tokens": 63290,
+      "usd": 0.0
+     },
+     {
+      "calls": 8,
+      "purpose": "scene_revise",
+      "tokens": 19733,
+      "usd": 0.0
+     },
+     {
+      "calls": 6,
+      "purpose": "outline:beats",
+      "tokens": 16921,
+      "usd": 0.0
+     },
+     {
+      "calls": 4,
+      "purpose": "continuity",
+      "tokens": 14966,
+      "usd": 0.0
+     },
+     {
+      "calls": 9,
+      "purpose": "plan_beats",
+      "tokens": 12865,
+      "usd": 0.0
+     },
+     {
+      "calls": 6,
+      "purpose": "extraction_synopsis",
+      "tokens": 11951,
+      "usd": 0.0
+     },
+     {
+      "calls": 2,
+      "purpose": "outline:chapters",
+      "tokens": 4676,
+      "usd": 0.0
+     },
+     {
+      "calls": 2,
+      "purpose": "outline:skeleton",
+      "tokens": 2662,
+      "usd": 0.0
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 1.101334,
+    "models": {
+     "gemini-3.5-flash-lite": {
+      "left": 281,
+      "per_day": 500
+     },
+     "gemini-3.6-flash": {
+      "left": 20,
+      "per_day": 20
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": 3.0,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 19578409,
+    "tokens_used_24h": 421591,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "48477593489",
+ "schema": 1,
+ "sha": "570e4df3f7831dcfe39d73b6b2ed206659f06b81",
+ "tier": "release"
+}
