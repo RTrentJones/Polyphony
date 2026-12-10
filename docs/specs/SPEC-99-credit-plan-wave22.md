@@ -2,7 +2,7 @@
 **Depends on**: SPEC-95 (E4), SPEC-96 and SPEC-97 (wave 21's chapters and results), SPEC-98 (tiers, P2's judge table, the
 candidate gate). **Directed** by the user on 2026-11-28: "I have a budget of $98 on Claude platform to use by December
 15. Help me create a plan to use that most effectively here". **Status**: wave 22 is analysed (Result, 2026-12-01)
-and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension).
+and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension). A third extension is registered and running.
 
 ## Why
 E4 found Sonnet preferring wave 17's chapters to wave 18's about 3 times in 10. Wave 21 could not say which wave 18
@@ -467,6 +467,37 @@ and Sonnet differed on one line.
 2. The free-writer development row is still owed, one book per run.
 3. Still open with the owner: routing the continuity check, the control text's three recurring findings, and
    `EVAL_CLAUDE_LINES`.
+
+## Third extension (2026-12-10, directed by the user: "Still $14")
+
+Written after the second extension's result, so chosen knowing it; none of it revisits a registered reading. The
+lines are still not raised, so of the $14 about $8.6 is reachable: experiment $3.20, release $2.95, calibration
+$2.30, gate $0.13.
+
+| Work | Line | What it answers |
+|---|---|---|
+| A third A/A draw for Frankenstein: six chapters written once more by Claude, compared with A1 and with A2 | experiment | Whether the same-code held rate measured on Dracula holds on a second book |
+| The free-writer development row again, one book per run, two passes | release | The row the second extension left incomplete |
+| Sonnet and strict answer P2's set twice more and the S4 set once more | calibration | Each judge's agreement with itself over four draws (P2's set) and three (S4 set) |
+
+**Frankenstein's third A/A, on the experiment line (approved by the user, 2026-12-10).** Asked "Charge a
+Frankenstein third A/A run to the experiment line?", the user chose "Yes, Frankenstein A/A". As with Dracula's, the
+A/A is gate-line work and the charge is the user's decision, not a reading of the tiers. The chapters are written
+from the frozen outline at 9c8a91a as a label ("A3"; same code) and compared with A1 and with A2, Sonnet in both
+orders. Registered: the count of pairs held and flipped and, for held pairs, which run they favour. A chapter empty
+on either side is excluded or forfeited by the analyzer's existing rule and reported as such (Frankenstein's third
+chapter was empty in both earlier draws). Also reported: the same-code held rate over first judgings pooled across
+the first A/A, Dracula's third and this one, labelled as pooled and as sharing chapters between compares. The pooled
+rate is descriptive. Stated before the runs: the second extension's 8 of 29 is the reference, and the rule is
+applied to this run's pairs alone. The run agrees with the reference if its held count lies in the central 90
+percent of a binomial at 8/29 for the number of rated pairs: 1 to 5 of 10, 1 to 6 of 11 or of 12. Outside that,
+the held rate is reported as book-dependent and no single figure is carried into a later pre-registration. At
+this size the rule can only reject a large difference (no held pair, or more than half held), and agreement is
+reported as "not shown to differ", not as a confirmed rate. The first A/A's registered statistic and pass stand.
+
+**The rest is descriptive**: the free row goes into `docs/scoreboard.md` beside the incomplete one, run one book at
+a time after the free tiers' daily reset and repeated on a later day for any book the quota starves again; the
+calibration draws are counts, not scored against the reader's key.
 
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;
