@@ -1,0 +1,713 @@
+{
+ "attempt": 1,
+ "ceiling": null,
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-dracula.json": {
+   "ablation": null,
+   "app_sha": "9c8a91a795e6435cc59876a4e322aaf1f153c562",
+   "book": "dracula",
+   "generator": {
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "ecf6243bc135e05584bad1465a0e86e56e33a14a",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": null,
+    "provider": "groq",
+    "requested": "groq,openrouter",
+    "requested_mode": "chain",
+    "self": false
+   },
+   "judge_cost_usd": 0.0,
+   "mode": "boot",
+   "model": "gemini-3.5-flash-lite",
+   "relogin": 0,
+   "repeat": 1,
+   "run": null,
+   "steps": {
+    "chapters": {
+     "batch": "0c565f12a06e",
+     "chapters": [
+      {
+       "calls": 8,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Aldous Kerr"
+         ],
+         "title": "Arrival at the Crag"
+        },
+        {
+         "characters": [
+          "Aldous Kerr",
+          "Count Vasska"
+         ],
+         "title": "Meeting the Host"
+        }
+       ],
+       "position": 1,
+       "pov": "Aldous Kerr",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The carriage had left me far behind upon the winding lower slopes, constrained by the steepness of the ascent and the treacherous shale beneath the wheels, so that I was forced to complete the final league upon foot. Now, as I drew nearer to the crest, the dark bulk of the fortress loomed before me, cutting a sharp and forbidding silhouette against the heavy, leaden expanse of the gray sky. It stood in solitary majesty upon the sheer edge of the precipice, girded by jagged cliffs that fell away into unmeasured depths, wrapped in a silence so profound that not even the cry of a passing bird disturbed the oppressive atmosphere. I paused upon the damp path, my leather case growing strangely heavy in my grip as I surveyed the vast pile of masonry. There was something desolate and uninviting in the jagged battlements and the high, narrow windows that peered out into the gathering gloom like watchful, blinded eyes. A sudden chill, distinct from the sharp wind blowing off the heights, crept through my traveling cloak and settled upon my spirit. I could not rid myself of a mounting doubt concerning the wisdom of this undertaking; the firm professional purpose that had sustained my long journey from the city seemed all at once thin and inadequate against the grim isolation of the place. Yet I had papers to deliver, and the business of Count Vasska required my presence.\n\nI pressed forward, leaving the shelter of the rising path to step directly upon the flagstones of the outer courtyard. The space was of considerable size, encompassed by ancient curtain walls whose weathered masonry seemed to absorb the lingering daylight, casting long, bruised shadows across the damp ground. As I advanced toward the great central gatehouse, my boots struck the uneven stones with a sharp, reverberating clarity that bounded back from the silent ramparts in a most unnatural manner. There was no other sound. No murmur of servants, no clatter of harness, no distant stirring of life within the vast compound; only the rhythmic, solitary echo of my own progress, magnified by the stillness until it felt as though some unseen listener were tracking every stride. The air itself possessed a curious quality, dry and stagnant, lacking that crisp freedom one might justly expect upon such heights, and carrying instead the faint, stale scent of earth untouched by the sun for centuries. Several dark ways led from the court under great round arches, plunging into deeper obscurity, and I found my gaze continually drawn toward their black recesses as if something might at any moment emerge from them. I pulled my cloak closer about my shoulders, striving to maintain that composure expected of a solicitor upon affairs of consequence, yet the oppressive solitude pressed upon me with accumulating weight. Every corner appeared deserted, every archway vacant, yet the impression of being surveyed by unseen eyes remained vivid and distinct, quickening my pulse as I crossed the remainder of the flags toward the main entrance.\n\nI reached at last the projecting doorway of massive stone, where the great door stood old and studded with large iron nails, its surface scarred by the battering of uncounted winters. I laid my hand upon the cold iron ring, and finding the massive panel unlatched, I pushed against it with all my strength. It moved with a slow, grinding groan of protesting hinges, parting to reveal an interior of immense and cavernous darkness. I stepped across the threshold, my boots passing from the open chill of the heights into an atmosphere wholly stagnant and immured, where the very air seemed thickened with the dust of centuries. The great hall stretched before me in deep, shadowed perspective, vaulted overhead in gloomy arches of dark stone that swallowed the feeble light of my approach. Every faculty of my professional mind\u2014that sure reliance upon contract, upon precedent, upon the orderly dispatch of affairs that had sustained me through the long leagues from the city\u2014seemed at once to contract and wither under the silent weight of the place. There was no welcoming voice, no stir of domestic attendance within these vast and frigid corridors, only the profound and heavy stillness of a sepulchre. I paused just within the shadow of the jamb, my leather case feeling suddenly absurd and futile in my grasp, while a nameless dread whispered through my faculties that I had not entered a mere dwelling of stone, but a domain forgotten by God and man alike.",
+         "error": null,
+         "id": "668410fb-dae4-421f-97b3-53624186eb1e",
+         "planned_beat_id": "b00ef70d-841b-4313-b792-c16d596e87ff",
+         "status": "completed"
+        },
+        {
+         "content": "I moved forward through the gloom, guiding my uncertain steps toward the wide portal that opened from the left wall into what appeared to be a chamber of more domestic proportions. The grand parlor revealed itself as a vast and melancholy apartment, paneled in dark, worm-eaten oak that drank the dim illumination, with heavy draperies of faded velvet shrouding the high windows against the encroaching night. A single lamp burned upon a distant table, casting a sickly, yellow circle that barely penetrated the surrounding dusk, leaving the corners and the high-vaulted ceiling in profound obscurity. I stood for a moment upon the threshold, my hand tightening instinctively upon my leather case as I looked about the empty chamber, seeking some sign of human habitation or welcome. It was then, from the deepest shadow cast by the great marble hearth, that a tall, pale figure detached itself from the gloom, moving with a silent, gliding motion that seemed scarce to disturb the stagnant air. The man was of extraordinary height, clad entirely in black garments of an antique and unfashionable cut, and his face possessed an unearthly whiteness that shone spectral against the sombre hangings behind him. He advanced toward me with a slow, deliberate grace, his footsteps falling upon the polished floor without the faintest sound, until he stood within the pale perimeter of the lamp\u2019s feeble ray. He bowed in a courtly way as he replied: \u201cCount Vasska?\u201d His voice, when it came, was a whisper-thin breath that seemed scarcely to stir the stillness of the room, yet it carried an unmistakable resonance of cold authority that froze the very blood within my veins.\n\nHe raised his arm in a measured gesture, extending his hand toward me across the narrow space that divided us, his fingers long and fine, terminating in nails cut to a sharp point. I made to meet his greeting and offered my own palm in response, but no sooner had our flesh touched than a horrible, icy chill passed from him into my arm, seeming to strike directly at the seat of life itself. It was not the mere coolness of a man unaccustomed to the sun, but a numbness of such unnatural intensity that a sudden, sharp tremor ran through my entire frame, agitating my nerves and causing my breath to catch in my throat. I could not repress a shudder at the contact, though I strove mightily to maintain the calm demeanor becoming to a solicitor entrusted with affairs of magnitude. My fingers remained enclosed within his grasp for a space that seemed immeasurably protracted, and the strange, gelid coldness of his skin seemed to penetrate through my very clothes, filling me with a vague yet overpowering sense of nausea. I drew back my hand as soon as decency permitted, rubbing the fingers together in a vain endeavor to restore their warmth, while the Count stood motionless before me, his face wearing that same fixed, cruel-looking smile beneath his heavy mustache. The silence that fell between us then was heavy with an obscure menace, and as I looked upon him there in the sickly circle of the lamp-light, I could not rid myself of the dreadful conviction that I had crossed a threshold from which no ordinary path of return could ever lead.\n\nI stood motionless within that yellowed circle of light, my eyes fixed intently upon his face, and as I looked closer still into the pale, immobile depths of his gaze, I perceived that his eyelids never once fluttered. There was no natural movement in those fixed, glassy orbs, no flicker of human warmth or transient shadow to betray the ordinary workings of life, but rather a terrifying vacancy that seemed to draw my very soul into its chill abyss. A sudden, cold dread settled upon my heart as the true purpose of this midnight summons rose before my comprehension. This business was no ordinary conveyance of an English estate, nor any routine transfer negotiated by parchment and seal between living men, but a carefully laid snare from which no solicitor's clerk could hope to disentangle himself by mere virtue of law or contract. The papers within my leather case grew heavy as lead against my side, transformed from instruments of commerce into the damning warrants of my own captivity within these ancient, frowning walls. What manner of foreigner had I bound myself to serve, and what dark necessity had drawn me across the mountains into this stronghold of stone and silence? The thought of escape rushed upon me, yet when I cast my mind back toward the long, winding galleries and the bolted doors through which I had passed, I knew with a sickening certainty that no exit remained open to my feet. I was held fast, trapped within the silent dominion of a creature who knew neither sleep nor death, and as the Count inclined his head once more with that same rigid, unyielding grace, I felt the iron gates of my doom close finally and irrevocably about me.",
+         "error": null,
+         "id": "893d4a29-4e72-47d8-a33e-d1645164b91b",
+         "planned_beat_id": "0d9fb6fd-eff4-4212-814f-35de9fba4702",
+         "status": "completed"
+        }
+       ],
+       "summary": "Aldous Kerr arrives at the remote castle of Count Vasska to finalize a property sale, greeted only by silent stone halls and his mysterious host.",
+       "title": "The Summons to the Crag",
+       "total": 2,
+       "words": 1590
+      },
+      {
+       "calls": 10,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Aldous Kerr"
+         ],
+         "title": "The Sealed Exits"
+        },
+        {
+         "characters": [
+          "Aldous Kerr",
+          "Count Vasska"
+         ],
+         "title": "The Undead Truth"
+        }
+       ],
+       "position": 2,
+       "pov": "Aldous Kerr",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The dampness of the stone corridor struck chill through the thick wool of my coat as I paced to and fro, the rhythmic beat of my boots sounding hollow against the flagging. A growing suspicion, shapeless at first and gathered from a score of small, unnameable incongruities since my arrival, had now swollen until it could no longer be contained by mere surmise. I halted before the great oak-and-iron portal through which I had been admitted on that desolate night, the very door where the driver had deposited my traps before vanishing into the dark arches of the courtyard. The massive iron reinforcement\u2014studs and straps of hammered metal old as the masonry itself\u2014glimmered dully in the uncertain gloom. Compelled by an urgent, restless necessity to verify what my reason already half-feared, I reached out my hand and seized the heavy ring handle, testing its play against the immovable bulk of the barrier with all the quiet deliberation I could summon.\n\nSetting my shoulder against the stout oak, I threw the full force of my body forward against the barrier, expecting at the least some slight yielding of the timbers or a momentary vibration of the ancient ironwork. Instead, the wood met me with the unyielding stubbornness of the cliff itself, sending a jarring ache straight through my shoulder and down the length of my arm. I pressed my ear to the cold grain, straining to catch any sound of a mechanism or a sliding latch, but there was only the absolute, dead silence of the vault. Groping with trembling fingers along the margins of the frame, I traced the massive deadbolts that secured the great portal; they were shot home to the very limit of their iron channels, held immovably fast from the cold, exterior side of the threshold where no hand of mine could reach them.\n\nI turned from the bolted portal and hurried with desperate haste down the echoing length of the passage, my boots striking the flags in a frantic, uneven measure. At the end of the corridor, where a second archway opened into the side wing, I seized the iron latch and wrenched it down; the oak remained immovable, held fast by heavy bars dropped securely into the stonework from without. Breath coming short and quick, I ran further still, passing beneath cold groin-vaults and past rows of shadowed alcoves, pausing at every door, every wicket, every small postern that promised egress. Each in turn yielded the same cruel result\u2014massive iron bolts shot home into their sockets, immovable and cold to the touch. In no place save from the high, narrow windows looking out upon the sheer precipice is there an available exit, and as I flew from one passage to the next, testing handle after heavy handle with frantic fingers, the dread certainty grew upon me that every single door of the castle was firmly barred against the outside world.\n\nA cold weight settled upon my ribs, tightening with such sudden, merciless force that I could scarce draw breath. I pressed both hands against my chest as if to hold back the surging tide of terror that threatened to overwhelm my senses. Let me be prosaic so far as facts can be; it will help me to bear up, and imagination must not run riot with me, for if it does I am lost. Yet what room was there now for mere fancy when the bare truth stood revealed in iron and stone? I was a prisoner, held fast within these ancient, sunless walls by agencies that mocked at reason and human endeavor. There was no one to hear me if I cried out, no friendly voice to break the appalling stillness that hung over the vaulted corridors. The very air seemed to grow thick and stagnant, charged with an invisible menace that pressed upon my temples. I stood alone in the gloom, gazing down the seemingly endless reach of the passage, while a sickening nausea rose in my throat and the cold sweat of absolute dread gathered heavy upon my brow.",
+         "error": null,
+         "id": "d30dff3e-99e5-4a39-9116-49bbe34be437",
+         "planned_beat_id": "a3a4f533-7f24-42e6-9e7a-685860697156",
+         "status": "completed"
+        },
+        {
+         "content": "To escape this mounting horror, I retreated with stumbling steps into the dim sanctuary of the inner chamber, closing the heavy panel behind me as if that slight barrier could shut out the surrounding gloom. Here, in the suffocating quiet of the room, I sought desperately for some rational account of my situation. It must be some eccentric custom of the country, I told myself\u2014some ancient feudal law regarding foreign visitors or property transactions that accounted for these locked doors and bolted portals. Surely there was a logical explanation, some ordinary human error or misunderstanding that would make all this terrible mystery vanish with the morning light. Yet even as I whispered these reassuring thoughts to myself, the absolute silence of the place seemed to press in upon my mind, amplifying my terror until every shadow in the corners assumed a menacing shape. I began to pace the floor, watching the dust motes drift in the feeble light, trying to keep my wits about me by force of will alone. But imagination would run riot despite my utmost endeavors, and every beat of my heart sounded in the stillness like a tolling bell, marking off the moments of my captivity.\n\nJust as I had come to this desperate conclusion, the heavy wooden door of the chamber groaned upon its ancient hinges, swinging slowly back without a sound of warning or the prelude of a knock. There, standing unannounced in the dark aperture, was the Count. Even in the dimness of the room, his face showed a waxen pallor that seemed to absorb the feeble light rather than reflect it, and as he stepped across the threshold, a sudden draft accompanied his entrance\u2014a breath of air carrying the absolute, unnatural chill of unheated stone buried deep within the earth. His eyes, gleaming with a fixed and terrible intensity, met mine without a flicker of human warmth, and the terrible stillness of his approach filled me with a paralyzing dread that rooted me to the floor. I could not move, nor could I find a voice to question his sudden appearance, for the very atmosphere around him partook of the grave, and every instinct of my nature rose up in silent, frantic protest against the thing that stood before me in the doorway.\n\nWith a sudden, desperate movement born of sheer panic and a wild desire to put my frantic doubts to rest once and for all, I stepped directly toward him as he advanced into the room. Raising my trembling hand, I pressed my palm firmly against the broad black fabric of his waistcoat, right above where his heart should have lain. There was no rising and falling of the breast beneath my fingers; no warmth of human blood suffused the cloth. Instead, I felt only a horrifying, unmoving stillness\u2014an absolute rigidity like that of a carved effigy or a stone sepulchre. No single pulse beat against my hand, nor did the faintest tremor of life agitate the cold garment. The silence within that contact was more terrible than any shriek, for it confirmed with sickening finality that no breath stirred his lungs and no current of living blood warmed his limbs, leaving me standing face to face with a shape that belonged to the dead.\n\nMy hand fell away from his chest as if I had touched red-hot iron, though there was no heat in him at all, only that dead and appalling cold. Every last defense that my mind had raised against the horror of this place collapsed in that single instant, leaving me stripped of every comforting delusion and utterly bare to the dreadful reality. Imagination could no longer run riot to trick me with idle fears, for the truth was far worse than anything my trembling fancy had dared to fashion. I stood staring into the pale, fixed countenance of the Count, my limbs turned to lead and my breath catching in my throat. There could be no more talk of foreign customs, nor any foolish hope that some mundane explanation awaited me outside these bolted walls. The man who watched me with those glittering eyes was no living soul, and I was trapped here with a thing of the grave. The silence of the chamber seemed to press down upon my brain with a crushing weight, and I could neither speak nor stir, but remained rooted to the floor, paralyzed by the unmistakable certainty of the doom that had closed around me.",
+         "error": null,
+         "id": "dd377651-3e4e-4d7c-ab68-3390a2b7dc10",
+         "planned_beat_id": "c15c8912-2b38-49d9-bac8-69ed90852817",
+         "status": "completed"
+        }
+       ],
+       "summary": "Aldous discovers that the castle is sealed, finding undeniable physical proof that Count Vasska is no living man and that escape is impossible.",
+       "title": "The Iron Doors",
+       "total": 2,
+       "words": 1423
+      },
+      {
+       "calls": 8,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis"
+         ],
+         "title": "The Unnatural Fog"
+        },
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis",
+          "Count Vasska"
+         ],
+         "title": "The Silent Vessel"
+        }
+       ],
+       "position": 3,
+       "pov": "Nora Vance",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The sea air had been mild enough through the late afternoon, the kind of salt-scented evening that invited a stroll along the timber planks of the coastal wharf near home. Nora Vance stood shoulder to shoulder with Cora Ellis, watching the slate-grey surface of the harbor reflect the pale amber of the waning sun. There was nothing out of the ordinary in the stillness\u2014just the rhythmic, familiar lapping of water against the barnacled pilings and the distant wheel of gulls against a pale sky. \n\nWithout warning, the atmosphere curdled. \n\nIt was not a gradual settling of dusk, but a sudden, violent inversion of the air. A bank of grey vapor detached itself from the horizon line, moving with an unnatural speed that defied the light breeze. As the edge of the mist crossed the outermost buoys, Nora felt the ambient warmth of the day sheared away in a single, freezing heartbeat. The incoming vapor carried an absolute, winter-dead chill that bit sharply through wool and skin alike, smelling faintly of stagnant silt and deep-sea cold. Nora drew her shawl tighter about her shoulders, her breath turning to a faint, grey feather of vapor as the first tendrils of the fog coiled lazily around the iron rings of the wharf. The calm evening air was gone, replaced by a dense, suffocating white wall that seemed to press inward from every side, blotting out the far reaches of the harbor in absolute silence.\n\nNora shivered, the sudden drop in temperature sinking deep into her bones as the thick, creeping vapor rushed forward to swallow the surrounding docks. The wooden pilings and mooring posts vanished one by one, swallowed into a blind, grey shroud that seemed to possess a heavy, malignant weight of its own. \n\nMost unsettling of all was the sudden, absolute silence. The familiar, comforting slap of the tide against the timberwork simply ceased, muffled and choked out by the stifling blanket of vapor rolling in from the dark waters. The crashing surf and the gentle wash of the ripples were replaced by an eerie, deadened void, as though sound itself could not survive within the suffocating density of the mist. Every footstep on the planks was muffled into a dull thud, swallowed instantly by the fog that pressed inward against her chest, making each breath feel shallow and labored. \n\nThe world beyond arm's length had ceased to exist, leaving only the damp, clinging cold and the oppressive, unnatural quiet closing in from the harbor.\n\nA hand touched her arm, thin and cold through the wool of her sleeve, and Cora was pointing out toward the black water where the harbor met the grey.\n\nNora followed the gesture, her eyes straining against the choking wall of white. Within the dense mass, the fog was moving\u2014not drifting with the tide or driven by any wind of this earth, but writhing. The vapor coiled and twisted upon itself in long, serpentine loops, swelling and contracting with a pulse that looked horribly like breath. It twisted against the invisible pilings, knotting itself into solid shapes that dissolved and re-formed in the gloom.\n\nA sudden, inexplicable dread prickled along the bare skin of Nora\u2019s neck, sharp as ice needles. It had nothing to do with the winter-dead cold of the night air; it was something deep within her blood, screaming a silent warning against the thing creeping toward the slips. The atmosphere grew thick, heavy with an oppressive weight that made the very act of breathing an effort, as though the oxygen were being sucked clean from the planks beneath her feet.\n\nBeside her, Cora drew in a harsh, whistling breath, her fingers tightening into a hard knot on Nora\u2019s sleeve. Neither of them spoke. The stillness of the wharf pressed down upon them, absolute and suffocating, while out in the dark water something silent and vast slid toward the shore.",
+         "error": null,
+         "id": "0b184f58-b3b7-486a-b965-1a61cdcf90e5",
+         "planned_beat_id": "85780f54-5c43-4419-8e6c-219b9b54d217",
+         "status": "completed"
+        },
+        {
+         "content": "Through the churning white vapor, Nora strained her eyes against the deep gloom of the harbor, looking for whatever unseen bulk had displaced the tide. The fog boiled and parted for an instant, rolling back in heavy, unnatural billows to reveal a shape that defied every law of maritime approach. A massive, unflagged hull emerged silently from the dark water, sliding through the channel with an impossible lack of friction. There was no foaming wake to mark its passage, no spray thrown against the ancient pilings, and no sound of parting water to signal the arrival of such vast bulk. The vessel moved with a smooth, unswerving glide, as though pulled by some invisible current beneath the surface, cutting through the heavy air without a single ripple or tremor of resistance. Its towering sides rose up out of the grey obscurity like a wall of sheer iron and dark timber, utterly devoid of colors, pennants, or any mark of registry to declare its origin. The massive timbers seemed to absorb the dim light around them, casting no reflection upon the greasy surface of the sea. Nora watched, her breath suspended in her throat, as the colossal shadow drifted closer through the vaporous shroud, growing larger with every heartbeat yet making no more noise than a ghost passing through a wall. The sheer scale of the hull dwarfed the wooden berths of the wharf, looming out of the black depths with a quiet menace that chilled her blood far more than the bitter wind off the sea.\n\nCora\u2019s fingers tightened over Nora\u2019s sleeve with a sudden, desperate strength, her nails pressing through the heavy wool of the coat with a tremor that telegraphed an escalating terror. The phantom vessel drifted onward, its towering black prow sliding flush against the rotting timber of the pier with an unnatural stillness. There was no impact, no jarring shock of dead weight hitting the pilings, and above all, no sound. A ship of such immense dimensions should have ground the old wharf to splinters, or at the very least caused the hawsers to strain and shriek under the sudden burden. Instead, the wood remained entirely mute. No creak of rope accompanied the arrival, no groan of tortured timber protested the vessel's bulk, and no heavy splash of iron anchors disturbed the stagnant stillness of the harbor. The world around them seemed suspended in a vacuum where the normal laws of friction and sound had been suspended. The fog clung thick and damp to the rotting pilings, yet the ship glided home to the berth as though it were nothing more than a shadow cast upon the water, pressing against the shore with an absolute, terrifying silence that seemed to press directly upon the eardrums. Cora pulled closer, her breath coming in quick, shallow gasps against the cold air, her grip tightening until Nora felt the pain of it through her arm, yet neither of them could look away from the grey expanse where the silent hull had settled.\n\nFrom the high, shadowed overhang of the central deck, a tall, pale figure detached itself from the gloom. There was no clatter of boots upon the iron ladder, no heavy tread of a traveler descending to the shore; the figure simply appeared upon the timbers of the wharf as if it had stepped through a curtain of grey air. He stood motionless for a heartbeat, his tall frame cutting a stark, elegant silhouette against the pale vapors of the harbor. A long, dark coat hung immovably about his shoulders, catching no motion from the bitter wind that still whipped at Nora\u2019s skirts. He turned his head with a slow, deliberate grace, his pale face catching the weak, sickly luminescence of the harbor lamps. In that single, unmoving glance, every drop of warmth seemed to drain from the air around them. A sudden, freezing certainty settled deep within Nora\u2019s marrow, banishing every lingering doubt or desperate hope she had harbored during the long watch. The vast distance across the black water, the ominous silence of the hull, the terrible reports of the missing solicitor\u2014all of it collapsed into one monstrous truth. The master of the distant castle had crossed the sea, and he had come for them.",
+         "error": null,
+         "id": "2a0b63e1-5ce1-4bc9-93ca-641d410c2201",
+         "planned_beat_id": "2a07f914-15d8-41de-9459-451e5b8bc5ff",
+         "status": "completed"
+        }
+       ],
+       "summary": "Nora Vance and Cora Ellis notice strange atmospheric disturbances as a ship carrying Count Vasska arrives silently by the sea.",
+       "title": "Arrival by Tide",
+       "total": 2,
+       "words": 1355
+      },
+      {
+       "calls": 9,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Elias Ward",
+          "Verhoeven"
+         ],
+         "title": "Consulting the Scholar"
+        },
+        {
+         "characters": [
+          "Elias Ward",
+          "Verhoeven",
+          "Nora Vance",
+          "Cora Ellis",
+          "Count Vasska"
+         ],
+         "title": "The Threat at the Doorstep"
+        }
+       ],
+       "position": 4,
+       "pov": "Elias Ward",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The heavy brass knocker on the door of the study fell twice with a dull, leaden sound, and after a moment I heard a heavy step approaching behind the panels, followed by the grating noise of an ungreased bolt sliding back in its iron socket. The door swung inward to reveal the tall, stooped figure of Verhoeven holding a solitary candle whose flame wavered in the draught from the corridor. Without a word of greeting he stood aside, the candlelight catching the dense thickets of old volumes that lined every wall from floor to plastered ceiling, leaving only narrow pathways between towering piles of journals and pamphlets. I stepped across the threshold, feeling the chill air of the room close around me like a shroud, and laid my leather case upon the corner of a broad table littered with loose charts and anatomical plates. The papers I had brought from the district hospital lay within, folded and tied with red ribbon, containing the records of three separate patients whose bloodlessness and progressive exhaustion had baffled every known principle of pathology. Verhoeven turning to me, said: come near the light, and let me see what has brought you out at such an unseemly hour. I unfastened the strings with fingers that felt strangely stiff against the hemp, drawing forth the clinical logs and setting them under the feeble rays of the tallow.\n\nI pointed first to the margins where I had noted the singular decrease in weight and the total absence of any organic lesion to account for the collapse. The first case was a robust carter who had walked into the dispensary three nights ago, complaining of a lethargy so profound that he could scarce drag his boots across the gravel, yet his pulse was regular though feeble, and his skin showed no trace of fever or inflammation. I laid out the second chart beside it, detailing the rapid wasting of a young seamstress from the marsh quarter whose blood, upon microscopic inspection, appeared deficient in every vital property. Verhoeven leaned closer, his spectacles slipping slightly down his nose as his eye ran over the columns of figures with the detached, clinical interest of a man accustomed to strange humours and obscure fevers. \n\nHe lifted the third paper, which recorded the condition of an orphan girl brought in from the river fringe, and as I recited the details of her lassitude and the tiny, perfectly circular punctures discovered upon the white skin of her throat, I watched his countenance change. The academic curiosity that had marked his initial survey vanished instantly from his features, leaving them drawn and rigid in the tallow-light. His brows contracted sharply over his deep-set eyes, and his fingers, which had been resting lightly upon the edge of the table, closed upon the parchment with a sudden, tense grip that crumpled the margin. He looked up from the script, staring past me into the dark corners of the study with a singular look of alarm.\n\nWithout another word he turned away from the table, his long black coat brushing against the precarious columns of folios as he moved toward a darker alcove where the heavier volumes were stowed. He reached up with both hands, his fingers unerringly finding the spine of a massive, vellum-bound tome whose covers were bound in dark, scuffed leather and secured with rusted metal clasps. He drew it forth with a heavy thud that set the loose papers fluttering upon the desk, and carrying it back to the circle of light, laid it open upon the boards. He turned the thick, yellowed leaves with a deliberate haste, his finger tracing lines of crabbed, archaic script through Latin and old German marginalia until he paused at a page bearing a crude woodcut of a pale, shrouded figure rising from a midnight tomb. Verhoeven turning to me, said:--\n\nLook here upon the page, and tell me if you have seen the like among your modern men of physic. These marks upon the throat are no work of any earthly disease, nor of any creature known to our common fauna; they are the ancient sign manual of those who walk unburied after death, drawing the red current from living veins to feed an unholy immortality. \n\nI leaned over the rotting parchment, my senses swimming as I read the terrible chronicle of the dead returning from their graves to plague the living in distant provinces centuries ago. The cold air of the room seemed to press in upon my temples, and I could think only of the wretched patients lying helpless in the ward, and of how different things might have been had we recognized the shadow falling upon our streets before it took root. If I don't sleep at once, I shall go mad with the horror of it; yet how can a man close his eyes when such a menace walks abroad?",
+         "error": null,
+         "id": "96474fbe-c026-4b6a-ba30-4950dea7e081",
+         "planned_beat_id": "e4d68b07-db9f-414e-9505-70983a74b020",
+         "status": "completed"
+        },
+        {
+         "content": "Just as I had come to this conclusion and stood staring blankly at the open tome before us, there came an abrupt, violent sound from the entry that caused both of us to start back. It was an urgent, rapid pounding against the panels of the heavy study door, stroke following stroke with such frantic haste that the iron handle rattled in its socket and the small brass plaque upon the lintel vibrated against the dark oak. The noise broke so sharply upon the silence of the room, charged as it was with our terrible surmises, that my heart leaped into my throat. Verhoeven raised his head instantly, his hand remaining pressed upon the margin of the ancient woodcut as he listened with a strained intensity to the violent summons echoing from without. The blows fell again, heavier still, shaking the very frame of the portal and cutting short any reply we might have made to the discovery lying open upon the boards.\n\nVerhoeven stepped across the chamber with a long stride, his hand reaching out to grasp the heavy brass latch and turn it sharply downward. He pulled the portal inward with a sudden motion that set the heavy curtains swaying against the wainscot. There upon the threshold stood two figures, their garments disordered by the chill night air and their faces blanched in the dim corridor light. Both women were breathing with a painful rapidity, their chests heaving beneath their shawls as if they had run a great distance through the dark streets without pause. The younger stood trembling from head to foot, her fingers clutching convulsively at the fabric of her companion's cloak while her wide, terrified eyes sought refuge within the quiet study. Every line of their posture betrayed the unmistakable imprint of some nameless shock sustained down by the stone quays, leaving them utterly unnerved and scarcely able to command their own limbs against the cold.\n\nI am Nora Vance, and this is Cora Ellis, she stammered out, her words tumbling one upon the other with the desperate haste of one fleeing some unseen pursuer down a midnight alley. The terrible thing from the sea\u2014it has come up from the black water by the stone wharves where the tide runs deep. We saw them rising, shapes that were not men nor anything that drew breath under the sun, moving out from the dark currents and scaling the wet masonry of the piers with movements unnatural and chill. They came straight from the harbor, climbing without sound or hindrance into the quiet streets, and their faces\u2014she broke off with a shuddering gasp that shook her whole frame, her fingers digging deeper into the coarse wool of her wrap as the terror of the sight seemed to seize her afresh. We were walking near the basin when the water broke and those grey, misshapen forms came gliding upward through the weed and slime, leaving no ripple upon the surface yet filling the night air with an intolerable frost that struck to the very marrow.\n\nI looked from Nora Vance\u2019s trembling hands to the Professor, and the sight of him struck a deeper chill into my spirit than the wind off the quays. All the ruddy warmth had drained from Verhoeven\u2019s cheeks in a single instant, leaving his skin the color of old parchment under the lamplight. He did not move, but his fingers, which had rested upon the open edge of the table, curled inward with a sudden, tense rigidity as if he were gripping a ledge above a chasm. The harbor shapes described by the young woman\u2014those silent, unnatural risings from the dark tide and the cold that preceded them\u2014matched word for word the crabbed, yellowed annotations we had been tracing across the old parchment charts only moments before. The ancient pestilence recorded in the annals of the dead was no longer a scholar's nightmare buried in the dust of centuries. It had crept up from the black water to our very doorstep, and the horror was upon us.",
+         "error": null,
+         "id": "382dc5c8-c5de-43ca-a109-3f3d87cc3d08",
+         "planned_beat_id": "d8e357a6-3dd1-474e-979a-f3c34af83732",
+         "status": "completed"
+        }
+       ],
+       "summary": "Elias Ward and Professor Verhoeven examine disturbing local symptoms and recognize the unmistakable, ancient mark of the undead in Vasska's approach.",
+       "title": "The Mark of the Undead",
+       "total": 2,
+       "words": 1491
+      },
+      {
+       "calls": 8,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Cora Ellis",
+          "Nora Vance",
+          "Elias Ward",
+          "Verhoeven",
+          "Count Vasska"
+         ],
+         "title": "Uniting the Allies"
+        },
+        {
+         "characters": [
+          "Cora Ellis",
+          "Nora Vance",
+          "Elias Ward",
+          "Verhoeven",
+          "Cassidy Boone",
+          "Count Vasska"
+         ],
+         "title": "The Arrival of Cassidy Boone"
+        }
+       ],
+       "position": 5,
+       "pov": "Cora Ellis",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "I stood quite still in the shadow of the doorway, my hand resting against the heavy timber of the frame. Within the parlor, Nora moved with a restless, hurried step upon the carpet, her fingers twisting and untwisting the lace of her handkerchief as she paced from the hearth to the shuttered window and back again. She looked pale and strained, her dark eyes wide with a tension that seemed to vibrate in the very air of the room. By the small walnut table sat Elias Ward, his broad shoulders squared and his face set in a grave, unsmiling mask. He listened with an intensity that made him motionless, his gaze fixed upon my friend as she poured forth hurried, broken accounts of the creeping dread that had settled over our lives.\n\n\"It is not merely the distance,\" Nora said, her voice dropping to a hurried murmur that caught against her throat. \"Nor is it only the silence from the castle. There is an influence\u2014something cold and formless that has crept into the very shadows of the town since the tide brought that vessel in. I have felt it when the sun was high at noon, just as surely as when I wake in the absolute black of midnight.\"\n\nThe doctor inclined his head slightly, his expression growing darker still at her words. \"I have marked the same heavy shadow upon others,\" he said, his tone low and measured in the quiet room. \"The weakness and the fading color are no natural malady of the blood, Miss Vance. We are dealing with an agency that defies the common laws of medicine and leaves no trace save for the ruin it works upon the spirit and the frame.\"\n\nDr. Ward turned his grave gaze from Nora toward the shadowed corner near the door where I stood, raising one hand with a slow, deliberate gesture to check the restless movement of her pacing. \"There is one whose counsel we must have,\" he said, his voice carrying a sudden weight that seemed to press upon the very air of the parlor. \"A man who has studied these matters beyond the common reach of books, and who knows the ancient shapes of evil that walk the earth.\"\n\nWith a soft, cat-like tread that scarcely marked the heavy carpet, an older man stepped forward from the dim recess beside the fireplace. His iron jaw was set firm, and his bushy eyebrows met above a pair of keen, piercing eyes that surveyed the room with an unyielding severity. He did not offer any idle greeting, but let his heavy glance rest upon us each in turn before he spoke.\n\n\"You speak of shadows and creeping dread,\" Verhoeven said, his tone deep and resonant, vibrating with the authority of long and fearful scholarship. \"They are no mere phantoms born of a disordered fancy. I have tracked these foul traditions through the yellowed parchments of old libraries and across the frontiers of nations where the peasant dares not venture after dusk. There are curses older than the stones of your cathedrals, ancient and malignant powers that cross the dark waters when the tide runs foul, seeking new soil where they may plant their ruin. The vessel that came into port upon the midnight gale bore more than cargo upon its decks; it brought a doom that has outlived empires, and it has found its way to our shores.\"\n\nThe cold from the hearth seemed to creep through the fabric of my dress, numbing my limbs as the full measure of his words settled upon us. A nameless terror caught at my heart, tighter than any sickness I had ever known, leaving me breathless where I stood in the shadow of the door. The foreign count, whose very name had seemed a distant shadow whispered across the sea to us through poor Aldous's letters, was no longer a phantom of some forgotten eastern land. He was here. He walked our streets in the dark hours, breathing the same air, drawing the very life from our people.\n\n\"You mean the foreigner,\" I whispered, the words trembling so faintly upon my lips that they scarce seemed to reach the quiet air of the parlor. \"The master of that dreadful estate across the waters\u2014the man who held my poor friend's betrothed captive in his castle.\"\n\nVerhoeven turned his heavy glance toward me, his bushy brows drawing together in a grim confirmation. \"He is no mere master of lands, child,\" the old man said, his deep voice carrying an inexorable weight that struck through me like ice. \"He is the ancient evil itself, freed from the grave and borne upon the salt tides to our very harbor. The ship that came ashore with the dead helmsman at the wheel carried him within its hull, and now he has touched our soil to begin his work anew.\"\n\nNora pressed her hands against her breast, her eyes wide with horror as she looked from the severe professor to the doctor. \"Then all our fears were real,\" she murmured, her voice breaking on a sob of pure dread. \"The creeping cold, the silence, the terrible weakness draining day by day from those around us\u2014it is him.\"\n\n\"It is him,\" Dr. Ward repeated, his jaw set in iron resolution as he stepped closer to Nora's side. \"And we must meet him before he claims another soul among us.\"",
+         "error": null,
+         "id": "8f1dc7c8-4313-42e7-b4f0-7bd0f4b272cb",
+         "planned_beat_id": "af0f65ff-f959-492a-9075-9dddea0461a5",
+         "status": "completed"
+        },
+        {
+         "content": "Just as Dr. Ward spoke his grim resolve, I heard a heavy step approaching behind the great door, and saw through the chinks the gleam of a coming light. Then there was the sound of rattling chains and the clanking of massive bolts drawn back. A key was turned with the loud grating noise of long disuse, and the great door swung back. \n\nI watched the heavy parlor door open wide, feeling the cold draught that swept in from the hall, smelling of salt water and wet stone. A newcomer stepped over the threshold into our silent company. It was Cassidy Boone, a sharp-eyed stranger who strode into the tense room with boots muddy from the docks, leaving dark smudges upon the polished wood floor. There was about him an air of rough-hewn purpose that seemed strangely out of place among our frightened group, yet terribly welcome. His heavy coat was damp with sea-fog, and his keen gaze swept over us each in turn, missing nothing, pausing not a moment to wonder at our pale countenances or the stricken horror in Nora's eyes. He did not remove his hat, but planted himself firmly upon the carpet, his broad shoulders squared against the storm outside. The presence of this newcomer brought a sudden, startling reality into the room, banishing the mere shadows of our talk into something solid and immediate that we could touch and fight.\n\nWithout a word of preamble or apology for his rough entry, Cassidy Boone drew a thick, battered leather portfolio from beneath his arm. With a suddenness that made Nora start and draw in her breath sharply, he brought it down upon the center table with a heavy, flat crack that shook the porcelain cups upon their saucers. The sound seemed to break some invisible spell of hesitation that had held us all bound in the warmth of the parlor, leaving only the steady ticking of the clock against the wall and the heavy breathing of the men. \n\nThe stranger pulled the leather straps apart with impatient fingers and drew forth a sheaf of papers, together with a folded chart marked with grease-pencil lines. He spread them out across the polished wood, his blunt finger coming down hard upon a spot near the water-edge. There was no hesitation in his manner now; his voice was low and harsh as he traced the outline of the wharves. He spoke of the timber-wharves behind the old custom-house, and pointed out the exact berth where the foreign brigantine had slipped in under the cover of the morning tide, unnoticed by the regular watchmen. The details came fast\u2014the precise street, the rotting bulkhead, and the tall, blackened warehouse whose doors were barred from within against the salt air and the curious eyes of the town. We listened, scarcely daring to move, as the vast, formless terror that had haunted our sleep and shadowed our very thoughts was suddenly narrowed down to four stone walls by the water.\n\nVerhoeven stepped forward with his soft, cat-like tread, his iron jaw set and his bushy eyebrows meeting in a dark line above his keen eyes. To my surprise, the severe academic rose up from his chair and leaned over the table, his finger coming down upon the marked chart just beside the spot indicated by the newcomer. He looked up at us all, and his voice was stern and unyielding as he spoke of the necessity that lay before us. \n\n\"We have cowered long enough behind bolted doors and idle fears,\" Verhoeven said, his voice dropping low with an intense, quiet force. \"The time for watching and waiting is past. Now we go to seek him out upon his own ground, before another night falls and gives him strength.\"\n\nLooking upon the map spread before us, and then upon the faces of my companions\u2014upon Nora, whose pale features were set with a sudden, desperate bravery, and upon good Dr. Ward, who stood ready with his strength renewed\u2014I felt a great surge of grim resolve rise within me. All the miserable weakness and helpless dread that had weighed so heavily upon my spirits melted away, leaving only a clear, cold purpose. We were no longer terrified prey waiting helplessly in the dark for a doom we could not see; we were an active hunting party, bound together by love and a terrible duty. I knew then that whatever lay before us in those dark harbor walls, we would face it hand in hand, and that I should not fear.",
+         "error": null,
+         "id": "099712dc-84e2-40e1-9b39-d5e9227cd112",
+         "planned_beat_id": "c4095c6d-d379-430b-878e-ce84c6f74742",
+         "status": "completed"
+        }
+       ],
+       "summary": "Nora, Cora, Elias, Verhoeven, and Cassidy Boone unite to pool their knowledge and prepare a desperate plan to hunt down Count Vasska.",
+       "title": "The Gathering Band",
+       "total": 2,
+       "words": 1656
+      },
+      {
+       "calls": 9,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis",
+          "Elias Ward",
+          "Verhoeven",
+          "Cassidy Boone",
+          "Count Vasska"
+         ],
+         "title": "Breaching the Lair"
+        },
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis",
+          "Elias Ward",
+          "Verhoeven",
+          "Cassidy Boone",
+          "Count Vasska",
+          "Aldous Kerr"
+         ],
+         "title": "The Destruction of Vasska"
+        }
+       ],
+       "position": 6,
+       "pov": "Nora Vance",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "From my hidden place among the grey rocks of the cliff-side, I watched through the gloom as Cora and the stern physician named Elias Ward set their shoulders to the task. The sea below crashed against the cold stones with a hollow, restless sound, sending cold spray up into the dim air. Cora exerted herself with a quiet, desperate strength, her fingers gripping the rusted ironwork alongside the physician as they strained against the massive, neglected barriers of the seaside crypt. I felt my heart beat fast within my breast, a nameless dread pressing upon me like an unshed tear, for I knew too well the terrible shadow that hung over us all. The heavy iron doors groaned aloud in the damp salt wind, resisting their efforts with the harsh grating noise of long disuse, yet bit by bit the massive bolts yielded to their steady strength. Elias Ward kept his face set and resolute, his dark figure outlined against the forbidding stonework as he braced himself against the ancient timbers, while Cora labored beside him with a pale and anxious air. I could scarcely breathe as I watched them from the shelter of the stones, praying in silence that no new horror would leap out upon them from the dark mouth of the place.\n\nFrom my shelter behind the jagged rocks, I saw the scholarly man whom they called Verhoeven raise his hand with a grave and solemn gesture. His bushy eyebrows met over his stern eyes as he turned to the others, his voice falling upon the damp sea air with a heavy warning. \n\n\"Step back, all of you, and quickly,\" Verhoeven said, his tone ringing with the absolute authority of one who knew the full measure of the doom we hunted. \"The stone is thick, and the evil within will not yield to common iron alone. Give room now, before the work is begun.\"\n\nAt his command, Cora and Elias drew back from the yawning threshold, their dark figures moving swiftly against the pale foam of the breakers. Then Cassidy Boone stepped forward into the dim light. With a steady and deliberate care, Cassidy knelt upon the cold flags of the entrance and set to work upon a makeshift charge of powder, packing the crude materials deep into the jagged fissures of the reinforced masonry with hands that did not tremble. My heart fluttered in my breast like a trapped bird, for I knew that once that dark seal was broken, there could be no turning back from the terror that waited in the shadows.\n\nA sudden flash of blinding crimson ripped through the gray twilight, followed instantly by a concussive shock that struck me in the chest and shook the very cliff-side beneath my hiding place. The deafening roar of the explosion reverberated across the dark water, echoing against the stone walls with a violence that made my ears ring. Great chunks of ancient masonry flew outward in a chaotic shower of splintered granite and old dust. As the smoke billowed thick and grey into the damp sea air, a terrible blast of unnatural cold rushed forth from the newly shattered vault, smelling heavily of ancient earth and the grave. I pressed my back hard against the cold rock behind me, pulling my cloak tight about my shoulders as the frozen vapor rolled past, feeling in that icy breath the unmistakable presence of something dead and dreadful waking within.\n\nI clenched my hands until the fingernails bit hard into my palms, the cold stone of my hiding place offering no comfort against the rising tide of dread. Through the churning grey fog that poured from the shattered archway, I saw the figures move with sudden, desperate purpose. Elias Ward drew a heavy blade from beneath his coat, its polished steel catching the dim light of the dying day, while beside him Cora Ellis lifted her own weapon with a resolute air, her pale face set against the terror waiting within. Verhoeven and Cassidy Boone pressed forward close behind them, their weapons ready as they stepped past the jagged fragments of masonry. The dark threshold vanished into a swirling cloud of smoke and biting frost, and in that instant the quiet seaside crypt became a battleground of grim, silent fury. I could only watch with bated breath, praying for their safety against the unholy night.",
+         "error": null,
+         "id": "055c3357-47e4-4243-84b2-3cf9ae1048ad",
+         "planned_beat_id": "022c4bfd-f807-469e-8993-299b7822df26",
+         "status": "completed"
+        },
+        {
+         "content": "I could no longer remain behind the shelter of the rocks while they faced such peril alone, and gathering my skirts about me, I rushed forward through the swirling grey smoke that choked the shattered threshold. The inner crypt was vast and filled with the stale chill of centuries, yet through the dim gloom I saw Cora, Elias, Verhoeven, and Cassidy closing in upon a pale, imposing figure whose dark garments and towering height marked him instantly as the master of this dreadful place. He stood with a frozen majesty, his eyes gleaming with a terrible, unhallowed light as the united band pressed upon him from every side with their weapons held high. \n\nThen my heart gave a great, violent leap within my breast, for out of the deeper shadows near the far wall a gaunt young man staggered free. His face was pale and worn with suffering, his clothes travel-stained and disordered, yet even through the gauntness and the dreadful shadows I recognized him with an overwhelming surge of relief and thankfulness that brought hot tears to my eyes. It was Aldous, delivered at last from his long and terrible captivity within the castle, though he moved feebly as if scarce able to support his own weight. The others caught sight of him in the dim, smoky air, and for a moment the confusion of the struggle hung suspended in the heavy atmosphere of the crypt as the terrible entity before them turned his cold gaze toward the newly freed prisoner with an expression of venomous hatred.\n\nMy breath caught in my throat as the pale figure hissed in sudden fury, its long fingers curling like talons as it lunged toward the corner where Aldous stood swaying against the damp stone. But Elias and Verhoeven stepped instantly into the gap, their bodies forming a solid barrier between the stricken prisoner and the advancing horror, while Cora stood close beside them with her hands clasped tightly in desperate prayer. The creature swung its arms in a wide, frantic arc, striking out with a blind and vicious desperation that sought to cast aside all who dared bar its path to the newly freed man. Cassidy did not hesitate for a single second, pressing forward through the blinding air with a heavy wooden stake held steady in both hands, his eyes fixed grimly upon the towering dark form before him. The sharp point found its mark with a sickening thud that seemed to echo against the ancient masonry of the crypt, halting the monster's forward rush and drawing a terrible, unearthly shriek from its lips. I pressed my hands against my mouth to silence the cry that rose within me, watching every movement with a tense, agonizing fixation as the united band held their ground with unshakable courage. The creature writhed and thrashed against the driving pressure of the stake, its dark garments billowing like smoke in a tempest as it sought to tear free from the fatal blow, yet the combined strength of the men held fast against every desperate lashing of its wrath.\n\nA sudden, blinding glare filled the subterranean chamber, so intense and unearthly that every shadow vanished from the ancient stones and the air itself seemed to turn to white fire. The terrible entity gave one final, shuddering convulsion that shook the very foundations of the crypt before it dissolved utterly into a billowing cloud of fine grey dust and dry, blackened ash. There was no sound save for the gentle settling of the debris and the slow, heavy sigh of the sea outside against the cliffs, leaving the cavern wrapped in an absolute and profound silence. I did not wait to draw breath or look upon the empty space where the monster had stood, but sprang forward across the stone floor with a cry of infinite thankfulness upon my lips. Aldous stood swaying against the damp wall, his arms trembling as I reached him and threw my own around his neck, burying my face against his shoulder as the long, agonizing nightmare finally broke into nothingness. He held me close, his hands shaking with the weakness of his long captivity yet pressing me to his heart with an embrace that told me all the sorrow and the terror of the past days were gone forever. Around us the others stood in quiet awe, lowering their weapons as the smoke drifted slowly toward the shattered archway and vanished into the clean night air. I could feel the steady beating of his heart against mine, reassuring and warm, and in that holy stillness I knew that our trial was ended and that we were once more safe in each other's arms.",
+         "error": null,
+         "id": "7e5e11e3-ae68-430a-87ea-e3efd50e7a8b",
+         "planned_beat_id": "f8f6ae87-3c0f-43fe-bacd-0da17844a841",
+         "status": "completed"
+        }
+       ],
+       "summary": "The small band confronts Count Vasska in a final, brutal confrontation, destroying the vampire and ending his reign of terror.",
+       "title": "The Final Reckoning",
+       "total": 2,
+       "words": 1510
+      }
+     ],
+     "chapters_asked": 6,
+     "judge_explanation": "chapters: 6/6 chapters written (outline /home/runner/work/Polyphony/Polyphony/prior-reports/40651541095/eval-report-40651541095/eval-report-dracula.json, 1 replicate(s)); judge with chapters_compare",
+     "outline": [
+      {
+       "act_index": 0,
+       "characters": [
+        "Aldous Kerr",
+        "Count Vasska"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Aldous Kerr"
+         ],
+         "children": [],
+         "node_id": "b00ef70d-841b-4313-b792-c16d596e87ff",
+         "secondary_names": [],
+         "setting": "The outer courtyard and entrance hall of Count Vasska's castle",
+         "summary": "Aldous Kerr crosses the desolate threshold of the remote castle, transitioning from a confident solicitor to an uneasy traveler as he enters the silent stone halls.",
+         "title": "Arrival at the Crag",
+         "tone": "Apprehensive"
+        },
+        {
+         "characters": [
+          "Aldous Kerr",
+          "Count Vasska"
+         ],
+         "children": [],
+         "node_id": "0d9fb6fd-eff4-4212-814f-35de9fba4702",
+         "secondary_names": [],
+         "setting": "The grand parlor",
+         "summary": "Aldous meets Count Vasska face-to-face, shifting his impression of the transaction from a routine legal duty to a deeply unsettling encounter with an unnerving, icy host.",
+         "title": "Meeting the Host",
+         "tone": "Ominous"
+        }
+       ],
+       "node_id": "de9c8e03-1203-4ed7-ae4f-49a92a5da8cd",
+       "pov": "Aldous Kerr",
+       "secondary_names": [],
+       "summary": "Aldous Kerr arrives at the remote castle of Count Vasska to finalize a property sale, greeted only by silent stone halls and his mysterious host.",
+       "threads": [
+        "The property sale"
+       ],
+       "title": "The Summons to the Crag"
+      },
+      {
+       "act_index": 0,
+       "characters": [
+        "Aldous Kerr",
+        "Count Vasska"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Aldous Kerr"
+         ],
+         "children": [],
+         "node_id": "a3a4f533-7f24-42e6-9e7a-685860697156",
+         "secondary_names": [],
+         "setting": "The castle corridors",
+         "summary": "Aldous discovers that all heavy iron doors are bolted from the outside, transforming his unease into outright panic as he realizes he is entirely trapped.",
+         "title": "The Sealed Exits",
+         "tone": "Desperate"
+        },
+        {
+         "characters": [
+          "Aldous Kerr",
+          "Count Vasska"
+         ],
+         "children": [],
+         "node_id": "c15c8912-2b38-49d9-bac8-69ed90852817",
+         "secondary_names": [],
+         "setting": "The inner chamber",
+         "summary": "Aldous uncovers undeniable physical proof that Count Vasska lacks a heartbeat and human warmth, shattering his remaining delusions and sealing his terrifying realization of the host's true nature.",
+         "title": "The Undead Truth",
+         "tone": "Terrifying"
+        }
+       ],
+       "node_id": "4a3346e4-53e5-44bc-a258-b754833570e2",
+       "pov": "Aldous Kerr",
+       "secondary_names": [],
+       "summary": "Aldous discovers that the castle is sealed, finding undeniable physical proof that Count Vasska is no living man and that escape is impossible.",
+       "threads": [
+        "The imprisonment of Aldous"
+       ],
+       "title": "The Iron Doors"
+      },
+      {
+       "act_index": 1,
+       "characters": [
+        "Nora Vance",
+        "Cora Ellis",
+        "Count Vasska"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis"
+         ],
+         "children": [],
+         "node_id": "85780f54-5c43-4419-8e6c-219b9b54d217",
+         "secondary_names": [],
+         "setting": "Coastal wharf near Nora's home",
+         "summary": "Nora Vance and Cora Ellis observe an unnatural, chilling mist rolling in from the harbor, shifting the local atmosphere from a normal evening into an oppressive dread.",
+         "title": "The Unnatural Fog",
+         "tone": "Eerie"
+        },
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis",
+          "Count Vasska"
+         ],
+         "children": [],
+         "node_id": "2a07f914-15d8-41de-9459-451e5b8bc5ff",
+         "secondary_names": [],
+         "setting": "The harbor edge",
+         "summary": "Nora and Cora watch a ghostly, unflagged ship dock without a sound, and Nora realizes that Count Vasska has arrived from the sea.",
+         "title": "The Silent Vessel",
+         "tone": "Ominous"
+        }
+       ],
+       "node_id": "a1ad9ab5-7417-45df-9b27-33bf8dd3e616",
+       "pov": "Nora Vance",
+       "secondary_names": [],
+       "summary": "Nora Vance and Cora Ellis notice strange atmospheric disturbances as a ship carrying Count Vasska arrives silently by the sea.",
+       "threads": [
+        "Vasska's arrival"
+       ],
+       "title": "Arrival by Tide"
+      },
+      {
+       "act_index": 1,
+       "characters": [
+        "Elias Ward",
+        "Verhoeven",
+        "Nora Vance",
+        "Cora Ellis",
+        "Count Vasska"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Elias Ward",
+          "Verhoeven"
+         ],
+         "children": [],
+         "node_id": "e4d68b07-db9f-414e-9505-70983a74b020",
+         "secondary_names": [],
+         "setting": "Verhoeven's study",
+         "summary": "Elias Ward brings disturbing medical anomalies to Professor Verhoeven, transforming their shared bewilderment into the realization of a dark, historical precedent.",
+         "title": "Consulting the Scholar",
+         "tone": "Tense"
+        },
+        {
+         "characters": [
+          "Elias Ward",
+          "Verhoeven",
+          "Nora Vance",
+          "Cora Ellis",
+          "Count Vasska"
+         ],
+         "children": [],
+         "node_id": "d8e357a6-3dd1-474e-979a-f3c34af83732",
+         "secondary_names": [],
+         "setting": "Verhoeven's study",
+         "summary": "Nora Vance and Cora Ellis arrive to share their harbor sightings with Elias and Verhoeven, locking in the terrifying truth that Count Vasska's reach extends directly to their home and threatens them all.",
+         "title": "The Threat at the Doorstep",
+         "tone": "Alarmed"
+        }
+       ],
+       "node_id": "252cf924-51d0-402c-8a85-3c1d8c51e795",
+       "pov": "Elias Ward",
+       "secondary_names": [],
+       "summary": "Elias Ward and Professor Verhoeven examine disturbing local symptoms and recognize the unmistakable, ancient mark of the undead in Vasska's approach.",
+       "threads": [
+        "Identifying the supernatural threat"
+       ],
+       "title": "The Mark of the Undead"
+      },
+      {
+       "act_index": 2,
+       "characters": [
+        "Cora Ellis",
+        "Nora Vance",
+        "Elias Ward",
+        "Verhoeven",
+        "Cassidy Boone",
+        "Count Vasska"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Cora Ellis",
+          "Nora Vance",
+          "Elias Ward",
+          "Verhoeven",
+          "Count Vasska"
+         ],
+         "children": [],
+         "node_id": "af0f65ff-f959-492a-9075-9dddea0461a5",
+         "secondary_names": [],
+         "setting": "Nora's parlor",
+         "summary": "Cora Ellis witnesses Nora Vance, Elias Ward, and Professor Verhoeven come together, turning their isolated fears into a shared realization that Count Vasska has arrived.",
+         "title": "Uniting the Allies",
+         "tone": "Grim"
+        },
+        {
+         "characters": [
+          "Cora Ellis",
+          "Nora Vance",
+          "Elias Ward",
+          "Verhoeven",
+          "Cassidy Boone",
+          "Count Vasska"
+         ],
+         "children": [],
+         "node_id": "c4095c6d-d379-430b-878e-ce84c6f74742",
+         "secondary_names": [],
+         "setting": "Nora's parlor",
+         "summary": "Cassidy Boone joins the group, bringing crucial intelligence that shifts their defensive panic into an active strategy to hunt down the vampire.",
+         "title": "The Arrival of Cassidy Boone",
+         "tone": "Determined"
+        }
+       ],
+       "node_id": "af0dd952-899f-40d2-b578-8bc8e6b6f134",
+       "pov": "Cora Ellis",
+       "secondary_names": [],
+       "summary": "Nora, Cora, Elias, Verhoeven, and Cassidy Boone unite to pool their knowledge and prepare a desperate plan to hunt down Count Vasska.",
+       "threads": [
+        "The alliance against Vasska"
+       ],
+       "title": "The Gathering Band"
+      },
+      {
+       "act_index": 2,
+       "characters": [
+        "Nora Vance",
+        "Cora Ellis",
+        "Elias Ward",
+        "Verhoeven",
+        "Cassidy Boone",
+        "Count Vasska",
+        "Aldous Kerr"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis",
+          "Elias Ward",
+          "Verhoeven",
+          "Cassidy Boone",
+          "Count Vasska"
+         ],
+         "children": [],
+         "node_id": "022c4bfd-f807-469e-8993-299b7822df26",
+         "secondary_names": [],
+         "setting": "The seaside crypt",
+         "summary": "Nora Vance watches as Cora, Elias, Verhoeven, and Cassidy Boone breach the vampire's stronghold, transforming the rescue mission into a perilous war zone.",
+         "title": "Breaching the Lair",
+         "tone": "Tense"
+        },
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis",
+          "Elias Ward",
+          "Verhoeven",
+          "Cassidy Boone",
+          "Count Vasska",
+          "Aldous Kerr"
+         ],
+         "children": [],
+         "node_id": "f8f6ae87-3c0f-43fe-bacd-0da17844a841",
+         "secondary_names": [],
+         "setting": "The seaside crypt",
+         "summary": "Nora witnesses the final confrontation where the united band and a freed Aldous Kerr overcome Count Vasska, destroying the entity and permanently ending his terror.",
+         "title": "The Destruction of Vasska",
+         "tone": "Triumphant"
+        }
+       ],
+       "node_id": "faf33f71-66f1-458c-93d3-b4662e0def28",
+       "pov": "Nora Vance",
+       "secondary_names": [],
+       "summary": "The small band confronts Count Vasska in a final, brutal confrontation, destroying the vampire and ending his reign of terror.",
+       "threads": [
+        "Destruction of the vampire"
+       ],
+       "title": "The Final Reckoning"
+      }
+     ],
+     "outline_digest": "9ff4f200919075af5aaf56b9e2f3dcf622f5c9f26eb8ee8a05f545a02ff6d66a",
+     "outline_source": "/home/runner/work/Polyphony/Polyphony/prior-reports/40651541095/eval-report-40651541095/eval-report-dracula.json",
+     "replicates_asked": 1,
+     "requests": {
+      "left_today_at_end": 442,
+      "per_chapter": [
+       8,
+       10,
+       8,
+       9,
+       8,
+       9
+      ],
+      "setup": 6
+     },
+     "score": null,
+     "started_at": "2026-12-10T03:18:25+00:00",
+     "stopped": null,
+     "voice_indexed": true
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 40,
+      "purpose": "beat_prose",
+      "tokens": 142524,
+      "usd": 0.0
+     },
+     {
+      "calls": 3,
+      "purpose": "extraction_map",
+      "tokens": 33509,
+      "usd": 0.0
+     },
+     {
+      "calls": 12,
+      "purpose": "plan_beats",
+      "tokens": 14064,
+      "usd": 0.0
+     },
+     {
+      "calls": 2,
+      "purpose": "extraction_reduce",
+      "tokens": 5339,
+      "usd": 0.0
+     },
+     {
+      "calls": 1,
+      "purpose": "extraction_synopsis",
+      "tokens": 1134,
+      "usd": 0.0
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.0,
+    "models": {
+     "gemini-3.5-flash-lite": {
+      "left": 442,
+      "per_day": 500
+     },
+     "gemini-3.6-flash": {
+      "left": 20,
+      "per_day": 20
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": null,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 19803430,
+    "tokens_used_24h": 196570,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "48463137175",
+ "schema": 1,
+ "sha": "ecf6243bc135e05584bad1465a0e86e56e33a14a",
+ "tier": "experiment"
+}
