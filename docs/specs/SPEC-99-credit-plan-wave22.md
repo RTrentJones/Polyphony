@@ -1,8 +1,8 @@
 # SPEC-99 — The December credit, and wave 22: which wave 18 lever lost preference
 **Depends on**: SPEC-95 (E4), SPEC-96 and SPEC-97 (wave 21's chapters and results), SPEC-98 (tiers, P2's judge table, the
 candidate gate). **Directed** by the user on 2026-11-28: "I have a budget of $98 on Claude platform to use by December
-15. Help me create a plan to use that most effectively here". **Status**: wave 22's pre-registration below is signed (2026-11-28); its judging
-has not started.
+15. Help me create a plan to use that most effectively here". **Status**: wave 22 is analysed (Result, 2026-12-01)
+and the credit push is analysed (Result, 2026-12-10).
 
 ## Why
 E4 found Sonnet preferring wave 17's chapters to wave 18's about 3 times in 10. Wave 21 could not say which wave 18
@@ -259,6 +259,85 @@ per-plant counts are reported as counts. It informs the open routing decision an
 
 The two calibration retests of the S4 set each stopped after three of four books (the app limits registration to
 three users an hour and the harness registers one per book); the fourth book is run on its own for each judge.
+
+## Result (2026-12-10): the credit push
+
+All 37 queued runs finished. Each registered analysis was run once, after its last compare run; the outputs are in
+`docs/specs/results/credit-push/`. Everything here is exploratory, on development corpora, with no human anchor.
+
+**A/A passes, at the edge, and shows what the instrument does with equal chapters.** Sonnet's P(A2 over A1) is 0.41,
+95% interval [0.32, 0.50], over 17 pairs (one pair of 18 was empty on both sides; half-width 0.09). The interval
+contains 0.5 only as its upper bound, so the registered reading is a pass and a marginal one. Behind the number:
+Sonnet changed its answer with the presentation order on 14 of 17 pairs and held one answer on 3, all three for the
+same run. The free chain rated all 17 and held an answer on none. Rubric scores did not separate the two runs
+(Sonnet's rubric mean 0.69 against 0.73, difference -0.04 [-0.08, 0.01]). A sign test on the three held answers
+cannot reject chance (two-sided p 0.25), so no bias is claimed, and three of three in one direction is recorded as
+worth a larger A/A before any small preference effect is believed.
+
+**What a compare of this size can detect.** `detectable(17, ties, 1)` at 80% power returns no win rate at the A/A's
+tie share (14 of 17: with that many order-flipped pairs the largest possible win rate is 0.59 and no value reaches
+80% power), and 0.82 with no ties (0.85 at 16 pairs). A three-book, six-chapter, one-replicate compare therefore
+detects only a large preference, and only when the judge holds its answers across orders.
+
+**Writer: Claude preferred, by Sonnet, in both draws.** First draw (F against A2): Sonnet 1.00 over 17 pairs, the
+same answer in both orders on all 17. Second draw (F2 against A1, sharing no chapter with the first): 1.00 over 16
+pairs, 16 of 16 order-consistent (Wuthering's free run wrote five of six chapters in 48 minutes, and the analyzer
+excluded the sixth pair as quota on the free side). The replication **agrees** for Sonnet. Pooled, and labelled as
+pooled: 33 of 33. The bootstrap interval is degenerate at [1, 1] because no pair went the other way; it is not a
+statement of certainty. Sonnet's rubric mean is 0.70 against 0.46 (difference 0.24 [0.18, 0.29]) and 0.71 against
+0.46 (0.25 [0.20, 0.30]).
+- **The free chain's verdict is uninformative, not opposed.** It rated 5 of 17 pairs in the first draw and 3 of 16
+  in the second (the rest unrated: its providers' quota), and every rated pair flipped with order. It reads "no
+  difference detectable" in both draws, which agrees with itself and neither confirms nor contradicts Sonnet. The
+  registered "judge-dependent" reading needs a disagreement in sign, and there is none.
+- **Caveats that bound the claim.** The judge is from the writer's family. The Claude-written chapters are about a
+  fifth longer (1,825 against 1,502 words a chapter; 1,797 against 1,458), and the compare does not control for
+  length. The first draw shares its Claude-written chapters with the A/A. What is established is that this judge
+  prefers these chapters consistently and by a wide margin; whether a reader would is P2's unanswered question.
+
+**Continuity on Claude finds every planted contradiction.** Five passes on `cel`, five of five plants in each,
+including the object in two places that neither free model found in 14 earlier draws. The checker did run on Claude
+(the report's usage shows ten continuity calls, $0.62, and no other provider). It also raised 3, 3, 5, 3 and 4
+findings on the control text, the same three in every pass: a character placed in a room the canon does not put
+them in, twice, and a timeline that moves faster than the synopsis says. Those may be real disagreements between
+the control excerpt and the canon summary, in which case the control is not clean; that is not adjudicated here.
+The table is in `docs/scoreboard.md`. The routing decision stays the owner's.
+
+**Release rows and noise bands** are in `docs/scoreboard.md` (2026-12-10).
+
+**Calibration retests, as counts.** No answer was scored against the reader's key.
+
+| Set | Judge | Order-consistent items, per draw | Same answer in both draws of this push |
+|---|---|---|---|
+| P2's 16 items, both orders | Sonnet | 16 of 16, 15 of 16 (14 on record) | 31 of 32 prompts |
+| P2's 16 items, both orders | strict | 14 of 16, 13 of 16 (13 on record) | 31 of 32 prompts |
+
+On the same draws the two judges gave the same answer on 30 and on 28 of 32 prompts. On the S4 set (33 items, one
+order: 20 preference items and 13 attribution items) each judge answered once here and the two agree on 26.
+
+### Conduct notes
+- **Two noise-band runs were starved by their own caps.** The Wuthering and Frankenstein runs show as failed with a
+  poll timeout in the ensemble step. The scene's last state was `paused`: the app pauses generation when the run's
+  cost ceiling is reached, and these runs recorded $4.90 of a $5.00 ceiling and $4.47 of $4.60. Dracula's band ran
+  at earlier code where the ensemble step was skipped, and its cost was the basis for the caps. So Wuthering has two
+  passes of extraction, ingestion and retrieval and one of the rest; Frankenstein has two passes except that the
+  second revise was starved (scored 0.00, reported and not read as a quality result) and neither has an ensemble
+  score. A full two-pass run with the ensemble needs a ceiling near $8, which the gate line no longer holds.
+- **The S4-set retests** stopped at three of four books (three registrations an hour); the fourth ran alone.
+- **Runs from tag `holdout-v1`** fail the attribution step on the holdout corpora (fixed on `main` after the tag)
+  and show as failed; their other steps are complete. The `cel` continuity run shows as failed because the `cel`
+  gate expects an outline step.
+- **Spend.** December's ledger stands at about $75.0 of $100: gate $29.87 of $30, experiment $26.89 of $35 (wave 22
+  included), release $16.58 of $20, calibration $1.66 of $5. No line was raised and no run was refused.
+
+### What follows
+1. The preference compare cannot see small effects on same-code chapters; a wave's "no difference" at this size is
+   close to uninformative. A larger A/A (replicates, so that 3 of 17 becomes a rate) comes before any further use of
+   the compare for small contrasts.
+2. The writer contrast is large enough to matter to the product's free-first tiering, and is one human-anchored
+   check away from being a claim: the same pairs put to a reader, length-matched.
+3. Open with the owner: routing the continuity check, the control text's three recurring findings, and whether to
+   raise `EVAL_CLAUDE_LINES` for the remaining credit.
 
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;
