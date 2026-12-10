@@ -215,8 +215,10 @@ one replicate. Every run carries a per-run cap.
 **A/A, registered.** Statistic: `evals.chapters.analyze` with `--old 350a49a --new 56a9549`, Sonnet's P(new over
 old) pooled over the three books' pairs, cluster bootstrap 95% interval. The expected value is 0.5. The A/A **passes**
 if the interval contains 0.5. If it does not, the compare has a bias or the two runs differ in something other than
-code, and no preference result from this instrument is read until that is explained. The interval's half-width is the
-other result: it is the smallest difference a compare of this size can see, and it is reported whatever the outcome.
+code, and no preference result from this instrument is read until that is explained. The interval's half-width is
+reported whatever the outcome, as the precision of this one estimate and nothing more: it is not a minimum detectable
+effect. What a compare of this size can detect is the analyzer's own power calculation (`detectable` in
+`evals/chapters/analyze.py`), reported with the tie share and replicate count it assumes.
 About 17 pairs are expected (Frankenstein's outline chapter 3 fails on both sides, D98-5).
 
 **Writer, registered.** Same statistic with `--old 9c8a91a --new 56a9549`: P(Claude-written over Flash-Lite-written).
