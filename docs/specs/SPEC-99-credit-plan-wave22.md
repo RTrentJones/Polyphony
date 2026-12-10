@@ -339,6 +339,40 @@ order: 20 preference items and 13 attribution items) each judge answered once he
 3. Open with the owner: routing the continuity check, the control text's three recurring findings, and whether to
    raise `EVAL_CLAUDE_LINES` for the remaining credit.
 
+## Second extension (2026-12-10, directed by the user: "Still have $20 to use")
+
+Written after the result above, so these additions are chosen knowing it; none revisits a registered reading. The
+lines are still not raised: gate has $0.13 left, experiment $8.11, release $3.42, calibration $3.34. No new
+Claude-written chapters were planned at first, because the work that needs them (a larger A/A) belongs to the gate
+line; the last paragraph of this section records the one exception the user approved.
+
+| Work | Line | What it answers |
+|---|---|---|
+| The A/A's 17 pairs judged twice more by Sonnet, same chapters (compare only, six runs) | experiment | Whether the three held answers belong to those chapter pairs or to the judge's draw |
+| Free writer, Dracula, Frankenstein and Wuthering at current `main`, every step, two passes | release | A free-writer development row at the code of the paid row, with a band |
+| Sonnet and strict answer the S4 set a second time | calibration | Each judge's agreement with itself on the second set |
+
+**A/A re-judged, registered.** For each of the 17 rated pairs, each judging gives one of three outcomes: held for
+A1, held for A2, or flipped with order. Reported: the count of pairs with the same outcome in all three judgings,
+and what the three pairs held in the first judging do in the other two. Reading: if at least two of those three are
+held for the same run in both re-judgings, the held answers are a property of the chapters (two draws of one code
+can differ enough for this judge to see), and the A/A's lean is draw-to-draw variation in the writing. If at most
+one is, they are judge noise. Anything between is reported as unresolved. The registered A/A statistic is not
+recomputed from the re-judgings and the pass stands as recorded. Judge test-retest is experiment-tier work by
+SPEC-95 E1's precedent.
+
+**The rest is descriptive**: the free row and its band go into `docs/scoreboard.md`; the calibration retests are
+counts, not scored against the reader's key.
+
+**A third A/A run, one book, on the experiment line (approved by the user, 2026-12-10).** Asked "Charge one book of
+a third A/A run (Dracula, about $3.50) to the experiment line?", the user answered "Yes". The A/A is gate-line work
+and that line is spent, so this charge is the user's decision and not a reading of the tiers. Dracula's six
+chapters are written once more by Claude, booted at 9c8a91a as a label ("A3"; same code, as above), and compared
+with A1 and with A2: 12 new same-code pairs, Sonnet in both orders. Registered: the count of pairs held and
+flipped, and for held pairs which run they favour, reported beside the first A/A's 3 held of 17. The two compares
+share A3's chapters and are not independent. A pooled P over all 29 pairs may be reported, labelled as pooled and
+as Dracula-heavy; the first A/A's registered statistic and its pass stand as recorded.
+
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;
 `judge=strict` may run `arms_compare` or `calibration_answers` alone. Runs publish to the `eval-results` branch under
