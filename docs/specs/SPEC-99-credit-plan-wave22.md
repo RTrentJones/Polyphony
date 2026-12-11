@@ -2,7 +2,7 @@
 **Depends on**: SPEC-95 (E4), SPEC-96 and SPEC-97 (wave 21's chapters and results), SPEC-98 (tiers, P2's judge table, the
 candidate gate). **Directed** by the user on 2026-11-28: "I have a budget of $98 on Claude platform to use by December
 15. Help me create a plan to use that most effectively here". **Status**: wave 22 is analysed (Result, 2026-12-01)
-and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension). A third extension is registered and running.
+and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension). The third extension is analysed too (Result: the third extension).
 
 ## Why
 E4 found Sonnet preferring wave 17's chapters to wave 18's about 3 times in 10. Wave 21 could not say which wave 18
@@ -498,6 +498,75 @@ reported as "not shown to differ", not as a confirmed rate. The first A/A's regi
 **The rest is descriptive**: the free row goes into `docs/scoreboard.md` beside the incomplete one, run one book at
 a time after the free tiers' daily reset and repeated on a later day for any book the quota starves again; the
 calibration draws are counts, not scored against the reader's key.
+
+## Result (2026-12-11): the third extension
+
+Seventeen runs. Analyzer outputs are in `docs/specs/results/credit-push/`.
+
+**Frankenstein's third A/A (chapters written by run 48675848798, $2.04).** Five of six chapters were written; the
+third came out empty, as it did in A1 and in A2, and is excluded as both-empty.
+
+| Compare | Run | Held | Held for | Flipped | P(A3 over the other) |
+|---|---|---|---|---|---|
+| A3 with A1 | 48677787173 | 2 of 5 | A3, A1 | 3 | 0.50 [0.20, 0.80] |
+| A3 with A2 | 48679489408 | 0 of 5 | | 5 | 0.50 [0.50, 0.50] |
+
+*Reading, as registered.* Two of the 10 rated pairs are held, which is inside the registered 1 to 5, so
+Frankenstein's same-code held rate is not shown to differ from the reference of 8 of 29. This does not confirm a
+rate: the rule could only have rejected no held pair or more than half. Descriptive, pooled over first judgings and
+sharing chapters between compares: 10 of 39 same-code pairs held, 6 for the earlier-written run and 4 for the later. Mean words per
+chapter were 1,758 (A3), 1,741 (A1) and 1,797 (A2).
+
+**A defect this run isolates.** Frankenstein's third outline chapter has now produced no text in three independent
+Claude-written draws from the frozen outline (run 40651268575), while the other five chapters wrote normally each
+time. Three for three is not chance at this rate; the chapter step fails on that outline entry, silently as far as
+the run's conclusion goes (the run reports "5/6 chapters written" and succeeds). Not diagnosed here. It costs
+every Frankenstein compare from this outline one pair in six.
+
+**Calibration draws, as counts.** No answer was scored against the reader's key.
+
+| Set | Judge | Draws | Same answer in every draw | Order-consistent items, per draw |
+|---|---|---|---|---|
+| P2's 16 items, both orders (32 prompts) | Sonnet | 4 | 31 of 32 | 16, 15, 15, 15 of 16 |
+| P2's 16 items, both orders (32 prompts) | strict | 4 | 31 of 32 | 14, 13, 14, 13 of 16 |
+| S4 set (33 items, one order) | Sonnet | 3 | 29 of 32 (one answer unparseable in the third draw) | |
+| S4 set (33 items, one order) | strict | 3 | 31 of 33 | |
+
+The two judges gave the same answer on 30, 28, 29 and 28 of P2's 32 prompts across the four draws, and on 25, 27
+and 26 of the 32 S4 items both answered in every draw; all six S4 answer sets agree on 24. Each judge is far more
+stable against itself than the two are against each other, and strict's order-inconsistency on two or three of 16
+items recurs in every draw.
+
+**The free-writer development row** is complete for Wuthering and Frankenstein (two passes of every step) and has
+at least two draws of every step for Dracula across this run and the second extension's. It is in
+`docs/scoreboard.md`. One book per run fits the free tiers; the third run of the morning (Dracula) lost its second
+pass to them.
+
+### Conduct notes
+- **Three calibration dispatches were wasted by ceilings I set too low.** Two Wuthering runs (48685767798,
+  48687057137) answered nothing and cost nothing: the step compares its worst-case estimate ($0.17, priced at the
+  strict judge) with the run's ceiling and skips itself, and I had set $0.15 and $0.08. A third (48687901622)
+  answered one of six items for $0.02: the app admits a paid call only if what is already spent plus that call's
+  worst case fits the ceiling, and $0.20 admits one strict call. The repeats at $0.20 (Sonnet) and $0.40 (strict)
+  completed. A run's ceiling needs to clear the step's printed worst case with room for one more call, not the
+  cost the previous draw recorded.
+- **The reading rule was corrected before any run.** The automated review of the registration pointed out that the
+  agreement rule pooled the reference pairs into what it tested; the rule above replaced it in the registration
+  itself (pull request 102).
+- **The session's container was restarted twice and then replaced** during the queue. Runs execute on Actions and
+  none was lost or dispatched twice; the downloaded reports were fetched again by run id.
+- **Two calibration runs show as failed** (48684992994, 48686326880) because the `cel` gate expects an outline
+  step, and **Dracula's free run shows as failed** (48752352136) for the starved second pass.
+- **Spend.** The third extension cost $5.45: experiment $2.68, calibration $1.66, release $1.11. December's ledger
+  stands at about $86.8 of $100: gate $29.87 of $30, experiment $34.48 of $35, release $18.16 of $20, calibration
+  $4.36 of $5. No line was raised.
+
+### What follows
+1. The same-code held rate (10 of 39, both directions) goes into the next pre-registration as the floor a
+   contrast must clear in one direction.
+2. The empty Frankenstein chapter is a bug to trace before that book is used in another compare.
+3. The experiment and gate lines are spent. What is left of the credit needs `EVAL_CLAUDE_LINES` raised, which is
+   the owner's.
 
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;

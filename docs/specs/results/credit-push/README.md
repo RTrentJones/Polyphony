@@ -14,6 +14,8 @@ compare run had finished, unchanged (the outputs name judges by provider only).
 | `aa-rejudged-2.json` | 48572997477, 48575953363, 48578576098 | A/A re-judged, second |
 | `aa3-350a49a-9c8a91a.json` | 48560269573 | Third A/A, Dracula: the new draw (as `new`) against A1 |
 | `aa3-56a9549-9c8a91a.json` | 48562974871 | Third A/A, Dracula: the new draw (as `new`) against A2 |
+| `aa3f-350a49a-9c8a91a.json` | 48677787173 | Third A/A, Frankenstein (third extension): the new draw against A1 |
+| `aa3f-56a9549-9c8a91a.json` | 48679489408 | Third A/A, Frankenstein: the new draw against A2 |
 
 The three shas hold the same application code and serve as labels for which run wrote the chapters (SPEC-99). The
 `label` and `decision` fields are the analyzer's fixed text from an earlier wave and are disregarded, as registered.
