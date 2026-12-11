@@ -1,0 +1,1665 @@
+{
+ "attempt": 1,
+ "ceiling": {
+  "ceiling": 0.7
+ },
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-frankenstein.json": {
+   "ablation": null,
+   "app_sha": "546053a47c0a85870eb7a9b9e401ec86fc55bca0",
+   "book": "frankenstein",
+   "generator": {
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "546053a47c0a85870eb7a9b9e401ec86fc55bca0",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "requested": "anthropic,groq,openrouter",
+    "requested_mode": "claude",
+    "self": false
+   },
+   "judge_cost_usd": 0.41593,
+   "mode": "boot",
+   "model": "gemini-3.5-flash-lite",
+   "relogin": 0,
+   "repeat": 2,
+   "run": null,
+   "steps": {
+    "attribution": {
+     "accuracy": 0.6667,
+     "chance": 0.3333,
+     "correct": 20,
+     "detail": [
+      {
+       "correct": true,
+       "gap": 0.0123,
+       "intended": "Rowan Merrow",
+       "margin": 0.0,
+       "normalised_predicted": "Rowan Merrow",
+       "predicted": "Rowan Merrow",
+       "probe": "Someone asks how you slept last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Rowan Merrow",
+         0.385
+        ],
+        [
+         "Emeric Vandel",
+         0.3726
+        ],
+        [
+         "The Creature",
+         0.1807
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0219,
+       "intended": "Rowan Merrow",
+       "margin": 0.0219,
+       "normalised_predicted": "Emeric Vandel",
+       "predicted": "Emeric Vandel",
+       "probe": "You are asked to describe the room you are in. Say a few sentences.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.4819
+        ],
+        [
+         "Rowan Merrow",
+         0.4601
+        ],
+        [
+         "The Creature",
+         0.3981
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0993,
+       "intended": "Rowan Merrow",
+       "margin": 0.0,
+       "normalised_predicted": "Rowan Merrow",
+       "predicted": "Rowan Merrow",
+       "probe": "Someone asks what you had for your last meal. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Rowan Merrow",
+         0.3445
+        ],
+        [
+         "Emeric Vandel",
+         0.2453
+        ],
+        [
+         "The Creature",
+         0.1347
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0076,
+       "intended": "Rowan Merrow",
+       "margin": 0.0076,
+       "normalised_predicted": "The Creature",
+       "predicted": "Emeric Vandel",
+       "probe": "Someone asks what the weather is like today. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.3247
+        ],
+        [
+         "Rowan Merrow",
+         0.3171
+        ],
+        [
+         "The Creature",
+         0.2687
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0197,
+       "intended": "Rowan Merrow",
+       "margin": 0.0,
+       "normalised_predicted": "The Creature",
+       "predicted": "Rowan Merrow",
+       "probe": "Someone asks how you usually spend a quiet morning. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Rowan Merrow",
+         0.4522
+        ],
+        [
+         "Emeric Vandel",
+         0.4325
+        ],
+        [
+         "The Creature",
+         0.4133
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0792,
+       "intended": "Rowan Merrow",
+       "margin": 0.0792,
+       "normalised_predicted": "Emeric Vandel",
+       "predicted": "Emeric Vandel",
+       "probe": "Someone asks how you slept last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.5477
+        ],
+        [
+         "Rowan Merrow",
+         0.4685
+        ],
+        [
+         "The Creature",
+         0.3707
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0044,
+       "intended": "Rowan Merrow",
+       "margin": 0.0,
+       "normalised_predicted": "Rowan Merrow",
+       "predicted": "Rowan Merrow",
+       "probe": "You are asked to describe the room you are in. Say a few sentences.",
+       "ranking": [
+        [
+         "Rowan Merrow",
+         0.4015
+        ],
+        [
+         "Emeric Vandel",
+         0.3971
+        ],
+        [
+         "The Creature",
+         0.2562
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.1745,
+       "intended": "Rowan Merrow",
+       "margin": 0.0,
+       "normalised_predicted": "Rowan Merrow",
+       "predicted": "Rowan Merrow",
+       "probe": "Someone asks what you had for your last meal. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Rowan Merrow",
+         0.5126
+        ],
+        [
+         "Emeric Vandel",
+         0.3382
+        ],
+        [
+         "The Creature",
+         0.2435
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.018,
+       "intended": "Rowan Merrow",
+       "margin": 0.0,
+       "normalised_predicted": "Rowan Merrow",
+       "predicted": "Rowan Merrow",
+       "probe": "Someone asks what the weather is like today. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Rowan Merrow",
+         0.301
+        ],
+        [
+         "Emeric Vandel",
+         0.283
+        ],
+        [
+         "The Creature",
+         0.2261
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0025,
+       "intended": "Rowan Merrow",
+       "margin": 0.0025,
+       "normalised_predicted": "The Creature",
+       "predicted": "Emeric Vandel",
+       "probe": "Someone asks how you usually spend a quiet morning. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.4037
+        ],
+        [
+         "Rowan Merrow",
+         0.4011
+        ],
+        [
+         "The Creature",
+         0.3537
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.1936,
+       "intended": "Emeric Vandel",
+       "margin": 0.0,
+       "normalised_predicted": "Emeric Vandel",
+       "predicted": "Emeric Vandel",
+       "probe": "Someone asks how you slept last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.639
+        ],
+        [
+         "Rowan Merrow",
+         0.4454
+        ],
+        [
+         "The Creature",
+         0.3745
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.1993,
+       "intended": "Emeric Vandel",
+       "margin": 0.0,
+       "normalised_predicted": "Emeric Vandel",
+       "predicted": "Emeric Vandel",
+       "probe": "You are asked to describe the room you are in. Say a few sentences.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.5767
+        ],
+        [
+         "The Creature",
+         0.3774
+        ],
+        [
+         "Rowan Merrow",
+         0.3561
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.1638,
+       "intended": "Emeric Vandel",
+       "margin": 0.0,
+       "normalised_predicted": "Emeric Vandel",
+       "predicted": "Emeric Vandel",
+       "probe": "Someone asks what you had for your last meal. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.5081
+        ],
+        [
+         "The Creature",
+         0.3443
+        ],
+        [
+         "Rowan Merrow",
+         0.3178
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.1304,
+       "intended": "Emeric Vandel",
+       "margin": 0.0,
+       "normalised_predicted": "Emeric Vandel",
+       "predicted": "Emeric Vandel",
+       "probe": "Someone asks what the weather is like today. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.4767
+        ],
+        [
+         "The Creature",
+         0.3463
+        ],
+        [
+         "Rowan Merrow",
+         0.3274
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0652,
+       "intended": "Emeric Vandel",
+       "margin": 0.0,
+       "normalised_predicted": "Emeric Vandel",
+       "predicted": "Emeric Vandel",
+       "probe": "Someone asks how you usually spend a quiet morning. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.5566
+        ],
+        [
+         "Rowan Merrow",
+         0.4914
+        ],
+        [
+         "The Creature",
+         0.4632
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.1127,
+       "intended": "Emeric Vandel",
+       "margin": 0.0,
+       "normalised_predicted": "Emeric Vandel",
+       "predicted": "Emeric Vandel",
+       "probe": "Someone asks how you slept last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.6195
+        ],
+        [
+         "Rowan Merrow",
+         0.5068
+        ],
+        [
+         "The Creature",
+         0.3546
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.13,
+       "intended": "Emeric Vandel",
+       "margin": 0.0,
+       "normalised_predicted": "Emeric Vandel",
+       "predicted": "Emeric Vandel",
+       "probe": "You are asked to describe the room you are in. Say a few sentences.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.4083
+        ],
+        [
+         "The Creature",
+         0.2783
+        ],
+        [
+         "Rowan Merrow",
+         0.2375
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.1807,
+       "intended": "Emeric Vandel",
+       "margin": 0.0,
+       "normalised_predicted": "Emeric Vandel",
+       "predicted": "Emeric Vandel",
+       "probe": "Someone asks what you had for your last meal. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.6233
+        ],
+        [
+         "The Creature",
+         0.4426
+        ],
+        [
+         "Rowan Merrow",
+         0.389
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.1154,
+       "intended": "Emeric Vandel",
+       "margin": 0.0,
+       "normalised_predicted": "Emeric Vandel",
+       "predicted": "Emeric Vandel",
+       "probe": "Someone asks what the weather is like today. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.63
+        ],
+        [
+         "Rowan Merrow",
+         0.5146
+        ],
+        [
+         "The Creature",
+         0.436
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0109,
+       "intended": "Emeric Vandel",
+       "margin": 0.0,
+       "normalised_predicted": "The Creature",
+       "predicted": "Emeric Vandel",
+       "probe": "Someone asks how you usually spend a quiet morning. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.5072
+        ],
+        [
+         "Rowan Merrow",
+         0.4963
+        ],
+        [
+         "The Creature",
+         0.4632
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.1062,
+       "intended": "The Creature",
+       "margin": 0.1062,
+       "normalised_predicted": "Emeric Vandel",
+       "predicted": "Emeric Vandel",
+       "probe": "Someone asks how you slept last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.6611
+        ],
+        [
+         "The Creature",
+         0.555
+        ],
+        [
+         "Rowan Merrow",
+         0.5298
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.1428,
+       "intended": "The Creature",
+       "margin": 0.2355,
+       "normalised_predicted": "Emeric Vandel",
+       "predicted": "Emeric Vandel",
+       "probe": "You are asked to describe the room you are in. Say a few sentences.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.5984
+        ],
+        [
+         "Rowan Merrow",
+         0.4556
+        ],
+        [
+         "The Creature",
+         0.3629
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0054,
+       "intended": "The Creature",
+       "margin": 0.0833,
+       "normalised_predicted": "Rowan Merrow",
+       "predicted": "Rowan Merrow",
+       "probe": "Someone asks what you had for your last meal. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Rowan Merrow",
+         0.3458
+        ],
+        [
+         "Emeric Vandel",
+         0.3403
+        ],
+        [
+         "The Creature",
+         0.2624
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0748,
+       "intended": "The Creature",
+       "margin": 0.0,
+       "normalised_predicted": "The Creature",
+       "predicted": "The Creature",
+       "probe": "Someone asks what the weather is like today. Say a few sentences to them.",
+       "ranking": [
+        [
+         "The Creature",
+         0.3473
+        ],
+        [
+         "Rowan Merrow",
+         0.2725
+        ],
+        [
+         "Emeric Vandel",
+         0.2467
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0059,
+       "intended": "The Creature",
+       "margin": 0.0,
+       "normalised_predicted": "The Creature",
+       "predicted": "The Creature",
+       "probe": "Someone asks how you usually spend a quiet morning. Say a few sentences to them.",
+       "ranking": [
+        [
+         "The Creature",
+         0.4667
+        ],
+        [
+         "Emeric Vandel",
+         0.4608
+        ],
+        [
+         "Rowan Merrow",
+         0.4215
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0844,
+       "intended": "The Creature",
+       "margin": 0.1557,
+       "normalised_predicted": "Emeric Vandel",
+       "predicted": "Emeric Vandel",
+       "probe": "Someone asks how you slept last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.5716
+        ],
+        [
+         "Rowan Merrow",
+         0.4872
+        ],
+        [
+         "The Creature",
+         0.4159
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.1257,
+       "intended": "The Creature",
+       "margin": 0.1257,
+       "normalised_predicted": "Emeric Vandel",
+       "predicted": "Emeric Vandel",
+       "probe": "You are asked to describe the room you are in. Say a few sentences.",
+       "ranking": [
+        [
+         "Emeric Vandel",
+         0.5212
+        ],
+        [
+         "The Creature",
+         0.3955
+        ],
+        [
+         "Rowan Merrow",
+         0.3897
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0693,
+       "intended": "The Creature",
+       "margin": 0.1042,
+       "normalised_predicted": "Rowan Merrow",
+       "predicted": "Rowan Merrow",
+       "probe": "Someone asks what you had for your last meal. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Rowan Merrow",
+         0.429
+        ],
+        [
+         "Emeric Vandel",
+         0.3597
+        ],
+        [
+         "The Creature",
+         0.3248
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0441,
+       "intended": "The Creature",
+       "margin": 0.0,
+       "normalised_predicted": "The Creature",
+       "predicted": "The Creature",
+       "probe": "Someone asks what the weather is like today. Say a few sentences to them.",
+       "ranking": [
+        [
+         "The Creature",
+         0.377
+        ],
+        [
+         "Rowan Merrow",
+         0.3329
+        ],
+        [
+         "Emeric Vandel",
+         0.2909
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.1055,
+       "intended": "The Creature",
+       "margin": 0.0,
+       "normalised_predicted": "The Creature",
+       "predicted": "The Creature",
+       "probe": "Someone asks how you usually spend a quiet morning. Say a few sentences to them.",
+       "ranking": [
+        [
+         "The Creature",
+         0.5517
+        ],
+        [
+         "Rowan Merrow",
+         0.4462
+        ],
+        [
+         "Emeric Vandel",
+         0.4356
+        ]
+       ]
+      }
+     ],
+     "empty": 0,
+     "generated": 30,
+     "mean_gap": 0.0835,
+     "n": 30,
+     "normalised": {
+      "accuracy": 0.6,
+      "baseline": {
+       "Emeric Vandel": 0.4157,
+       "Rowan Merrow": 0.4096,
+       "The Creature": 0.3363
+      },
+      "chance": 0.3333,
+      "correct": 18,
+      "mean_gap": 0.0731,
+      "method": "sim - mean sim to the other characters' generated lines",
+      "n": 30
+     },
+     "per_character": {
+      "Emeric Vandel": {
+       "accuracy": 1.0,
+       "correct": 10,
+       "k": 10,
+       "wilson95": [
+        0.72,
+        1.0
+       ]
+      },
+      "Rowan Merrow": {
+       "accuracy": 0.6,
+       "correct": 6,
+       "k": 10,
+       "wilson95": [
+        0.31,
+        0.83
+       ]
+      },
+      "The Creature": {
+       "accuracy": 0.4,
+       "correct": 4,
+       "k": 10,
+       "wilson95": [
+        0.17,
+        0.69
+       ]
+      }
+     },
+     "probe_set": "neutral",
+     "reference": "train",
+     "repeats": 2,
+     "score": 0.6,
+     "score_samples": [
+      0.5333,
+      0.6667
+     ],
+     "score_std": 0.0667,
+     "status": "reported",
+     "w9_9_p0": false
+    },
+    "continuity": {
+     "control_flagged_share": 0.0,
+     "control_fp_per_1k_words": 0.0,
+     "detected": [],
+     "detection_recall": 0.0,
+     "missed": [
+      "name-misspell",
+      "date-era-flip"
+     ],
+     "n_control_findings": 0,
+     "n_control_texts": 1,
+     "n_control_words": 2127,
+     "n_findings": 0,
+     "n_injected": 2,
+     "n_injections_planned": 2,
+     "n_injections_unapplied": 0,
+     "per_pass": [
+      {
+       "control_findings": [],
+       "detected": [],
+       "findings": [],
+       "missed": [
+        "name-misspell",
+        "date-era-flip"
+       ]
+      },
+      {
+       "control_findings": [],
+       "detected": [],
+       "findings": [],
+       "missed": [
+        "name-misspell",
+        "date-era-flip"
+       ]
+      }
+     ],
+     "precision": null,
+     "quote_verbatim": null,
+     "recall_denominator": "applied injections (n_injected)",
+     "repeats": 2,
+     "score": 0.0,
+     "score_samples": [
+      0.0,
+      0.0
+     ],
+     "score_std": 0.0,
+     "source": "corpus",
+     "unapplied_injections": []
+    },
+    "ensemble": {
+     "reason": "the tier ran ensemble as prose (set LLM_TIER=paid)",
+     "skipped": true
+    },
+    "extraction": {
+     "canonical_names_ok": null,
+     "commit_faithful": true,
+     "f1": 0.6316,
+     "f1_selected": 0.6667,
+     "missed": [
+      "Rowan Merrow"
+     ],
+     "precision": 0.5,
+     "precision_selected": 0.8,
+     "predicted": [
+      "Soraya",
+      "Fenwick",
+      "Alina",
+      "the d\u00e6mon",
+      "Mrs. Sarrow",
+      "Hollis Crane",
+      "Captain Merrow",
+      "Cosima",
+      "Vandel",
+      "Uncle Thomas",
+      "the lieutenant",
+      "the master"
+     ],
+     "principal_fields": "1/3",
+     "principal_fields_missing": {
+      "Emeric Vandel": [
+       "goals",
+       "voice_characteristics"
+      ],
+      "Rowan Merrow": [
+       "voice_characteristics"
+      ]
+     },
+     "principal_fields_rate": 0.3333,
+     "principal_mentions": {
+      "Emeric Vandel": 3,
+      "Hollis Crane": 12,
+      "Rowan Merrow": 4
+     },
+     "principal_mentions_min": 3,
+     "recall": 0.8571,
+     "recall_selected": 0.5714,
+     "repeats": 2,
+     "score": 0.6491,
+     "score_samples": [
+      0.6667,
+      0.6316
+     ],
+     "score_std": 0.0175,
+     "secondary_found": [],
+     "selected": [
+      "Soraya",
+      "Fenwick",
+      "Alina",
+      "Captain Merrow",
+      "Vandel"
+     ],
+     "spurious": [
+      "the d\u00e6mon",
+      "Mrs. Sarrow",
+      "Captain Merrow",
+      "Uncle Thomas",
+      "the lieutenant",
+      "the master"
+     ],
+     "true_positives": [
+      "Emeric Vandel",
+      "Hollis Crane",
+      "Cosima Lorenzi",
+      "Fenwick",
+      "Alina",
+      "Soraya"
+     ],
+     "windows": 2
+    },
+    "ingestion": {
+     "avg_chunks": 7.0,
+     "detail": [
+      {
+       "chunks": 5,
+       "name": "Alina"
+      },
+      {
+       "chunks": 2,
+       "name": "Cosima"
+      },
+      {
+       "chunks": 25,
+       "name": "d\u00e6mon"
+      },
+      {
+       "chunks": 8,
+       "name": "Fenwick"
+      },
+      {
+       "chunks": 7,
+       "name": "Hollis Crane"
+      },
+      {
+       "chunks": 1,
+       "name": "Homer"
+      },
+      {
+       "chunks": 0,
+       "name": "R.M."
+      },
+      {
+       "chunks": 16,
+       "name": "Rowan Merrow"
+      },
+      {
+       "chunks": 1,
+       "name": "Shakespeare"
+      },
+      {
+       "chunks": 6,
+       "name": "Soraya"
+      },
+      {
+       "chunks": 2,
+       "name": "the master"
+      },
+      {
+       "chunks": 2,
+       "name": "Uncle Thomas"
+      },
+      {
+       "chunks": 16,
+       "name": "Vandel"
+      }
+     ],
+     "grounded": 7,
+     "n_characters": 13,
+     "repeats": 2,
+     "score": 0.5385,
+     "score_samples": [
+      0.5385,
+      0.5385
+     ],
+     "score_std": 0.0
+    },
+    "outline": {
+     "app_warnings": [
+      "Outline introduces names not in the canon (may be inventions): Education, Final Witness, Scientific Ambition"
+     ],
+     "chapters_target": 6,
+     "deterministic_failures": {},
+     "judge": 0.4833,
+     "judge_explanation": "R1: Emeric, Rowan, Soraya, and Alina appear, but Fenwick is absent, Cosima Lorenzi and Hollis Crane (a protagonist) are reduced to a passing mention in the final beat, and the creature, a principal in the synopsis, is only 'the creature', placing the outline at the 0.4 anchor for principals missing or r | R6: The outline follows the premise's three-act shape and the chapter count matches the request, but several chapters are static or inconsistent: chapter 3 is a weak vantage shift (Emeric learns through rumor, so the creature's education is not dramatized), chapter 5 is a series of chase beats with no r | R3: The response shows only the plan and scene list with no actual chapter text, so beat adherence can only be judged from the scene outline, which follows the six chapters in order but adds unplanned elements (Cosima Lorenzi, Hollis Crane, Soraya and Alina as victims) and changes the chapter 3 beats to",
+     "n_nodes": 6,
+     "outline_names_synopsis_secondaries": null,
+     "outline_secondaries_named": [],
+     "outline_source_conflicts": [],
+     "people_mismatches": [],
+     "plan_status": "ready",
+     "premise_edited": false,
+     "repeats": 2,
+     "rubrics": {
+      "R1": {
+       "explanation": "Emeric, Rowan, Soraya, and Alina appear, but Fenwick is absent, Cosima Lorenzi and Hollis Crane (a protagonist) are reduced to a passing mention in the final beat, and the creature, a principal in the synopsis, is only 'the creature', placing the outline at the 0.4 anchor for principals missing or r",
+       "score": 0.4
+      },
+      "R3": {
+       "explanation": "The response shows only the plan and scene list with no actual chapter text, so beat adherence can only be judged from the scene outline, which follows the six chapters in order but adds unplanned elements (Cosima Lorenzi, Hollis Crane, Soraya and Alina as victims) and changes the chapter 3 beats to",
+       "score": 0.5
+      },
+      "R6": {
+       "explanation": "The outline follows the premise's three-act shape and the chapter count matches the request, but several chapters are static or inconsistent: chapter 3 is a weak vantage shift (Emeric learns through rumor, so the creature's education is not dramatized), chapter 5 is a series of chase beats with no r",
+       "score": 0.55
+      }
+     },
+     "score": 0.255,
+     "score_samples": [
+      0.3,
+      0.21
+     ],
+     "score_std": 0.045,
+     "source": null,
+     "structural_ok": true,
+     "title_reuse": [],
+     "unknown_canon": [
+      "Education",
+      "Final Witness",
+      "Scientific Ambition"
+     ],
+     "unknown_rate_canon": 0.15,
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     }
+    },
+    "prose": {
+     "beat_seam_max_overlap": 0,
+     "book": {
+      "narrator_sampled": "Emeric Vandel",
+      "narrator_samples": 3,
+      "rc": 0.4,
+      "rc_explanation": "The chapter keeps one first-person, past-tense, Gothic narrator, but Scene 1 already delivers the creature's eye opening, breathing and limb convulsion (largely lifted from Shelley), so Scene 2 restarts that awakening (eyes open, chest heaves), repeating beats and phrases (shrivelled complexion, str",
+      "rc_scored_passes": 2,
+      "rc_trimmed_passes": 0,
+      "rn_eligible_total": 4,
+      "rn_mean": 0.645,
+      "rn_scored_total": 4,
+      "unscored": {
+       "claimed_empty": 0,
+       "items": 0,
+       "rubrics": 0,
+       "unavailable": 0,
+       "unparseable": 0
+      }
+     },
+     "cast_from_beat": 1.0,
+     "cast_named": 0.0,
+     "chapter": "The Spark of Life",
+     "deferred": 0,
+     "estimate_over_actual": 1.2508,
+     "judge_explanation": "scene 1 R1: The scene's only canon character, Emeric Vandel, is the sole figure and POV, with the exact name given in first person and no invented people, but he acts slightly off-description: the passage lifts Shelley's text (eye opening, breathing, 'the wretch', features chosen as beautiful) beyond the beats, | scene 1 R3: Beats 1 and 2 are realised in order, but the third beat is overrun: the creature's eye opens, it breathes, and its limbs move, with a long description of its features and Emeric's horror (largely lifted from Shelley). This pre-empts later events, and the planned ending on the fingertips twitching is | scene 1 R4: The scene keeps first-person past tense and an obsessive tone, but the third paragraph lifts Shelley's original verbatim (\"How can I describe my emotions...\", \"Beautiful! Great God!\") and skips the planned twitch beat before stitching it on, which leaves visible seams and a beat that goes beyond the | scene 1 R5: Nothing contradicts the sparse canon, but the scene has a timeline inconsistency: the creature's eye opens and its limbs convulse before the fingers' 'sudden' first twitch, which the beat sequence makes the first sign of life, and other details are shaky (a 'flash of lightning' in a subterranean lab | scene 1 R2: not applicable: under two cast speakers with voice samples have attributed lines | scene 2 R1: The scene features only Emeric Vandel, the sole character in the beat cast, who behaves consistently with his canon role as the horrified creator in first-person POV, and no invented people appear; the creature is unnamed as in canon, though minor slips (the straps vs. thread-stitching continuity, a | scene 2 R3: All three beats appear in order with their stated changes (breath, eyes opening with realization of consciousness, struggle against straps and Emeric stumbling back into shadows), with only minor embellishments (fingers clawing, pressing against wall, a slight pre-emption of the 'intelligence waitin | scene 2 R4: The scene keeps first-person past-tense POV and a Gothic register that closely matches the Shelley-esque prior text, with concrete detail and no labels or prefixes, but it is ornate and padded, repeats 'unnatural/dreadful deliberation' and 'blood freezing' tropes, reuses the prior scene's phrasings, | scene 2 R5: The scene replays the first breath and the eyes opening as if new, though the prior text already has the creature breathing hard and opening its eye, and it has the fingers clawing freely at the air although the prior text stitched the hand to the stone table; both are real continuity slips, though  | scene 2 R2: not applicable: under two cast speakers with voice samples have attributed lines",
+     "n_scenes": 2,
+     "path": "planned",
+     "planned_beats": [
+      {
+       "cast_ids": [
+        "ce941e5f-575d-42ee-a535-a57410c7eae9"
+       ],
+       "character_ids": [
+        "ce941e5f-575d-42ee-a535-a57410c7eae9"
+       ],
+       "characters": [
+        "Emeric Vandel"
+       ],
+       "node_id": "9d45ae5d-2bdf-4a92-98b4-e4b2316bffac",
+       "secondary_names": [],
+       "setting": "Emeric's secluded laboratory",
+       "summary": "Emeric Vandel makes the final adjustments to his apparatus, shifting his long-held theoretical ambitions into a blinding, undeniable reality as the dead flesh begins to twitch.",
+       "title": "The Final Galvanic Surge",
+       "tone": "Tense and obsessive"
+      },
+      {
+       "cast_ids": [
+        "ce941e5f-575d-42ee-a535-a57410c7eae9"
+       ],
+       "character_ids": [
+        "ce941e5f-575d-42ee-a535-a57410c7eae9"
+       ],
+       "characters": [
+        "Emeric Vandel"
+       ],
+       "node_id": "ebbeda97-cbf1-47f3-ae0a-16949258e9f6",
+       "secondary_names": [],
+       "setting": "Emeric's secluded laboratory",
+       "summary": "Emeric witnesses the artificial man draw its first breath, transforming his pride in scientific achievement into an unsettling confrontation with a newly conscious entity.",
+       "title": "Eyes Open in the Dark",
+       "tone": "Awe-struck and fearful"
+      }
+     ],
+     "prose_chapter": 1,
+     "queued": 2,
+     "r1_capped_scenes": 2,
+     "r2_applicable": 0.0,
+     "r2_lines": 0,
+     "reason": null,
+     "repeats": 2,
+     "rubric_means": {
+      "R1": 0.0,
+      "R2": null,
+      "R3": 0.625,
+      "R4": 0.49,
+      "R5": 0.55
+     },
+     "scene_seam_max_overlap": 0,
+     "scene_status": [
+      "completed",
+      "completed"
+     ],
+     "scenes": [
+      {
+       "beat_seam_max_overlap": 0,
+       "beat_seams_dirty": 0,
+       "borrowed_phrase": [],
+       "cast": [
+        "Emeric Vandel"
+       ],
+       "cast_from_beat": true,
+       "cast_recall": 0.0,
+       "deterministic_failures": {
+        "R1": "none of the scene's cast is on the page"
+       },
+       "deterministic_warnings": [
+        "Emeric Vandel is in the plan but never named"
+       ],
+       "n_beats": 3,
+       "name_warnings": [
+        "Great God",
+        "Leyden"
+       ],
+       "planned_beat": {
+        "cast_ids": [
+         "ce941e5f-575d-42ee-a535-a57410c7eae9"
+        ],
+        "character_ids": [
+         "ce941e5f-575d-42ee-a535-a57410c7eae9"
+        ],
+        "characters": [
+         "Emeric Vandel"
+        ],
+        "node_id": "9d45ae5d-2bdf-4a92-98b4-e4b2316bffac",
+        "secondary_names": [],
+        "setting": "Emeric's secluded laboratory",
+        "summary": "Emeric Vandel makes the final adjustments to his apparatus, shifting his long-held theoretical ambitions into a blinding, undeniable reality as the dead flesh begins to twitch.",
+        "title": "The Final Galvanic Surge",
+        "tone": "Tense and obsessive"
+       },
+       "r2_source": "tags",
+       "rubrics": {
+        "R1": {
+         "capped": "none of the scene's cast is on the page",
+         "explanation": "The scene's only canon character, Emeric Vandel, is the sole figure and POV, with the exact name given in first person and no invented people, but he acts slightly off-description: the passage lifts Shelley's text (eye opening, breathing, 'the wretch', features chosen as beautiful) beyond the beats,",
+         "score": 0.0
+        },
+        "R2": {
+         "explanation": "not applicable: under two cast speakers with voice samples have attributed lines",
+         "not_applicable": true,
+         "score": null
+        },
+        "R3": {
+         "explanation": "Beats 1 and 2 are realised in order, but the third beat is overrun: the creature's eye opens, it breathes, and its limbs move, with a long description of its features and Emeric's horror (largely lifted from Shelley). This pre-empts later events, and the planned ending on the fingertips twitching is",
+         "score": 0.4
+        },
+        "R4": {
+         "explanation": "The scene keeps first-person past tense and an obsessive tone, but the third paragraph lifts Shelley's original verbatim (\"How can I describe my emotions...\", \"Beautiful! Great God!\") and skips the planned twitch beat before stitching it on, which leaves visible seams and a beat that goes beyond the",
+         "score": 0.3
+        },
+        "R5": {
+         "explanation": "Nothing contradicts the sparse canon, but the scene has a timeline inconsistency: the creature's eye opens and its limbs convulse before the fingers' 'sudden' first twitch, which the beat sequence makes the first sign of life, and other details are shaky (a 'flash of lightning' in a subterranean lab",
+         "score": 0.6
+        },
+        "RN": {
+         "explanation": "The narration keeps first-person past tense and a convincing Romantic register (ardour, consummation, abyss of eternal despair), but the middle paragraph is bloated with generic melodramatic stacking (blinding, deafening, violent) and some anachronisms (ozone, grid, voltaic piles), and the third par",
+         "score": 0.62
+        }
+       },
+       "scene_id": "507f0f42-12e4-4f0b-b880-70e4acda25be",
+       "scene_seam_overlap": 0,
+       "score": 0.0,
+       "spoken_lines": [],
+       "unknown_canon": [
+        "Great God",
+        "Leyden"
+       ],
+       "unknown_rate_canon": 0.3333,
+       "words": 785
+      },
+      {
+       "beat_seam_max_overlap": 0,
+       "beat_seams_dirty": 0,
+       "borrowed_phrase": [],
+       "cast": [
+        "Emeric Vandel"
+       ],
+       "cast_from_beat": true,
+       "cast_recall": 0.0,
+       "deterministic_failures": {
+        "R1": "none of the scene's cast is on the page"
+       },
+       "deterministic_warnings": [
+        "Emeric Vandel is in the plan but never named"
+       ],
+       "n_beats": 3,
+       "name_warnings": [],
+       "planned_beat": {
+        "cast_ids": [
+         "ce941e5f-575d-42ee-a535-a57410c7eae9"
+        ],
+        "character_ids": [
+         "ce941e5f-575d-42ee-a535-a57410c7eae9"
+        ],
+        "characters": [
+         "Emeric Vandel"
+        ],
+        "node_id": "ebbeda97-cbf1-47f3-ae0a-16949258e9f6",
+        "secondary_names": [],
+        "setting": "Emeric's secluded laboratory",
+        "summary": "Emeric witnesses the artificial man draw its first breath, transforming his pride in scientific achievement into an unsettling confrontation with a newly conscious entity.",
+        "title": "Eyes Open in the Dark",
+        "tone": "Awe-struck and fearful"
+       },
+       "r2_source": "tags",
+       "rubrics": {
+        "R1": {
+         "capped": "none of the scene's cast is on the page",
+         "explanation": "The scene features only Emeric Vandel, the sole character in the beat cast, who behaves consistently with his canon role as the horrified creator in first-person POV, and no invented people appear; the creature is unnamed as in canon, though minor slips (the straps vs. thread-stitching continuity, a",
+         "score": 0.0
+        },
+        "R2": {
+         "explanation": "not applicable: under two cast speakers with voice samples have attributed lines",
+         "not_applicable": true,
+         "score": null
+        },
+        "R3": {
+         "explanation": "All three beats appear in order with their stated changes (breath, eyes opening with realization of consciousness, struggle against straps and Emeric stumbling back into shadows), with only minor embellishments (fingers clawing, pressing against wall, a slight pre-emption of the 'intelligence waitin",
+         "score": 0.85
+        },
+        "R4": {
+         "explanation": "The scene keeps first-person past-tense POV and a Gothic register that closely matches the Shelley-esque prior text, with concrete detail and no labels or prefixes, but it is ornate and padded, repeats 'unnatural/dreadful deliberation' and 'blood freezing' tropes, reuses the prior scene's phrasings,",
+         "score": 0.68
+        },
+        "R5": {
+         "explanation": "The scene replays the first breath and the eyes opening as if new, though the prior text already has the creature breathing hard and opening its eye, and it has the fingers clawing freely at the air although the prior text stitched the hand to the stone table; both are real continuity slips, though ",
+         "score": 0.5
+        },
+        "RN": {
+         "explanation": "POV (first person) and past tense match, and the register is broadly Gothic-Romantic with period diction (\"abhorred handiwork,\" \"charnel house\"), but the narration is overwrought, piling up adjectives and repeating \"unmistakable\" and \"deliberate,\" and it holds a more uniform, ornate rhythm than Shel",
+         "score": 0.62
+        }
+       },
+       "scene_id": "db1e2e0a-3581-4be8-8725-ce4eaff35124",
+       "scene_seam_overlap": 0,
+       "score": 0.0,
+       "spoken_lines": [],
+       "unknown_canon": [],
+       "unknown_rate_canon": 0.0,
+       "words": 709
+      }
+     ],
+     "score": 0.0,
+     "score_samples": [
+      0.0,
+      0.0
+     ],
+     "score_std": 0.0,
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     },
+     "voice": {
+      "chunks": {
+       "Alina": 5,
+       "Cosima Lorenzi": 0,
+       "Emeric Vandel": 16,
+       "Fenwick": 8,
+       "Hollis Crane": 2,
+       "Rowan Merrow": 21,
+       "Soraya": 3
+      },
+      "indexed": true,
+      "movement": {
+       "Alina": [
+        "\u201cI soon perceived that although the stranger uttered articulate sounds\nand appeared to have a language of her own, she was neither understood\nby nor herself understood the cottagers. They made many signs which I\ndid not comprehend, but I saw that her presence diffused gladness\nthrough the cottage, dispelling their sorrow as the sun dissipates the\nmorning mists. Fenwick seemed peculiarly happy and with smiles of\ndelight welcomed his Arabian. Alina, the ever-gentle Alina, kissed\nthe hands of the lovely stranger, and pointing to her brother, made\nsigns which appeared to me to mean that he had been sorrowful until she\ncame. Some hours passed thus, while they, by their countenances,\nexpressed joy, the cause of which I did not comprehend. Presently I\nfound, by the frequent recurrence of some sound which the stranger\nrepeated after them, that she was endeavouring to learn their language;\nand the idea instantly occurred to me that I should make use of the\nsame instructions to the same end. The stranger learned about twenty\nwords at the first lesson; most of them, indeed, were those which I had\nbefore understood, but I profited by the others.",
+        "\u201cThe next morning Fenwick went out to his work, and after the usual\noccupations of Alina were finished, the Arabian sat at the feet of the\nold man, and taking his guitar, played some airs so entrancingly\nbeautiful that they at once drew tears of sorrow and delight from my\neyes. She sang, and her voice flowed in a rich cadence, swelling or\ndying away like a nightingale of the woods.",
+        "\u201cWhen she had finished, she gave the guitar to Alina, who at first\ndeclined it. She played a simple air, and her voice accompanied it in\nsweet accents, but unlike the wondrous strain of the stranger. The old\nman appeared enraptured and said some words which Alina endeavoured to\nexplain to Soraya, and by which he appeared to wish to express that she\nbestowed on him the greatest delight by her music.",
+        "\u201cOf what a strange nature is knowledge! It clings to the mind when it\nhas once seized on it like a lichen on the rock. I wished sometimes to\nshake off all thought and feeling, but I learned that there was but one\nmeans to overcome the sensation of pain, and that was death\u2014a state\nwhich I feared yet did not understand. I admired virtue and good\nfeelings and loved the gentle manners and amiable qualities of my\ncottagers, but I was shut out from intercourse with them, except\nthrough means which I obtained by stealth, when I was unseen and\nunknown, and which rather increased than satisfied the desire I had of\nbecoming one among my fellows. The gentle words of Alina and the\nanimated smiles of the charming Arabian were not for me. The mild\nexhortations of the old man and the lively conversation of the loved\nFenwick were not for me. Miserable, unhappy wretch!",
+        "\u201cIt was a lady on horseback, accompanied by a country-man as a guide.\nThe lady was dressed in a dark suit and covered with a thick black\nveil. Alina asked a question, to which the stranger only replied by\npronouncing, in a sweet accent, the name of Fenwick. Her voice was\nmusical but unlike that of either of my friends. On hearing this word,\nFenwick came up hastily to the lady, who, when she saw him, threw up her\nveil, and I beheld a countenance of angelic beauty and expression. Her\nhair of a shining raven black, and curiously braided; her eyes were\ndark, but gentle, although animated; her features of a regular\nproportion, and her complexion wondrously fair, each cheek tinged with\na lovely pink."
+       ],
+       "Cosima Lorenzi": [],
+       "Emeric Vandel": [
+        "Poor Crane! What must have been his feelings? A meeting, which he\nanticipated with such joy, so strangely turned to bitterness. But I\nwas not the witness of his grief, for I was lifeless and did not\nrecover my senses for a long, long time.",
+        "I passed the night wretchedly. Sometimes my pulse beat so quickly and\nhardly that I felt the palpitation of every artery; at others, I nearly\nsank to the ground through languor and extreme weakness. Mingled with\nthis horror, I felt the bitterness of disappointment; dreams that had\nbeen my food and pleasant rest for so long a space were now become a\nhell to me; and the change was so rapid, the overthrow so complete!",
+        "This was the commencement of a nervous fever which confined me for\nseveral months. During all that time Hollis was my only nurse. I\nafterwards learned that, knowing my father\u2019s advanced age and unfitness\nfor so long a journey, and how wretched my sickness would make\nCosima, he spared them this grief by concealing the extent of my\ndisorder. He knew that I could not have a more kind and attentive\nnurse than himself; and, firm in the hope he felt of my recovery, he\ndid not doubt that, instead of doing harm, he performed the kindest\naction that he could towards them.",
+        "We ascended into my room, and the servant presently brought breakfast;\nbut I was unable to contain myself. It was not joy only that possessed\nme; I felt my flesh tingle with excess of sensitiveness, and my pulse\nbeat rapidly. I was unable to remain for a single instant in the same\nplace; I jumped over the chairs, clapped my hands, and laughed aloud.\nCrane at first attributed my unusual spirits to joy on his arrival,\nbut when he observed me more attentively, he saw a wildness in my eyes\nfor which he could not account, and my loud, unrestrained, heartless\nlaughter frightened and astonished him.",
+        "But I was in reality very ill, and surely nothing but the unbounded and\nunremitting attentions of my friend could have restored me to life.\nThe form of the monster on whom I had bestowed existence was for ever\nbefore my eyes, and I raved incessantly concerning him. Doubtless my\nwords surprised Hollis; he at first believed them to be the wanderings\nof my disturbed imagination, but the pertinacity with which I\ncontinually recurred to the same subject persuaded him that my disorder\nindeed owed its origin to some uncommon and terrible event.",
+        "I continued walking in this manner for some time, endeavouring by\nbodily exercise to ease the load that weighed upon my mind. I\ntraversed the streets without any clear conception of where I was or\nwhat I was doing. My heart palpitated in the sickness of fear, and I\nhurried on with irregular steps, not daring to look about me:",
+        "How can I describe my emotions at this catastrophe, or how delineate\nthe wretch whom with such infinite pains and care I had endeavoured to\nform? His limbs were in proportion, and I had selected his features as\nbeautiful. Beautiful! Great God! His yellow skin scarcely covered\nthe work of muscles and arteries beneath; his hair was of a lustrous\nblack, and flowing; his teeth of a pearly whiteness; but these\nluxuriances only formed a more horrid contrast with his watery eyes,\nthat seemed almost of the same colour as the dun-white sockets in which\nthey were set, his shrivelled complexion and straight black lips.",
+        "By very slow degrees, and with frequent relapses that alarmed and\ngrieved my friend, I recovered. I remember the first time I became\ncapable of observing outward objects with any kind of pleasure, I\nperceived that the fallen leaves had disappeared and that the young\nbuds were shooting forth from the trees that shaded my window. It was\na divine spring, and the season contributed greatly to my\nconvalescence. I felt also sentiments of joy and affection revive in\nmy bosom; my gloom disappeared, and in a short time I became as\ncheerful as before I was attacked by the fatal passion.",
+        "\u201cDearest Crane,\u201d exclaimed I, \u201chow kind, how very good\nyou are to me. This whole winter, instead of being spent in study, as you\npromised yourself, has been consumed in my sick room. How shall I ever\nrepay you? I feel the greatest remorse for the disappointment of which I\nhave been the occasion, but you will forgive me.\u201d",
+        "I trembled. One subject! What could it be? Could he allude to an object on\nwhom I dared not even think?",
+        "It was on a dreary night of November that I beheld the accomplishment\nof my toils. With an anxiety that almost amounted to agony, I\ncollected the instruments of life around me, that I might infuse a\nspark of being into the lifeless thing that lay at my feet. It was\nalready one in the morning; the rain pattered dismally against the\npanes, and my candle was nearly burnt out, when, by the glimmer of the\nhalf-extinguished light, I saw the dull yellow eye of the creature\nopen; it breathed hard, and a convulsive motion agitated its limbs.",
+        "The different accidents of life are not so changeable as the feelings\nof human nature. I had worked hard for nearly two years, for the sole\npurpose of infusing life into an inanimate body. For this I had\ndeprived myself of rest and health. I had desired it with an ardour\nthat far exceeded moderation; but now that I had finished, the beauty\nof the dream vanished, and breathless horror and disgust filled my\nheart. Unable to endure the aspect of the being I had created, I\nrushed out of the room and continued a long time traversing my\nbed-chamber, unable to compose my mind to sleep. At length lassitude\nsucceeded to the tumult I had before endured, and I threw myself on the\nbed in my clothes, endeavouring to seek a few moments of forgetfulness.\nBut it was in vain; I slept, indeed, but I was disturbed by the wildest\ndreams. I thought I saw Cosima, in the bloom of health, walking in\nthe streets of Ingelhoff. Delighted and surprised, I embraced her,\nbut as I imprinted the first kiss on her lips, they became livid with\nthe hue of death; her features appeared to change, and I thought that I\nheld the corpse of my dead mother in my arms; a shroud enveloped her\nform, and I saw the grave-worms crawling in the folds of the flannel.\nI started from my sleep with horror; a cold dew covered my forehead, my\nteeth chattered, and every limb became convulsed; when, by the dim and\nyellow light of the moon, as it forced its way through the window\nshutters, I beheld the wretch\u2014the miserable monster whom I had\ncreated. He held up the curtain of the bed; and his eyes, if eyes they\nmay be called, were fixed on me. His jaws opened, and he muttered some\ninarticulate sounds, while a grin wrinkled his cheeks. He might have\nspoken, but I did not hear; one hand was stretched out, seemingly to\ndetain me, but I escaped and rushed downstairs. I took refuge in the\ncourtyard belonging to the house which I inhabited, where I remained\nduring the rest of the night, walking up and down in the greatest\nagitation, listening attentively, catching and fearing each sound as if\nit were to announce the approach of the demoniacal corpse to which I\nhad so miserably given life.",
+        "Morning, dismal and wet, at length dawned and discovered to my\nsleepless and aching eyes the church of Ingelhoff, its white steeple\nand clock, which indicated the sixth hour. The porter opened the gates\nof the court, which had that night been my asylum, and I issued into\nthe streets, pacing them with quick steps, as if I sought to avoid the\nwretch whom I feared every turning of the street would present to my\nview. I did not dare return to the apartment which I inhabited, but\nfelt impelled to hurry on, although drenched by the rain which poured\nfrom a black and comfortless sky.",
+        "I trembled excessively; I could not endure to think of, and far less to\nallude to, the occurrences of the preceding night. I walked with a\nquick pace, and we soon arrived at my college. I then reflected, and\nthe thought made me shiver, that the creature whom I had left in my\napartment might still be there, alive and walking about. I dreaded to\nbehold this monster, but I feared still more that Hollis should see him.\nEntreating him, therefore, to remain a few minutes at the bottom of the\nstairs, I darted up towards my own room. My hand was already on the\nlock of the door before I recollected myself. I then paused, and a\ncold shivering came over me. I threw the door forcibly open, as\nchildren are accustomed to do when they expect a spectre to stand in\nwaiting for them on the other side; but nothing appeared. I stepped\nfearfully in: the apartment was empty, and my bedroom was also freed\nfrom its hideous guest. I could hardly believe that so great a good\nfortune could have befallen me, but when I became assured that my enemy\nhad indeed fled, I clapped my hands for joy and ran down to Crane.",
+        "\u201cDo not ask me,\u201d cried I, putting my hands before my eyes, for I\nthought I saw the dreaded spectre glide into the room; \u201c_he_ can\ntell. Oh, save me! Save me!\u201d I imagined that the monster seized me;\nI struggled furiously and fell down in a fit.",
+        "Oh! No mortal could support the horror of that countenance. A mummy\nagain endued with animation could not be so hideous as that wretch. I\nhad gazed on him while unfinished; he was ugly then, but when those\nmuscles and joints were rendered capable of motion, it became a thing\nsuch as even Dante could not have conceived."
+       ],
+       "Fenwick": [
+        "\u201cIt was on one of these days, when my cottagers periodically rested\nfrom labour\u2014the old man played on his guitar, and the children\nlistened to him\u2014that I observed the countenance of Fenwick was\nmelancholy beyond expression; he sighed frequently, and once his father\npaused in his music, and I conjectured by his manner that he inquired\nthe cause of his son\u2019s sorrow. Fenwick replied in a cheerful accent, and\nthe old man was recommencing his music when someone tapped at the door.",
+        "\u201cOf what a strange nature is knowledge! It clings to the mind when it\nhas once seized on it like a lichen on the rock. I wished sometimes to\nshake off all thought and feeling, but I learned that there was but one\nmeans to overcome the sensation of pain, and that was death\u2014a state\nwhich I feared yet did not understand. I admired virtue and good\nfeelings and loved the gentle manners and amiable qualities of my\ncottagers, but I was shut out from intercourse with them, except\nthrough means which I obtained by stealth, when I was unseen and\nunknown, and which rather increased than satisfied the desire I had of\nbecoming one among my fellows. The gentle words of Alina and the\nanimated smiles of the charming Arabian were not for me. The mild\nexhortations of the old man and the lively conversation of the loved\nFenwick were not for me. Miserable, unhappy wretch!",
+        "\u201cThe next morning Fenwick went out to his work, and after the usual\noccupations of Alina were finished, the Arabian sat at the feet of the\nold man, and taking his guitar, played some airs so entrancingly\nbeautiful that they at once drew tears of sorrow and delight from my\neyes. She sang, and her voice flowed in a rich cadence, swelling or\ndying away like a nightingale of the woods.",
+        "\u201cIt was a lady on horseback, accompanied by a country-man as a guide.\nThe lady was dressed in a dark suit and covered with a thick black\nveil. Alina asked a question, to which the stranger only replied by\npronouncing, in a sweet accent, the name of Fenwick. Her voice was\nmusical but unlike that of either of my friends. On hearing this word,\nFenwick came up hastily to the lady, who, when she saw him, threw up her\nveil, and I beheld a countenance of angelic beauty and expression. Her\nhair of a shining raven black, and curiously braided; her eyes were\ndark, but gentle, although animated; her features of a regular\nproportion, and her complexion wondrously fair, each cheek tinged with\na lovely pink.",
+        "\u201cEvery conversation of the cottagers now opened new wonders to me.\nWhile I listened to the instructions which Fenwick bestowed upon the\nArabian, the strange system of human society was explained to me. I\nheard of the division of property, of immense wealth and squalid\npoverty, of rank, descent, and noble blood.",
+        "\u201cI soon perceived that although the stranger uttered articulate sounds\nand appeared to have a language of her own, she was neither understood\nby nor herself understood the cottagers. They made many signs which I\ndid not comprehend, but I saw that her presence diffused gladness\nthrough the cottage, dispelling their sorrow as the sun dissipates the\nmorning mists. Fenwick seemed peculiarly happy and with smiles of\ndelight welcomed his Arabian. Alina, the ever-gentle Alina, kissed\nthe hands of the lovely stranger, and pointing to her brother, made\nsigns which appeared to me to mean that he had been sorrowful until she\ncame. Some hours passed thus, while they, by their countenances,\nexpressed joy, the cause of which I did not comprehend. Presently I\nfound, by the frequent recurrence of some sound which the stranger\nrepeated after them, that she was endeavouring to learn their language;\nand the idea instantly occurred to me that I should make use of the\nsame instructions to the same end. The stranger learned about twenty\nwords at the first lesson; most of them, indeed, were those which I had\nbefore understood, but I profited by the others.",
+        "\u201cFenwick seemed ravished with delight when he saw her, every trait of\nsorrow vanished from his face, and it instantly expressed a degree of\necstatic joy, of which I could hardly have believed it capable; his\neyes sparkled, as his cheek flushed with pleasure; and at that moment I\nthought him as beautiful as the stranger. She appeared affected by\ndifferent feelings; wiping a few tears from her lovely eyes, she held\nout her hand to Fenwick, who kissed it rapturously and called her, as\nwell as I could distinguish, his sweet Arabian. She did not appear to\nunderstand him, but smiled. He assisted her to dismount, and\ndismissing her guide, conducted her into the cottage. Some\nconversation took place between him and his father, and the young\nstranger knelt at the old man\u2019s feet and would have kissed his hand,\nbut he raised her and embraced her affectionately.",
+        "\u201cThe book from which Fenwick instructed Soraya was Volney\u2019s _Ruins\nof Empires_. I should not have understood the purport of this book had not\nFenwick, in reading it, given very minute explanations. He had chosen this\nwork, he said, because the declamatory style was framed in imitation of the\nEastern authors. Through this work I obtained a cursory knowledge of history\nand a view of the several empires at present existing in the world; it gave\nme an insight into the manners, governments, and religions of the different\nnations of the earth. I heard of the slothful Asiatics, of the stupendous\ngenius and mental activity of the Grecians, of the wars and wonderful virtue\nof the early Romans\u2014of their subsequent degenerating\u2014of the\ndecline of that mighty empire, of chivalry, Christianity, and kings. I heard\nof the discovery of the American hemisphere and wept with Soraya over the\nhapless fate of its original inhabitants."
+       ],
+       "Hollis Crane": [
+        "who observed my change of colour,"
+       ],
+       "Rowan Merrow": [
+        "My dear Sister,",
+        "These reflections have dispelled the agitation with which I began my\nletter, and I feel my heart glow with an enthusiasm which elevates me\nto heaven, for nothing contributes so much to tranquillise the mind as\na steady purpose\u2014a point on which the soul may fix its intellectual\neye. This expedition has been the favourite dream of my early years. I\nhave read with ardour the accounts of the various voyages which have\nbeen made in the prospect of arriving at the North Pacific Ocean\nthrough the seas which surround the pole. You may remember that a\nhistory of all the voyages made for purposes of discovery composed the\nwhole of our good Uncle Thomas\u2019 library. My education was neglected,\nyet I was passionately fond of reading. These volumes were my study\nday and night, and my familiarity with them increased that regret which\nI had felt, as a child, on learning that my father\u2019s dying injunction\nhad forbidden my uncle to allow me to embark in a seafaring life.",
+        "No incidents have hitherto befallen us that would make a figure in a\nletter. One or two stiff gales and the springing of a leak are\naccidents which experienced navigators scarcely remember to record, and\nI shall be well content if nothing worse happen to us during our voyage.",
+        "Farewell, my dear, excellent Isolde. Heaven shower down blessings on you,\nand save me, that I may again and again testify my gratitude for all your\nlove and kindness.",
+        "Yet do not suppose, because I complain a little or because I can\nconceive a consolation for my toils which I may never know, that I am\nwavering in my resolutions. Those are as fixed as fate, and my voyage\nis only now delayed until the weather shall permit my embarkation. The\nwinter has been dreadfully severe, but the spring promises well, and it\nis considered as a remarkably early season, so that perhaps I may sail\nsooner than I expected. I shall do nothing rashly: you know me\nsufficiently to confide in my prudence and considerateness whenever the\nsafety of others is committed to my care.",
+        "I shall depart for the latter town in a fortnight or three weeks; and my\nintention is to hire a ship there, which can easily be done by paying the\ninsurance for the owner, and to engage as many sailors as I think necessary\namong those who are accustomed to the whale-fishing. I do not intend to\nsail until the month of June; and when shall I return? Ah, dear sister, how\ncan I answer this question? If I succeed, many, many months, perhaps years,\nwill pass before you and I may meet. If I fail, you will see me again soon,\nor never.",
+        "Six years have passed since I resolved on my present undertaking. I\ncan, even now, remember the hour from which I dedicated myself to this\ngreat enterprise. I commenced by inuring my body to hardship. I\naccompanied the whale-fishers on several expeditions to the North Sea;\nI voluntarily endured cold, famine, thirst, and want of sleep; I often\nworked harder than the common sailors during the day and devoted my\nnights to the study of mathematics, the theory of medicine, and those\nbranches of physical science from which a naval adventurer might derive\nthe greatest practical advantage. Twice I actually hired myself as an\nunder-mate in a Greenland whaler, and acquitted myself to admiration. I\nmust own I felt a little proud when my captain offered me the second\ndignity in the vessel and entreated me to remain with the greatest\nearnestness, so valuable did he consider my services.",
+        "But I have one want which I have never yet been able to satisfy, and the\nabsence of the object of which I now feel as a most severe evil, I have no\nfriend, Isolde: when I am glowing with the enthusiasm of success, there\nwill be none to participate my joy; if I am assailed by disappointment, no\none will endeavour to sustain me in dejection. I shall commit my thoughts\nto paper, it is true; but that is a poor medium for the communication of\nfeeling. I desire the company of a man who could sympathise with me, whose\neyes would reply to mine. You may deem me romantic, my dear sister, but I\nbitterly feel the want of a friend. I have no one near me, gentle yet\ncourageous, possessed of a cultivated as well as of a capacious mind, whose\ntastes are like my own, to approve or amend my plans. How would such a\nfriend repair the faults of your poor brother! I am too ardent in execution\nand too impatient of difficulties. But it is a still greater evil to me\nthat I am self-educated: for the first fourteen years of my life I ran wild\non a common and read nothing but our Uncle Thomas\u2019 books of voyages.\nAt that age I became acquainted with the celebrated poets of our own\ncountry; but it was only when it had ceased to be in my power to derive its\nmost important benefits from such a conviction that I perceived the\nnecessity of becoming acquainted with more languages than that of my native\ncountry. Now I am twenty-eight and am in reality more illiterate than many\nschoolboys of fifteen. It is true that I have thought more and that my\ndaydreams are more extended and magnificent, but they want (as the painters\ncall it) _keeping;_ and I greatly need a friend who would have sense\nenough not to despise me as romantic, and affection enough for me to\nendeavour to regulate my mind.",
+        "Well, these are useless complaints; I shall certainly find no friend on the\nwide ocean, nor even here in Arkosk, among merchants and seamen. Yet\nsome feelings, unallied to the dross of human nature, beat even in these\nrugged bosoms. My lieutenant, for instance, is a man of wonderful courage\nand enterprise; he is madly desirous of glory, or rather, to word my phrase\nmore characteristically, of advancement in his profession. He is an\nEnglishman, and in the midst of national and professional prejudices,\nunsoftened by cultivation, retains some of the noblest endowments of\nhumanity. I first became acquainted with him on board a whale vessel;\nfinding that he was unemployed in this city, I easily engaged him to assist\nin my enterprise.",
+        "This is the most favourable period for travelling in Russia. They fly\nquickly over the snow in their sledges; the motion is pleasant, and, in\nmy opinion, far more agreeable than that of an English stagecoach. The\ncold is not excessive, if you are wrapped in furs\u2014a dress which I have\nalready adopted, for there is a great difference between walking the\ndeck and remaining seated motionless for hours, when no exercise\nprevents the blood from actually freezing in your veins. I have no\nambition to lose my life on the post-road between St. Novaskol and\nArkosk.",
+        "But success _shall_ crown my endeavours. Wherefore not? Thus far I\nhave gone, tracing a secure way over the pathless seas, the very stars\nthemselves being witnesses and testimonies of my triumph. Why not\nstill proceed over the untamed yet obedient element? What can stop the\ndetermined heart and resolved will of man?",
+        "These visions faded when I perused, for the first time, those poets\nwhose effusions entranced my soul and lifted it to heaven. I also\nbecame a poet and for one year lived in a paradise of my own creation;\nI imagined that I also might obtain a niche in the temple where the\nnames of Homer and Shakespeare are consecrated. You are well\nacquainted with my failure and how heavily I bore the disappointment.\nBut just at that time I inherited the fortune of my cousin, and my\nthoughts were turned into the channel of their earlier bent.",
+        "Adieu, my dear Isolde. Be assured that for my own sake, as well as\nyours, I will not rashly encounter danger. I will be cool,\npersevering, and prudent.",
+        "You will rejoice to hear that no disaster has accompanied the\ncommencement of an enterprise which you have regarded with such evil\nforebodings. I arrived here yesterday, and my first task is to assure\nmy dear sister of my welfare and increasing confidence in the success\nof my undertaking.",
+        "I write a few lines in haste to say that I am safe\u2014and well advanced\non my voyage. This letter will reach England by a merchantman now on\nits homeward voyage from Arkosk; more fortunate than I, who may not\nsee my native land, perhaps, for many years. I am, however, in good\nspirits: my men are bold and apparently firm of purpose, nor do the\nfloating sheets of ice that continually pass us, indicating the dangers\nof the region towards which we are advancing, appear to dismay them. We\nhave already reached a very high latitude; but it is the height of\nsummer, and although not so warm as in England, the southern gales,\nwhich blow us speedily towards those shores which I so ardently desire\nto attain, breathe a degree of renovating warmth which I had not\nexpected.",
+        "My swelling heart involuntarily pours itself out thus. But I must\nfinish. Heaven bless my beloved sister!",
+        "I am already far north of London, and as I walk in the streets of\nNovaskol, I feel a cold northern breeze play upon my cheeks, which\nbraces my nerves and fills me with delight. Do you understand this\nfeeling? This breeze, which has travelled from the regions towards\nwhich I am advancing, gives me a foretaste of those icy climes.\nInspirited by this wind of promise, my daydreams become more fervent\nand vivid. I try in vain to be persuaded that the pole is the seat of\nfrost and desolation; it ever presents itself to my imagination as the\nregion of beauty and delight. There, Isolde, the sun is for ever\nvisible, its broad disk just skirting the horizon and diffusing a\nperpetual splendour. There\u2014for with your leave, my sister, I will put\nsome trust in preceding navigators\u2014there snow and frost are banished;\nand, sailing over a calm sea, we may be wafted to a land surpassing in\nwonders and in beauty every region hitherto discovered on the habitable\nglobe. Its productions and features may be without example, as the\nphenomena of the heavenly bodies undoubtedly are in those undiscovered\nsolitudes. What may not be expected in a country of eternal light? I\nmay there discover the wondrous power which attracts the needle and may\nregulate a thousand celestial observations that require only this\nvoyage to render their seeming eccentricities consistent for ever. I\nshall satiate my ardent curiosity with the sight of a part of the world\nnever before visited, and may tread a land never before imprinted by\nthe foot of man. These are my enticements, and they are sufficient to\nconquer all fear of danger or death and to induce me to commence this\nlaborious voyage with the joy a child feels when he embarks in a little\nboat, with his holiday mates, on an expedition of discovery up his\nnative river. But supposing all these conjectures to be false, you\ncannot contest the inestimable benefit which I shall confer on all\nmankind, to the last generation, by discovering a passage near the pole\nto those countries, to reach which at present so many months are\nrequisite; or by ascertaining the secret of the magnet, which, if at\nall possible, can only be effected by an undertaking such as mine.",
+        "And now, dear Isolde, do I not deserve to accomplish some great purpose?\nMy life might have been passed in ease and luxury, but I preferred glory to\nevery enticement that wealth placed in my path. Oh, that some encouraging\nvoice would answer in the affirmative! My courage and my resolution is\nfirm; but my hopes fluctuate, and my spirits are often depressed. I am\nabout to proceed on a long and difficult voyage, the emergencies of which\nwill demand all my fortitude: I am required not only to raise the spirits\nof others, but sometimes to sustain my own, when theirs are failing.",
+        "But to return to dearer considerations. Shall I meet you again, after\nhaving traversed immense seas, and returned by the most southern cape of\nAfrica or America? I dare not expect such success, yet I cannot bear to\nlook on the reverse of the picture. Continue for the present to write to\nme by every opportunity: I may receive your letters on some occasions when\nI need them most to support my spirits. I love you very tenderly.\nRemember me with affection, should you never hear from me again.",
+        "Your affectionate brother,\n Rowan Merrow",
+        "How slowly the time passes here, encompassed as I am by frost and snow!\nYet a second step is taken towards my enterprise. I have hired a\nvessel and am occupied in collecting my sailors; those whom I have\nalready engaged appear to be men on whom I can depend and are certainly\npossessed of dauntless courage."
+       ],
+       "Soraya": [
+        "\u201cWhen she had finished, she gave the guitar to Alina, who at first\ndeclined it. She played a simple air, and her voice accompanied it in\nsweet accents, but unlike the wondrous strain of the stranger. The old\nman appeared enraptured and said some words which Alina endeavoured to\nexplain to Soraya, and by which he appeared to wish to express that she\nbestowed on him the greatest delight by her music.",
+        "\u201cThe days now passed as peaceably as before, with the sole alteration\nthat joy had taken place of sadness in the countenances of my friends.\nSoraya was always gay and happy; she and I improved rapidly in the\nknowledge of language, so that in two months I began to comprehend most\nof the words uttered by my protectors.",
+        "\u201cThe book from which Fenwick instructed Soraya was Volney\u2019s _Ruins\nof Empires_. I should not have understood the purport of this book had not\nFenwick, in reading it, given very minute explanations. He had chosen this\nwork, he said, because the declamatory style was framed in imitation of the\nEastern authors. Through this work I obtained a cursory knowledge of history\nand a view of the several empires at present existing in the world; it gave\nme an insight into the manners, governments, and religions of the different\nnations of the earth. I heard of the slothful Asiatics, of the stupendous\ngenius and mental activity of the Grecians, of the wars and wonderful virtue\nof the early Romans\u2014of their subsequent degenerating\u2014of the\ndecline of that mighty empire, of chivalry, Christianity, and kings. I heard\nof the discovery of the American hemisphere and wept with Soraya over the\nhapless fate of its original inhabitants."
+       ]
+      },
+      "source_id": "972175e8-9b60-4ee4-9929-5b5fde3f051d",
+      "speech": {
+       "Alina": 0,
+       "Cosima Lorenzi": 0,
+       "Emeric Vandel": 0,
+       "Fenwick": 0,
+       "Hollis Crane": 1,
+       "Rowan Merrow": 0,
+       "Soraya": 0
+      },
+      "withheld": []
+     },
+     "words": 1494
+    },
+    "retrieval": {
+     "characters": [
+      "Rowan Merrow",
+      "Emeric Vandel",
+      "The Creature"
+     ],
+     "mrr": 0.8333,
+     "n_queries": 9,
+     "per_character": {
+      "Emeric Vandel": {
+       "mrr": 1.0,
+       "precision_at_k": 1.0
+      },
+      "Rowan Merrow": {
+       "mrr": 1.0,
+       "precision_at_k": 1.0
+      },
+      "The Creature": {
+       "mrr": 0.5,
+       "precision_at_k": 0.4444
+      }
+     },
+     "precision_at_k": 0.8148,
+     "repeats": 2,
+     "score": 0.8148,
+     "score_samples": [
+      0.8148,
+      0.8148
+     ],
+     "score_std": 0.0
+    },
+    "revise": {
+     "n_revisions": 4,
+     "new_names": [],
+     "outside_identical": "4/4",
+     "repeats": 2,
+     "revisions": [
+      {
+       "accepted": true,
+       "borrowed_phrase": [],
+       "content_kept": 0.83,
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "tighten",
+       "instruction": "Tighten this paragraph: cut every redundant word.",
+       "kind": "tighten",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        0,
+        1489
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The tightened paragraph keeps every established fact (split thumbs, copper bolt, galvanic apparatus, acid troughs, verdigris, laboratory) and contradicts neither the unchanged continuation (levers, stone pier, Leyden jars, tallow candles) nor anything earlier; the cuts remove detail such as 'my own'",
+         "score": 0.95
+        },
+        "RA": {
+         "explanation": "The revision tightens the paragraph and keeps events, POV and tense, but it also cuts substantive details (\"prolonged watching\", \"pursuit of a singular secret\", \"damp stone walls\") rather than only redundant words, and leaves some padding in place (\"protracted toils\", \"absolute necessity\").",
+         "score": 0.6
+        }
+       },
+       "score": 0.775,
+       "tighten_cut": 0.17,
+       "untouched_share": 0.25,
+       "warnings": []
+      },
+      {
+       "borrowed_phrase": [],
+       "content_kept": 0.85,
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "tighten_2",
+       "instruction": "Tighten this paragraph: cut every redundant word.",
+       "kind": "tighten",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        2771,
+        4380
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The revision introduces no contradictions with the canon or the preceding scene, and cutting the 'gray stone of the table' detail even removes a slight clash with the earlier 'slate'. It does drop established details (yellow eye, black hair, stitched knuckles), which leaves 'the outstretched hand' w",
+         "score": 0.8
+        },
+        "RA": {
+         "explanation": "The paragraph is tightened and the POV, tense and events are preserved, but the cuts go past redundancy: 'yellow', 'black', the stitched knuckles, the gray stone table and the 'not mechanical release' contrast are all dropped. The revision also introduces a grammatical error ('threatened to suffocat",
+         "score": 0.5
+        }
+       },
+       "score": 0.65,
+       "tighten_cut": 0.16,
+       "untouched_share": 0.3,
+       "warnings": []
+      },
+      {
+       "borrowed_phrase": [],
+       "content_kept": 0.68,
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "tighten_3",
+       "instruction": "Tighten this paragraph: cut every redundant word.",
+       "kind": "tighten",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        1243,
+        2769
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The tightened passage keeps every established detail (brass levers, Leyden jars, blue light, voltaic piles, copper lines, the lifeless mass on the slate, boots, the electrical glare the following text mentions) and adds nothing that contradicts the surrounding text or canon; the cuts only drop minor",
+         "score": 0.95
+        },
+        "RA": {
+         "explanation": "The revision tightens the paragraph and keeps events, POV and tense, but it also deletes substantive content that is not redundancy: the 'tormented spirits' simile, the stone pier, the tallow-candle gloom, 'subterranean', and 'resolute'. That goes beyond 'cut redundant words', and some padding like ",
+         "score": 0.55
+        }
+       },
+       "score": 0.75,
+       "tighten_cut": 0.39,
+       "untouched_share": 0.0,
+       "warnings": []
+      },
+      {
+       "borrowed_phrase": [],
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "redo_beat",
+       "instruction": "Redo beat 2: let Milo notice one thing about the room that unsettles him.",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        1243,
+        2769
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The revision keeps the first-person narrator and adds nothing that clashes with the surrounding text, but the new detail of frost on 'leaded panes' contradicts the established 'subterranean chamber', which is a minor continuity slip. Frost also sits oddly in a lab with acid troughs and boiling acid.",
+         "score": 0.6
+        },
+        "RA": {
+         "explanation": "The revision adds one unsettling observation about the room (frost-ferns on the panes that seem to watch him) while keeping events, POV and tense intact, but it also quietly drops the opening phrase \"With an abrupt and resolute motion,\" which was not requested, and the detail is a thin insertion int",
+         "score": 0.68
+        }
+       },
+       "score": 0.64,
+       "untouched_share": 0.875,
+       "warnings": []
+      }
+     ],
+     "rubric_means": {
+      "R5": 0.825,
+      "RA": 0.5825
+     },
+     "scene": "prose step scene",
+     "score": 0.64,
+     "score_samples": [
+      0.5762,
+      0.7037
+     ],
+     "score_std": 0.0637,
+     "tighten_n": 3,
+     "tighten_ras": [
+      0.6,
+      0.5,
+      0.55
+     ],
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     }
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 12,
+      "purpose": "extraction_map",
+      "tokens": 95962,
+      "usd": 0.0
+     },
+     {
+      "calls": 24,
+      "purpose": "beat_prose",
+      "tokens": 53727,
+      "usd": 0.0
+     },
+     {
+      "calls": 60,
+      "purpose": "dialogue",
+      "tokens": 38547,
+      "usd": 0.0
+     },
+     {
+      "calls": 60,
+      "purpose": "action",
+      "tokens": 36661,
+      "usd": 0.0
+     },
+     {
+      "calls": 12,
+      "purpose": "extraction_reduce",
+      "tokens": 26310,
+      "usd": 0.0
+     },
+     {
+      "calls": 8,
+      "purpose": "scene_revise",
+      "tokens": 23567,
+      "usd": 0.0
+     },
+     {
+      "calls": 6,
+      "purpose": "outline:beats",
+      "tokens": 12999,
+      "usd": 0.0
+     },
+     {
+      "calls": 4,
+      "purpose": "continuity",
+      "tokens": 12666,
+      "usd": 0.0
+     },
+     {
+      "calls": 8,
+      "purpose": "plan_beats",
+      "tokens": 8417,
+      "usd": 0.0
+     },
+     {
+      "calls": 6,
+      "purpose": "extraction_synopsis",
+      "tokens": 5272,
+      "usd": 0.0
+     },
+     {
+      "calls": 2,
+      "purpose": "outline:chapters",
+      "tokens": 3561,
+      "usd": 0.0
+     },
+     {
+      "calls": 2,
+      "purpose": "outline:skeleton",
+      "tokens": 1953,
+      "usd": 0.0
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.41593,
+    "models": {
+     "gemini-3.5-flash-lite": {
+      "left": 287,
+      "per_day": 500
+     },
+     "gemini-3.6-flash": {
+      "left": 20,
+      "per_day": 20
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": 0.7,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 19680358,
+    "tokens_used_24h": 319642,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "48747793906",
+ "schema": 1,
+ "sha": "546053a47c0a85870eb7a9b9e401ec86fc55bca0",
+ "tier": "release"
+}
