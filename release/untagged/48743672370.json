@@ -1,0 +1,1577 @@
+{
+ "attempt": 1,
+ "ceiling": {
+  "ceiling": 0.7
+ },
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-wuthering.json": {
+   "ablation": null,
+   "app_sha": "546053a47c0a85870eb7a9b9e401ec86fc55bca0",
+   "book": "wuthering",
+   "generator": {
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "source": "config"
+   },
+   "harness_sha": "546053a47c0a85870eb7a9b9e401ec86fc55bca0",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "requested": "anthropic,groq,openrouter",
+    "requested_mode": "claude",
+    "self": false
+   },
+   "judge_cost_usd": 0.493688,
+   "mode": "boot",
+   "model": "gemini-3.5-flash-lite",
+   "relogin": 0,
+   "repeat": 2,
+   "run": null,
+   "steps": {
+    "attribution": {
+     "accuracy": 0.75,
+     "chance": 0.5,
+     "correct": 15,
+     "detail": [
+      {
+       "correct": true,
+       "gap": 0.0058,
+       "intended": "Pembury",
+       "margin": 0.0,
+       "normalised_predicted": "Martha Bryce",
+       "predicted": "Pembury",
+       "probe": "Someone asks how you slept last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Pembury",
+         0.3177
+        ],
+        [
+         "Martha Bryce",
+         0.3119
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.1043,
+       "intended": "Pembury",
+       "margin": 0.0,
+       "normalised_predicted": "Pembury",
+       "predicted": "Pembury",
+       "probe": "You are asked to describe the room you are in. Say a few sentences.",
+       "ranking": [
+        [
+         "Pembury",
+         0.3193
+        ],
+        [
+         "Martha Bryce",
+         0.215
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0856,
+       "intended": "Pembury",
+       "margin": 0.0,
+       "normalised_predicted": "Pembury",
+       "predicted": "Pembury",
+       "probe": "Someone asks what you had for your last meal. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Pembury",
+         0.4459
+        ],
+        [
+         "Martha Bryce",
+         0.3603
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0634,
+       "intended": "Pembury",
+       "margin": 0.0,
+       "normalised_predicted": "Pembury",
+       "predicted": "Pembury",
+       "probe": "Someone asks what the weather is like today. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Pembury",
+         0.2958
+        ],
+        [
+         "Martha Bryce",
+         0.2324
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0966,
+       "intended": "Pembury",
+       "margin": 0.0,
+       "normalised_predicted": "Pembury",
+       "predicted": "Pembury",
+       "probe": "Someone asks how you usually spend a quiet morning. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Pembury",
+         0.2035
+        ],
+        [
+         "Martha Bryce",
+         0.1069
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0547,
+       "intended": "Pembury",
+       "margin": 0.0547,
+       "normalised_predicted": "Martha Bryce",
+       "predicted": "Martha Bryce",
+       "probe": "Someone asks how you slept last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Martha Bryce",
+         0.4286
+        ],
+        [
+         "Pembury",
+         0.3739
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0734,
+       "intended": "Pembury",
+       "margin": 0.0,
+       "normalised_predicted": "Pembury",
+       "predicted": "Pembury",
+       "probe": "You are asked to describe the room you are in. Say a few sentences.",
+       "ranking": [
+        [
+         "Pembury",
+         0.3218
+        ],
+        [
+         "Martha Bryce",
+         0.2484
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0426,
+       "intended": "Pembury",
+       "margin": 0.0,
+       "normalised_predicted": "Martha Bryce",
+       "predicted": "Pembury",
+       "probe": "Someone asks what you had for your last meal. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Pembury",
+         0.5596
+        ],
+        [
+         "Martha Bryce",
+         0.517
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.1122,
+       "intended": "Pembury",
+       "margin": 0.0,
+       "normalised_predicted": "Pembury",
+       "predicted": "Pembury",
+       "probe": "Someone asks what the weather is like today. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Pembury",
+         0.2988
+        ],
+        [
+         "Martha Bryce",
+         0.1866
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.1247,
+       "intended": "Pembury",
+       "margin": 0.0,
+       "normalised_predicted": "Pembury",
+       "predicted": "Pembury",
+       "probe": "Someone asks how you usually spend a quiet morning. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Pembury",
+         0.4283
+        ],
+        [
+         "Martha Bryce",
+         0.3035
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0015,
+       "intended": "Martha Bryce",
+       "margin": 0.0015,
+       "normalised_predicted": "Martha Bryce",
+       "predicted": "Pembury",
+       "probe": "Someone asks how you slept last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Pembury",
+         0.3497
+        ],
+        [
+         "Martha Bryce",
+         0.3482
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0568,
+       "intended": "Martha Bryce",
+       "margin": 0.0568,
+       "normalised_predicted": "Pembury",
+       "predicted": "Pembury",
+       "probe": "You are asked to describe the room you are in. Say a few sentences.",
+       "ranking": [
+        [
+         "Pembury",
+         0.3129
+        ],
+        [
+         "Martha Bryce",
+         0.2561
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0451,
+       "intended": "Martha Bryce",
+       "margin": 0.0,
+       "normalised_predicted": "Martha Bryce",
+       "predicted": "Martha Bryce",
+       "probe": "Someone asks what you had for your last meal. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Martha Bryce",
+         0.4369
+        ],
+        [
+         "Pembury",
+         0.3918
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0937,
+       "intended": "Martha Bryce",
+       "margin": 0.0937,
+       "normalised_predicted": "Pembury",
+       "predicted": "Pembury",
+       "probe": "Someone asks what the weather is like today. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Pembury",
+         0.3637
+        ],
+        [
+         "Martha Bryce",
+         0.27
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0675,
+       "intended": "Martha Bryce",
+       "margin": 0.0,
+       "normalised_predicted": "Martha Bryce",
+       "predicted": "Martha Bryce",
+       "probe": "Someone asks how you usually spend a quiet morning. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Martha Bryce",
+         0.2691
+        ],
+        [
+         "Pembury",
+         0.2016
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0056,
+       "intended": "Martha Bryce",
+       "margin": 0.0,
+       "normalised_predicted": "Martha Bryce",
+       "predicted": "Martha Bryce",
+       "probe": "Someone asks how you slept last night. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Martha Bryce",
+         0.3417
+        ],
+        [
+         "Pembury",
+         0.3361
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0018,
+       "intended": "Martha Bryce",
+       "margin": 0.0,
+       "normalised_predicted": "Martha Bryce",
+       "predicted": "Martha Bryce",
+       "probe": "You are asked to describe the room you are in. Say a few sentences.",
+       "ranking": [
+        [
+         "Martha Bryce",
+         0.2649
+        ],
+        [
+         "Pembury",
+         0.2631
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0409,
+       "intended": "Martha Bryce",
+       "margin": 0.0,
+       "normalised_predicted": "Martha Bryce",
+       "predicted": "Martha Bryce",
+       "probe": "Someone asks what you had for your last meal. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Martha Bryce",
+         0.3365
+        ],
+        [
+         "Pembury",
+         0.2956
+        ]
+       ]
+      },
+      {
+       "correct": false,
+       "gap": 0.0974,
+       "intended": "Martha Bryce",
+       "margin": 0.0974,
+       "normalised_predicted": "Pembury",
+       "predicted": "Pembury",
+       "probe": "Someone asks what the weather is like today. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Pembury",
+         0.399
+        ],
+        [
+         "Martha Bryce",
+         0.3016
+        ]
+       ]
+      },
+      {
+       "correct": true,
+       "gap": 0.0214,
+       "intended": "Martha Bryce",
+       "margin": 0.0,
+       "normalised_predicted": "Martha Bryce",
+       "predicted": "Martha Bryce",
+       "probe": "Someone asks how you usually spend a quiet morning. Say a few sentences to them.",
+       "ranking": [
+        [
+         "Martha Bryce",
+         0.5055
+        ],
+        [
+         "Pembury",
+         0.4841
+        ]
+       ]
+      }
+     ],
+     "empty": 0,
+     "generated": 20,
+     "mean_gap": 0.0597,
+     "n": 20,
+     "normalised": {
+      "accuracy": 0.7,
+      "baseline": {
+       "Martha Bryce": 0.2911,
+       "Pembury": 0.3397
+      },
+      "chance": 0.5,
+      "correct": 14,
+      "mean_gap": 0.0548,
+      "method": "sim - mean sim to the other characters' generated lines",
+      "n": 20
+     },
+     "per_character": {
+      "Martha Bryce": {
+       "accuracy": 0.6,
+       "correct": 6,
+       "k": 10,
+       "wilson95": [
+        0.31,
+        0.83
+       ]
+      },
+      "Pembury": {
+       "accuracy": 0.9,
+       "correct": 9,
+       "k": 10,
+       "wilson95": [
+        0.6,
+        0.98
+       ]
+      }
+     },
+     "probe_set": "default_neutral",
+     "reference": "train",
+     "repeats": 2,
+     "score": 0.7,
+     "score_samples": [
+      0.65,
+      0.75
+     ],
+     "score_std": 0.05,
+     "status": "reported",
+     "w9_9_p0": false
+    },
+    "continuity": {
+     "control_flagged_share": 0.0,
+     "control_fp_per_1k_words": 0.0,
+     "detected": [],
+     "detection_recall": 0.0,
+     "missed": [
+      "date-era-flip",
+      "name-misspell"
+     ],
+     "n_control_findings": 0,
+     "n_control_texts": 1,
+     "n_control_words": 2047,
+     "n_findings": 0,
+     "n_injected": 2,
+     "n_injections_planned": 2,
+     "n_injections_unapplied": 0,
+     "per_pass": [
+      {
+       "control_findings": [],
+       "detected": [],
+       "findings": [],
+       "missed": [
+        "date-era-flip",
+        "name-misspell"
+       ]
+      },
+      {
+       "control_findings": [],
+       "detected": [],
+       "findings": [],
+       "missed": [
+        "date-era-flip",
+        "name-misspell"
+       ]
+      }
+     ],
+     "precision": null,
+     "quote_verbatim": null,
+     "recall_denominator": "applied injections (n_injected)",
+     "repeats": 2,
+     "score": 0.0,
+     "score_samples": [
+      0.0,
+      0.0
+     ],
+     "score_std": 0.0,
+     "source": "corpus",
+     "unapplied_injections": []
+    },
+    "ensemble": {
+     "reason": "the tier ran ensemble as prose (set LLM_TIER=paid)",
+     "skipped": true
+    },
+    "extraction": {
+     "canonical_names_ok": null,
+     "commit_faithful": true,
+     "f1": 0.72,
+     "f1_selected": 0.7619,
+     "missed": [
+      "Ottilie Penhale"
+     ],
+     "precision": 0.6,
+     "precision_selected": 0.7273,
+     "predicted": [
+      "Rosalind Ashdown",
+      "Wendell Ashdown",
+      "Ezekiel",
+      "Martha Bryce",
+      "young Varrick",
+      "Tilly",
+      "Brandon",
+      "Mrs. Varrick",
+      "Keziah",
+      "Aunt Lavinia",
+      "Josiah Brackenbury",
+      "Mr. Aubrey",
+      "Mr. Pembury",
+      "Aubrey Penhale",
+      "Lorimer"
+     ],
+     "principal_fields": "3/3",
+     "principal_fields_missing": {},
+     "principal_fields_rate": 1.0,
+     "principal_mentions": {
+      "Martha Bryce": 50,
+      "Rosalind Ashdown": 204,
+      "Varrick": 204
+     },
+     "principal_mentions_min": 50,
+     "recall": 0.9,
+     "recall_selected": 0.8,
+     "repeats": 2,
+     "score": 0.6267,
+     "score_samples": [
+      0.5333,
+      0.72
+     ],
+     "score_std": 0.0933,
+     "secondary_found": [],
+     "selected": [
+      "Rosalind Ashdown",
+      "Wendell Ashdown",
+      "Ezekiel",
+      "Martha Bryce",
+      "young Varrick",
+      "Tilly",
+      "Brandon",
+      "Mrs. Varrick",
+      "Keziah",
+      "Aunt Lavinia",
+      "Mr. Pembury"
+     ],
+     "spurious": [
+      "Tilly",
+      "Keziah",
+      "Aunt Lavinia",
+      "Josiah Brackenbury",
+      "Lorimer"
+     ],
+     "true_positives": [
+      "Varrick",
+      "Rosalind Ashdown",
+      "Martha Bryce",
+      "Pembury",
+      "Aubrey Penhale",
+      "Wendell Ashdown",
+      "Penhale Varrick",
+      "Brandon",
+      "Ezekiel"
+     ],
+     "windows": 4
+    },
+    "ingestion": {
+     "avg_chunks": 24.5,
+     "detail": [
+      {
+       "chunks": 18,
+       "name": "Aubrey Penhale"
+      },
+      {
+       "chunks": 0,
+       "name": "Aunt Lavinia"
+      },
+      {
+       "chunks": 9,
+       "name": "Brandon"
+      },
+      {
+       "chunks": 20,
+       "name": "Ezekiel"
+      },
+      {
+       "chunks": 4,
+       "name": "Grimalkin"
+      },
+      {
+       "chunks": 4,
+       "name": "Josiah Brackenbury"
+      },
+      {
+       "chunks": 1,
+       "name": "Juno"
+      },
+      {
+       "chunks": 3,
+       "name": "Keziah"
+      },
+      {
+       "chunks": 2,
+       "name": "Lorimer"
+      },
+      {
+       "chunks": 2,
+       "name": "Lot"
+      },
+      {
+       "chunks": 214,
+       "name": "Martha Bryce"
+      },
+      {
+       "chunks": 11,
+       "name": "Mr. Aubrey"
+      },
+      {
+       "chunks": 42,
+       "name": "Mr. Varrick"
+      },
+      {
+       "chunks": 1,
+       "name": "Noah"
+      },
+      {
+       "chunks": 38,
+       "name": "Ottilie Penhale"
+      },
+      {
+       "chunks": 25,
+       "name": "Penhale Varrick"
+      },
+      {
+       "chunks": 23,
+       "name": "Rosalind Penhale"
+      },
+      {
+       "chunks": 24,
+       "name": "Wendell Ashdown"
+      }
+     ],
+     "grounded": 13,
+     "n_characters": 18,
+     "repeats": 2,
+     "score": 0.7183,
+     "score_samples": [
+      0.7143,
+      0.7222
+     ],
+     "score_std": 0.0039
+    },
+    "outline": {
+     "app_warnings": [],
+     "chapters_target": 6,
+     "deterministic_failures": {},
+     "judge": 0.63,
+     "judge_explanation": "R1: All named principals appear and behave per the synopsis, but Aubrey Penhale and Ezekiel are absent from the plan, Rosalind is only a mention (she is a canon protagonist), and the young Mrs. Varrick and Mattie's alias are only loosely handled. | R6: The outline faithfully restates the premise, each act turn is realised in its final chapters, and the chapter count (6) matches the request, but Chapter 1 is largely static (renting and arriving, with weak change), the conflict escalation is thin (Martha's protective role is only touched on in chapt | R3: The scene list tracks the plan chapter by chapter, but it is only an outline with no prose to confirm each beat actually lands; it also adds some unplanned material (e.g., Rosalind 'now Aubrey's wife' arrival, Ottilie 'sealing the climax' by turning toward the Heights, Martha's 'desperate attempt to",
+     "n_nodes": 6,
+     "outline_names_synopsis_secondaries": null,
+     "outline_secondaries_named": [],
+     "outline_source_conflicts": [],
+     "people_mismatches": [],
+     "plan_status": "ready",
+     "premise_edited": false,
+     "repeats": 2,
+     "rubrics": {
+      "R1": {
+       "explanation": "All named principals appear and behave per the synopsis, but Aubrey Penhale and Ezekiel are absent from the plan, Rosalind is only a mention (she is a canon protagonist), and the young Mrs. Varrick and Mattie's alias are only loosely handled.",
+       "score": 0.6
+      },
+      "R3": {
+       "explanation": "The scene list tracks the plan chapter by chapter, but it is only an outline with no prose to confirm each beat actually lands; it also adds some unplanned material (e.g., Rosalind 'now Aubrey's wife' arrival, Ottilie 'sealing the climax' by turning toward the Heights, Martha's 'desperate attempt to",
+       "score": 0.55
+      },
+      "R6": {
+       "explanation": "The outline faithfully restates the premise, each act turn is realised in its final chapters, and the chapter count (6) matches the request, but Chapter 1 is largely static (renting and arriving, with weak change), the conflict escalation is thin (Martha's protective role is only touched on in chapt",
+       "score": 0.74
+      }
+     },
+     "score": 0.3563,
+     "score_samples": [
+      0.3255,
+      0.387
+     ],
+     "score_std": 0.0307,
+     "source": null,
+     "structural_ok": true,
+     "title_reuse": [],
+     "unknown_canon": [],
+     "unknown_rate_canon": 0.0,
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     }
+    },
+    "prose": {
+     "beat_seam_max_overlap": 0,
+     "book": {
+      "narrator_sampled": "Pembury",
+      "narrator_samples": 3,
+      "rc": 0.51,
+      "rc_explanation": "The two scenes join with a clear time and place shift, and the narrator, tense and register stay consistent, but the chapter has repeated content and phrasing (heavy sleet, slate-coloured sky, grey desolation, 'unyielding posture', 'affront') and padding. The 'morning's wandering through the park' c",
+      "rc_scored_passes": 2,
+      "rc_trimmed_passes": 0,
+      "rn_eligible_total": 4,
+      "rn_mean": 0.5375,
+      "rn_scored_total": 4,
+      "unscored": {
+       "claimed_empty": 0,
+       "items": 0,
+       "rubrics": 0,
+       "unavailable": 0,
+       "unparseable": 0
+      }
+     },
+     "cast_from_beat": 1.0,
+     "cast_named": 1.0,
+     "chapter": "The Tenant of Fallowmere",
+     "deferred": 0,
+     "estimate_over_actual": 1.1617,
+     "judge_explanation": "scene 1 R1: Pembury is the only character in the scene, as planned, and he is rendered correctly as the fastidious solitude-seeking tenant, with Varrick named and read correctly as the reclusive landlord; the only blemishes are a minor invented attorney's clerk who departs at once, and Varrick appearing only as | scene 1 R3: All three planned beats occur in order (lease formalities, hall and landscape inspection, coat and hat before setting out), with only minor additions (a departing clerk, a mantel clock, sleet) and a slight pre-emption in that he steps out the door and turns toward the heights, which goes a little pa | scene 1 R4: The first-person past-tense POV is consistent and the Bront\u00eb-esque tone fits the isolated mood, but the prose is padded with generic, repetitive phrasing (desolation, grey, draught, silent), has a small slip ('a echoing'), some summary-like reflection, and mild stitching between the three beats. | scene 1 R5: The scene is consistent with the canon, brief and planned beats (names, setting, Varrick as reclusive landlord on the heights), with only trivial oddities like 'mountain passes' and a ticking timepiece in a bare house. | scene 1 R2: not applicable: under two cast speakers with voice samples have attributed lines | scene 2 R1: All three beat-cast principals (Pembury, Varrick, Wendell) appear as planned and no invented protagonist intrudes, but Wendell is never named or identified, only as an 'unkempt' heavy man, and Varrick is also unnamed on the page, so the exact names are not on the page, and Varrick's 'jealousy' is sl | scene 2 R3: All four planned beats occur in order (ascent, knocking amid chill, hostile heavy-set man blocking the door, entry to a hostile dark-browed landlord), with only minor additions (muttered oath, peat-smoke detail, the 'jealousy' in Varrick's eyes) and no anticipation of later beats. | scene 2 R4: POV (first-person Pembury) and past tense are consistent and the Bront\u00eb-esque tone fits, but the prose has several slips: 'deceived the eye with their deceptive level' repetition, a truncated sentence ending 'above the barren.', 'a echoing', repeated phrasing across paragraphs, wordy generic filler  | scene 2 R5: The scene keeps to the prior text's coat, hat, gloves, first-day timeline and the beat cast (Wendell at the door, Varrick in the hall), with no major contradictions, but it adds unestablished details that may conflict: \"our brief previous meetings\" (plural), \"my morning's wandering through the park, | scene 2 R2: not applicable: under two cast speakers with voice samples have attributed lines",
+     "n_scenes": 2,
+     "path": "planned",
+     "planned_beats": [
+      {
+       "cast_ids": [
+        "d5a2abab-bb21-4353-80e4-06e37d358032"
+       ],
+       "character_ids": [
+        "d5a2abab-bb21-4353-80e4-06e37d358032"
+       ],
+       "characters": [
+        "Pembury"
+       ],
+       "node_id": "05e7308f-29ab-4dbf-8006-276b12cb779e",
+       "secondary_names": [],
+       "setting": "Fallowmere Grange",
+       "summary": "Pembury secures the lease for Fallowmere Grange, establishing his temporary presence in the bleak moorland region.",
+       "title": "Arrival at Fallowmere",
+       "tone": "isolated"
+      },
+      {
+       "cast_ids": [
+        "d5a2abab-bb21-4353-80e4-06e37d358032",
+        "03640dfa-f7b5-437b-89af-92b517960a18",
+        "8ce28748-3b96-4524-ad7c-927f6915b7c3"
+       ],
+       "character_ids": [
+        "d5a2abab-bb21-4353-80e4-06e37d358032",
+        "03640dfa-f7b5-437b-89af-92b517960a18",
+        "8ce28748-3b96-4524-ad7c-927f6915b7c3"
+       ],
+       "characters": [
+        "Pembury",
+        "Varrick",
+        "Wendell Ashdown"
+       ],
+       "node_id": "31bc59cd-6ec6-4b0c-90c2-d7c3c3d953cd",
+       "secondary_names": [],
+       "setting": "Blackmoss Heights",
+       "summary": "Pembury travels up to the moorland farmhouse to pay his respects, transitioning from a detached gentleman into an unwelcome intruder as he steps inside.",
+       "title": "The Ascent to Blackmoss Heights",
+       "tone": "unwelcoming"
+      }
+     ],
+     "prose_chapter": 1,
+     "queued": 2,
+     "r1_capped_scenes": 1,
+     "r2_applicable": 0.0,
+     "r2_lines": 0,
+     "reason": null,
+     "repeats": 2,
+     "rubric_means": {
+      "R1": 0.44,
+      "R2": null,
+      "R3": 0.865,
+      "R4": 0.56,
+      "R5": 0.78
+     },
+     "scene_seam_max_overlap": 0,
+     "scene_status": [
+      "completed",
+      "completed"
+     ],
+     "scenes": [
+      {
+       "beat_seam_max_overlap": 0,
+       "beat_seams_dirty": 0,
+       "borrowed_phrase": [],
+       "cast": [],
+       "cast_from_beat": true,
+       "cast_recall": null,
+       "deterministic_failures": {},
+       "deterministic_warnings": [],
+       "n_beats": 3,
+       "name_warnings": [],
+       "planned_beat": {
+        "cast_ids": [
+         "d5a2abab-bb21-4353-80e4-06e37d358032"
+        ],
+        "character_ids": [
+         "d5a2abab-bb21-4353-80e4-06e37d358032"
+        ],
+        "characters": [
+         "Pembury"
+        ],
+        "node_id": "05e7308f-29ab-4dbf-8006-276b12cb779e",
+        "secondary_names": [],
+        "setting": "Fallowmere Grange",
+        "summary": "Pembury secures the lease for Fallowmere Grange, establishing his temporary presence in the bleak moorland region.",
+        "title": "Arrival at Fallowmere",
+        "tone": "isolated"
+       },
+       "r2_source": "tags",
+       "rubrics": {
+        "R1": {
+         "explanation": "Pembury is the only character in the scene, as planned, and he is rendered correctly as the fastidious solitude-seeking tenant, with Varrick named and read correctly as the reclusive landlord; the only blemishes are a minor invented attorney's clerk who departs at once, and Varrick appearing only as",
+         "score": 0.88
+        },
+        "R2": {
+         "explanation": "not applicable: under two cast speakers with voice samples have attributed lines",
+         "not_applicable": true,
+         "score": null
+        },
+        "R3": {
+         "explanation": "All three planned beats occur in order (lease formalities, hall and landscape inspection, coat and hat before setting out), with only minor additions (a departing clerk, a mantel clock, sleet) and a slight pre-emption in that he steps out the door and turns toward the heights, which goes a little pa",
+         "score": 0.85
+        },
+        "R4": {
+         "explanation": "The first-person past-tense POV is consistent and the Bront\u00eb-esque tone fits the isolated mood, but the prose is padded with generic, repetitive phrasing (desolation, grey, draught, silent), has a small slip ('a echoing'), some summary-like reflection, and mild stitching between the three beats.",
+         "score": 0.62
+        },
+        "R5": {
+         "explanation": "The scene is consistent with the canon, brief and planned beats (names, setting, Varrick as reclusive landlord on the heights), with only trivial oddities like 'mountain passes' and a ticking timepiece in a bare house.",
+         "score": 0.88
+        },
+        "RN": {
+         "explanation": "The narration keeps first-person past tense and a period register, and it borrows phrases from the source ('completely removed from the stir of society', 'misanthropy'), but it is flatter and more descriptive-ornamental than Lockwood's brisk, wry, exclamatory voice with its dashes, colons and comic ",
+         "score": 0.55
+        }
+       },
+       "scene_id": "dc263970-35b0-42dd-8575-7a3ce2aed2a9",
+       "scene_seam_overlap": 0,
+       "score": 0.6893,
+       "spoken_lines": [],
+       "unknown_canon": [],
+       "unknown_rate_canon": 0.0,
+       "words": 739
+      },
+      {
+       "beat_seam_max_overlap": 0,
+       "beat_seams_dirty": 0,
+       "borrowed_phrase": [],
+       "cast": [
+        "Varrick"
+       ],
+       "cast_from_beat": true,
+       "cast_recall": 0.0,
+       "deterministic_failures": {
+        "R1": "none of the scene's cast is on the page"
+       },
+       "deterministic_warnings": [],
+       "n_beats": 4,
+       "name_warnings": [],
+       "planned_beat": {
+        "cast_ids": [
+         "d5a2abab-bb21-4353-80e4-06e37d358032",
+         "03640dfa-f7b5-437b-89af-92b517960a18",
+         "8ce28748-3b96-4524-ad7c-927f6915b7c3"
+        ],
+        "character_ids": [
+         "d5a2abab-bb21-4353-80e4-06e37d358032",
+         "03640dfa-f7b5-437b-89af-92b517960a18",
+         "8ce28748-3b96-4524-ad7c-927f6915b7c3"
+        ],
+        "characters": [
+         "Pembury",
+         "Varrick",
+         "Wendell Ashdown"
+        ],
+        "node_id": "31bc59cd-6ec6-4b0c-90c2-d7c3c3d953cd",
+        "secondary_names": [],
+        "setting": "Blackmoss Heights",
+        "summary": "Pembury travels up to the moorland farmhouse to pay his respects, transitioning from a detached gentleman into an unwelcome intruder as he steps inside.",
+        "title": "The Ascent to Blackmoss Heights",
+        "tone": "unwelcoming"
+       },
+       "r2_source": "tags",
+       "rubrics": {
+        "R1": {
+         "capped": "none of the scene's cast is on the page",
+         "explanation": "All three beat-cast principals (Pembury, Varrick, Wendell) appear as planned and no invented protagonist intrudes, but Wendell is never named or identified, only as an 'unkempt' heavy man, and Varrick is also unnamed on the page, so the exact names are not on the page, and Varrick's 'jealousy' is sl",
+         "score": 0.0
+        },
+        "R2": {
+         "explanation": "not applicable: under two cast speakers with voice samples have attributed lines",
+         "not_applicable": true,
+         "score": null
+        },
+        "R3": {
+         "explanation": "All four planned beats occur in order (ascent, knocking amid chill, hostile heavy-set man blocking the door, entry to a hostile dark-browed landlord), with only minor additions (muttered oath, peat-smoke detail, the 'jealousy' in Varrick's eyes) and no anticipation of later beats.",
+         "score": 0.88
+        },
+        "R4": {
+         "explanation": "POV (first-person Pembury) and past tense are consistent and the Bront\u00eb-esque tone fits, but the prose has several slips: 'deceived the eye with their deceptive level' repetition, a truncated sentence ending 'above the barren.', 'a echoing', repeated phrasing across paragraphs, wordy generic filler ",
+         "score": 0.5
+        },
+        "R5": {
+         "explanation": "The scene keeps to the prior text's coat, hat, gloves, first-day timeline and the beat cast (Wendell at the door, Varrick in the hall), with no major contradictions, but it adds unestablished details that may conflict: \"our brief previous meetings\" (plural), \"my morning's wandering through the park,",
+         "score": 0.68
+        },
+        "RN": {
+         "explanation": "The narration keeps first-person past tense and a period-appropriate register, with some phrases lifted from the source (the 'billowy, white ocean' passage), but it is more ornate, repetitive and portentous than the samples. It lacks the narrator's wry, sardonic, misanthropic humour and brisk rhythm",
+         "score": 0.55
+        }
+       },
+       "scene_id": "e0371fe7-b88a-4027-9263-e0279e35a5be",
+       "scene_seam_overlap": 0,
+       "score": 0.0,
+       "spoken_lines": [],
+       "unknown_canon": [],
+       "unknown_rate_canon": 0.0,
+       "words": 741
+      }
+     ],
+     "score": 0.4227,
+     "score_samples": [
+      0.5006,
+      0.3447
+     ],
+     "score_std": 0.078,
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     },
+     "voice": {
+      "chunks": {
+       "Aubrey Penhale": 0,
+       "Brandon": 7,
+       "Ezekiel": 20,
+       "Martha Bryce": 94,
+       "Ottilie Penhale": 11,
+       "Pembury": 33,
+       "Penhale Varrick": 1,
+       "Rosalind Ashdown": 10,
+       "Varrick": 42,
+       "Wendell Ashdown": 5
+      },
+      "indexed": true,
+      "movement": {
+       "Aubrey Penhale": [],
+       "Brandon": [
+        "Brandon lavished on her a torrent of scornful abuse, and bade her get\nto her room immediately, or she shouldn\u2019t cry for nothing! I obliged\nher to obey; and I shall never forget what a scene she acted when we\nreached her chamber: it terrified me. I thought she was going mad, and\nI begged Ezekiel to run for the doctor. It proved the commencement of\ndelirium: Mr. Lorimer, as soon as he saw her, pronounced her\ndangerously ill; she had a fever. He bled her, and he told me to let\nher live on whey and water-gruel, and take care she did not throw\nherself downstairs or out of the window; and then he left: for he had\nenough to do in the parish, where two or three miles was the ordinary\ndistance between cottage and cottage.",
+        "pulling me back by the skin of my neck, like a dog.",
+        "She was about to insist, when the entrance of Ezekiel finished our\nconversation; and Rosalind removed her seat to a corner, and nursed\nWendell, while I made the supper. After it was cooked, my\nfellow-servant and I began to quarrel who should carry some to Mr.\nBrandon; and we didn\u2019t settle it till all was nearly cold. Then we came\nto the agreement that we would let him ask, if he wanted any; for we\nfeared particularly to go into his presence when he had been some time\nalone.",
+        "There was scarcely time to experience a thrill of horror before we saw\nthat the little wretch was safe. Varrick arrived underneath just at\nthe critical moment; by a natural impulse he arrested his descent, and\nsetting him on his feet, looked up to discover the author of the\naccident. A miser who has parted with a lucky lottery ticket for five\nshillings, and finds next day he has lost in the bargain five thousand\npounds, could not show a blanker countenance than he did on beholding\nthe figure of Mr. Ashdown above. It expressed, plainer than words\ncould do, the intensest anguish at having made himself the instrument\nof thwarting his own revenge. Had it been dark, I daresay he would have\ntried to remedy the mistake by smashing Wendell\u2019s skull on the steps;\nbut, we witnessed his salvation; and I was presently below with my\nprecious charge pressed to my heart. Brandon descended more leisurely,\nsobered and abashed.",
+        "Coming down somewhat later than usual, I saw, by the sunbeams piercing\nthe chinks of the shutters, Miss Rosalind still seated near the\nfireplace. The house-door was ajar, too; light entered from its\nunclosed windows; Brandon had come out, and stood on the kitchen\nhearth, haggard and drowsy."
+       ],
+       "Ezekiel": [
+        "Ezekiel objected at first; she was too much in earnest, however, to suffer contradiction; and at last he placed his hat on his head, and walked grumbling forth. Meantime, Rosalind paced up and down the floor, exclaiming\u2014",
+        "Our young lady returned to us saucier and more passionate, and\nhaughtier than ever. Varrick had never been heard of since the\nevening of the thunder-storm; and, one day, I had the misfortune, when\nshe had provoked me exceedingly, to lay the blame of his disappearance\non her: where indeed it belonged, as she well knew. From that period,\nfor several months, she ceased to hold any communication with me, save\nin the relation of a mere servant. Ezekiel fell under a ban also: he\n_would_ speak his mind, and lecture her all the same as if she were a\nlittle girl; and she esteemed herself a woman, and our mistress, and\nthought that her recent illness gave her a claim to be treated with\nconsideration. Then the doctor had said that she would not bear\ncrossing much; she ought to have her own way; and it was nothing less\nthan murder in her eyes for any one to presume to stand up and\ncontradict her. From Mr. Ashdown and his companions she kept aloof;\nand tutored by Lorimer, and serious threats of a fit that often\nattended her rages, her brother allowed her whatever she pleased to\ndemand, and generally avoided aggravating her fiery temper. He was\nrather _too_ indulgent in humouring her caprices; not from affection,\nbut from pride: he wished earnestly to see her bring honour to the\nfamily by an alliance with the Penhales, and as long as she let him\nalone she might trample on us like slaves, for aught he cared! Aubrey\nPenhale, as multitudes have been before and will be after him, was\ninfatuated: and believed himself the happiest man alive on the day he\nled her to Harlby Chapel, three years subsequent to his father\u2019s\ndeath.",
+        "About midnight, while we still sat up, the storm came rattling over the\nHeights in full fury. There was a violent wind, as well as thunder, and\neither one or the other split a tree off at the corner of the building:\na huge bough fell across the roof, and knocked down a portion of the\neast chimney-stack, sending a clatter of stones and soot into the\nkitchen-fire. We thought a bolt had fallen in the middle of us; and\nEzekiel swung on to his knees, beseeching the Lord to remember the\npatriarchs Noah and Lot, and, as in former times, spare the righteous,\nthough he smote the ungodly. I felt some sentiment that it must be a\njudgment on us also. The Jonah, in my mind, was Mr. Ashdown; and I\nshook the handle of his den that I might ascertain if he were yet\nliving. He replied audibly enough, in a fashion which made my companion\nvociferate, more clamorously than before, that a wide distinction might\nbe drawn between saints like himself and sinners like his master. But\nthe uproar passed away in twenty minutes, leaving us all unharmed;\nexcepting Rosie, who got thoroughly drenched for her obstinacy in\nrefusing to take shelter, and standing bonnetless and shawlless to\ncatch as much water as she could with her hair and clothes. She came in\nand lay down on the settle, all soaked as she was, turning her face to\nthe back, and putting her hands before it.",
+        "Though I cannot say I made a gentle nurse, and Ezekiel and the master\nwere no better, and though our patient was as wearisome and headstrong\nas a patient could be, she weathered it through. Old Mrs. Penhale paid\nus several visits, to be sure, and set things to rights, and scolded\nand ordered us all; and when Rosalind was convalescent, she insisted\non conveying her to Fallowmere Grange: for which deliverance we were\nvery grateful. But the poor dame had reason to repent of her kindness:\nshe and her husband both took the fever, and died within a few days of\neach other.",
+        "Two benches, shaped in sections of a circle, nearly enclosed the\nhearth; on one of these I stretched myself, and Grimalkin mounted the\nother. We were both of us nodding ere any one invaded our retreat, and\nthen it was Ezekiel, shuffling down a wooden ladder that vanished in the\nroof, through a trap: the ascent to his garret, I suppose. He cast a\nsinister look at the little flame which I had enticed to play between\nthe ribs, swept the cat from its elevation, and bestowing himself in\nthe vacancy, commenced the operation of stuffing a three-inch pipe with\ntobacco. My presence in his sanctum was evidently esteemed a piece of\nimpudence too shameful for remark: he silently applied the tube to his\nlips, folded his arms, and puffed away. I let him enjoy the luxury\nunannoyed; and after sucking out his last wreath, and heaving a\nprofound sigh, he got up, and departed as solemnly as he came.",
+        "towards whom I had been steering.",
+        "With that concluding word, the whole assembly, exalting their pilgrim\u2019s\nstaves, rushed round me in a body; and I, having no weapon to raise in\nself-defence, commenced grappling with Ezekiel, my nearest and most\nferocious assailant, for his. In the confluence of the multitude,\nseveral clubs crossed; blows, aimed at me, fell on other sconces.\nPresently the whole chapel resounded with rappings and counter\nrappings: every man\u2019s hand was against his neighbour; and Brackenbury,\nunwilling to remain idle, poured forth his zeal in a shower of loud\ntaps on the boards of the pulpit, which responded so smartly that, at\nlast, to my unspeakable relief, they woke me. And what was it that had\nsuggested the tremendous tumult? What had played Josiah\u2019s part in the\nrow? Merely the branch of a fir-tree that touched my lattice as the\nblast wailed by, and rattled its dry cones against the panes! I\nlistened doubtingly an instant; detected the disturber, then turned and\ndozed, and dreamt again: if possible, still more disagreeably than\nbefore.",
+        "Ezekiel was an elderly, nay, an old man, very old, perhaps, though hale and sinewy. he soliloquised in an undertone of peevish displeasure, while relieving me of my horse: looking, meantime, in my face so sourly that I charitably conjectured he must have need of divine aid to digest his dinner, and his pious ejaculation had no reference to my unexpected advent.",
+        "And he began quoting several texts, referring us to chapters and verses where we might find them.",
+        "I departed to renew my search; its result was disappointment, and\nEzekiel\u2019s quest ended in the same.",
+        "I shut it, and took up another and another, till I had examined all.\nRosalind\u2019s library was select, and its state of dilapidation proved it\nto have been well used, though not altogether for a legitimate purpose:\nscarcely one chapter had escaped a pen-and-ink commentary\u2014at least the\nappearance of one\u2014covering every morsel of blank that the printer had\nleft. Some were detached sentences; other parts took the form of a\nregular diary, scrawled in an unformed, childish hand. At the top of an\nextra page (quite a treasure, probably, when first lighted on) I was\ngreatly amused to behold an excellent caricature of my friend\nEzekiel,\u2014rudely, yet powerfully sketched. An immediate interest kindled\nwithin me for the unknown Rosalind, and I began forthwith to decipher\nher faded hieroglyphics.",
+        "She was about to insist, when the entrance of Ezekiel finished our\nconversation; and Rosalind removed her seat to a corner, and nursed\nWendell, while I made the supper. After it was cooked, my\nfellow-servant and I began to quarrel who should carry some to Mr.\nBrandon; and we didn\u2019t settle it till all was nearly cold. Then we came\nto the agreement that we would let him ask, if he wanted any; for we\nfeared particularly to go into his presence when he had been some time\nalone.",
+        "Ezekiel mumbled indistinctly in the depths of the cellar, but gave no\nintimation of ascending; so his master dived down to him, leaving me\n_vis-\u00e0-vis_ the ruffianly bitch and a pair of grim shaggy sheep-dogs,\nwho shared with her a jealous guardianship over all my movements. Not\nanxious to come in contact with their fangs, I sat still; but,\nimagining they would scarcely understand tacit insults, I unfortunately\nindulged in winking and making faces at the trio, and some turn of my\nphysiognomy so irritated madam, that she suddenly broke into a fury and\nleapt on my knees. I flung her back, and hastened to interpose the\ntable between us. This proceeding aroused the whole hive: half-a-dozen\nfour-footed fiends, of various sizes and ages, issued from hidden dens\nto the common centre. I felt my heels and coat-laps peculiar subjects\nof assault; and parrying off the larger combatants as effectually as I\ncould with the poker, I was constrained to demand, aloud, assistance\nfrom some of the household in re-establishing peace.",
+        "Varrick bade me be quiet; and, preceding us up the path, hastened to\nopen the door. My young lady gave him several looks, as if she could\nnot exactly make up her mind what to think of him; but now he smiled\nwhen he met her eye, and softened his voice in addressing her; and I\nwas foolish enough to imagine the memory of her mother might disarm him\nfrom desiring her injury. Penhale stood on the hearth. He had been out\nwalking in the fields, for his cap was on, and he was calling to Ezekiel\nto bring him dry shoes. He had grown tall of his age, still wanting\nsome months of sixteen. His features were pretty yet, and his eye and\ncomplexion brighter than I remembered them, though with merely\ntemporary lustre borrowed from the salubrious air and genial sun.",
+        "The little witch put a mock malignity into her beautiful eyes, and\nEzekiel, trembling with sincere horror, hurried out, praying, and\nejaculating \u201cwicked\u201d as he went. I thought her conduct must be prompted\nby a species of dreary fun; and, now that we were alone, I endeavoured\nto interest her in my distress.",
+        "I, having vainly begged the wilful girl to rise and remove her wet\nthings, left him preaching and her shivering, and betook myself to bed\nwith little Wendell, who slept as fast as if everyone had been sleeping\nround him. I heard Ezekiel read on a while afterwards; then I\ndistinguished his slow step on the ladder, and then I dropped asleep.",
+        "Brandon lavished on her a torrent of scornful abuse, and bade her get\nto her room immediately, or she shouldn\u2019t cry for nothing! I obliged\nher to obey; and I shall never forget what a scene she acted when we\nreached her chamber: it terrified me. I thought she was going mad, and\nI begged Ezekiel to run for the doctor. It proved the commencement of\ndelirium: Mr. Lorimer, as soon as he saw her, pronounced her\ndangerously ill; she had a fever. He bled her, and he told me to let\nher live on whey and water-gruel, and take care she did not throw\nherself downstairs or out of the window; and then he left: for he had\nenough to do in the parish, where two or three miles was the ordinary\ndistance between cottage and cottage."
+       ],
+       "Martha Bryce": [
+        "\u201cThere are many things to be considered before that question can be\nanswered properly,\u201d I said, sententiously. \u201cFirst and foremost, do you\nlove Mr. Aubrey?\u201d",
+        "\u201cIf Penhale died,\u201d I answered, \u201cand his life is quite uncertain,\nOttilie would be the heir.\u201d",
+        "I divined, from this account, that utter lack of sympathy had rendered\nyoung Varrick selfish and disagreeable, if he were not so\noriginally; and my interest in him, consequently, decayed: though still\nI was moved with a sense of grief at his lot, and a wish that he had\nbeen left with us. Mr. Aubrey encouraged me to gain information: he\nthought a great deal about him, I fancy, and would have run some risk\nto see him; and he told me once to ask the housekeeper whether he ever\ncame into the village? She said he had only been twice, on horseback,\naccompanying his father; and both times he pretended to be quite\nknocked up for three or four days afterwards. That housekeeper left, if\nI recollect rightly, two years after he came; and another, whom I did\nnot know, was her successor; she lives there still.",
+        "\u201cHave mercy on your own soul!\u201d I said, endeavouring to snatch the glass\nfrom his hand.",
+        "\u201cNo, indeed! no, indeed!\u201d replied I with decision. \u201cThen he would write\nto you, and there\u2019d never be an end of it. No, Miss Ottilie, the\nacquaintance must be dropped entirely: so papa expects, and I shall see\nthat it is done.\u201d",
+        "\u201cNo, I\u2019ll not promise,\u201d I repeated.",
+        "\u201c_Loving_!\u201d cried I, as scornfully as I could utter the word.\n\u201c_Loving_! Did anybody ever hear the like! I might just as well talk of\nloving the miller who comes once a year to buy our corn. Pretty loving,\nindeed! and both times together you have seen Penhale hardly four hours\nin your life! Now here is the babyish trash. I\u2019m going with it to the\nlibrary; and we\u2019ll see what your father says to such _loving_.\u201d",
+        "We stayed till afternoon: I could not tear Miss Tilly away sooner; but\nhappily my master had not quitted his apartment, and remained ignorant\nof our prolonged absence. As we walked home, I would fain have\nenlightened my charge on the characters of the people we had quitted:\nbut she got it into her head that I was prejudiced against them.",
+        "\u201cI\u2019m very far from jesting, Miss Rosalind,\u201d I replied. \u201cYou love Mr.\nAubrey because he is handsome, and young, and cheerful, and rich, and\nloves you. The last, however, goes for nothing: you would love him\nwithout that, probably; and with it you wouldn\u2019t, unless he possessed\nthe four former attractions.\u201d",
+        "I obeyed her summons, and accompanied her out.",
+        "She laughed, and held me down; for I made a motion to leave my chair.",
+        "\u201cYou shall not meddle with him!\u201d I continued. \u201cHe hates you\u2014they all\nhate you\u2014that\u2019s the truth! A happy family you have; and a pretty state\nyou\u2019re come to!\u201d",
+        "\u201cOh! don\u2019t, Miss Rosalind!\u201d I cried. \u201cWe\u2019re dismal enough without\nconjuring up ghosts and visions to perplex us. Come, come, be merry and\nlike yourself! Look at little Wendell! _he\u2019s_ dreaming nothing dreary.\nHow sweetly he smiles in his sleep!\u201d",
+        "Varrick bade me be quiet; and, preceding us up the path, hastened to\nopen the door. My young lady gave him several looks, as if she could\nnot exactly make up her mind what to think of him; but now he smiled\nwhen he met her eye, and softened his voice in addressing her; and I\nwas foolish enough to imagine the memory of her mother might disarm him\nfrom desiring her injury. Penhale stood on the hearth. He had been out\nwalking in the fields, for his cap was on, and he was calling to Ezekiel\nto bring him dry shoes. He had grown tall of his age, still wanting\nsome months of sixteen. His features were pretty yet, and his eye and\ncomplexion brighter than I remembered them, though with merely\ntemporary lustre borrowed from the salubrious air and genial sun.",
+        "\u201cNonsense!\u201d said I, \u201cdo you imagine he has thought as much of you as\nyou have of him? Hasn\u2019t he Wendell for a companion? Not one in a\nhundred would weep at losing a relation they had just seen twice, for\ntwo afternoons. Penhale will conjecture how it is, and trouble himself\nno further about you.\u201d",
+        "I was rocking Wendell on my knee, and humming a song that began,\u2014",
+        "\u201cYou\u2019ll get nobody to take that, Ottilie,\u201d I said, \u201cif you write it;\nand at present I shall put out your candle.\u201d",
+        "But there were so many hillocks and banks to climb and pass, that, at\nlength, I began to be weary, and told her we must halt, and retrace our\nsteps. I shouted to her, as she had outstripped me a long way; she\neither did not hear or did not regard, for she still sprang on, and I\nwas compelled to follow. Finally, she dived into a hollow; and before I\ncame in sight of her again, she was two miles nearer Blackmoss Heights\nthan her own home; and I beheld a couple of persons arrest her, one of\nwhom I felt convinced was Mr. Varrick himself.",
+        "\u201cThe harm of it is, that her father would hate me if he found I\nsuffered her to enter your house; and I am convinced you have a bad\ndesign in encouraging her to do so,\u201d I replied.",
+        "\u201cMiss Tilly,\u201d I interrupted, \u201cit will be three hours instead of one\nthat we are out, presently. We really must go back.\u201d",
+        "\u201cVery well\u2014and I will have some to exhibit to papa!\u201d I answered,\nshaking back the rest into the bundle, and turning anew to the door.",
+        "\u201cAnd I\u2019m resolved she shall never approach your house with me again,\u201d I\nreturned, as we reached the gate, where Miss Tilly waited our coming.",
+        "\u201cNo, she\u2019s not going to any such place,\u201d I cried, struggling to release\nmy arm, which he had seized: but she was almost at the door-stones\nalready, scampering round the brow at full speed. Her appointed\ncompanion did not pretend to escort her: he shied off by the road-side,\nand vanished.",
+        "\u201cYes, Miss,\u201d I replied.",
+        "Following her habit, my young lady descended early, and visited the\nkitchen: I watched her go to the door, on the arrival of a certain\nlittle boy; and, while the dairymaid filled his can, she tucked\nsomething into his jacket pocket, and plucked something out. I went\nround by the garden, and laid wait for the messenger; who fought\nvalorously to defend his trust, and we spilt the milk between us; but I\nsucceeded in abstracting the epistle; and, threatening serious\nconsequences if he did not look sharp home, I remained under the wall\nand perused Miss Tilly\u2019s affectionate composition. It was more simple\nand more eloquent than her cousin\u2019s: very pretty and very silly. I\nshook my head, and went meditating into the house. The day being wet,\nshe could not divert herself with rambling about the park; so, at the\nconclusion of her morning studies, she resorted to the solace of the\ndrawer. Her father sat reading at the table; and I, on purpose, had\nsought a bit of work in some unripped fringes of the window-curtain,\nkeeping my eye steadily fixed on her proceedings. Never did any bird\nflying back to a plundered nest, which it had left brimful of chirping\nyoung ones, express more complete despair, in its anguished cries and\nflutterings, than she by her single \u201cOh!\u201d and the change that\ntransfigured her late happy countenance. Mr. Penhale looked up.",
+        "She paused, and hid her face in the folds of my gown; but I jerked it\nforcibly away. I was out of patience with her folly!",
+        "I, having vainly begged the wilful girl to rise and remove her wet\nthings, left him preaching and her shivering, and betook myself to bed\nwith little Wendell, who slept as fast as if everyone had been sleeping\nround him. I heard Ezekiel read on a while afterwards; then I\ndistinguished his slow step on the ladder, and then I dropped asleep.",
+        "\u201cInjured!\u201d I cried angrily; \u201cif he is not killed, he\u2019ll be an idiot!\nOh! I wonder his mother does not rise from her grave to see how you use\nhim. You\u2019re worse than a heathen\u2014treating your own flesh and blood in\nthat manner!\u201d",
+        "It _was_ a very dark evening for summer: the clouds appeared inclined\nto thunder, and I said we had better all sit down; the approaching rain\nwould be certain to bring him home without further trouble. However,\nRosalind would not be persuaded into tranquillity. She kept wandering\nto and fro, from the gate to the door, in a state of agitation which\npermitted no repose; and at length took up a permanent situation on one\nside of the wall, near the road: where, heedless of my expostulations\nand the growling thunder, and the great drops that began to plash\naround her, she remained, calling at intervals, and then listening, and\nthen crying outright. She beat Wendell, or any child, at a good\npassionate fit of crying.",
+        "\u201cReally, Miss Rosalind, how can I know?\u201d I replied. \u201cTo be sure,\nconsidering the exhibition you performed in his presence this\nafternoon, I might say it would be wise to refuse him: since he asked\nyou after that, he must either be hopelessly stupid or a venturesome\nfool.\u201d",
+        "\u201cWell, Miss!\u201d I exclaimed, touching her shoulder; \u201cyou are not bent on\ngetting your death, are you? Do you know what o\u2019clock it is? Half-past\ntwelve. Come, come to bed! there\u2019s no use waiting any longer on that\nfoolish boy: he\u2019ll be gone to Harlby, and he\u2019ll stay there now. He\nguesses we shouldn\u2019t wait for him till this late hour: at least, he\nguesses that only Mr. Brandon would be up; and he\u2019d rather avoid having\nthe door opened by the master.\u201d",
+        "He did not contradict me; perhaps he had fallen into a doze. There\nfollowed another long pause, during which I perceived a drop or two\ntrickle from Rosalind\u2019s cheek to the flags. Is she sorry for her\nshameful conduct?\u2014I asked myself. That will be a novelty: but she may\ncome to the point as she will\u2014I sha\u2019n\u2019t help her! No, she felt small\ntrouble regarding any subject, save her own concerns.",
+        "The uncivil little thing stood on tiptoe, and whispered a sentence in\nVarrick\u2019s ear. He laughed; Wendell darkened: I perceived he was very\nsensitive to suspected slights, and had obviously a dim notion of his\ninferiority. But his master or guardian chased the frown by exclaiming\u2014",
+        "With a grave severity in my manner I bade her stand up.",
+        "I set the extinguisher on the flame, receiving as I did so a slap on my\nhand and a petulant \u201ccross thing!\u201d I then quitted her again, and she\ndrew the bolt in one of her worst, most peevish humours. The letter was\nfinished and forwarded to its destination by a milk-fetcher who came\nfrom the village; but that I didn\u2019t learn till some time afterwards.\nWeeks passed on, and Tilly recovered her temper; though she grew\nwondrous fond of stealing off to corners by herself; and often, if I\ncame near her suddenly while reading, she would start and bend over the\nbook, evidently desirous to hide it; and I detected edges of loose\npaper sticking out beyond the leaves. She also got a trick of coming\ndown early in the morning and lingering about the kitchen, as if she\nwere expecting the arrival of something; and she had a small drawer in\na cabinet in the library, which she would trifle over for hours, and\nwhose key she took special care to remove when she left it.",
+        "Much against my inclination, I was persuaded to leave Blackmoss Heights\nand accompany her here. Little Wendell was nearly five years old, and I\nhad just begun to teach him his letters. We made a sad parting; but\nRosalind\u2019s tears were more powerful than ours. When I refused to go,\nand when she found her entreaties did not move me, she went lamenting\nto her husband and brother. The former offered me munificent wages; the\nlatter ordered me to pack up: he wanted no women in the house, he said,\nnow that there was no mistress; and as to Wendell, the curate should\ntake him in hand, by-and-by. And so I had but one choice left: to do as\nI was ordered. I told the master he got rid of all decent people only\nto run to ruin a little faster; I kissed Wendell, said good-by; and\nsince then he has been a stranger: and it\u2019s very queer to think it, but\nI\u2019ve no doubt he has completely forgotten all about Martha Bryce, and\nthat he was ever more than all the world to her and she to him!",
+        "He entered, vociferating oaths dreadful to hear; and caught me in the\nact of stowing his son away in the kitchen cupboard. Wendell was\nimpressed with a wholesome terror of encountering either his wild\nbeast\u2019s fondness or his madman\u2019s rage; for in one he ran a chance of\nbeing squeezed and kissed to death, and in the other of being flung\ninto the fire, or dashed against the wall; and the poor thing remained\nperfectly quiet wherever I chose to put him.",
+        "\u201cI see no reason that he should not know, as well as you,\u201d I returned;\n\u201cand if _you_ are his choice, he\u2019ll be the most unfortunate creature\nthat ever was born! As soon as you become Mrs. Penhale, he loses friend,\nand love, and all! Have you considered how you\u2019ll bear the separation,\nand how he\u2019ll bear to be quite deserted in the world? Because, Miss\nRosalind\u2014\u201d",
+        "I was superstitious about dreams then, and am still; and Rosalind had\nan unusual gloom in her aspect, that made me dread something from which\nI might shape a prophecy, and foresee a fearful catastrophe. She was\nvexed, but she did not proceed. Apparently taking up another subject,\nshe recommenced in a short time.",
+        "Coming down somewhat later than usual, I saw, by the sunbeams piercing\nthe chinks of the shutters, Miss Rosalind still seated near the\nfireplace. The house-door was ajar, too; light entered from its\nunclosed windows; Brandon had come out, and stood on the kitchen\nhearth, haggard and drowsy.",
+        "\u201cNor anything at all, then, my lady?\u201d I said. \u201cUnless you will, here I\ngo.\u201d",
+        "\u201cThat must be a good distance up,\u201d I answered; \u201cthey don\u2019t breed on the\nedge of the moor.\u201d",
+        "And so she ran on, till I relinquished the endeavour to convince her of\nher mistake. She did not mention the visit that night, because she did\nnot see Mr. Penhale. Next day it all came out, sadly to my chagrin; and\nstill I was not altogether sorry: I thought the burden of directing and\nwarning would be more efficiently borne by him than me. But he was too\ntimid in giving satisfactory reasons for his wish that she should shun\nconnection with the household of the Heights, and Ottilie liked good\nreasons for every restraint that harassed her petted will.",
+        "\u201cOh, she is naughty!\u201d I cried, perceiving the master to be tolerably\nsober. \u201cShe got steeped in the shower of yesterday evening, and there\nshe has sat the night through, and I couldn\u2019t prevail on her to stir.\u201d",
+        "There was scarcely time to experience a thrill of horror before we saw\nthat the little wretch was safe. Varrick arrived underneath just at\nthe critical moment; by a natural impulse he arrested his descent, and\nsetting him on his feet, looked up to discover the author of the\naccident. A miser who has parted with a lucky lottery ticket for five\nshillings, and finds next day he has lost in the bargain five thousand\npounds, could not show a blanker countenance than he did on beholding\nthe figure of Mr. Ashdown above. It expressed, plainer than words\ncould do, the intensest anguish at having made himself the instrument\nof thwarting his own revenge. Had it been dark, I daresay he would have\ntried to remedy the mistake by smashing Wendell\u2019s skull on the steps;\nbut, we witnessed his salvation; and I was presently below with my\nprecious charge pressed to my heart. Brandon descended more leisurely,\nsobered and abashed.",
+        "\u201cSo,\u201d I exclaimed, \u201cMiss Ottilie, you are tolerably far on, it seems:\nyou may well be ashamed of them! A fine bundle of trash you study in\nyour leisure hours, to be sure: why, it\u2019s good enough to be printed!\nAnd what do you suppose the master will think when I display it before\nhim? I hav\u2019n\u2019t shown it yet, but you needn\u2019t imagine I shall keep your\nridiculous secrets. For shame! and you must have led the way in writing\nsuch absurdities: he would not have thought of beginning, I\u2019m certain.\u201d",
+        "Though I cannot say I made a gentle nurse, and Ezekiel and the master\nwere no better, and though our patient was as wearisome and headstrong\nas a patient could be, she weathered it through. Old Mrs. Penhale paid\nus several visits, to be sure, and set things to rights, and scolded\nand ordered us all; and when Rosalind was convalescent, she insisted\non conveying her to Fallowmere Grange: for which deliverance we were\nvery grateful. But the poor dame had reason to repent of her kindness:\nshe and her husband both took the fever, and died within a few days of\neach other.",
+        "\u201cWith your husband\u2019s money, Miss Rosalind?\u201d I asked. \u201cYou\u2019ll find him\nnot so pliable as you calculate upon: and, though I\u2019m hardly a judge, I\nthink that\u2019s the worst motive you\u2019ve given yet for being the wife of\nyoung Penhale.\u201d",
+        "I unknotted the handkerchief, and commenced dropping them in from an\nangle, and the flame curled up the chimney.",
+        "\u201cEzekiel is here,\u201d I answered, catching opportunely the roll of his\ncartwheels up the road; \u201cand Varrick will come in with him. I\u2019m not\nsure whether he were not at the door this moment.\u201d",
+        "I departed to renew my search; its result was disappointment, and\nEzekiel\u2019s quest ended in the same.",
+        "I put on my bonnet and sallied out, thinking nothing more of the\nmatter. She bounded before me, and returned to my side, and was off\nagain like a young greyhound; and, at first, I found plenty of\nentertainment in listening to the larks singing far and near, and\nenjoying the sweet, warm sunshine; and watching her, my pet and my\ndelight, with her golden ringlets flying loose behind, and her bright\ncheek, as soft and pure in its bloom as a wild rose, and her eyes\nradiant with cloudless pleasure. She was a happy creature, and an\nangel, in those days. It\u2019s a pity she could not be content.",
+        "\u201cIs it worth keeping?\u201d I inquired, less sulkily.",
+        "I went into the kitchen, and sat down to lull my little lamb to sleep.\nVarrick, as I thought, walked through to the barn. It turned out\nafterwards that he only got as far as the other side the settle, when\nhe flung himself on a bench by the wall, removed from the fire, and\nremained silent.",
+        "\u201cBut I don\u2019t like the carving-knife, Mr. Brandon,\u201d I answered; \u201cit has\nbeen cutting red herrings. I\u2019d rather be shot, if you please.\u201d",
+        "But when I proceeded to open a place with the poker the sacrifice was\ntoo painful to be borne. She earnestly supplicated that I would spare\nher one or two.",
+        "She threw at me a very naughty look, so naughty that I would not kiss\nher good-night at first: I covered her up, and shut her door, in great\ndispleasure; but, repenting half-way, I returned softly, and lo! there\nwas Miss standing at the table with a bit of blank paper before her and\na pencil in her hand, which she guiltily slipped out of sight on my\nentrance.",
+        "Then I put her through the following catechism: for a girl of\ntwenty-two it was not injudicious.",
+        "\u201cBad!\u201d was my commentary.",
+        "I whispered Ottilie that she mustn\u2019t, on any account, accede to the\nproposal: it was entirely out of the question.",
+        "\u201cA pity,\u201d observed I. \u201cYou\u2019re hard to please; so many friends and so\nfew cares, and can\u2019t make yourself content!\u201d",
+        "He attempted to touch the child, who, on finding himself with me,\nsobbed off his terror directly. At the first finger his father laid on\nhim, however, he shrieked again louder than before, and struggled as if\nhe would go into convulsions.",
+        "She entered and approached the hearth. I, supposing she was going to\nsay something, looked up. The expression of her face seemed disturbed\nand anxious. Her lips were half asunder, as if she meant to speak, and\nshe drew a breath; but it escaped in a sigh instead of a sentence. I\nresumed my song; not having forgotten her recent behaviour.",
+        "Varrick chuckled a fiendish laugh at the idea. I made no reply,\nbecause I saw that he expected none. Meantime, our young companion, who\nsat too removed from us to hear what was said, began to evince symptoms\nof uneasiness, probably repenting that he had denied himself the treat\nof Ottilie\u2019s society for fear of a little fatigue. His father\nremarked the restless glances wandering to the window, and the hand\nirresolutely extended towards his cap.",
+        "\u201cSilence!\u201d I interrupted. \u201cWe\u2019ll not begin with your little notes. Get\ninto bed.\u201d",
+        "\u201cMr. Varrick, it\u2019s very wrong,\u201d I continued: \u201cyou know you mean no\ngood. And there she\u2019ll see Penhale, and all will be told as soon as ever\nwe return; and I shall have the blame.\u201d",
+        "\u201cWell,\u201d said I, \u201cwhere are your moor-game, Miss Tilly? We should be at\nthem: the Grange park-fence is a great way off now.\u201d",
+        "\u201cI tell you I won\u2019t hearken to your dreams, Miss Rosalind! I\u2019ll go to\nbed,\u201d I interrupted again.",
+        "\u201cWorse,\u201d I replied, \u201cbecause more sullen with it.\u201d",
+        "\u201cNay, don\u2019t!\u201d I entreated. \u201cMr. Brandon, do take warning. Have mercy on\nthis unfortunate boy, if you care nothing for yourself!\u201d",
+        "She gave a faithful account of her excursion and its consequences; and\nmy master, though he cast more than one reproachful look at me, said\nnothing till she had concluded. Then he drew her to him, and asked if\nshe knew why he had concealed Penhale\u2019s near neighbourhood from her?\nCould she think it was to deny her a pleasure that she might harmlessly\nenjoy?",
+        "She seated herself by me again: her countenance grew sadder and graver,\nand her clasped hands trembled.",
+        "Penhale gathered his energies, and left the hearth. The lattice was\nopen, and, as he stepped out, I heard Tilly inquiring of her unsociable\nattendant what was that inscription over the door? Wendell stared up,\nand scratched his head like a true clown.",
+        "She was about to insist, when the entrance of Ezekiel finished our\nconversation; and Rosalind removed her seat to a corner, and nursed\nWendell, while I made the supper. After it was cooked, my\nfellow-servant and I began to quarrel who should carry some to Mr.\nBrandon; and we didn\u2019t settle it till all was nearly cold. Then we came\nto the agreement that we would let him ask, if he wanted any; for we\nfeared particularly to go into his presence when he had been some time\nalone.",
+        "\u201cIf I can make any sense of your nonsense, Miss,\u201d I said, \u201cit only goes\nto convince me that you are ignorant of the duties you undertake in\nmarrying; or else that you are a wicked, unprincipled girl. But trouble\nme with no more secrets: I\u2019ll not promise to keep them.\u201d",
+        "Time wore on at the Grange in its former pleasant way till Miss Tilly\nreached sixteen. On the anniversary of her birth we never manifested\nany signs of rejoicing, because it was also the anniversary of my late\nmistress\u2019s death. Her father invariably spent that day alone in the\nlibrary; and walked, at dusk, as far as Harlby kirkyard, where he\nwould frequently prolong his stay beyond midnight. Therefore Ottilie\nwas thrown on her own resources for amusement. This twentieth of March\nwas a beautiful spring day, and when her father had retired, my young\nlady came down dressed for going out, and said she asked to have a\nramble on the edge of the moor with me: Mr. Penhale had given her leave,\nif we went only a short distance and were back within the hour.",
+        "About midnight, while we still sat up, the storm came rattling over the\nHeights in full fury. There was a violent wind, as well as thunder, and\neither one or the other split a tree off at the corner of the building:\na huge bough fell across the roof, and knocked down a portion of the\neast chimney-stack, sending a clatter of stones and soot into the\nkitchen-fire. We thought a bolt had fallen in the middle of us; and\nEzekiel swung on to his knees, beseeching the Lord to remember the\npatriarchs Noah and Lot, and, as in former times, spare the righteous,\nthough he smote the ungodly. I felt some sentiment that it must be a\njudgment on us also. The Jonah, in my mind, was Mr. Ashdown; and I\nshook the handle of his den that I might ascertain if he were yet\nliving. He replied audibly enough, in a fashion which made my companion\nvociferate, more clamorously than before, that a wide distinction might\nbe drawn between saints like himself and sinners like his master. But\nthe uproar passed away in twenty minutes, leaving us all unharmed;\nexcepting Rosie, who got thoroughly drenched for her obstinacy in\nrefusing to take shelter, and standing bonnetless and shawlless to\ncatch as much water as she could with her hair and clothes. She came in\nand lay down on the settle, all soaked as she was, turning her face to\nthe back, and putting her hands before it.",
+        "\u201cWhat a noise for nothing!\u201d I cried, though rather uneasy myself. \u201cWhat\na trifle scares you! It\u2019s surely no great cause of alarm that\nVarrick should take a moonlight saunter on the moors, or even lie\ntoo sulky to speak to us in the hay-loft. I\u2019ll engage he\u2019s lurking\nthere. See if I don\u2019t ferret him out!\u201d",
+        "He held the knife in his hand, and pushed its point between my teeth:\nbut, for my part, I was never much afraid of his vagaries. I spat out,\nand affirmed it tasted detestably\u2014I would not take it on any account.",
+        "\u201cI won\u2019t hear it, I won\u2019t hear it!\u201d I repeated, hastily.",
+        "Mr. Varrick having overheard the conversation, as well as I, smiled\nwhen he saw him go; but immediately afterwards cast a look of singular\naversion on the flippant pair, who remained chattering in the doorway:\nthe boy finding animation enough while discussing Wendell\u2019s faults and\ndeficiencies, and relating anecdotes of his goings on; and the girl\nrelishing his pert and spiteful sayings, without considering the\nill-nature they evinced. I began to dislike, more than to compassionate\nPenhale, and to excuse his father in some measure for holding him cheap.",
+        "Our young lady returned to us saucier and more passionate, and\nhaughtier than ever. Varrick had never been heard of since the\nevening of the thunder-storm; and, one day, I had the misfortune, when\nshe had provoked me exceedingly, to lay the blame of his disappearance\non her: where indeed it belonged, as she well knew. From that period,\nfor several months, she ceased to hold any communication with me, save\nin the relation of a mere servant. Ezekiel fell under a ban also: he\n_would_ speak his mind, and lecture her all the same as if she were a\nlittle girl; and she esteemed herself a woman, and our mistress, and\nthought that her recent illness gave her a claim to be treated with\nconsideration. Then the doctor had said that she would not bear\ncrossing much; she ought to have her own way; and it was nothing less\nthan murder in her eyes for any one to presume to stand up and\ncontradict her. From Mr. Ashdown and his companions she kept aloof;\nand tutored by Lorimer, and serious threats of a fit that often\nattended her rages, her brother allowed her whatever she pleased to\ndemand, and generally avoided aggravating her fiery temper. He was\nrather _too_ indulgent in humouring her caprices; not from affection,\nbut from pride: he wished earnestly to see her bring honour to the\nfamily by an alliance with the Penhales, and as long as she let him\nalone she might trample on us like slaves, for aught he cared! Aubrey\nPenhale, as multitudes have been before and will be after him, was\ninfatuated: and believed himself the happiest man alive on the day he\nled her to Harlby Chapel, three years subsequent to his father\u2019s\ndeath.",
+        "\u201cI\u2019ll call him,\u201d I replied. \u201cHe\u2019s in the barn, I\u2019ve no doubt.\u201d",
+        "Brandon lavished on her a torrent of scornful abuse, and bade her get\nto her room immediately, or she shouldn\u2019t cry for nothing! I obliged\nher to obey; and I shall never forget what a scene she acted when we\nreached her chamber: it terrified me. I thought she was going mad, and\nI begged Ezekiel to run for the doctor. It proved the commencement of\ndelirium: Mr. Lorimer, as soon as he saw her, pronounced her\ndangerously ill; she had a fever. He bled her, and he told me to let\nher live on whey and water-gruel, and take care she did not throw\nherself downstairs or out of the window; and then he left: for he had\nenough to do in the parish, where two or three miles was the ordinary\ndistance between cottage and cottage.",
+        "\u201cBecause you are not fit to go there,\u201d I answered. \u201cAll sinners would\nbe miserable in heaven.\u201d",
+        "He drank the spirits and impatiently bade us go; terminating his\ncommand with a sequel of horrid imprecations too bad to repeat or\nremember.",
+        "Varrick glanced at me with an ill-meaning smile, expressing his\nacquaintance with the party, and, consequently, his malevolence towards\nit, and demanded who \u201cpapa\u201d was?",
+        "Ottilie kissed her father, and sat down quietly to her lessons for a\ncouple of hours, according to custom; then she accompanied him into the\ngrounds, and the whole day passed as usual: but in the evening, when\nshe had retired to her room, and I went to help her to undress, I found\nher crying, on her knees by the bedside.",
+        "One day, as she inspected this drawer, I observed that the playthings\nand trinkets which recently formed its contents were transmuted into\nbits of folded paper. My curiosity and suspicions were roused; I\ndetermined to take a peep at her mysterious treasures; so, at night, as\nsoon as she and my master were safe upstairs, I searched, and readily\nfound among my house keys one that would fit the lock. Having opened, I\nemptied the whole contents into my apron, and took them with me to\nexamine at leisure in my own chamber. Though I could not but suspect, I\nwas still surprised to discover that they were a mass of\ncorrespondence\u2014daily almost, it must have been\u2014from Penhale Varrick:\nanswers to documents forwarded by her. The earlier dated were\nembarrassed and short; gradually, however, they expanded into copious\nlove-letters, foolish, as the age of the writer rendered natural, yet\nwith touches here and there which I thought were borrowed from a more\nexperienced source. Some of them struck me as singularly odd compounds\nof ardour and flatness; commencing in strong feeling, and concluding in\nthe affected, wordy style that a schoolboy might use to a fancied,\nincorporeal sweetheart. Whether they satisfied Tilly I don\u2019t know; but\nthey appeared very worthless trash to me. After turning over as many as\nI thought proper, I tied them in a handkerchief and set them aside,\nrelocking the vacant drawer.",
+        "\u201cYes, now and then,\u201d I answered.",
+        "Ere this speech ended I became sensible of Varrick\u2019s presence.\nHaving noticed a slight movement, I turned my head, and saw him rise\nfrom the bench, and steal out noiselessly. He had listened till he\nheard Rosalind say it would degrade her to marry him, and then he\nstayed to hear no further. My companion, sitting on the ground, was\nprevented by the back of the settle from remarking his presence or\ndeparture; but I started, and bade her hush!",
+        "At this point of the housekeeper\u2019s story she chanced to glance towards\nthe time-piece over the chimney; and was in amazement on seeing the\nminute-hand measure half-past one. She would not hear of staying a\nsecond longer: in truth, I felt rather disposed to defer the sequel of\nher narrative myself. And now that she is vanished to her rest, and I\nhave meditated for another hour or two, I shall summon courage to go\nalso, in spite of aching laziness of head and limbs.",
+        "\u201cOh, fie, silly child!\u201d I exclaimed. \u201cIf you had any real griefs you\u2019d\nbe ashamed to waste a tear on this little contrariety. You never had\none shadow of substantial sorrow, Miss Ottilie. Suppose, for a\nminute, that master and I were dead, and you were by yourself in the\nworld: how would you feel, then? Compare the present occasion with such\nan affliction as that, and be thankful for the friends you have,\ninstead of coveting more.\u201d",
+        "When I chanced to encounter the housekeeper of Blackmoss Heights, in\npaying business visits to Harlby, I used to ask how the young master\ngot on; for he lived almost as secluded as Ottilie herself, and was\nnever to be seen. I could gather from her that he continued in weak\nhealth, and was a tiresome inmate. She said Mr. Varrick seemed to\ndislike him ever longer and worse, though he took some trouble to\nconceal it: he had an antipathy to the sound of his voice, and could\nnot do at all with his sitting in the same room with him many minutes\ntogether. There seldom passed much talk between them: Penhale learnt his\nlessons and spent his evenings in a small apartment they called the\nparlour: or else lay in bed all day: for he was constantly getting\ncoughs, and colds, and aches, and pains of some sort."
+       ],
+       "Ottilie Penhale": [
+        "gazing curiously on the speaker.",
+        "not at all convinced;",
+        "her pride overcoming her shame.",
+        "flying to attack me next with her lavish caresses."
+       ],
+       "Pembury": [
+        "\u201cBegone!\u201d I shouted. \u201cI\u2019ll never let you in, not if you beg for twenty\nyears.\u201d",
+        "\u201cSir,\u201d I exclaimed, \u201csitting here within these four walls, at one\nstretch, I have endured and forgiven the four hundred and ninety heads\nof your discourse. Seventy times seven times have I plucked up my hat\nand been about to depart\u2014Seventy times seven times have you\npreposterously forced me to resume my seat. The four hundred and\nninety-first is too much. Fellow-martyrs, have at him! Drag him down,\nand crush him to atoms, that the place which knows him may know him no\nmore!\u201d",
+        "In vapid listlessness I leant my head against the window, and continued\nspelling over Rosalind Ashdown\u2014Varrick\u2014Penhale, till my eyes\nclosed; but they had not rested five minutes when a glare of white\nletters started from the dark, as vivid as spectres\u2014the air swarmed\nwith Rosalinds; and rousing myself to dispel the obtrusive name, I\ndiscovered my candle-wick reclining on one of the antique volumes, and\nperfuming the place with an odour of roasted calf-skin.",
+        "With this intention, I turned and opened the panels. I shall not soon\nforget the effect my action produced.",
+        "\u201cIt is only your guest, sir,\u201d I called out, desirous to spare him the\nhumiliation of exposing his cowardice further. \u201cI had the misfortune to\nscream in my sleep, owing to a frightful nightmare. I\u2019m sorry I\ndisturbed you.\u201d",
+        "Too stupefied to be curious myself, I fastened my door and glanced\nround for the bed. The whole furniture consisted of a chair, a\nclothes-press, and a large oak case, with squares cut out near the top\nresembling coach windows. Having approached this structure, I looked\ninside, and perceived it to be a singular sort of old-fashioned couch,\nvery conveniently designed to obviate the necessity for every member of\nthe family having a room to himself. In fact, it formed a little\ncloset, and the ledge of a window, which it enclosed, served as a\ntable.",
+        "To my confusion, I discovered the yell was not ideal: hasty footsteps\napproached my chamber door; somebody pushed it open, with a vigorous\nhand, and a light glimmered through the squares at the top of the bed.\nI sat shuddering, yet, and wiping the perspiration from my forehead:\nthe intruder appeared to hesitate, and muttered to himself.",
+        "This time, I remembered I was lying in the oak closet, and I heard\ndistinctly the gusty wind, and the driving of the snow; I heard, also,\nthe fir bough repeat its teasing sound, and ascribed it to the right\ncause: but it annoyed me so much, that I resolved to silence it, if\npossible; and, I thought, I rose and endeavoured to unhasp the\ncasement. The hook was soldered into the staple: a circumstance\nobserved by me when awake, but forgotten. \u201cI must stop it,\nnevertheless!\u201d I muttered, knocking my knuckles through the glass, and\nstretching an arm out to seize the importunate branch; instead of\nwhich, my fingers closed on the fingers of a little, ice-cold hand!",
+        "The intense horror of nightmare came over me: I tried to draw back my\narm, but the hand clung to it, and a most melancholy voice sobbed,",
+        "Varrick lifted his hand, and the speaker sprang to a safer distance,\nobviously acquainted with its weight. Having no desire to be\nentertained by a cat-and-dog combat, I stepped forward briskly, as if\neager to partake the warmth of the hearth, and innocent of any\nknowledge of the interrupted dispute. Each had enough decorum to\nsuspend further hostilities: Varrick placed his fists, out of\ntemptation, in his pockets; Mrs. Varrick curled her lip, and walked\nto a seat far off, where she kept her word by playing the part of a\nstatue during the remainder of my stay. That was not long. I declined\njoining their breakfast, and, at the first gleam of dawn, took an\nopportunity of escaping into the free air, now clear, and still, and\ncold as impalpable ice.",
+        "I considered it best to confess my presence; for I knew Varrick\u2019s\naccents, and feared he might search further, if I kept quiet.",
+        "While leading the way upstairs, she recommended that I should hide the\ncandle, and not make a noise; for her master had an odd notion about\nthe chamber she would put me in, and never let anybody lodge there\nwillingly. I asked the reason. She did not know, she answered: she had\nonly lived there a year or two; and they had so many queer goings on,\nshe could not begin to be curious.",
+        "We exchanged little conversation, and he halted at the entrance of\nFallowmere Park, saying, I could make no error there. Our adieux were\nlimited to a hasty bow, and then I pushed forward, trusting to my own\nresources; for the porter\u2019s lodge is untenanted as yet. The distance\nfrom the gate to the Grange is two miles; I believe I managed to make\nit four, what with losing myself among the trees, and sinking up to the\nneck in snow: a predicament which only those who have experienced it\ncan appreciate. At any rate, whatever were my wanderings, the clock\nchimed twelve as I entered the house; and that gave exactly an hour for\nevery mile of the usual way from Blackmoss Heights.",
+        "\u201cWho are you?\u201d I asked, struggling, meanwhile, to disengage myself.",
+        "I seemed to keep them closed above a quarter of an hour; yet, the\ninstant I listened again, there was the doleful cry moaning on!",
+        "We came to the chapel. I have passed it really in my walks, twice or\nthrice; it lies in a hollow, between two hills: an elevated hollow,\nnear a swamp, whose peaty moisture is said to answer all the purposes\nof embalming on the few corpses deposited there. The roof has been kept\nwhole hitherto; but as the clergyman\u2019s stipend is only twenty pounds\nper annum, and a house with two rooms, threatening speedily to\ndetermine into one, no clergyman will undertake the duties of pastor:\nespecially as it is currently reported that his flock would rather let\nhim starve than increase the living by one penny from their own\npockets. However, in my dream, Josiah had a full and attentive\ncongregation; and he preached\u2014good God! what a sermon; divided into\n_four hundred and ninety_ parts, each fully equal to an ordinary\naddress from the pulpit, and each discussing a separate sin! Where he\nsearched for them, I cannot tell. He had his private manner of\ninterpreting the phrase, and it seemed necessary the brother should sin\ndifferent sins on every occasion. They were of the most curious\ncharacter: odd transgressions that I never imagined previously.",
+        "There was such anguish in the gush of grief that accompanied this\nraving, that my compassion made me overlook its folly, and I drew off,\nhalf angry to have listened at all, and vexed at having related my\nridiculous nightmare, since it produced that agony; though _why_ was\nbeyond my comprehension. I descended cautiously to the lower regions,\nand landed in the back-kitchen, where a gleam of fire, raked compactly\ntogether, enabled me to rekindle my candle. Nothing was stirring except\na brindled, grey cat, which crept from the ashes, and saluted me with a\nquerulous mew.",
+        "The fingers relaxed, I snatched mine through the hole, hurriedly piled\nthe books up in a pyramid against it, and stopped my ears to exclude\nthe lamentable prayer.",
+        "Two benches, shaped in sections of a circle, nearly enclosed the\nhearth; on one of these I stretched myself, and Grimalkin mounted the\nother. We were both of us nodding ere any one invaded our retreat, and\nthen it was Ezekiel, shuffling down a wooden ladder that vanished in the\nroof, through a trap: the ascent to his garret, I suppose. He cast a\nsinister look at the little flame which I had enticed to play between\nthe ribs, swept the cat from its elevation, and bestowing himself in\nthe vacancy, commenced the operation of stuffing a three-inch pipe with\ntobacco. My presence in his sanctum was evidently esteemed a piece of\nimpudence too shameful for remark: he silently applied the tube to his\nlips, folded his arms, and puffed away. I let him enjoy the luxury\nunannoyed; and after sucking out his last wreath, and heaving a\nprofound sigh, he got up, and departed as solemnly as he came.",
+        "\u201cAnd for me, too,\u201d I replied. \u201cI\u2019ll walk in the yard till daylight, and\nthen I\u2019ll be off; and you need not dread a repetition of my intrusion.\nI\u2019m now quite cured of seeking pleasure in society, be it country or\ntown. A sensible man ought to find sufficient company in himself.\u201d",
+        "I suppose Rosalind fulfilled her project, for the next sentence took\nup another subject: she waxed lachrymose.",
+        "My human fixture and her satellites rushed to welcome me; exclaiming,\ntumultuously, they had completely given me up: everybody conjectured\nthat I perished last night; and they were wondering how they must set\nabout the search for my remains. I bid them be quiet, now that they saw\nme returned, and, benumbed to my very heart, I dragged upstairs;\nwhence, after putting on dry clothes, and pacing to and fro thirty or\nforty minutes, to restore the animal heat, I adjourned to my study,\nfeeble as a kitten: almost too much so to enjoy the cheerful fire and\nsmoking coffee which the servant had prepared for my refreshment.",
+        "My landlord halloed for me to stop ere I reached the bottom of the\ngarden, and offered to accompany me across the moor. It was well he\ndid, for the whole hill-back was one billowy, white ocean; the swells\nand falls not indicating corresponding rises and depressions in the\nground: many pits, at least, were filled to a level; and entire ranges\nof mounds, the refuse of the quarries, blotted from the chart which my\nyesterday\u2019s walk left pictured in my mind. I had remarked on one side\nof the road, at intervals of six or seven yards, a line of upright\nstones, continued through the whole length of the barren: these were\nerected and daubed with lime on purpose to serve as guides in the dark,\nand also when a fall, like the present, confounded the deep swamps on\neither hand with the firmer path: but, excepting a dirty dot pointing\nup here and there, all traces of their existence had vanished: and my\ncompanion found it necessary to warn me frequently to steer to the\nright or left, when I imagined I was following, correctly, the windings\nof the road.",
+        "It opened into the house, where the females were already astir; Keziah\nurging flakes of flame up the chimney with a colossal bellows; and Mrs.\nVarrick, kneeling on the hearth, reading a book by the aid of the\nblaze. She held her hand interposed between the furnace-heat and her\neyes, and seemed absorbed in her occupation; desisting from it only to\nchide the servant for covering her with sparks, or to push away a dog,\nnow and then, that snoozled its nose overforwardly into her face. I was\nsurprised to see Varrick there also. He stood by the fire, his back\ntowards me, just finishing a stormy scene with poor Keziah; who ever\nand anon interrupted her labour to pluck up the corner of her apron,\nand heave an indignant groan.",
+        "\u201cHow can I!\u201d I said at length. \u201cLet _me_ go, if you want me to let you\nin!\u201d",
+        "\u201cIf the little fiend had got in at the window, she probably would have\nstrangled me!\u201d I returned. \u201cI\u2019m not going to endure the persecutions of\nyour hospitable ancestors again. Was not the Reverend Josiah Brackenbury\nakin to you on the mother\u2019s side? And that minx, Rosalind Penhale, or\nAshdown, or however she was called\u2014she must have been a\nchangeling\u2014wicked little soul! She told me she had been walking the\nearth these twenty years: a just punishment for her mortal\ntransgressions, I\u2019ve no doubt!\u201d",
+        "The ledge, where I placed my candle, had a few mildewed books piled up\nin one corner; and it was covered with writing scratched on the paint.\nThis writing, however, was nothing but a name repeated in all kinds of\ncharacters, large and small\u2014_Rosalind Ashdown_, here and there varied\nto _Rosalind Varrick_, and then again to _Rosalind Penhale_.",
+        "With that concluding word, the whole assembly, exalting their pilgrim\u2019s\nstaves, rushed round me in a body; and I, having no weapon to raise in\nself-defence, commenced grappling with Ezekiel, my nearest and most\nferocious assailant, for his. In the confluence of the multitude,\nseveral clubs crossed; blows, aimed at me, fell on other sconces.\nPresently the whole chapel resounded with rappings and counter\nrappings: every man\u2019s hand was against his neighbour; and Brackenbury,\nunwilling to remain idle, poured forth his zeal in a shower of loud\ntaps on the boards of the pulpit, which responded so smartly that, at\nlast, to my unspeakable relief, they woke me. And what was it that had\nsuggested the tremendous tumult? What had played Josiah\u2019s part in the\nrow? Merely the branch of a fir-tree that touched my lattice as the\nblast wailed by, and rattled its dry cones against the panes! I\nlistened doubtingly an instant; detected the disturber, then turned and\ndozed, and dreamt again: if possible, still more disagreeably than\nbefore.",
+        "I tried to jump up; but could not stir a limb; and so yelled aloud, in\na frenzy of fright.",
+        "A more elastic footstep entered next; and now I opened my mouth for a\n\u201cgood-morning,\u201d but closed it again, the salutation unachieved; for\nWendell Ashdown was performing his orison _sotto voce_, in a series of\ncurses directed against every object he touched, while he rummaged a\ncorner for a spade or shovel to dig through the drifts. He glanced over\nthe back of the bench, dilating his nostrils, and thought as little of\nexchanging civilities with me as with my companion the cat. I guessed,\nby his preparations, that egress was allowed, and, leaving my hard\ncouch, made a movement to follow him. He noticed this, and thrust at an\ninner door with the end of his spade, intimating by an inarticulate\nsound that there was the place where I must go, if I changed my\nlocality.",
+        "I shut it, and took up another and another, till I had examined all.\nRosalind\u2019s library was select, and its state of dilapidation proved it\nto have been well used, though not altogether for a legitimate purpose:\nscarcely one chapter had escaped a pen-and-ink commentary\u2014at least the\nappearance of one\u2014covering every morsel of blank that the printer had\nleft. Some were detached sentences; other parts took the form of a\nregular diary, scrawled in an unformed, childish hand. At the top of an\nextra page (quite a treasure, probably, when first lighted on) I was\ngreatly amused to behold an excellent caricature of my friend\nEzekiel,\u2014rudely, yet powerfully sketched. An immediate interest kindled\nwithin me for the unknown Rosalind, and I began forthwith to decipher\nher faded hieroglyphics.",
+        "\u201cIt was your servant Keziah,\u201d I replied, flinging myself on to the\nfloor, and rapidly resuming my garments. \u201cI should not care if you did,\nMr. Varrick; she richly deserves it. I suppose that she wanted to\nget another proof that the place was haunted, at my expense. Well, it\nis\u2014swarming with ghosts and goblins! You have reason in shutting it up,\nI assure you. No one will thank you for a doze in such a den!\u201d",
+        "I slid back the panelled sides, got in with my light, pulled them\ntogether again, and felt secure against the vigilance of Varrick,\nand every one else."
+       ],
+       "Penhale Varrick": [
+        "One day, as she inspected this drawer, I observed that the playthings\nand trinkets which recently formed its contents were transmuted into\nbits of folded paper. My curiosity and suspicions were roused; I\ndetermined to take a peep at her mysterious treasures; so, at night, as\nsoon as she and my master were safe upstairs, I searched, and readily\nfound among my house keys one that would fit the lock. Having opened, I\nemptied the whole contents into my apron, and took them with me to\nexamine at leisure in my own chamber. Though I could not but suspect, I\nwas still surprised to discover that they were a mass of\ncorrespondence\u2014daily almost, it must have been\u2014from Penhale Varrick:\nanswers to documents forwarded by her. The earlier dated were\nembarrassed and short; gradually, however, they expanded into copious\nlove-letters, foolish, as the age of the writer rendered natural, yet\nwith touches here and there which I thought were borrowed from a more\nexperienced source. Some of them struck me as singularly odd compounds\nof ardour and flatness; commencing in strong feeling, and concluding in\nthe affected, wordy style that a schoolboy might use to a fancied,\nincorporeal sweetheart. Whether they satisfied Tilly I don\u2019t know; but\nthey appeared very worthless trash to me. After turning over as many as\nI thought proper, I tied them in a handkerchief and set them aside,\nrelocking the vacant drawer."
+       ],
+       "Rosalind Ashdown": [
+        "beginning to sob bitterly: Here she burst into uncontrollable grief, and the remainder of her words were inarticulate.",
+        "In vapid listlessness I leant my head against the window, and continued\nspelling over Rosalind Ashdown\u2014Varrick\u2014Penhale, till my eyes\nclosed; but they had not rested five minutes when a glare of white\nletters started from the dark, as vivid as spectres\u2014the air swarmed\nwith Rosalinds; and rousing myself to dispel the obtrusive name, I\ndiscovered my candle-wick reclining on one of the antique volumes, and\nperfuming the place with an odour of roasted calf-skin.",
+        "striking one hand on her forehead, and the other on her breast:",
+        "leaning back, and returning his look with a suddenly clouded brow: her humour was a mere vane for constantly varying caprices."
+       ],
+       "Varrick": [
+        "Varrick smiled again, as if it were rather too bold a jest to\nattribute the paternity of that bear to him.",
+        "I slid back the panelled sides, got in with my light, pulled them\ntogether again, and felt secure against the vigilance of Varrick,\nand every one else.",
+        "There was scarcely time to experience a thrill of horror before we saw\nthat the little wretch was safe. Varrick arrived underneath just at\nthe critical moment; by a natural impulse he arrested his descent, and\nsetting him on his feet, looked up to discover the author of the\naccident. A miser who has parted with a lucky lottery ticket for five\nshillings, and finds next day he has lost in the bargain five thousand\npounds, could not show a blanker countenance than he did on beholding\nthe figure of Mr. Ashdown above. It expressed, plainer than words\ncould do, the intensest anguish at having made himself the instrument\nof thwarting his own revenge. Had it been dark, I daresay he would have\ntried to remedy the mistake by smashing Wendell\u2019s skull on the steps;\nbut, we witnessed his salvation; and I was presently below with my\nprecious charge pressed to my heart. Brandon descended more leisurely,\nsobered and abashed.",
+        "\u201cSaying this, he compelled us so to square our positions that we might\nreceive from the far-off fire a dull ray to show us the text of the\nlumber he thrust upon us. I could not bear the employment. I took my\ndingy volume by the scroop, and hurled it into the dog-kennel, vowing I\nhated a good book. Varrick kicked his to the same place. Then there\nwas a hubbub!",
+        "In vapid listlessness I leant my head against the window, and continued\nspelling over Rosalind Ashdown\u2014Varrick\u2014Penhale, till my eyes\nclosed; but they had not rested five minutes when a glare of white\nletters started from the dark, as vivid as spectres\u2014the air swarmed\nwith Rosalinds; and rousing myself to dispel the obtrusive name, I\ndiscovered my candle-wick reclining on one of the antique volumes, and\nperfuming the place with an odour of roasted calf-skin.",
+        "Mr. Varrick and his man climbed the cellar steps with vexatious\nphlegm: I don\u2019t think they moved one second faster than usual, though\nthe hearth was an absolute tempest of worrying and yelping. Happily, an\ninhabitant of the kitchen made more dispatch; a lusty dame, with\ntucked-up gown, bare arms, and fire-flushed cheeks, rushed into the\nmidst of us flourishing a frying-pan: and used that weapon, and her\ntongue, to such purpose, that the storm subsided magically, and she\nonly remained, heaving like a sea after a high wind, when her master\nentered on the scene.",
+        "When I chanced to encounter the housekeeper of Blackmoss Heights, in\npaying business visits to Harlby, I used to ask how the young master\ngot on; for he lived almost as secluded as Ottilie herself, and was\nnever to be seen. I could gather from her that he continued in weak\nhealth, and was a tiresome inmate. She said Mr. Varrick seemed to\ndislike him ever longer and worse, though he took some trouble to\nconceal it: he had an antipathy to the sound of his voice, and could\nnot do at all with his sitting in the same room with him many minutes\ntogether. There seldom passed much talk between them: Penhale learnt his\nlessons and spent his evenings in a small apartment they called the\nparlour: or else lay in bed all day: for he was constantly getting\ncoughs, and colds, and aches, and pains of some sort.",
+        "Our young lady returned to us saucier and more passionate, and\nhaughtier than ever. Varrick had never been heard of since the\nevening of the thunder-storm; and, one day, I had the misfortune, when\nshe had provoked me exceedingly, to lay the blame of his disappearance\non her: where indeed it belonged, as she well knew. From that period,\nfor several months, she ceased to hold any communication with me, save\nin the relation of a mere servant. Ezekiel fell under a ban also: he\n_would_ speak his mind, and lecture her all the same as if she were a\nlittle girl; and she esteemed herself a woman, and our mistress, and\nthought that her recent illness gave her a claim to be treated with\nconsideration. Then the doctor had said that she would not bear\ncrossing much; she ought to have her own way; and it was nothing less\nthan murder in her eyes for any one to presume to stand up and\ncontradict her. From Mr. Ashdown and his companions she kept aloof;\nand tutored by Lorimer, and serious threats of a fit that often\nattended her rages, her brother allowed her whatever she pleased to\ndemand, and generally avoided aggravating her fiery temper. He was\nrather _too_ indulgent in humouring her caprices; not from affection,\nbut from pride: he wished earnestly to see her bring honour to the\nfamily by an alliance with the Penhales, and as long as she let him\nalone she might trample on us like slaves, for aught he cared! Aubrey\nPenhale, as multitudes have been before and will be after him, was\ninfatuated: and believed himself the happiest man alive on the day he\nled her to Harlby Chapel, three years subsequent to his father\u2019s\ndeath.",
+        "Varrick went to the back of her chair, and leant over, but not so\nfar as to let her see his face, which was livid with emotion. She bent\nround to look at him; he would not permit it: turning abruptly, he\nwalked to the fireplace, where he stood, silent, with his back towards\nus. Mrs. Penhale\u2019s glance followed him suspiciously: every movement woke\na new sentiment in her. After a pause and a prolonged gaze, she\nresumed; addressing me in accents of indignant disappointment:\u2014",
+        "I considered it best to confess my presence; for I knew Varrick\u2019s\naccents, and feared he might search further, if I kept quiet.",
+        "As I spoke, I observed a large dog lying on the sunny grass beneath\nraise its ears as if about to bark, and then smoothing them back,\nannounce, by a wag of the tail, that some one approached whom it did\nnot consider a stranger. Mrs. Penhale bent forward, and listened\nbreathlessly. The minute after a step traversed the hall; the open\nhouse was too tempting for Varrick to resist walking in: most likely\nhe supposed that I was inclined to shirk my promise, and so resolved to\ntrust to his own audacity. With straining eagerness Rosalind gazed\ntowards the entrance of her chamber. He did not hit the right room\ndirectly: she motioned me to admit him, but he found it out ere I could\nreach the door, and in a stride or two was at her side, and had her\ngrasped in his arms.",
+        "The master had retired to rest before we came in. Tilly stole to his\nroom to inquire how he was; he had fallen asleep. She returned, and\nasked me to sit with her in the library. We took our tea together; and\nafterwards she lay down on the rug, and told me not to talk, for she\nwas weary. I got a book, and pretended to read. As soon as she supposed\nme absorbed in my occupation, she recommenced her silent weeping: it\nappeared, at present, her favourite diversion. I suffered her to enjoy\nit a while; then I expostulated: deriding and ridiculing all Mr.\nVarrick\u2019s assertions about his son, as if I were certain she would\ncoincide. Alas! I hadn\u2019t skill to counteract the effect his account had\nproduced: it was just what he intended.",
+        "One day, as she inspected this drawer, I observed that the playthings\nand trinkets which recently formed its contents were transmuted into\nbits of folded paper. My curiosity and suspicions were roused; I\ndetermined to take a peep at her mysterious treasures; so, at night, as\nsoon as she and my master were safe upstairs, I searched, and readily\nfound among my house keys one that would fit the lock. Having opened, I\nemptied the whole contents into my apron, and took them with me to\nexamine at leisure in my own chamber. Though I could not but suspect, I\nwas still surprised to discover that they were a mass of\ncorrespondence\u2014daily almost, it must have been\u2014from Penhale Varrick:\nanswers to documents forwarded by her. The earlier dated were\nembarrassed and short; gradually, however, they expanded into copious\nlove-letters, foolish, as the age of the writer rendered natural, yet\nwith touches here and there which I thought were borrowed from a more\nexperienced source. Some of them struck me as singularly odd compounds\nof ardour and flatness; commencing in strong feeling, and concluding in\nthe affected, wordy style that a schoolboy might use to a fancied,\nincorporeal sweetheart. Whether they satisfied Tilly I don\u2019t know; but\nthey appeared very worthless trash to me. After turning over as many as\nI thought proper, I tied them in a handkerchief and set them aside,\nrelocking the vacant drawer.",
+        "In the evening, she said, the evening of my visit to the Heights, I\nknew, as well as if I saw him, that Mr. Varrick was about the place;\nand I shunned going out, because I still carried his letter in my\npocket, and didn\u2019t want to be threatened or teased any more. I had made\nup my mind not to give it till my master went somewhere, as I could not\nguess how its receipt would affect Rosalind. The consequence was, that\nit did not reach her before the lapse of three days. The fourth was\nSunday, and I brought it into her room after the family were gone to\nchurch. There was a man servant left to keep the house with me, and we\ngenerally made a practice of locking the doors during the hours of\nservice; but on that occasion the weather was so warm and pleasant that\nI set them wide open, and, to fulfil my engagement, as I knew who would\nbe coming, I told my companion that the mistress wished very much for\nsome oranges, and he must run over to the village and get a few, to be\npaid for on the morrow. He departed, and I went upstairs.",
+        "The apartment and furniture would have been nothing extraordinary as\nbelonging to a homely, northern farmer, with a stubborn countenance,\nand stalwart limbs set out to advantage in knee-breeches and gaiters.\nSuch an individual seated in his arm-chair, his mug of ale frothing on\nthe round table before him, is to be seen in any circuit of five or six\nmiles among these hills, if you go at the right time after dinner. But\nMr. Varrick forms a singular contrast to his abode and style of\nliving. He is a dark-skinned gipsy in aspect, in dress and manners a\ngentleman: that is, as much a gentleman as many a country squire:\nrather slovenly, perhaps, yet not looking amiss with his negligence,\nbecause he has an erect and handsome figure; and rather morose.\nPossibly, some people might suspect him of a degree of under-bred\npride; I have a sympathetic chord within that tells me it is nothing of\nthe sort: I know, by instinct, his reserve springs from an aversion to\nshowy displays of feeling\u2014to manifestations of mutual kindliness. He\u2019ll\nlove and hate equally under cover, and esteem it a species of\nimpertinence to be loved or hated again. No, I\u2019m running on too fast: I\nbestow my own attributes over-liberally on him. Mr. Varrick may have\nentirely dissimilar reasons for keeping his hand out of the way when he\nmeets a would-be acquaintance, to those which actuate me. Let me hope\nmy constitution is almost peculiar: my dear mother used to say I should\nnever have a comfortable home; and only last summer I proved myself\nperfectly unworthy of one.",
+        "I divined, from this account, that utter lack of sympathy had rendered\nyoung Varrick selfish and disagreeable, if he were not so\noriginally; and my interest in him, consequently, decayed: though still\nI was moved with a sense of grief at his lot, and a wish that he had\nbeen left with us. Mr. Aubrey encouraged me to gain information: he\nthought a great deal about him, I fancy, and would have run some risk\nto see him; and he told me once to ask the housekeeper whether he ever\ncame into the village? She said he had only been twice, on horseback,\naccompanying his father; and both times he pretended to be quite\nknocked up for three or four days afterwards. That housekeeper left, if\nI recollect rightly, two years after he came; and another, whom I did\nnot know, was her successor; she lives there still.",
+        "Varrick bade me be quiet; and, preceding us up the path, hastened to\nopen the door. My young lady gave him several looks, as if she could\nnot exactly make up her mind what to think of him; but now he smiled\nwhen he met her eye, and softened his voice in addressing her; and I\nwas foolish enough to imagine the memory of her mother might disarm him\nfrom desiring her injury. Penhale stood on the hearth. He had been out\nwalking in the fields, for his cap was on, and he was calling to Ezekiel\nto bring him dry shoes. He had grown tall of his age, still wanting\nsome months of sixteen. His features were pretty yet, and his eye and\ncomplexion brighter than I remembered them, though with merely\ntemporary lustre borrowed from the salubrious air and genial sun.",
+        "Varrick stood near the entrance, in his shirt and trousers; with a\ncandle dripping over his fingers, and his face as white as the wall\nbehind him. The first creak of the oak startled him like an electric\nshock: the light leaped from his hold to a distance of some feet, and\nhis agitation was so extreme, that he could hardly pick it up.",
+        "The uncivil little thing stood on tiptoe, and whispered a sentence in\nVarrick\u2019s ear. He laughed; Wendell darkened: I perceived he was very\nsensitive to suspected slights, and had obviously a dim notion of his\ninferiority. But his master or guardian chased the frown by exclaiming\u2014",
+        "Mrs. Penhale sat in a loose white dress, with a light shawl over her\nshoulders, in the recess of the open window, as usual. Her thick, long\nhair had been partly removed at the beginning of her illness, and now\nshe wore it simply combed in its natural tresses over her temples and\nneck. Her appearance was altered, as I had told Varrick; but when\nshe was calm, there seemed unearthly beauty in the change. The flash of\nher eyes had been succeeded by a dreamy and melancholy softness; they\nno longer gave the impression of looking at the objects around her:\nthey appeared always to gaze beyond, and far beyond\u2014you would have said\nout of this world. Then, the paleness of her face\u2014its haggard aspect\nhaving vanished as she recovered flesh\u2014and the peculiar expression\narising from her mental state, though painfully suggestive of their\ncauses, added to the touching interest which she awakened;\nand\u2014invariably to me, I know, and to any person who saw her, I should\nthink\u2014refuted more tangible proofs of convalescence, and stamped her as\none doomed to decay.",
+        "I closed the door, and rolled a stone to assist the loosened lock in\nholding it; and spreading my umbrella, I drew my charge underneath: for\nthe rain began to drive through the moaning branches of the trees, and\nwarned us to avoid delay. Our hurry prevented any comment on the\nencounter with Varrick, as we stretched towards home; but I divined\ninstinctively that Ottilie\u2019s heart was clouded now in double\ndarkness. Her features were so sad, they did not seem hers: she\nevidently regarded what she had heard as every syllable true.",
+        "Ere this speech ended I became sensible of Varrick\u2019s presence.\nHaving noticed a slight movement, I turned my head, and saw him rise\nfrom the bench, and steal out noiselessly. He had listened till he\nheard Rosalind say it would degrade her to marry him, and then he\nstayed to hear no further. My companion, sitting on the ground, was\nprevented by the back of the settle from remarking his presence or\ndeparture; but I started, and bade her hush!",
+        "Varrick had knelt on one knee to embrace her; he attempted to rise,\nbut she seized his hair, and kept him down.",
+        "Varrick groaned a curse, and strained Rosalind closer: she never\nmoved.",
+        "The youth stepped forward, and acknowledged himself: she kissed him\nfervently, and they gazed with wonder at the change time had wrought in\nthe appearance of each. Ottilie had reached her full height; her\nfigure was both plump and slender, elastic as steel, and her whole\naspect sparkling with health and spirits. Penhale\u2019s looks and movements\nwere very languid, and his form extremely slight; but there was a grace\nin his manner that mitigated these defects, and rendered him not\nunpleasing. After exchanging numerous marks of fondness with him, his\ncousin went to Mr. Varrick, who lingered by the door, dividing his\nattention between the objects inside and those that lay without:\npretending, that is, to observe the latter, and really noting the\nformer alone.",
+        "He kept his seat, and shrank closer to the fire. Varrick rose, and\nwent into the kitchen, and from thence to the yard, calling out for\nWendell. Wendell responded, and presently the two re-entered. The young\nman had been washing himself, as was visible by the glow on his cheeks\nand his wetted hair.",
+        "It opened into the house, where the females were already astir; Keziah\nurging flakes of flame up the chimney with a colossal bellows; and Mrs.\nVarrick, kneeling on the hearth, reading a book by the aid of the\nblaze. She held her hand interposed between the furnace-heat and her\neyes, and seemed absorbed in her occupation; desisting from it only to\nchide the servant for covering her with sparks, or to push away a dog,\nnow and then, that snoozled its nose overforwardly into her face. I was\nsurprised to see Varrick there also. He stood by the fire, his back\ntowards me, just finishing a stormy scene with poor Keziah; who ever\nand anon interrupted her labour to pluck up the corner of her apron,\nand heave an indignant groan.",
+        "Meanwhile, the young man had slung on to his person a decidedly shabby\nupper garment, and, erecting himself before the blaze, looked down on\nme from the corner of his eyes, for all the world as if there were some\nmortal feud unavenged between us. I began to doubt whether he were a\nservant or not: his dress and speech were both rude, entirely devoid of\nthe superiority observable in Mr. and Mrs. Varrick; his thick brown\ncurls were rough and uncultivated, his whiskers encroached bearishly\nover his cheeks, and his hands were embrowned like those of a common\nlabourer: still his bearing was free, almost haughty, and he showed\nnone of a domestic\u2019s assiduity in attending on the lady of the house.\nIn the absence of clear proofs of his condition, I deemed it best to\nabstain from noticing his curious conduct; and, five minutes\nafterwards, the entrance of Varrick relieved me, in some measure,\nfrom my uncomfortable state.",
+        "Varrick glanced at me with an ill-meaning smile, expressing his\nacquaintance with the party, and, consequently, his malevolence towards\nit, and demanded who \u201cpapa\u201d was?",
+        "1801\u2014I have just returned from a visit to my landlord\u2014the solitary\nneighbour that I shall be troubled with. This is certainly a beautiful\ncountry! In all England, I do not believe that I could have fixed on a\nsituation so completely removed from the stir of society. A perfect\nmisanthropist\u2019s Heaven\u2014and Mr. Varrick and I are such a suitable\npair to divide the desolation between us. A capital fellow! He little\nimagined how my heart warmed towards him when I beheld his black eyes\nwithdraw so suspiciously under their brows, as I rode up, and when his\nfingers sheltered themselves, with a jealous resolution, still further\nin his waistcoat, as I announced my name.",
+        "Mr. Varrick having overheard the conversation, as well as I, smiled\nwhen he saw him go; but immediately afterwards cast a look of singular\naversion on the flippant pair, who remained chattering in the doorway:\nthe boy finding animation enough while discussing Wendell\u2019s faults and\ndeficiencies, and relating anecdotes of his goings on; and the girl\nrelishing his pert and spiteful sayings, without considering the\nill-nature they evinced. I began to dislike, more than to compassionate\nPenhale, and to excuse his father in some measure for holding him cheap.",
+        "I went into the kitchen, and sat down to lull my little lamb to sleep.\nVarrick, as I thought, walked through to the barn. It turned out\nafterwards that he only got as far as the other side the settle, when\nhe flung himself on a bench by the wall, removed from the fire, and\nremained silent.",
+        "They were silent\u2014their faces hid against each other, and washed by each\nother\u2019s tears. At least, I suppose the weeping was on both sides; as it\nseemed Varrick _could_ weep on a great occasion like this.",
+        "I imagined, for a moment, that this piece of eloquence was addressed to\nme; and, sufficiently enraged, stepped towards the aged rascal with an\nintention of kicking him out of the door. Mrs. Varrick, however,\nchecked me by her answer.",
+        "Varrick chuckled a fiendish laugh at the idea. I made no reply,\nbecause I saw that he expected none. Meantime, our young companion, who\nsat too removed from us to hear what was said, began to evince symptoms\nof uneasiness, probably repenting that he had denied himself the treat\nof Ottilie\u2019s society for fear of a little fatigue. His father\nremarked the restless glances wandering to the window, and the hand\nirresolutely extended towards his cap.",
+        "With these words she suddenly splashed a pint of icy water down my\nneck, and pulled me into the kitchen. Mr. Varrick followed, his\naccidental merriment expiring quickly in his habitual moroseness.",
+        "Varrick lifted his hand, and the speaker sprang to a safer distance,\nobviously acquainted with its weight. Having no desire to be\nentertained by a cat-and-dog combat, I stepped forward briskly, as if\neager to partake the warmth of the hearth, and innocent of any\nknowledge of the interrupted dispute. Each had enough decorum to\nsuspend further hostilities: Varrick placed his fists, out of\ntemptation, in his pockets; Mrs. Varrick curled her lip, and walked\nto a seat far off, where she kept her word by playing the part of a\nstatue during the remainder of my stay. That was not long. I declined\njoining their breakfast, and, at the first gleam of dawn, took an\nopportunity of escaping into the free air, now clear, and still, and\ncold as impalpable ice.",
+        "Tilly had been caught in the fact of plundering, or, at least, hunting\nout the nests of the grouse. The Heights were Varrick\u2019s land, and he\nwas reproving the poacher.",
+        "The vehemence of my agitation brought on a copious bleeding at the\nnose, and still Varrick laughed, and still I scolded. I don\u2019t know\nwhat would have concluded the scene, had there not been one person at\nhand rather more rational than myself, and more benevolent than my\nentertainer. This was Keziah, the stout housewife; who at length issued\nforth to inquire into the nature of the uproar. She thought that some\nof them had been laying violent hands on me; and, not daring to attack\nher master, she turned her vocal artillery against the younger\nscoundrel.",
+        "On opening the little door, two hairy monsters flew at my throat,\nbearing me down, and extinguishing the light; while a mingled guffaw\nfrom Varrick and Wendell put the copestone on my rage and\nhumiliation. Fortunately, the beasts seemed more bent on stretching\ntheir paws, and yawning, and flourishing their tails, than devouring me\nalive; but they would suffer no resurrection, and I was forced to lie\ntill their malignant masters pleased to deliver me: then, hatless and\ntrembling with wrath, I ordered the miscreants to let me out\u2014on their\nperil to keep me one minute longer\u2014with several incoherent threats of\nretaliation that, in their indefinite depth of virulency, smacked of\nKing Lear.",
+        "But there were so many hillocks and banks to climb and pass, that, at\nlength, I began to be weary, and told her we must halt, and retrace our\nsteps. I shouted to her, as she had outstripped me a long way; she\neither did not hear or did not regard, for she still sprang on, and I\nwas compelled to follow. Finally, she dived into a hollow; and before I\ncame in sight of her again, she was two miles nearer Blackmoss Heights\nthan her own home; and I beheld a couple of persons arrest her, one of\nwhom I felt convinced was Mr. Varrick himself.",
+        "Yesterday afternoon set in misty and cold. I had half a mind to spend\nit by my study fire, instead of wading through heath and mud to\nBlackmoss Heights. On coming up from dinner, however, (N.B.\u2014I dine\nbetween twelve and one o\u2019clock; the housekeeper, a matronly lady, taken\nas a fixture along with the house, could not, or would not, comprehend\nmy request that I might be served at five)\u2014on mounting the stairs with\nthis lazy intention, and stepping into the room, I saw a servant-girl\non her knees surrounded by brushes and coal-scuttles, and raising an\ninfernal dust as she extinguished the flames with heaps of cinders.\nThis spectacle drove me back immediately; I took my hat, and, after a\nfour-miles\u2019 walk, arrived at Varrick\u2019s garden-gate just in time to\nescape the first feathery flakes of a snow shower."
+       ],
+       "Wendell Ashdown": [
+        "more ready in answering his daily companion. He was about to enlarge further, but the two youngsters broke into a noisy fit of merriment: my giddy miss being delighted to discover that she might turn his strange talk to matter of amusement.",
+        "A more elastic footstep entered next; and now I opened my mouth for a\n\u201cgood-morning,\u201d but closed it again, the salutation unachieved; for\nWendell Ashdown was performing his orison _sotto voce_, in a series of\ncurses directed against every object he touched, while he rummaged a\ncorner for a spade or shovel to dig through the drifts. He glanced over\nthe back of the bench, dilating his nostrils, and thought as little of\nexchanging civilities with me as with my companion the cat. I guessed,\nby his preparations, that egress was allowed, and, leaving my hard\ncouch, made a movement to follow him. He noticed this, and thrust at an\ninner door with the end of his spade, intimating by an inarticulate\nsound that there was the place where I must go, if I changed my\nlocality.",
+        "Before passing the threshold, I paused to admire a quantity of\ngrotesque carving lavished over the front, and especially about the\nprincipal door; above which, among a wilderness of crumbling griffins\nand shameless little boys, I detected the date \u201c1500,\u201d and the name\n\u201cWendell Ashdown.\u201d I would have made a few comments, and requested a\nshort history of the place from the surly owner; but his attitude at\nthe door appeared to demand my speedy entrance, or complete departure,\nand I had no desire to aggravate his impatience previous to inspecting\nthe penetralium."
+       ]
+      },
+      "source_id": "ef7a4b1f-8de5-4a22-829b-69d2ba387b92",
+      "speech": {
+       "Aubrey Penhale": 0,
+       "Brandon": 2,
+       "Ezekiel": 3,
+       "Martha Bryce": 0,
+       "Ottilie Penhale": 7,
+       "Pembury": 0,
+       "Penhale Varrick": 0,
+       "Rosalind Ashdown": 6,
+       "Varrick": 0,
+       "Wendell Ashdown": 2
+      },
+      "withheld": [
+       {
+        "beat": "A heavy-set, unkempt man throws the door wide with a scowl, blocking the threshold and staring down Pembury with open, aggressive suspicion.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "more ready in answering his daily companion. He was about to enlarge further, but the two youngsters broke into a noisy fit of merriment: my giddy miss being delighted to discover that she might turn his strange talk to matter of amusement."
+         }
+        ],
+        "owner": "Wendell Ashdown",
+        "withheld_more": 0
+       },
+       {
+        "beat": "Stepping past the hostile sentinel into the dim hallway, Pembury finds himself confronted by his dark-browed landlord, who watches his intrusion with cold, unmistakable hostility.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "As I spoke, I observed a large dog lying on the sunny grass beneath\nraise its ears as if about to bark, and then smoothing them back,\nannounce, by a wag of the tail, that some one approached whom it did\nnot consider a stranger. Mrs. Penhale bent forward, and listened\nbreathlessly. The minute after a step traversed the hall; the open\nhouse was too tempting for Varrick to resist walking in: most likely\nhe supposed that I was inclined to shirk my promise, and so resolved to\ntrust to his own audacity. With straining eagerness Rosalind gazed\ntowards the entrance of her chamber. He did not hit the right room\ndirectly: she motioned me to admit him, but he found it out ere I could\nreach the door, and in a stride or two was at her side, and had her\ngrasped in his arms."
+         },
+         {
+          "rule": "later_plot",
+          "text": "When I chanced to encounter the housekeeper of Blackmoss Heights, in\npaying business visits to Harlby, I used to ask how the young master\ngot on; for he lived almost as secluded as Ottilie herself, and was\nnever to be seen. I could gather from her that he continued in weak\nhealth, and was a tiresome inmate. She said Mr. Varrick seemed to\ndislike him ever longer and worse, though he took some trouble to\nconceal it: he had an antipathy to the sound of his voice, and could\nnot do at all with his sitting in the same room with him many minutes\ntogether. There seldom passed much talk between them: Penhale learnt his\nlessons and spent his evenings in a small apartment they called the\nparlour: or else lay in bed all day: for he was constantly getting\ncoughs, and colds, and aches, and pains of some sort."
+         },
+         {
+          "rule": "later_plot",
+          "text": "The uncivil little thing stood on tiptoe, and whispered a sentence in\nVarrick\u2019s ear. He laughed; Wendell darkened: I perceived he was very\nsensitive to suspected slights, and had obviously a dim notion of his\ninferiority. But his master or guardian chased the frown by exclaiming\u2014"
+         },
+         {
+          "rule": "not_centred",
+          "text": "On opening the little door, two hairy monsters flew at my throat,\nbearing me down, and extinguishing the light; while a mingled guffaw\nfrom Varrick and Wendell put the copestone on my rage and\nhumiliation. Fortunately, the beasts seemed more bent on stretching\ntheir paws, and yawning, and flourishing their tails, than devouring me\nalive; but they would suffer no resurrection, and I was forced to lie\ntill their malignant masters pleased to deliver me: then, hatless and\ntrembling with wrath, I ordered the miscreants to let me out\u2014on their\nperil to keep me one minute longer\u2014with several incoherent threats of\nretaliation that, in their indefinite depth of virulency, smacked of\nKing Lear."
+         },
+         {
+          "rule": "later_plot",
+          "text": "Mr. Varrick having overheard the conversation, as well as I, smiled\nwhen he saw him go; but immediately afterwards cast a look of singular\naversion on the flippant pair, who remained chattering in the doorway:\nthe boy finding animation enough while discussing Wendell\u2019s faults and\ndeficiencies, and relating anecdotes of his goings on; and the girl\nrelishing his pert and spiteful sayings, without considering the\nill-nature they evinced. I began to dislike, more than to compassionate\nPenhale, and to excuse his father in some measure for holding him cheap."
+         },
+         {
+          "rule": "later_plot",
+          "text": "But there were so many hillocks and banks to climb and pass, that, at\nlength, I began to be weary, and told her we must halt, and retrace our\nsteps. I shouted to her, as she had outstripped me a long way; she\neither did not hear or did not regard, for she still sprang on, and I\nwas compelled to follow. Finally, she dived into a hollow; and before I\ncame in sight of her again, she was two miles nearer Blackmoss Heights\nthan her own home; and I beheld a couple of persons arrest her, one of\nwhom I felt convinced was Mr. Varrick himself."
+         },
+         {
+          "rule": "names_outside_scene",
+          "text": "It opened into the house, where the females were already astir; Keziah\nurging flakes of flame up the chimney with a colossal bellows; and Mrs.\nVarrick, kneeling on the hearth, reading a book by the aid of the\nblaze. She held her hand interposed between the furnace-heat and her\neyes, and seemed absorbed in her occupation; desisting from it only to\nchide the servant for covering her with sparks, or to push away a dog,\nnow and then, that snoozled its nose overforwardly into her face. I was\nsurprised to see Varrick there also. He stood by the fire, his back\ntowards me, just finishing a stormy scene with poor Keziah; who ever\nand anon interrupted her labour to pluck up the corner of her apron,\nand heave an indignant groan."
+         },
+         {
+          "rule": "names_outside_scene",
+          "text": "Ere this speech ended I became sensible of Varrick\u2019s presence.\nHaving noticed a slight movement, I turned my head, and saw him rise\nfrom the bench, and steal out noiselessly. He had listened till he\nheard Rosalind say it would degrade her to marry him, and then he\nstayed to hear no further. My companion, sitting on the ground, was\nprevented by the back of the settle from remarking his presence or\ndeparture; but I started, and bade her hush!"
+         }
+        ],
+        "owner": "Varrick",
+        "withheld_more": 21
+       },
+       {
+        "beat": "Stepping past the hostile sentinel into the dim hallway, Pembury finds himself confronted by his dark-browed landlord, who watches his intrusion with cold, unmistakable hostility.",
+        "lines": [
+         {
+          "rule": "later_plot",
+          "text": "more ready in answering his daily companion. He was about to enlarge further, but the two youngsters broke into a noisy fit of merriment: my giddy miss being delighted to discover that she might turn his strange talk to matter of amusement."
+         }
+        ],
+        "owner": "Wendell Ashdown",
+        "withheld_more": 0
+       }
+      ]
+     },
+     "words": 1480
+    },
+    "retrieval": {
+     "characters": [
+      "Pembury",
+      "Martha Bryce"
+     ],
+     "mrr": 0.6667,
+     "n_queries": 6,
+     "per_character": {
+      "Martha Bryce": {
+       "mrr": 0.6667,
+       "precision_at_k": 0.5556
+      },
+      "Pembury": {
+       "mrr": 0.6667,
+       "precision_at_k": 0.4444
+      }
+     },
+     "precision_at_k": 0.5,
+     "repeats": 2,
+     "score": 0.5,
+     "score_samples": [
+      0.5,
+      0.5
+     ],
+     "score_std": 0.0
+    },
+    "revise": {
+     "n_revisions": 4,
+     "new_names": [],
+     "outside_identical": "4/4",
+     "repeats": 2,
+     "revisions": [
+      {
+       "accepted": true,
+       "borrowed_phrase": [],
+       "content_kept": 0.82,
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "tighten",
+       "instruction": "Tighten this paragraph: cut every redundant word.",
+       "kind": "tighten",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        0,
+        1347
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The tightened paragraph keeps all names, objects, setting and timeline consistent with the canon and the following passage, with only trivial shifts in meaning (\"sought to share\" became \"shared\", \"me, or to my purse\" became \"my purse\", and the explicit drifts were dropped).",
+         "score": 0.88
+        },
+        "RA": {
+         "explanation": "The passage is visibly tightened, with the same events, POV and tense, but it also cuts substantive details (\"final covenants\", \"gathering drifts\", \"by any casual visitor\", \"sought to share\", \"or to my purse\") and still leaves redundancies such as \"completely\" and the repeated signature, so it only ",
+         "score": 0.6
+        }
+       },
+       "score": 0.74,
+       "tighten_cut": 0.22,
+       "untouched_share": 0.1429,
+       "warnings": []
+      },
+      {
+       "borrowed_phrase": [],
+       "content_kept": 0.82,
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "tighten_2",
+       "instruction": "Tighten this paragraph: cut every redundant word.",
+       "kind": "tighten",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        1079,
+        2658
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The tightening adds no new facts and removes none that matter, so names, setting, objects, the heights and the sleet all stay consistent with the prior and following text; the only flaws are a minor ambiguity from dropping 'of the study' and a slightly illogical clause where the waste now 'breaks' t",
+         "score": 0.92
+        },
+        "RA": {
+         "explanation": "The revision tightens substantially while keeping events, POV and tense, but it drops substantive details (the study, \"the sense of\", \"jagged\"), which changes meaning slightly and goes beyond cutting redundancy, and it leaves some redundancy in place.",
+         "score": 0.65
+        }
+       },
+       "score": 0.785,
+       "tighten_cut": 0.2,
+       "untouched_share": 0.0,
+       "warnings": []
+      },
+      {
+       "borrowed_phrase": [],
+       "content_kept": 0.63,
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "tighten_3",
+       "instruction": "Tighten this paragraph: cut every redundant word.",
+       "kind": "tighten",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        2660,
+        4020
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The tightened passage preserves every established fact (tenant, landlord Varrick, heights, first day of residence, coat, hat, door) and introduces no contradictions with canon or prior text.",
+         "score": 0.97
+        },
+        "RA": {
+         "explanation": "The revision tightens substantially and keeps events, POV and tense, but it also deletes content beyond redundancy (the coat's damp stiffness, the glove-testing, the latch, the 'silent challenge of desolation' sentence, 'bleak'), and makes small wording changes ('tenure' for 'my tenure', 'mutual mis",
+         "score": 0.6
+        }
+       },
+       "score": 0.785,
+       "tighten_cut": 0.4,
+       "untouched_share": 0.0,
+       "warnings": []
+      },
+      {
+       "borrowed_phrase": [],
+       "deterministic_failures": {},
+       "dropped_callbacks": [],
+       "id": "redo_beat",
+       "instruction": "Redo beat 2: let Milo notice one thing about the room that unsettles him.",
+       "new_names": [],
+       "outside_identical": true,
+       "range": [
+        1079,
+        2658
+       ],
+       "rubrics": {
+        "R5": {
+         "explanation": "The added detail of chairs drawn toward the dead hearth contradicts nothing in the canon or prior text, and the unused name 'Milo' causes no problem; the only strain is the faint tension between 'bare walls' and an unoccupied house on one side and a furnished hall of chairs 'just risen from' on the ",
+         "score": 0.85
+        },
+        "RA": {
+         "explanation": "The revision adds one clear unsettling observation (chairs drawn toward the dead hearth as if an invisible company had just risen), which fits the instruction. It also makes a small unrequested edit, dropping 'oak' from 'oak wainscoting', and the new chairs sit a little awkwardly with the earlier 'b",
+         "score": 0.68
+        }
+       },
+       "score": 0.765,
+       "untouched_share": 0.875,
+       "warnings": []
+      }
+     ],
+     "rubric_means": {
+      "R5": 0.905,
+      "RA": 0.6325
+     },
+     "scene": "prose step scene",
+     "score": 0.7407,
+     "score_samples": [
+      0.7125,
+      0.7688
+     ],
+     "score_std": 0.0282,
+     "tighten_n": 3,
+     "tighten_ras": [
+      0.6,
+      0.65,
+      0.6
+     ],
+     "unscored": {
+      "claimed_empty": 0,
+      "items": 0,
+      "rubrics": 0,
+      "unavailable": 0,
+      "unparseable": 0
+     }
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 30,
+      "purpose": "extraction_map",
+      "tokens": 312778,
+      "usd": 0.0
+     },
+     {
+      "calls": 25,
+      "purpose": "beat_prose",
+      "tokens": 65030,
+      "usd": 0.0
+     },
+     {
+      "calls": 13,
+      "purpose": "extraction_reduce",
+      "tokens": 51276,
+      "usd": 0.0
+     },
+     {
+      "calls": 8,
+      "purpose": "scene_revise",
+      "tokens": 23828,
+      "usd": 0.0
+     },
+     {
+      "calls": 40,
+      "purpose": "dialogue",
+      "tokens": 22657,
+      "usd": 0.0
+     },
+     {
+      "calls": 40,
+      "purpose": "action",
+      "tokens": 21394,
+      "usd": 0.0
+     },
+     {
+      "calls": 6,
+      "purpose": "outline:beats",
+      "tokens": 16722,
+      "usd": 0.0
+     },
+     {
+      "calls": 4,
+      "purpose": "continuity",
+      "tokens": 14658,
+      "usd": 0.0
+     },
+     {
+      "calls": 8,
+      "purpose": "plan_beats",
+      "tokens": 10994,
+      "usd": 0.0
+     },
+     {
+      "calls": 6,
+      "purpose": "extraction_synopsis",
+      "tokens": 9283,
+      "usd": 0.0
+     },
+     {
+      "calls": 2,
+      "purpose": "outline:chapters",
+      "tokens": 4651,
+      "usd": 0.0
+     },
+     {
+      "calls": 2,
+      "purpose": "outline:skeleton",
+      "tokens": 2700,
+      "usd": 0.0
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.493688,
+    "models": {
+     "gemini-3.5-flash-lite": {
+      "left": 307,
+      "per_day": 500
+     },
+     "gemini-3.6-flash": {
+      "left": 20,
+      "per_day": 20
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": 0.7,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 19444029,
+    "tokens_used_24h": 555971,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "48743672370",
+ "schema": 1,
+ "sha": "546053a47c0a85870eb7a9b9e401ec86fc55bca0",
+ "tier": "release"
+}
