@@ -193,3 +193,37 @@ cells that were scored are real.
 - No ensemble score, and nothing for Wuthering beyond retrieval. The row is to be re-run one book per run
   (SPEC-99, Result: the second extension).
 
+## 2026-12-11 — the free-writer development row, complete (SPEC-99, third extension)
+
+One book per run at 546053a, the free default writing, Sonnet judging: Wuthering (48743672370, $0.49), Frankenstein
+(48747793906, $0.42), Dracula (48752352136, $0.20). Two passes each; Dracula's second pass was starved by the free
+tiers, so its column joins this run's pass to the two partial passes of 2026-12-10 above (earlier draws first).
+
+| step | Dracula | Frankenstein | Wuthering |
+|---|---|---|---|
+| extraction | 0.74, 0.67; 0.67 | 0.67, 0.63 | 0.53, 0.72 |
+| ingestion | 0.69; 0.69 | 0.54, 0.54 | 0.71, 0.72 |
+| retrieval | 0.82, 0.82; 0.82 | 0.81, 0.81 | 0.50, 0.50 |
+| outline | 0.30, 0.45; 0.50 | 0.30, 0.21 | 0.33, 0.39 |
+| continuity | 0.00, 0.00; 0.00 | 0.00, 0.00 | 0.00, 0.00 |
+| prose | 0.32; 0.29 | 0.00, 0.00 | 0.50, 0.34 |
+| revise | 0.70; 0.71 | 0.58, 0.70 | 0.71, 0.77 |
+| attribution | 0.53, 0.40 | 0.53, 0.67 | 0.65, 0.75 |
+
+The ensemble step has no score on this tier: it runs ensemble scenes as ordinary prose and the step reports itself
+skipped.
+
+Beside the paid writer's rows and bands of 2026-12-10, same books:
+
+- **Outline: 0.21 to 0.50 free, 0.58 to 0.82 paid**, with no overlap on any of the three books across seven free
+  and eight paid draws. This is the largest step difference between the writers after continuity, and it settles
+  the earlier question: the low outline scores on the holdout were the writer, not the corpus.
+- **Continuity: 0.00 in every free draw, 1.00 in every paid draw.**
+- **Prose: 0.00 to 0.50 free against 0.17 to 0.78 paid.** Frankenstein's 0.00 in both passes, with yesterday's
+  0.00, is the cast cap applied to every scene; the paid writer's Frankenstein draws (0.57, 0.17, 0.18) carry it
+  too. One planned chapter per pass is still too little to rank the writers on prose.
+- **Revise is lower by about 0.1** (0.58 to 0.77 against 0.77 to 0.87).
+- **Extraction, retrieval and attribution do not separate the writers**, and ingestion does only on Frankenstein
+  (0.54 free against 0.67 to 0.77 paid). Retrieval is identical to two decimals on every book, as expected of a
+  step that is deterministic given the cast.
+
