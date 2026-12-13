@@ -583,7 +583,8 @@ December's ledger stands at about $86.8 of the $100 month, and the lines have $3
 $0.52, release $1.84, calibration $0.64, gate $0.13). **Nothing here can run until the owner raises the lines and
 the month's budget**: the coordinating session attempted a dated override in `evals/spend.py` and was refused, as it
 should be, so the change is the owner's, through the repository variables `EVAL_CLAUDE_LINES`
-(`gate=30,experiment=125,release=32,calibration=5`) and `EVAL_CLAUDE_MONTHLY_USD` (`197`). About $100 is planned;
+(`gate=30,experiment=125,release=36,calibration=5`: experiment $34.48 spent plus $88 planned, release $18.16
+spent plus $9.50 and the optional $6.20 holdout pass below, each with about $2 of headroom) and `EVAL_CLAUDE_MONTHLY_USD` (`197`). About $100 is planned;
 the rest is margin for estimates.
 
 **Why this and not more of the same.** The pushes so far say three things about the preference compare on
