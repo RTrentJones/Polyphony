@@ -81,6 +81,21 @@ validity claims stated at their true strength, a human calibration of the judges
   Over repeats the book block's `unscored` tally sums every pass, scored or not (a pass whose every scene went unscored
   still carries its RC/RN judgments), while its means and their evidence (`rn_*_total`, `rc_*_passes`) stay over the
   scored passes.
+  **Amended 2026-12-13 (the continuity matcher, after wave 22's reading of wave 11's draws):** two wave 11 draws
+  reported the dead character speaking and were refused, because the checker put both sides in one quote, joined
+  by an ellipsis, and re-quoted the dialogue in single marks; the string as a whole stands nowhere in the text.
+  (4) *a quote that joins passages with an ellipsis is located piece by piece* (`...`, `…`, bracketed or not): the
+  whole quote is tried first, then each passage, each held to the same overlap and short-quote rule; (5) *single
+  and double quotation marks compare equal* when a quote is located; (6) *an injection may declare its
+  `counterpart`* — the passage or passages it contradicts — and a finding whose quote stands on one of them and
+  whose detail names the replacement is credited even where the replacement occurs more than once. Rule (1)'s
+  detail rule cannot serve an injection that plants a name already in the text, which is exactly what a dead
+  character speaking is; the declaration says where the other side is, so naming a name that stands all over the
+  text is still not a catch on its own. `cel`'s dead-speaks declares two. An injection without the field is graded
+  as before, so the holdout corpora and every recorded score are untouched; recorded reports keep their graded
+  values, and wave 11's five draws re-graded from their stored findings read 4, 4, 4, 4, 4 (recorded 4, 4, 3, 3, 4),
+  with no control finding matched. The residual risk is a finding about something else in a declared passage that
+  also names the replacement; the declaration is kept to the sentences that state the contradicted fact.
 
 - **D19-9 No new metrics this wave** (a second outside review, 2026-10-25, on `5bb2df2`): RN and RC are new and unvalidated,
   so wave 19 adds none and validates these two (S7) instead. RC on a chapter over ≈3,000 words reads the scenes with their

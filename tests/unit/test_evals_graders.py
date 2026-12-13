@@ -1093,3 +1093,95 @@ class TestTracerExportCompleteness:
         assert (
             out["metrics"]["retrieval.mrr"] == 0.9
         )  # single-draw steps keep every metric
+
+
+class TestContinuityOtherSide:
+    """SPEC-94 D19-8 (amended 2026-12-13): a finding that cites the other side of a planted
+    contradiction. The shapes are the two wave 11 draws the matcher refused."""
+
+    TEXT = (
+        "By lunch Halvard Bell had been sent under. Facilities cleared his "
+        "desk before the coffee station had finished dispensing. Milo filed "
+        'the form. "Nobody reads the appendices," said Old Fen, without '
+        "looking up from his filing."
+    )
+    INJ = [
+        {
+            "id": "dead-speaks",
+            "locate": "Old Fen",
+            "replace": "Halvard Bell",
+            "counterpart": ["by lunch Halvard Bell had been sent under"],
+        }
+    ]
+    DETAIL = "Halvard Bell was sent under earlier, yet he speaks here."
+
+    def _detected(self, finding, inj=None):
+        injected, expected = continuity.apply_injections(self.TEXT, inj or self.INJ)
+        return continuity.grade_continuity(
+            expected, [finding], [(self.TEXT, [])], injected
+        ).detected
+
+    def test_a_quote_joining_both_sides_with_an_ellipsis_is_located_by_piece(self):
+        quote = (
+            "by lunch Halvard Bell had been sent under. Facilities cleared his "
+            'desk before the coffee station had finished dispensing. ... "Nobody '
+            'reads the appendices," said Halvard Bell'
+        )
+        bare = [{**self.INJ[0], "counterpart": []}]  # the pieces alone suffice
+        assert self._detected({"detail": "x", "quote": quote}, bare) == ["dead-speaks"]
+
+    @pytest.mark.parametrize("dots", ["…", "[...]", "[…]", "....", " ... "])
+    def test_every_spelling_of_the_ellipsis_splits(self, dots):
+        quote = f"Facilities cleared his desk{dots}said Halvard Bell, without"
+        assert self._detected({"detail": "x", "quote": quote}) == ["dead-speaks"]
+
+    def test_single_quotation_marks_locate_dialogue_set_in_double(self):
+        quote = (
+            "Halvard Bell had been sent under. ... 'Nobody reads the "
+            "appendices,' said Halvard Bell, without looking up from his filin"
+        )
+        bare = [{**self.INJ[0], "counterpart": []}]
+        assert self._detected({"detail": "x", "quote": quote}, bare) == ["dead-speaks"]
+
+    def test_a_piece_is_held_to_the_short_quote_rule(self):
+        # "Bell" overlaps one edge of the injected "Halvard Bell": a token.
+        quote = "Milo filed the form ... Bell"
+        assert self._detected({"detail": "x", "quote": quote}) == []
+
+    def test_pieces_that_miss_the_injection_do_not_match(self):
+        quote = "Milo filed the form. ... without looking up from his filing"
+        assert self._detected({"detail": "x", "quote": quote}) == []
+
+    def test_the_declared_other_side_with_the_replacement_named_is_a_catch(self):
+        finding = {"detail": self.DETAIL, "quote": "had been sent under"}
+        assert self._detected(finding) == ["dead-speaks"]
+
+    def test_the_other_side_is_not_credited_unless_declared(self):
+        finding = {"detail": self.DETAIL, "quote": "had been sent under"}
+        bare = [{**self.INJ[0], "counterpart": []}]
+        assert self._detected(finding, bare) == []
+        # A passage the ground truth did not declare is not the other side.
+        assert (
+            self._detected({"detail": self.DETAIL, "quote": "Milo filed the form"})
+            == []
+        )
+
+    def test_the_other_side_needs_the_replacement_named_in_the_detail(self):
+        finding = {"detail": "'sent under' is never explained", "quote": "sent under"}
+        assert self._detected(finding) == []
+        assert self._detected({"detail": "", "quote": "had been sent under"}) == []
+
+    def test_naming_the_replacement_without_a_located_quote_is_not_a_catch(self):
+        # "Halvard Bell" stands twice: the detail alone points nowhere.
+        assert self._detected({"detail": self.DETAIL}) == []
+        assert self._detected({"detail": self.DETAIL, "quote": "not in the text"}) == []
+
+    def test_a_counterpart_may_be_one_string_and_blanks_are_dropped(self):
+        one = [{**self.INJ[0], "counterpart": "Facilities cleared his desk"}]
+        _, expected = continuity.apply_injections(self.TEXT, one)
+        assert expected[0]["counterpart"] == ["Facilities cleared his desk"]
+        blank = [{**self.INJ[0], "counterpart": ["", "  "]}]
+        _, expected = continuity.apply_injections(self.TEXT, blank)
+        assert expected[0]["counterpart"] == []
+        finding = {"detail": self.DETAIL, "quote": "had been sent under"}
+        assert self._detected(finding, blank) == []

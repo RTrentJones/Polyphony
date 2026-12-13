@@ -85,6 +85,13 @@ What this leaves open, for the user: whether the continuity check should ask for
 quota lasts and fall back to the default after (a check is one call per chunk, and the quota is 20 a day), and a
 grader fix so a finding that quotes the other side of a planted contradiction is credited. Neither is made here.
 
+**2026-12-13: the grader fix is made** (SPEC-94 D19-8, amended). The two refused findings each quoted both sides
+in one string joined by an ellipsis, which stands nowhere in the text. The matcher now locates such a quote
+passage by passage, treats single and double quotation marks alike, and credits a quote on a passage the ground
+truth declares as the other side when the detail names the planted replacement. Re-graded from their stored
+findings, wave 11's five draws read 4, 4, 4, 4, 4, which is the hand reading; the recorded values above stand
+as graded at the time. The checker's model routing is unchanged and still open.
+
 
 ## 2026-12-10 — the paid writer beside the free one (SPEC-99, the credit push)
 
