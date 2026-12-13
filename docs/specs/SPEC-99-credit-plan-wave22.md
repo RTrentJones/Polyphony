@@ -2,7 +2,7 @@
 **Depends on**: SPEC-95 (E4), SPEC-96 and SPEC-97 (wave 21's chapters and results), SPEC-98 (tiers, P2's judge table, the
 candidate gate). **Directed** by the user on 2026-11-28: "I have a budget of $98 on Claude platform to use by December
 15. Help me create a plan to use that most effectively here". **Status**: wave 22 is analysed (Result, 2026-12-01)
-and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension). The third extension is analysed too (Result: the third extension).
+and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension). The third extension is analysed too (Result: the third extension). The fourth extension (2026-12-13) is registered and waits on the owner raising the lines.
 
 ## Why
 E4 found Sonnet preferring wave 17's chapters to wave 18's about 3 times in 10. Wave 21 could not say which wave 18
@@ -575,6 +575,73 @@ pass to them.
    draws), or draw a fresh outline under the repair and accept that it is a different outline.
 3. The experiment and gate lines are spent. What is left of the credit needs `EVAL_CLAUDE_LINES` raised, which is
    the owner's.
+
+## Fourth extension (2026-12-13, directed by the user: "Credit is back to 110 ... Fan out max usage")
+
+Written before any of these runs exists. The user reports the credit refilled to $110, to be used within three days.
+December's ledger stands at about $86.8 of the $100 month, and the lines have $3.13 left between them (experiment
+$0.52, release $1.84, calibration $0.64, gate $0.13). **Nothing here can run until the owner raises the lines and
+the month's budget**: the coordinating session attempted a dated override in `evals/spend.py` and was refused, as it
+should be, so the change is the owner's, through the repository variables `EVAL_CLAUDE_LINES`
+(`gate=30,experiment=125,release=32,calibration=5`) and `EVAL_CLAUDE_MONTHLY_USD` (`197`). About $100 is planned;
+the rest is margin for estimates.
+
+**Why this and not more of the same.** The pushes so far say three things about the preference compare on
+Claude-written chapters: Sonnet holds an answer across orders on about a quarter of same-code pairs (10 of 39);
+its rubric mean separates writers tightly (0.24 [0.18, 0.29]) and does not separate one code from itself (-0.04
+[-0.08, 0.01]); and wave 22's two levers both leaned against the product on Flash-Lite-written chapters without
+either being decided. The credit buys Claude writing and Claude judging, so the question it can answer is wave 22's,
+asked where the paid tier is: on Claude-written chapters, with a null written in the same batch.
+
+| Work | Line | Estimate | What it answers |
+|---|---|---|---|
+| **Levers on the paid writer.** Per book (Dracula, Frankenstein, Wuthering), four runs of six chapters at two replicates from the frozen outlines: shipped twice (S1, S2), `no_voices` (V), `no_excerpts` (N) | experiment | $68 | Chapters for the two rows below |
+| Compares, Sonnet in both orders: S1 against S2; V against S1 and against S2; N against S1 and against S2 | experiment | $10 | A same-batch null of about 35 fresh, independent same-code pairs, and each lever read against both shipped runs |
+| Every one of those compares judged a second time (compare only) | experiment | $10 | Which held answers belong to the chapters and which to the judge's draw |
+| The Claude-written development row a second time (Dracula and Frankenstein, then Wuthering, every step) | release | $9.50 | A band for the paid development row, which has one pass |
+
+The holdout row is not repeated: a holdout run is dispatched from its tag and reads that tag's lines, which only the
+variable changes. If the owner sets the variable, one more Claude-written holdout pass ($6.20, release) is the
+first use of the margin.
+
+**Labels.** The application tree (`app`, `alembic`, `alembic.ini`, `requirements.txt`) is identical at 350a49a,
+56a9549, 9c8a91a and 546053a (checked by tree hash, and identical at today's `main`). As before the sha is a label
+for which run wrote the chapters: S1 at 350a49a, S2 at 56a9549, V at 9c8a91a with `ablation=no_voices`, N at 546053a
+with `ablation=no_excerpts`. Outlines: Dracula 40651541095, Wuthering 41125885372, Frankenstein 40651268575, whose
+third chapter cannot be written (D98-5) and is excluded on both sides wherever it appears, so about 35 pairs a
+compare are expected (two replicates of 17 or 18 positions). Every run carries a per-run cap; all are dispatched
+from one commit of `main`, and nothing touching `app`, `evals` or the workflow merges until the last compare.
+
+**Null, registered.** `evals.chapters.analyze --old 350a49a --new 56a9549` over the three S1-against-S2 reports.
+Reported: Sonnet's P with its cluster bootstrap 95% interval, the rubric-mean difference with its interval, and the
+count of pairs held in one direction and flipped. The null **passes** if the P interval contains 0.5 and the rubric
+interval contains 0. The held count is set beside the reference 10 of 39: it agrees if it lies in the central 90
+percent of a binomial at 10/39 for the number of rated pairs (5 to 13 of 33 to 35 pairs), and is otherwise reported
+as different from the earlier draws, with this batch's own rate used for the readings below. If the null fails, no
+lever reading is made from this batch.
+
+**Levers, registered.** For V and for N: `--old <shipped> --new <lever>` once against S1 and once against S2, so a
+score above 0.5 means the judge preferred the arm **without** the lever, as in wave 22. Two readings per comparison,
+both from the analyzer's output unchanged: P with its interval, and the rubric-mean difference with its interval.
+The classes, fixed now:
+- **the lever loses on the paid writer**: against S1 and against S2 alike, the P interval lies above 0.5 or the
+  rubric interval lies above 0, and no interval in either comparison lies on the other side;
+- **the lever helps on the paid writer**: the mirror image;
+- **inconsistent**: the two comparisons give intervals on opposite sides, or the two readings do within one;
+- **no difference detectable at this size**: anything else.
+The comparisons against S1 and S2 share the lever's chapters, so agreement between them is one draw of the lever
+arm against two draws of the shipped arm, not two confirmations. Two levers are read without a multiplicity
+correction, and that is stated with any result. Stated before the runs: at a tie share near 0.74 a 35-pair
+preference compare can show only a large effect, so the rubric difference is the more sensitive of the two
+readings, and "no difference detectable" is not evidence that a lever is harmless. Exploratory, development
+corpora, a judge from the writer's family, no human anchor, feeds no gate; the levers stay unless the user decides
+otherwise, whatever the class.
+
+**Second judging, registered.** Per pair, the outcome (held for one side, held for the other, flipped) in each of
+the two judgings. Reported per compare: pairs with the same outcome twice, and for pairs held in the first judging
+what the second gives. The registered statistics above are computed from the first judging only.
+
+**The release row is descriptive** and goes into `docs/scoreboard.md` beside the first pass.
 
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;
