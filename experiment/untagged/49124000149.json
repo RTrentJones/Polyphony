@@ -1,0 +1,1015 @@
+{
+ "attempt": 1,
+ "ceiling": {
+  "ceiling": 8.5
+ },
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-dracula.json": {
+   "ablation": "no_excerpts",
+   "app_sha": "546053a47c0a85870eb7a9b9e401ec86fc55bca0",
+   "book": "dracula",
+   "generator": {
+    "model": "claude-opus-5-5",
+    "provider": "anthropic",
+    "source": "config"
+   },
+   "harness_sha": "b98f712bd665053a94df8f53e7c05caeb72c8bc3",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "requested": "anthropic,groq,openrouter",
+    "requested_mode": "claude",
+    "self": true
+   },
+   "judge_cost_usd": 0.0,
+   "mode": "boot",
+   "model": "claude-opus-5-5",
+   "relogin": 0,
+   "repeat": 1,
+   "run": null,
+   "steps": {
+    "chapters": {
+     "batch": "b4f5cb943d65",
+     "chapters": [
+      {
+       "calls": 11,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Aldous Kerr"
+         ],
+         "title": "Arrival at the Crag"
+        },
+        {
+         "characters": [
+          "Aldous Kerr",
+          "Count Vasska"
+         ],
+         "title": "Meeting the Host"
+        }
+       ],
+       "position": 1,
+       "pov": "Aldous Kerr",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The carriage drew up where the road gave out, at the very foot of the crag, just as the last of the light was going grey upon the hills. The driver, who had not spoken a dozen words since the posting-house, climbed down without ceremony, swung Aldous Kerr's portmanteau and hat-box from the roof, and set them upon the stones at the roadside as a man might set down a parcel he was glad to be rid of. Aldous had his hand half-raised, and the coin ready in his glove, when the fellow sprang again to his seat, gathered up the reins, and turned the horses with a sharp cry. He did not look back. The wheels clattered away down the track, and in a very little while the sound of them was swallowed by the wind that moved through the heather.\n\nAldous stood a moment with the coin still in his fingers, feeling somewhat foolish. Then he put it away, and his hand went, of its own accord, to the satchel at his side. Through the leather he could feel the stiff fold of the deeds, the conveyance drawn and witnessed, wanting only the Count's signature. It was a plain matter of business, he told himself, such as he had seen through a score of times in chambers. Count Vasska was a client like any other.\n\nHe took up the portmanteau in one hand and the hat-box in the other and set himself to the path, which wound up the face of the crag in a series of steep and broken turns. The stones were loose underfoot, and more than once he was obliged to stop and shift his burden before he came, somewhat out of breath, through a low arch into the outer courtyard.\n\nIt was empty. He had half expected a groom with a lantern, or some servant sent down to relieve him of his bags; but there was no one. Grass grew rank between the flags, and a thorn had rooted itself in a crack of the wall and thrust its black arms out across the passage. A trough stood dry by the stable door, and the door itself hung slack upon one hinge. He looked up at the windows that gave upon the yard. There were a great many of them, narrow and deep-set, and not one showed a light.\n\nHe set down the hat-box and walked a few paces forward, and his own footfalls came back to him from the walls, sharp and doubled, as though another man walked a little behind. He stopped. The echo stopped also. Aldous found that he had lowered the portmanteau very quietly to the stones, and that he was listening.\n\nAcross the yard, under a deep arch of the keep, stood the great door. It was of old dark oak, banded and studded with iron, and so massive that it seemed less a door than a portion of the wall. It was not shut. It stood a little open, perhaps the breadth of a man's hand, and beyond the gap there was only blackness.\n\nAldous took up his bags again and crossed to it, and for a moment he stood upon the worn step, considering. There was no knocker that he could see, nor any bell-pull. At length he drew himself up, as he would have done before a magistrate, and called out:\n\n\"Count Vasska! I am Aldous Kerr, sir, come upon the matter of the conveyance, and expected, I believe, this evening.\"\n\nHis voice went out far louder than he had meant it, and rang against the stones behind him with a kind of rudeness, so that he coloured in the dark as though he had shouted in a church. He waited. The wind stirred the thorn upon the wall; nothing else answered.\n\nHe put his shoulder to the oak. It gave slowly, with a low groan of the hinges, and he stepped through. It was a strange feeling, and not a pleasant one: he had come by appointment and in good faith, his papers in order, yet he crossed that threshold like a man who had no business there at all.\n\nThe hall within was very cold, colder than the yard, with that close and settled chill which stone gathers to itself when no fire has warmed it for a long season. He could make out little of its extent. The walls went up into darkness, and the floor ran away from him into darkness also; but in the midst of it, upon a bare table of black wood, there burned a single lamp.\n\nIt was trimmed and lit, and the flame stood steady in its glass. Someone had set it there, and not long since, for the oil was well up in the reservoir. Aldous looked at it a long moment. It was plainly meant for him, as a candle is left in the window for a traveller; and yet there was no one beside it, no chair drawn up, no cloth, no plate, nothing at all upon that table but the lamp itself.\n\nHe did not call again. He found he had no wish to hear his voice go out into that place a second time. Behind him the wind moved in the gap of the door with a thin sound, and beyond that there was nothing.\n\nHe stood where he was, the satchel held close against his breast with both hands, and it came to him, very quietly and quite completely, how many hundreds of miles lay between this hall and any face that knew his name.",
+         "error": null,
+         "id": "ac6b85d9-85aa-4360-937f-4b6daf6e337c",
+         "planned_beat_id": "b00ef70d-841b-4313-b792-c16d596e87ff",
+         "status": "completed"
+        },
+        {
+         "content": "He did not hear him come. There was no step upon the flags, no rustle of cloth, no breath; only, when Aldous lifted his eyes from the lamp, a man stood at the very rim of its light, where the yellow thinned into the dark, as though he had been standing there some while.\n\nHe was tall, and dressed in black so complete that his face and hands seemed to hang unsupported in the gloom. He inclined his head with a slow and stately grace.\n\n\"I am Vasska,\" he said. \"You are welcome to my house, Mr. Kerr. Enter freely, and be at your ease.\"\n\nThe words were well chosen, yet each fell with a curious weight upon the wrong syllable, as if the tongue that shaped them had learned them long ago and carefully.\n\nAldous's heart had leapt so violently that for an instant he could not answer. He felt the colour rise to his face, shifted the satchel beneath his arm, and bowed.\n\n\"Your servant, sir. I beg your pardon; I did not hear you approach.\"\n\nThe Count made no answer to this, save a slight movement of the lips that might have been a smile. He stooped and took up the lamp, and bearing it before him with a steady hand, led the way along a passage and through a high arched door into a parlour of great size.\n\nThe light did not reach the corners. Tapestries hung upon the walls, so faded that the huntsmen and their hounds seemed to swim up out of a brown mist and sink again as the flame wavered. A vast hearth gaped at the far end, swept clean and cold, without so much as an ember.\n\nHere the Count set down the lamp and turned, holding out his hand. Aldous took it gladly, as a man takes any plain and familiar thing in a strange place, and very nearly let it fall again. The grip was hard as iron, and colder than the stones beneath his feet.\n\nIt was the night air, he told himself; the man had doubtless been abroad on the ramparts.\n\nThey sat down on either side of a heavy table of dark wood. Aldous unbuckled his satchel and drew out the deeds, the plan of the estate, and the letter from his principal, and laid them square before him, smoothing the folds with more care than they needed.\n\n\"You will find, sir, that the matter is in very good order,\" he said. \"The freehold is clear, the boundaries are set down here upon the plan, and there wants nothing now but your signature and the witnessing of it, which I am empowered to perform.\"\n\nHe turned the plan about so that it faced his host. The Count's eyes went to it for a moment only, and then came back to Aldous and stayed there.\n\nAldous went on. He spoke of the acreage, of the old wall and the chapel adjoining, and of the terms agreed. He heard his own voice grow thin and hurried in that great room. The Count did not nod, nor stir, nor blink. He only watched, as a man might weigh a purchase.\n\nWhen at last Aldous paused, the Count laid one white hand flat upon the plan, though he did not look at it.\n\n\"The house is old, you say? And it stands apart? There are no near neighbours to trouble a man's quiet?\"\n\n\"None within a mile, sir, saving an asylum on the farther side of the wall.\"\n\n\"Good. And your own home, Mr. Kerr? It is in that same country?\"\n\nAldous told him, and of his lodgings, and of his principal, who had sent him. The Count heard each answer with grave attention, his head a little bent, as though the replies were coins he counted and set aside.\n\n\"And there is someone who waits for you? Who knows the road you have taken, and would look for you upon it?\"\n\nThe question was put so gently, with such perfect civility, that Aldous had answered it before he understood its drift; and then he felt, with a cold small turning within him, that the deeds lay forgotten between them, and that it was not the estate which was being surveyed.\n\nAldous gathered the papers a little closer, as if to remind them both of their purpose.\n\n\"I should hope, sir, that we may conclude the business tonight, or early tomorrow at the latest. I am expected home, and I would not wish to trespass longer upon your hospitality than the matter requires.\"\n\nThe Count smiled then, for the first time. His lips drew back from teeth that showed very white in the lamplight, but nothing of the smile reached his eyes, which kept their cold and patient watch.\n\n\"There is no hurry, Mr. Kerr. None at all. You have come a long way, and the road does not forgive haste.\"\n\nAldous bowed his head in some sort of answer, and in the pause it came to him that he had not seen his host take so much as a crumb or a sip all the evening. No glass stood at the Count's elbow. He had not once gone near the dead hearth, nor seemed to feel the want of it. He sat as still as the stone about them, and in all that great house Aldous could hear nothing, not a step, not a door, not even the wind, but only the small, uneasy sound of his own breathing.",
+         "error": null,
+         "id": "1c920ba6-c476-4548-b65f-6327be4a3afe",
+         "planned_beat_id": "0d9fb6fd-eff4-4212-814f-35de9fba4702",
+         "status": "completed"
+        }
+       ],
+       "summary": "Aldous Kerr arrives at the remote castle of Count Vasska to finalize a property sale, greeted only by silent stone halls and his mysterious host.",
+       "title": "The Summons to the Crag",
+       "total": 2,
+       "words": 1854
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Aldous Kerr"
+         ],
+         "title": "The Sealed Exits"
+        },
+        {
+         "characters": [
+          "Aldous Kerr",
+          "Count Vasska"
+         ],
+         "title": "The Undead Truth"
+        }
+       ],
+       "position": 2,
+       "pov": "Aldous Kerr",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "Aldous Kerr woke in the grey hour before dawn and lay a while listening. The castle gave back nothing: no step upon the stair, no wind in the chimney, not so much as the creak of a settling beam. It was, he thought, a silence that seemed to wait.\n\nHe rose, dressed by feel, and lit his candle from the embers. He had resolved upon it in the night, and resolved it now again with some firmness: he would walk down to the village below, see honest faces, and breathe air that had not lain in these stones a hundred years. There could be no harm in it. A man might surely take the air.\n\nThe corridor struck cold through his coat. His flame bent and steadied, throwing his shadow long against the walls, and he went softly, though he told himself there was no cause for softness.\n\n\"A constitutional,\" he murmured, \"and nothing more. I shall be back before breakfast is laid.\"\n\nThe words fell flat upon the stone, and he quickened his pace towards the stair.\n\nThe great hall lay below him in a well of darkness, and his candle made but a poor island in it. He crossed the flags to the door, that same door, old and studded with iron nails, through which he had first been admitted, and set down his light upon the step.\n\nHe took the ring in both hands and drew. Nothing answered. He set his shoulder to the timbers and heaved, and heaved again, until the iron bands bit into his coat. The door did not so much as tremble in its frame.\n\n\"Confound the thing,\" he said under his breath, and felt his face grow hot, as at some petty obstinacy of a servant.\n\nHe stooped, and laid his eye against the seam where the leaf met the stone. A thin grey line showed there, and across it, low down and again higher, lay the dark, square shapes of bolts, shot home upon the further side.\n\nThe heat went out of his face. He knelt there a long moment, and the cold of the flags crept up into his knees.\n\nHe took up the candle and rose. There would be other doors; a house of this size must have a dozen.\n\nHe found the kitchens by the smell of cold ash, a long vaulted place with a hearth great enough to roast an ox, and beyond it a door banded in iron. He tried it. It held. He set his eye to the crack, and there were the bolts again, black and square.\n\n\"Very well,\" he said aloud. \"Very well, then.\"\n\nA passage led him downward to a postern, narrow and low, the kind of door by which a groom might slip out at night. He wrenched at it until the latch rang. Sealed, from without.\n\nHe was walking fast now, and then not walking. His footsteps came back to him doubled off the vaults, louder than he had made them. A low arch near what had been stables, by the straw rotted on the stones: iron again, bolted again. He beat upon it with the flat of his hand, and stood gasping, the candle shaking wax over his fingers.\n\nA stair opened at his left, narrow and turning upon itself, and he took it without thought, for it went up, and up was away from the bolted doors. At its head a slit of window let in the first grey of the morning. He set the candle on the sill and thrust his face to the opening.\n\nThere was nothing beneath him. The wall went down sheer, smooth as a cliff, and below the wall the rock itself fell away, down and down, into a ravine still full of night. Far off, at the bottom of that gulf, a thread of water glimmered, and the tops of the trees lay like moss upon a stone. A man who went from this window would fall a very long way, and touch nothing as he fell.\n\nNo door, then. And no wall.\n\nThe thought came upon him like a blow beneath the heart. He caught at the sill, and found his hands shaking so that he could scarce keep his hold upon the stone.\n\nHe did not know how long he stood there, nor when he had begun to cry out; but he heard his own voice going down the stair, \"Open! Is there no one? Open!\", thin and foolish among the vaults. No one answered.\n\nHe shut his mouth upon the next cry. The candle had burned low and guttered in the draught from the slit, so that the walls about him leaned and drew back. He took it up, and held it steady with both hands.\n\nLet me be plain with myself, he thought, for if I am not, I am lost. Every door was bolted, and bolted from without, and no servant of that house had done it, for he had seen none. One hand alone had shot them. The Count knew each door as a gaoler knows his keys; he knew, very likely, that his guest was even now abroad among them.\n\nAldous stood very still, and listened down the dark of the stair.",
+         "error": null,
+         "id": "376de16e-bb32-43e6-ae2b-98eca4abe766",
+         "planned_beat_id": "a3a4f533-7f24-42e6-9e7a-685860697156",
+         "status": "completed"
+        },
+        {
+         "content": "Nothing stirred. Only the water, very far below, and his own breath.\n\nHe went down again, and through the hall, and by the long passage to the chamber where the Count was used to receive him of an evening. As he walked he set his face in order, as a man straightens his cravat before a glass: he would be civil, and cool, and he would ask his question like a man of business. The door stood ajar. He pushed it wide.\n\nThe Count was there. He stood beside the great hearth, and the hearth was dead, a heap of grey ash with no spark in it, and the room as cold as the stair had been. Yet he stood as though warming himself at a blaze, one hand upon the carven mantel, and turned his head without haste.\n\n\"You are early abroad, my friend,\" he said, and bowed in his courtly way, as if the hour were the most natural in the world.\n\nAldous felt the careful face he had brought with him grow stiff, and thin, and very nearly ready to crack.\n\n\"I have found the doors bolted, sir,\" he said, and was ashamed to hear his voice come thin. \"Every one of them, and from without. I would know why a guest is shut up like a felon.\"\n\nThe Count inclined his head, as if the question did him honour. \"Ah, you must forgive an old man his caution. The passes are not safe. There are brigands in the forest, men without law, and in the winter nights the wolves come down very near the walls. I would not have harm come to you, my friend, while you are beneath my roof.\"\n\nAldous's own breath went from him in a pale cloud and hung a moment in the candlelight. Before the Count's lips there was nothing, though he spoke at length and the room was cold as a vault. The flame shook in Aldous's hand, and the Count's eyes did not follow it, nor waver, nor blink. He stood with his hand upon the mantel as a carved figure stands, and not so much as a fold of his coat stirred.\n\nHe made to step back, meaning only to put the width of the hearth between them, and his heel caught upon the edge of the worn rug. He lurched; the candle swung wide and its flame lay down flat and blue; and before he could put out his free hand to the wall the Count had him by the wrist.\n\nHe had not seen him move. One moment the hand was upon the mantel, and the next it closed about Aldous's arm like a fetter.\n\nThe cold of it was beyond anything. The stone of the stair had been cold, and the iron of the bolts, but this was colder: a dead, settled chill, as of something long buried, that struck through the flesh to the bone and crept upward past the elbow toward the shoulder. Aldous told himself, as a man tells himself a prayer he no longer credits, that the old are often chill of hand, that the blood runs thin in age. He could not hold to it. There was no warmth beneath that skin, and the fingers did not give by a hair.\n\nHe wrenched against the grip, and the Count did not let go; and in that wrenching, by some turn of the arm or of his own stumbling weight, Aldous was drawn hard against him, his cheek and shoulder pressed to the dark breast of the coat.\n\nHe held there a moment, too shaken to struggle. The cloth was cold, as a pall is cold that has lain in a church all winter, and there was no rise nor fall beneath it. He waited, though he did not know that he waited, for the stroke of the heart, which every man carries within him as surely as a clock carries its ticking. It did not come. He listened with his whole body. There was his own heart, labouring wildly in his ears, and beneath his cheek there was nothing at all: no beat, no stir, only a silence like that within a sealed tomb.\n\nThen the last of his reasons fell from him. The thin blood of age, the queer customs of a foreign land, the tricks of candlelight and weariness: he had built them up as a man piles stones against a flood, and they were gone. A sickness rose in his throat. What held him did not live.\n\nThe grip opened. It did not slacken by degrees, as a living hand slackens, but simply ceased, and Aldous stood free, swaying, his wrist aching where the cold had been.\n\nThe Count had not ceased to smile. Through all of it the smile had stayed fixed beneath the white moustache, and it stayed so still.\n\n\"You are weary, my friend,\" he said, and he bowed a little in his courtly way. \"The hour is late and the night is cold. Go back to your room and rest. We shall talk again, you and I.\"\n\nAldous could not answer him. He backed toward the door with the candle held before him like a shield, and the flame guttered and spat as his hand shook. The Count did not follow. He stood by the dead hearth and watched him go, and in those unblinking eyes Aldous read it plainly: his host knew what he had felt against that silent breast. He knew it, and it did not trouble him in the least.",
+         "error": null,
+         "id": "51efcd28-2186-4fc7-9e75-5672c18c150c",
+         "planned_beat_id": "c15c8912-2b38-49d9-bac8-69ed90852817",
+         "status": "completed"
+        }
+       ],
+       "summary": "Aldous discovers that the castle is sealed, finding undeniable physical proof that Count Vasska is no living man and that escape is impossible.",
+       "title": "The Iron Doors",
+       "total": 2,
+       "words": 1807
+      },
+      {
+       "calls": 11,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis"
+         ],
+         "title": "The Unnatural Fog"
+        },
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis",
+          "Count Vasska"
+         ],
+         "title": "The Silent Vessel"
+        }
+       ],
+       "position": 3,
+       "pov": "Nora Vance",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The tide was on the turn, and the wharf smelled of tar and wet rope and the last of the day's herring. Nora walked with her arm through Cora's, their skirts brushing the damp boards, while the fishermen bent over their nets and coiled them in long, patient loops. One of them whistled something tuneless. Another swore at a knot and laughed at himself. Overhead the gulls wheeled in lazy circles and came down one by one onto the pilings, quarrelling, settling, folding their grey wings.\n\nNora had always loved this hour. The noise of it was as familiar as her own heartbeat, and tonight she leaned into it gratefully, as one leans toward a fire.\n\n\"You've gone quiet again,\" Cora said, squeezing her arm. \"I can always tell. You get that little line, just here.\" She touched her own brow.\n\n\"Have I?\" Nora smiled, though it cost her something.\n\nSix weeks. The first letters had come so readily, full of mountain roads and coach-drivers and the Count's peculiar hospitality. Aldous had written of a library. He had written of the cold. And then nothing. Not a line, not a word of explanation. She had read the last letter so many times that the folds had begun to wear through.\n\n\"Look there,\" Cora said, and lifted her free hand toward the harbor mouth. \"Isn't that odd? It was clear as glass a quarter-hour ago.\"\n\nNora followed the line of her finger. Out beyond the breakwater, where the two stone arms of the harbor nearly met, a low bank of mist lay upon the water. It was pale and thick as fleece, and it hugged the swell so closely that the sea seemed to vanish beneath it. The last light caught its upper edge and turned it the colour of old pearl.\n\n\"A sea-mist,\" Nora said. \"We often get them in the autumn.\"\n\n\"Not so sudden. And not so pretty.\" Cora tilted her head. \"It looks like something you could walk on.\"\n\nNora watched it, idly at first. Then a stray lock of hair lifted from her temple and blew forward across her mouth, and she brushed it back. The breeze was coming off the land. She could feel it cool on her cheek, steady, smelling faintly of the town's chimneys and the fields behind them. It was blowing out to sea.\n\nThe mist was coming in.\n\nIt moved without hurry and without pause, its front unbroken, rolling toward them against the wind as surely as a tide. Nora's fingers tightened on Cora's sleeve before she knew she meant them to.\n\nIt reached the breakwater and poured over it like milk over the lip of a jug, spilling down the inner stones and spreading across the still water of the harbor. Then it was at the quay.\n\nNora felt it before it touched her. A chill slid in under her shawl, under her sleeves, but it did not stop at her skin the way an evening cold should. It went deeper. It settled in the long bones of her arms and the hollows of her knees, a slow, heavy cold, as though she had been standing a long while in a cellar and had only now noticed.\n\nThe gulls went first. One moment they were squabbling on the pilings; the next there was no sound from them at all. She could not tell whether they had flown or simply stopped.\n\nThen the water. All her life she had heard it at this hour, the small wet slap of the tide against the timbers below. She listened for it now and found nothing, only a thick, padded hush, like a hand laid over a bell.\n\nThe fisherman who had been whistling broke off mid-phrase. Further down the wharf a man called out something, a name perhaps, but the word came to her blunted and far away. Then she could not hear him at all.\n\nCora laughed. It was a small sound, and the fog took it at once, so that it seemed to come from farther off than her own mouth.\n\n\"Well! A sea-fret, that's all. My father used to say they could swallow a whole fishing fleet and spit it out again by breakfast.\" She gave a little shake of her shoulders, as though to throw off a shawl she did not want. \"We shall be damp to the skin and smell of brine, and your aunt will scold us both.\"\n\nBut her hand had found Nora's arm, and it did not stay light. The fingers closed, then closed again, until Nora could feel each one through the wool.\n\n\"Yes,\" Nora said. \"Only a fret.\"\n\nShe did not believe it, and she did not think Cora did either.\n\nShe looked about for the lamps along the wharf and could not find them. The world had narrowed to a few yards of wet planking and the nearest mooring post, black and squat, its rope disappearing upward into whiteness. Beyond it there was nothing. No boats, no harbor wall, no town behind.\n\nNobody moved. Nobody spoke. The fog pressed close and still against her face, and the whole evening seemed to be holding its breath, waiting for something she could not see.",
+         "error": null,
+         "id": "f4e4b48c-7215-4575-8c6a-ef21f0a1ce4f",
+         "planned_beat_id": "85780f54-5c43-4419-8e6c-219b9b54d217",
+         "status": "completed"
+        },
+        {
+         "content": "Something darkened the white above the mooring post.\n\nAt first it was only a line, thin and black, drawn slantwise across the fog as if by a pen. Then another crossed it, and another, until Nora understood she was looking at rigging, a web of stays and shrouds hanging in the mist with nothing beneath to hold it up. A yard emerged, and the dim pale bulk of a furled sail. Then, below them all, came the hull, long and low and darker than the water.\n\nIt was moving. It slid toward the quay as smoothly as a hand drawn across a table, and it made no sound at all. She heard no oars dipping and no timbers groaning as they took the strain. She waited for the bark of an order, a rope thrown, a boot on a deck. Nothing came.\n\nThe waiting in her chest gave way. What filled its place was colder and heavier, and no sensible word of Cora's or her own could shift it.\n\nShe made herself look properly, the way her father had taught her to read a ship from the shingle. Her eyes went first to the masthead, where a pennant ought to have hung limp in the wet air. There was nothing there but bare wood fading upward into the white. She looked at the stern next, for the painted name and home port that any honest vessel carried. The planking was black and unlettered, as blank as a closed eye.\n\nNo lantern burned anywhere along her length. Nora searched the deck from bow to taffrail for a figure at the wheel or a man coiling line, but nothing moved.\n\nCora's fingers found her sleeve. \"A merchantman,\" she whispered. \"Foreign, I should think. Blown off her course in the night. They do come in strange sometimes, Nora. Papa says so.\"\n\nShe said it quickly, as though speed might make it true. When she finished, she did not go on, and her grip on Nora's sleeve did not loosen.\n\nNora braced for the sound. Every hull she had ever watched come in had announced itself at the last, a dull wooden knock against the stones, the squeal of fenders crushed flat, a shudder running back along the planks. She felt her shoulders lift toward it.\n\nThe ship touched the quay and there was nothing.\n\nIt simply stopped, close against the weed-dark granite, the way a held breath stops. The black water between hull and wall did not slap or suck. Then a line slid over the bow, and another from the stern, uncoiling through the fog toward the bollards. Nora looked for the man who should have been waiting on the wharf to catch them. The wharf was empty, wet boards and iron rings and mist. Yet the ropes went round the posts, once and twice, and drew taut, and held.\n\nThe quiet closed over her like a hand laid across her mouth, cold and firm. She could not have cried out if she had tried.\n\nShe did not know how long she stood with that silence on her. Long enough for the fog to thin a little along the ship's waist, long enough to see the rail, a dark bar running aft above the hull.\n\nSomething stood at it.\n\nShe caught it only at the edge of her sight, a tall shape blacker than the planking, upright and very still, where the rail met the shrouds. It had the height of a man and something of a man's narrow shoulders. It did not move. It seemed to be facing the shore.\n\nNora turned her head to look at it squarely.\n\nThere was only mist, curling slow and white against the rigging, and the bare rail beneath it. Nothing stood there. Perhaps nothing ever had.\n\nBut the cold that had settled in her bones drew tighter, sharp as a needle along her spine. She felt watched, the way one feels a draught from a door that ought to be shut. She felt that something out there had looked up from its business and found her.\n\nBeside her, Cora had gone quite still.\n\nThen Cora's hand slid down from Nora's sleeve and found her fingers, and held them hard.\n\nNora did not look at her. She was thinking of Aldous's letters, the last three, folded in the drawer of her writing table at home. The castle in the mountains. The client who kept such odd hours and never sat down to dine. The careful way Aldous had written the name, as if it were a word in a language he had not quite mastered. *Count Vasska wishes to see England. Count Vasska has bought the house at the harbor road.*\n\nAnd after that, nothing. Weeks of nothing, the post coming and going and never his hand on any envelope.\n\nShe looked at the black ship lying against the granite, nameless, flagless, moored by no one, and she knew. The certainty came up through the soles of her boots like the cold off the stones.\n\nHe had come from the sea.\n\nShe opened her mouth and found she dared not say it. Saying it might make it answer. So she only tightened her fingers round Cora's, and held on.",
+         "error": null,
+         "id": "3e0caa1d-b6ae-4daa-a29c-13912ea212c0",
+         "planned_beat_id": "2a07f914-15d8-41de-9459-451e5b8bc5ff",
+         "status": "completed"
+        }
+       ],
+       "summary": "Nora Vance and Cora Ellis notice strange atmospheric disturbances as a ship carrying Count Vasska arrives silently by the sea.",
+       "title": "Arrival by Tide",
+       "total": 2,
+       "words": 1743
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Elias Ward",
+          "Verhoeven"
+         ],
+         "title": "Consulting the Scholar"
+        },
+        {
+         "characters": [
+          "Elias Ward",
+          "Verhoeven",
+          "Nora Vance",
+          "Cora Ellis",
+          "Count Vasska"
+         ],
+         "title": "The Threat at the Doorstep"
+        }
+       ],
+       "position": 4,
+       "pov": "Elias Ward",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "It was past eleven when Elias Ward climbed the narrow stair to Verhoeven's study, and he did not trouble to take off his coat. The room was as it always was: books heaped upon the chairs, papers weighted with a skull and a brass microscope, the lamp burning low and green beneath its shade. The professor rose from his desk without a word and cleared a space.\n\nElias drew the notes from his breast pocket and laid them out one by one, smoothing each sheet with a hand he found he could not keep quite steady. Seven patients, all from the harbour streets. A lighterman, two washerwomen, a child of nine. Each was white as tallow, the pulse thin and running, the lips bloodless, and on not one of them a wound, nor a bruise, nor any loss he could account for.\n\n\"I have examined them thoroughly,\" he said, and heard his voice harden as he said it. \"There is nothing. Nothing at all.\"\n\nVerhoeven bent over the papers, and the lamp threw his shadow long across the wall.\n\n\"Tell me,\" Verhoeven said, not lifting his eyes from the sheets. \"At what hour are they worst?\"\n\nElias considered. \"Towards morning. The night nurses find them weakest at dawn, and by noon they rally a little.\"\n\n\"So. And they dream? You have asked them what they dream?\"\n\nHe had not thought it a question of medicine, yet he answered. The lighterman spoke of a weight upon his chest; one washerwoman of a cold mouth, and of a voice at the window. Verhoeven nodded at each, slowly, as a man nods who hears a lesson recited that he himself set long ago.\n\n\"And at the throat,\" the professor said. \"Look again in your mind. Two small marks, here, close by the vein, white at the edges, as if healed already. You did not see them because you did not look. Is it not so?\"\n\nElias felt the blood leave his own face. He had seen them on the child and set them down as flea-bites.\n\nVerhoeven sat back, his hands folded, his voice quite gentle. That gentleness frightened Elias more than any outcry could have done.\n\n\"It is anaemia,\" Elias said. \"A pernicious form, aggravated by the poverty of the district. They eat badly; they sleep in damp.\"\n\n\"And the child of nine, he too has eaten badly all his life, and yet only now does he fade by the night and come back by the noon? No, my friend.\"\n\nElias pressed his palm flat upon the notes. \"Then a fever, brought in by some ship from a southern port. The harbour has had a dozen strange cargoes this month.\"\n\n\"A fever that burns nothing? Their skin is cold; you have writ it here yourself.\" Verhoeven tapped the sheet with one long finger. \"Cold, and no rise of heat. Think!\"\n\n\"A parasite, then. Something in the blood, some worm or fluke that feeds and leaves no trace.\"\n\n\"That feeds only in the dark? That opens two doors at the throat and shuts them again so neat?\"\n\nElias opened his mouth and found nothing in it. He looked down at his own clean hand upon the papers and could not make the facts lie where his learning told him they ought.\n\nVerhoeven rose and went to the farther shelves, where the books stood oldest and least disturbed. He drew down a volume bound in cracked calf, its spine half gone, and laid it open beneath the lamp. The pages were foxed and brown; the hand was crabbed, the ink faded to the colour of rust.\n\n\"Read,\" he said. \"Here, and here. This is a village in the mountains, two hundred years gone. This one, by the river, a hundred before that.\"\n\nElias bent and read. A miller's daughter, white and cold, worst at cockcrow. A shepherd who dreamed of a mouth at his throat. Two small wounds, healed at the edges. Then another, and another, the same sickness written down by priests and magistrates who had never heard of one another.\n\n\"They called it by many names,\" Verhoeven said softly. \"But it is one thing. Vampyr. The dead that do not die, and feed.\"\n\nElias did not laugh. He found that he could not. Beneath the lamp's small circle the old pages seemed to wait, as they had waited all those years.\n\nThe lamp hissed softly. Somewhere below, a cart passed over the stones and was gone, and the quiet closed in again thicker than before.\n\nVerhoeven did not shut the book. He laid one hand flat upon the page, as a man might lay his hand upon a coffin-lid.\n\n\"These sicknesses come not from nowhere. Always, in these old accounts, there is one who has come. A stranger, a newcomer, who takes the empty house and is seen by no one at noon. You tell me the harbour has had strange cargoes. So! And there is a gentleman come lately from the East, by sea, who buys old property and keeps no hours that honest men keep. Count Vasska.\"\n\nElias heard the name and found that he knew it already: a word spoken in the lodging-houses, a foreign nobleman who had taken a house above the harbour. The lighterman, the washerwoman, the child of nine. All of them lay within sight of that house.\n\n\"Then it is among them,\" Elias said, and his voice sounded strange to him. \"Among my patients, and I have been dosing them with iron.\"\n\n\"Yes.\" Verhoeven met his eyes. \"And now we know. That is something, my friend. That is the beginning.\"\n\nElias gathered his notes with hands that would not quite keep steady, and nodded.",
+         "error": null,
+         "id": "7693e594-8ac5-41f1-bd18-d87b3a158733",
+         "planned_beat_id": "e4d68b07-db9f-414e-9505-70983a74b020",
+         "status": "completed"
+        },
+        {
+         "content": "He had got as far as buttoning his coat when the knock came: three raps, quick and uneven, struck by a hand that did not mean to wait. Verhoeven lifted his head from the old book but did not rise. Elias went to the door himself, the papers still crushed against his chest.\n\nThe night came in with them, wet and salt-smelling off the harbour. There were two young women on the step, their hair blown loose beneath their bonnets and their cloaks clutched close. The darker of the two spoke first, steadily, though her breath came short.\n\n\"Forgive us, sir, for coming at such an hour. I am Nora Vance, and this is my friend, Miss Cora Ellis. We were told the Professor might be found here.\"\n\nThe fair one inclined her head and said nothing. Elias looked from one face to the other. Both were white as paper beneath the lamplight. Before he could think why, his heart began to knock as hard as their hands had done.\n\nVerhoeven had them seated among the stacked folios before Elias had shut the door, and the lamp threw their two shadows long across the shelves. Nora kept her gloves on and her hands folded hard in her lap.\n\n\"It was the ship that came in on Tuesday, in the teeth of the squall, when every boat in the harbour had run for shelter. She came straight in under no sail that we could see, and when the men went down to her there was no one at the wheel, and no one on her decks at all, though we watched until it was too dark to see.\"\n\n\"Not no one,\" Cora said. \"Something stood at the rail. Only once.\"\n\n\"And after dark there were boxes carried ashore, long boxes, and heavy, for it took four men to each.\"\n\n\"Like coffins,\" Cora whispered.\n\nVerhoeven did not stir, but his eyes had gone very still and bright, as they had over Elias's notes an hour since. It was that look, more than any word of theirs, that set the cold creeping along Elias's spine.\n\n\"There was a gentleman, too,\" Nora said. \"We saw him twice, once on the quay and once in the narrow streets behind the fish market, where the net-menders live. A tall man, very tall, and dressed like a foreigner, all in black. He walked as though the cobbles belonged to him.\"\n\nElias knew those streets. He had climbed their stairs that very week with his bag in his hand, to beds where pale women lay and would not say how they came by the little wounds at their throats.\n\nVerhoeven leaned forward, and his voice was soft as a nurse's. \"So. A stranger, and tall. Think now, my dear, without fear. Has the town given him a name? Someone will have whispered it.\"\n\nCora's lips moved before Nora's did. \"Count Vasska.\"\n\nElias heard it fall into the room like a stone into still water. The Professor's old precedents and tales out of distant countries were suddenly gone from his mind. In their place the town spread itself out before him: the quay, the market, the net-menders' lanes, each of his patients' doors marked in its turn, and every road among them leading back to the sea.\n\nNora's hands came apart in her lap and closed again. \"That is the name,\" she said, and her voice caught upon it. \"I have heard it before tonight. It is the very client my Aldous went abroad to serve. Mr. Kerr, I mean; we are to be married. He went out to the Count's own country to settle the purchase of a house here, and I have had but one letter since.\" She drew a breath. \"The house is the old one above the cliff road. I can see its windows from my own.\"\n\nElias felt the papers crumple under his hand. An hour since, the thing had lived in ledgers, in his careful notes of pulse and pallor, and in the Professor's yellowed tales of distant mountains. Now it had a deed and a doorway. It stood within sight of this girl's bedroom window, and the girl herself sat not three feet from him in the lamplight, her gloved fingers white at the knuckles.\n\nIn the hush that followed, the lamp ticked softly as it burned, and somewhere below a door settled in its frame. Elias looked to Verhoeven. The old man's face was grave, but there was no surprise in it. He had the look of one who hears at last a footstep he has long been listening for.\n\nThen Elias looked to the two women. Cora had drawn her shawl close about her throat. Nora sat very straight, her eyes upon him, and he saw plainly what she waited for. She wanted a physician's easy word that harbour gossip and a foreign name were no great matter, and that she had been foolish to come so late through the wind.\n\nHe found he could not give it. The words were ready enough upon his tongue, but they would have been a lie. So he laid his hand flat upon the crumpled notes and smoothed them, slowly, as he would steady a patient's pulse before he took it.\n\n\"You were right to come,\" he said.",
+         "error": null,
+         "id": "3a0d9d17-92dd-4a20-8267-575e80c570ce",
+         "planned_beat_id": "d8e357a6-3dd1-474e-979a-f3c34af83732",
+         "status": "completed"
+        }
+       ],
+       "summary": "Elias Ward and Professor Verhoeven examine disturbing local symptoms and recognize the unmistakable, ancient mark of the undead in Vasska's approach.",
+       "title": "The Mark of the Undead",
+       "total": 2,
+       "words": 1834
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Cora Ellis",
+          "Nora Vance",
+          "Elias Ward",
+          "Verhoeven",
+          "Count Vasska"
+         ],
+         "title": "Uniting the Allies"
+        },
+        {
+         "characters": [
+          "Cora Ellis",
+          "Nora Vance",
+          "Elias Ward",
+          "Verhoeven",
+          "Cassidy Boone",
+          "Count Vasska"
+         ],
+         "title": "The Arrival of Cassidy Boone"
+        }
+       ],
+       "position": 5,
+       "pov": "Cora Ellis",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The parlour lamp had been turned low, and its small yellow light did not reach the corners. Cora sat upon the sofa with her hands folded, and watched her friend.\n\nNora had placed herself by the window, though the curtains were drawn close and there was nothing to look at. She sat very straight, as if some cord held her up. In her lap lay a letter, much folded, and her fingers would not leave it alone. She smoothed it, and creased it again, and smoothed it once more. The paper made a dry little whisper in the quiet room.\n\nCora knew whose hand had written it. She did not ask.\n\nThe clock on the mantel ticked on. Outside a cart went by and was gone. How strange, Cora thought, that two friends who once told each other everything should sit so, saying nothing! Yet every word she might have spoken seemed to her a door she dared not open.\n\n\"Nora, dear,\" she began softly, and then could get no further.\n\nNora did not lift her eyes. \"I know,\" she said. \"I know, Cora. Let us not speak of it just yet.\"\n\nA knock sounded below, and presently the maid showed two gentlemen into the parlour. The first was Dr. Ward. Cora's heart lifted a little at the sight of him, for he had been so good to her. But he looked worn and grave, and he did not smile.\n\nBehind him came an old man, stooped a little in his travelling coat, with bushy brows and a jaw set hard as iron.\n\n\"Miss Vance, Miss Ellis,\" said Dr. Ward, \"forgive the lateness of the hour. I have brought with me my old master, Professor Verhoeven, of Amsterdam, who has come a long way at my asking, and whose counsel I value above any other man's.\"\n\nThe Professor bowed. \"Ladies, your servant.\"\n\nHis eyes moved about the room, quick and sharp. They passed over the lamp, the drawn curtains, the letter in Nora's lap. Then they stopped upon Nora's throat, so pale above her collar, and stayed there.\n\nCora felt something cold settle in her breast. Why should he look so? Oh, why?\n\nIt was Nora who spoke first, and her voice was very low. She unfolded the letter and read from it, haltingly, as one reads a thing already known by heart: how Aldous found every door of the castle locked against him; how his host never ate, nor cast any shadow in the glass. Her hand shook upon the last lines, and she did not finish them.\n\nDr. Ward sat forward, his hat upon his knee. \"I have seen,\" he said slowly, \"a wasting I cannot account for. Patients drained of blood with no wound to show for it, save two small punctures at the throat, whose edges would not heal.\"\n\nCora's fingers went of themselves to her own collar, to the velvet band beneath it.\n\nOh, how foolish she had been! The safety-pin, she had said. A dream, a fancy, nothing. Each of them had told themselves some such tale alone. Yet laid side by side in the lamplight, the pieces made one shape, and she could not look away from it.\n\nProfessor Verhoeven did not speak at once. He drew off his gloves slowly, one finger and then the next, and laid them together upon his knee. When at last he looked up, his bushy brows had met, and his voice was so quiet that Cora must lean to hear it.\n\n\"So. Each of you has carried a piece, and each has said, 'It is nothing, I am a fool.' But see how they join! The castle, the locked doors, the glass that shows no face. And now the throat that will not heal. It is one hand that does all this. It is the Count Vasska. He is no more in his far mountains. He has come over the sea, and he walks in this town now, among us.\"\n\nNo one answered him. The fire settled in the grate. Cora looked about her at the dear familiar things: the china shepherdess, the worked footstool, Nora's workbasket with its tangle of silks. All at once they seemed to her thin as paper, as if a breath might blow them away.\n\nThe lamp gave a little sputter then, and the flame sank low in its glass, so that the shadows leaped up the walls and the Professor's face went half into darkness. Nora's hands lay in her lap upon the letter, and Cora saw that they trembled. She reached across and took one, and it was cold as stone.\n\n\"We cannot wait upon him,\" said Dr. Ward, very grave. \"Every night we sit and debate is a night he has to himself, and I have seen what he does with such nights.\"\n\n\"No. We wait no more.\" The Professor struck his knee softly with his folded gloves. \"He is strong, but he is not wise to us. Not yet. That is our good fortune, and we must not spend it.\"\n\nNora's fingers closed hard upon Cora's own. Cora held them fast. She could not have let go now if she would. None of them could. What each had borne alone in the dark, they bore together now, and there was no setting it down.",
+         "error": null,
+         "id": "c0a3fb0d-e37f-4abb-89f2-d540727019b2",
+         "planned_beat_id": "af0f65ff-f959-492a-9075-9dddea0461a5",
+         "status": "completed"
+        },
+        {
+         "content": "A knock came then at the street door, hard and sudden, three blows that seemed to strike upon Cora's very heart. Her eyes flew to the lamp, still guttering low, and to Nora's letter, crushed now between their joined hands. Who could come at such an hour, unless\u2014\n\nBut Dr. Ward was already upon his feet. \"Sit still, all of you. I believe I know that hand upon the knocker.\" He went down, and they heard the bolts drawn, and a low voice answering his.\n\nWhen he returned there walked behind him a tall man, his greatcoat grey with the dust of the road, his boots splashed to the knee. A smell of salt and horses came in with him.\n\n\"This is Mr. Cassidy Boone, an old and trusted friend, for whom I sent two days since, knowing no better man for a hard business.\"\n\nThe stranger bowed to each of them with an easy, pleasant grace, as though he had stepped into any drawing-room in the land. Yet Cora marked his jaw, set hard as a shut door, and she thought: he has seen something, too.\n\nDr. Ward drew a chair for him nearer the lamp, and in quick, low words, the Professor breaking in now and again with a sharp nod, they told him all they had pieced together. Cora watched Mr. Boone's face as he listened. He did not start, nor scoff, but turned his hat slowly round in his brown hands.\n\n\"Then I've not wasted my two days,\" he said at last. \"I've been down at the harbour since Tuesday. There's a ship come in, foreign built and knocked about something cruel, as if she'd fought every sea between here and wherever she sailed from. Nobody aboard her that I could see. But at night the carters come, and she gives up boxes. Long boxes, so long, and heavy.\" He measured the length with his hands. \"One split on the quay. It was earth inside. Common earth.\"\n\nCora's breath caught. Yet beneath her dread she felt something strangely like relief. Oh, it was a thing that left tracks, then! It could be followed!\n\n\"Where did they take them?\" asked Dr. Ward.\n\n\"Out past the old chapel road, to that great empty place behind the high wall. Ashcombe, they call it. Nobody's lived there these twenty years. The carts went in at the side gate and came out light.\"\n\nCora felt Nora's hand go cold in hers, and then slip away. She turned, and saw her friend's face gone white as the cloth upon the table. With slow, careful fingers Nora drew the crumpled letter from her lap and smoothed it flat, pressing out each crease as though the paper might tell her she had misheard.\n\n\"Ashcombe,\" Nora said, very low. \"It is here, in his own hand. That is the very house Aldous went abroad to sell. He was to see the Count put his name to the deed.\"\n\nNo one spoke. The lamp hissed. And Cora, looking from the letter to Mr. Boone's dusty boots, felt that far-off castle Aldous had written of come creeping in across the sea, and stand among them in the room.\n\nIt was the Professor who broke the silence. He rose up, his bushy brows drawn together, and struck the table once with his open palm.\n\n\"The boxes! Friend Boone, you have brought us more than you know. See you, this thing must rest in the earth of its own land, else it cannot rest at all. That is its law, and it may not break it. So! Where the earth goes, there it must lie by day, helpless as any corpse. And a refuge that we have found is a refuge we may take from it.\"\n\nCora felt the room change about her. All evening they had sat with shutters barred and garlic on the sills, like hunted things in a burrow. Now Dr. Ward was clearing the cups aside, and Mr. Boone was sketching the high wall and the side gate with his finger upon the cloth. The men no longer spoke of locks. They spoke of maps, and of what hour the sun would rise, and how long it would stay up, and who should go where.\n\n\"You ladies will keep here,\" said Dr. Ward, not unkindly, \"with the doors made fast and the garlic fresh upon the sills, and we shall come to you the moment there is anything to tell.\"\n\nThe Professor nodded, as though it were settled.\n\nBut Nora did not move from the table. Her hand lay upon the letter, the fingers spread to hold it flat.\n\n\"No,\" she said quietly. \"Aldous wrote these to me. He saw that place, and that man, and he set it all down so that I should know. I think it is my fight as much as any of yours.\"\n\nCora's heart beat hard. She leaned forward and set her own hand flat upon the cloth, close beside Nora's, so that their fingers touched.\n\n\"And mine! You shall not leave us behind. I will not be left!\"\n\nNo one answered her at once. Mr. Boone reached over and turned down the wick until the lamp stopped hissing and burned low and even. Cora watched the steady flame, and found that her fear had not gone. It had only grown still and hard, and it was ready to be used.",
+         "error": null,
+         "id": "d775c58f-61cb-4451-bb8e-438768cc277f",
+         "planned_beat_id": "c4095c6d-d379-430b-878e-ce84c6f74742",
+         "status": "completed"
+        }
+       ],
+       "summary": "Nora, Cora, Elias, Verhoeven, and Cassidy Boone unite to pool their knowledge and prepare a desperate plan to hunt down Count Vasska.",
+       "title": "The Gathering Band",
+       "total": 2,
+       "words": 1789
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis",
+          "Elias Ward",
+          "Verhoeven",
+          "Cassidy Boone",
+          "Count Vasska"
+         ],
+         "title": "Breaching the Lair"
+        },
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis",
+          "Elias Ward",
+          "Verhoeven",
+          "Cassidy Boone",
+          "Count Vasska",
+          "Aldous Kerr"
+         ],
+         "title": "The Destruction of Vasska"
+        }
+       ],
+       "position": 6,
+       "pov": "Nora Vance",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The tide came hissing up among the rocks and drew back again, and each time it reached a little higher about Nora's boots, so that she could feel the cold of it through the leather. Above her the cliff went up black against a sky without a star. Cassidy Boone knelt before the iron gate of the crypt, his shoulder set to a bar, and the rust flaked away under his hands in red scales; but the gate held, and only groaned at him.\n\nBeside her, Verhoeven bent over a little pouch, working the crushed garlic and the broken wafer together with his thick fingers, and murmuring in some tongue she did not know.\n\n\"Patience, my child,\" he said, not looking up. \"The door, it is old, but so too is he that keeps it. We shall be the more patient of the two.\"\n\nNora pressed her hands together until they ached. Aldous was somewhere behind that iron, and she was sick with fear of what lay within; yet she could have torn at the bars herself, so badly did she want to be inside.\n\nThe gate gave all at once. There was a shriek of iron, so long and thin that Nora felt it in her teeth, and Cassidy Boone staggered forward as the bars swung inward on the dark. Out of that dark came a breath of air, cold as a cellar in winter and heavy with a sweet, rotten smell, like earth that has lain too long over something dead. She put her hand to her mouth and turned her face aside, but there was no escaping it.\n\nElias Ward did not turn aside. He lifted his lantern high, so that its light fell yellow on the wet stone of the threshold, and with a single look back at them he stepped through and went in first.\n\nThen Cora was at her side. She pressed something small and hard into Nora's palm, and Nora knew it for a crucifix by the shape of it. Cora closed her fingers over it and held them there a moment too long. Neither of them spoke; there was no need.\n\nThe vault was low and long, and the water dripped from its roof with a slow, patient sound, like a clock in an empty house. Along both walls stood the boxes, row upon row of them, rough-made and heavy, and when Elias Ward lowered his lantern Nora saw that they were heaped with dark earth.\n\nVerhoeven went among them with his soft, quick step. \"Open them, friend Boone. And you, friend Ward, here, and here. Every one; we leave him no bed to lie in. Quick now, but with care!\"\n\nThe men set their bars to the lids, and the wood split with a dull crack. Verhoeven bent over each box in turn and scattered his crumbs into the soil, murmuring all the while. The lantern swung as they worked, and the light leapt and fell across the stone, so that the shadows seemed to start forward and draw back again.\n\nThen Nora heard it. It was a low sound with no words in it, and it seemed to come out of the walls themselves. She drew close to Cora. Her skin crept upon her, for she felt as surely as she had ever felt anything that some eye was upon them out of the dark.\n\nA wind came out of the deep end of the vault, though there was no window there, nor any door that she had seen. It came cold and sudden, and it put out Verhoeven's lantern and the one that hung from Cassidy Boone's belt, so that only Elias Ward's light was left, guttering and blue.\n\nThen the floor moved. It was rats. They poured out of the dark between the boxes in a grey, squealing flood, hundreds upon hundreds of them, and their small eyes caught the light like sparks. Nora felt them strike against her skirts, and she stumbled back with a cry until her shoulders met the wet stone.\n\nA shot cracked out, so loud in that low place that it seemed to burst inside her head. Cassidy Boone had fired into the blackness, and the smoke of it stung her eyes.\n\n\"Hold together!\" Elias Ward was shouting. \"Keep close, all of you; do not let them part us!\"\n\nShe could not see Cora. She could not see anything clearly at all.\n\nThen, through the smoke, she saw Verhoeven. He stood in the middle of that grey flood with his arm raised high, and in his fingers was a small white thing that caught what light there was. He did not shout. He only spoke, low and stern: \"Back! Back, all of you; to your holes, and to your master!\" And the rats broke from him as water breaks from a stone, squealing away into the dark between the boxes until the floor was bare and wet again.\n\nIn the hush that followed, something moved at the deep end of the vault. Under the farthest arch a shadow lengthened, rose, and became a man: tall, and very thin, and very still. Two points of light hung in his face, red as a beast's eyes at the edge of a fire.\n\nNora's heart seemed to stop and hold itself fast.\n\nShe felt Cora's shoulder against hers, and then Elias Ward was before them both, and Cassidy Boone at their side, his pistol raised.\n\nCount Vasska took one slow step forward into the light.",
+         "error": null,
+         "id": "00a271dd-6bae-4e5e-ad47-1e7e1198ad87",
+         "planned_beat_id": "022c4bfd-f807-469e-8993-299b7822df26",
+         "status": "completed"
+        },
+        {
+         "content": "Behind him, in the deep of the arch where the last blue light scarcely reached, another figure stood. Nora knew the set of those shoulders before she knew the face, and when she knew the face she could not breathe. It was Aldous. He was alive, for she saw his breast rise and fall; but his cheeks were hollow and grey, his mouth hung a little open, and his eyes looked at nothing at all.\n\nCount Vasska inclined his head to them in a courtly way, as a host might greet late guests. \"So few,\" he said, low and almost kindly, as though the thing amused him. \"You come with your crumbs and your little lights into my house, and you think to bar me from my beds.\" He lifted one long hand without turning. \"Come, my friend. Stand by me, and let them see whose you are.\"\n\nAnd Aldous came, slow and soft, like a man walking in his sleep.\n\nThen the fear went out of her all at once, and in its place there came something cold and very clear.\n\nHe moved, and she did not see him move. There was only a rushing of the dark, a cold wind against her cheek, and the lantern flames lying flat. Cassidy Boone's pistol cracked beside her, deafening in that low vault; she saw the flash, and she saw the Count stand on untouched, as though the ball had gone through smoke. Then Elias was lifted bodily and hurled against the earth boxes, and she heard the rotten wood split under him and his breath go out in a groan.\n\nThe line broke and swayed. Someone cried out behind her; she did not know who. But Nora found that her feet had carried her forward, and Cora's crucifix was in her hand and raised before her face, shaking only a little.\n\n\"Aldous!\" she called. \"Aldous, it is I, it is Nora! Aldous!\"\n\nAgain and again she said it, over the clamour and the sea, as one throws a rope into deep water, not knowing whether any hand below will close upon it.\n\nFor a moment there was nothing. He stood at the Count's shoulder with his hands hanging, and the dead look did not leave him. Then she saw his lips move upon her name, soundless, and a shudder went through him from head to foot. The glaze cracked in his eyes as ice cracks upon a pond. He staggered, caught himself against the stones, and looked full at her, and it was Aldous who looked.\n\n\"Nora,\" he said hoarsely, \"my dear, I have been so long in the dark that I scarcely knew whether your voice was a dream or a mercy; but it is you.\"\n\nHe stooped to the broken boxes, set his hands to a band of rusted iron, and tore it free with a shriek of nails. Then he turned upon his master.\n\nJoy shook her so that the crucifix trembled in her grasp, yet she held it higher. All about her she heard the others draw breath and stand fast.\n\nVerhoeven came past her then, his iron jaw set and the wafer held out before him in his bare hand. \"Forward, all, and do not look into his eyes!\" he cried. \"He has no more place here; we take it from him, so!\"\n\nCora was at her shoulder, white as linen, a second cross lifted beside Nora's own. \"I am here, dear!\" she whispered. \"I am not afraid now, truly I am not!\"\n\nThe Count gave back a step, and then another. His lips drew from those long teeth, and the sound he made was no word at all, but a snarl such as a cornered beast makes. They pressed him on until his heels struck the last of the sanctified earth and he could go no farther. Aldous seized one arm and Cassidy Boone the other, and they bore him down against the boxes.\n\nElias rose, bleeding at the temple. He set the point, and struck, and struck again.\n\nNora saw the Count's face shrivel as paper shrivels in a flame. His shriek filled the vault, and then he was dust. The wind off the sea came in and carried it away over the stones.\n\nThen there was silence, so sudden and so deep that Nora heard nothing in all the world but the tide, breaking and drawing back upon the shingle below the crypt. A thin grey light was creeping in at the broken gate. It lay pale along the wet stones, and she saw that it was the dawn.\n\nShe did not know that she had moved until she was in Aldous's arms. The iron fell ringing from his hand. He was thin, and cold, and trembling, but his heart beat hard and living against her cheek.\n\nBehind her Cora was laughing and crying both at once. \"Oh, it is over! It is truly over! Thank God!\"\n\nNora saw Cassidy Boone let his pistol sink. Elias leaned against the boxes with his hand pressed to his temple, and Verhoeven had bowed his grey head. And all at once the weight that had lain so long upon her breast was lifted. She was weary past all telling, and yet she could have sung.",
+         "error": null,
+         "id": "9e15af8e-2b5c-4b7e-a24e-90c29b9252a5",
+         "planned_beat_id": "f8f6ae87-3c0f-43fe-bacd-0da17844a841",
+         "status": "completed"
+        }
+       ],
+       "summary": "The small band confronts Count Vasska in a final, brutal confrontation, destroying the vampire and ending his reign of terror.",
+       "title": "The Final Reckoning",
+       "total": 2,
+       "words": 1799
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Aldous Kerr"
+         ],
+         "title": "Arrival at the Crag"
+        },
+        {
+         "characters": [
+          "Aldous Kerr",
+          "Count Vasska"
+         ],
+         "title": "Meeting the Host"
+        }
+       ],
+       "position": 1,
+       "pov": "Aldous Kerr",
+       "queued": 2,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "The carriage drew up before the outer gate just as the last of the light was going grey upon the peaks. The driver climbed down, set Aldous Kerr's bag upon the stones beside him, and without so much as a nod or a word of farewell mounted again to his seat. He turned his horses about upon the narrow road with a haste that seemed to Aldous almost unmannerly, and in a moment the rattle of the wheels was dwindling away down the mountain, until it was swallowed altogether by the wind.\n\nAldous stood a while listening to it go. Then he drew himself up, squared his shoulders beneath his travelling coat, and took a firmer hold upon the leather portfolio in which the deeds lay folded and sealed. It was, he told himself, a closing like any other: a matter of signatures and witnessing and the proper explanation of terms. That it was a foreign client, and a Count besides, signified nothing, save that the thing, being well done, would do his name no little credit at the firm.\n\nHe took up his bag and passed beneath the arch into the outer courtyard. It was a wide place and bleak, and the flagstones underfoot were cracked and heaved, with coarse weeds thrusting up between them as though no foot had troubled them in a twelvemonth. He looked about him for a groom, or some servant come to take his bag. There was none. No lantern hung by the stable door, and no dog barked. Only, high up in one of the towers, a single window showed a faint and yellowish light, so small and so far above him that it seemed rather to deepen the gloom than to lighten it.\n\n\"Hullo there!\" he called. \"I am come from the firm, upon the Count's business!\"\n\nThe walls took up his voice and gave it back to him, thinner and somehow altered, from three sides at once. Then the wind closed over it. Aldous found that he had lowered his bag to the stones without meaning to, and that his hand upon the portfolio was not altogether steady.\n\nHe took up the bag again, a little ashamed of having set it down, and crossed the remaining distance to the keep. The great door stood at the head of three worn steps, a massy thing of black oak, banded and studded with iron gone rough with rust. It was not shut. It stood open by perhaps the breadth of a hand, as though some person within had drawn back the bolts against his coming and then gone away upon other business.\n\nAldous halted on the topmost step. Beyond the gap lay only darkness, and out of it there came no sound at all. He was conscious, foolishly, of a wish that someone would come and swing the door wide for him. Then he was conscious that the wish was absurd. A grown man and a solicitor did not stand shivering upon a client's doorstep like a schoolboy sent for. The wind plucked at his coat and stung his ears. Setting his jaw, he put his shoulder to the cold iron, pushed, and stepped within.\n\nThe hall received him with a chill sharper than the wind he had left behind. It seemed to him a stale and settled cold, the cold of stone that had not known a fire in many winters, and it struck up through the soles of his boots and closed about his chest so that he drew his coat tighter without thinking. As his eyes grew used to the gloom he made out a long chamber, high-roofed and lined with portraits whose faces were lost in darkened varnish. Chairs of some heavy, antique fashion stood against the walls, and a great chest lay beneath the stair. Over everything the dust lay thick and grey, undisturbed as new snow.\n\nYet upon a side table near the door a single lamp was burning. Its glass was clean, its wick freshly trimmed, its flame steady and bright. Some hand had tended it, and not long since.\n\nAldous looked from the lamp to the dust and back again. He could not have said why the sight of it troubled him more than the darkness had.\n\nHe waited. No one came. The silence of the place was of a kind he had never before encountered, not the hush of a church nor the quiet of a sleeping house, but a stillness so entire that it seemed to press upon his ears. His own breathing sounded coarse and loud in it. When he shifted his weight, the creak of his boot-leather went out across the flags like a thing that had no business there, and he stood the stiller afterwards, as one checks himself after speaking out of turn.\n\nHe drew the portfolio against his chest and felt through the leather the stiff edges of the deeds. There was comfort in them. They had been engrossed in a clerk's fair hand at a desk in the city, beneath a window full of carts and voices, and he held to that thought as a man holds to a rail upon a rolling deck.\n\nThen, faint and far below him, he heard a footstep, and then another. They were slow and even and wholly unhurried, and they were coming up out of the depths of the castle toward the hall where he stood.",
+         "error": null,
+         "id": "15d0cb8b-e6dd-420f-9b32-96a3137821a8",
+         "planned_beat_id": "b00ef70d-841b-4313-b792-c16d596e87ff",
+         "status": "completed"
+        },
+        {
+         "content": "A light came before the man, a small yellow glow that crept along the far wall and trembled upon the dark faces of the portraits. Then, from beneath a low archway at the end of the hall, a figure stepped into it: tall, gaunt to the point of meagreness, and clad in black, bearing a single candle in a hand whose fingers looked long and pale against the brass. The flame did not waver as he came, though Aldous felt the draught still moving about his own ankles.\n\n\"You are welcome to my house,\" said the man, inclining his head with a stiff and ancient courtesy. \"I am Vasska. You will be the gentleman sent to me from the city, I think.\"\n\nAldous felt the breath go out of him in something very like gratitude. \"I am, sir. Aldous Kerr, at your service, and very glad indeed to find you at home.\"\n\nYet even as he spoke he marked that the Count now stood but a pace from him. The footsteps had ceased at the archway. Of the last dozen yards of flagstone he had heard nothing whatever.\n\nThe Count shifted the candle to his left hand and held out his right, and Aldous, as a matter of plain civility, took it. The fingers closed upon his own with a sudden and astonishing force, such that the bones of his hand were pressed together and he could not, had he wished it, have drawn away. Nor was it the strength alone that startled him. The hand was cold. It was not the coolness of a man come in from the night air, but a deep, settled chill, like the flagstones beneath his boots or the damp walls about them. It was as though he had clasped some carven thing.\n\nHe felt the start rise in him and mastered it, and bent his lips into a smile. \"You must forgive me, sir, if I am somewhat stiff. The road was long, and the last stage of it very rough.\"\n\nThe Count released him and inclined his head. Aldous let his hand fall to his side. Even there, out of the grip, the cold still lay in his palm, and no warmth came back to it.\n\n\"Come,\" said the Count, and turned without waiting, the candle going before him like a lantern on dark water. Aldous followed through the archway and down a short passage into a parlour of great size, hung with tapestries whose hunting scenes had faded to the colour of old bone. A fire roared upon the hearth, piled high with logs, yet when he stood before it Aldous felt upon his face only a thin and grudging warmth.\n\nHis host motioned him to a chair and took the one opposite, settling into it with a slow, deliberate grace. In the firelight the Count's skin showed a pallor so complete that no flush of the flames could touch it. He smiled, and Aldous saw his teeth, white and very sharply pointed at the corners. The eyes beneath the heavy brows held steadily upon him, and though Aldous waited, he could not catch them in a blink.\n\nThe gilded chairs, the tall mirror, the fire itself began to seem to him less a welcome than a scene laid out for his particular benefit.\n\nAldous drew the deeds from his case and spread them upon a low table between them, smoothing the folds with a hand that was not yet quite warm. He began as he had begun a score of times in the office: the extent of the grounds, the condition of the walls, the chapel, the terms of conveyance. The Count did not look at the papers.\n\n\"It stands alone, this house? No neighbour near?\"\n\n\"Very nearly so, sir. There is an asylum at some distance, but\u2014\"\n\n\"And the walls are high. Good.\" The long fingers rested upon the plan without stirring it. \"And you, Mr. Kerr. You have a home of your own, I think? Some person who waits for your return?\"\n\nAldous answered, because there seemed no civil way not to, and the Count asked again, and then again: of his lodgings, his habits, how long his absence was expected. The practised phrases thinned upon his tongue. He found himself speaking more slowly, and with care, as a man does who perceives that he is not being consulted, but measured.\n\nAt length the Count rose, and taking up a decanter from a side table, filled a single glass and set it at Aldous's elbow. The wine was dark, almost black in the firelight.\n\n\"You will not join me, sir?\"\n\n\"I have already dined.\" He said it with a slight bow, courteous and final. \"You must not wait upon my habits, Mr. Kerr. You will find them few.\"\n\nHe took up his candle. At the archway he paused and turned, so that the flame lit his face from beneath.\n\n\"I wish you good night. You will grow used to our hours, I think. The nights are very long in these mountains.\"\n\nThen he was gone, and Aldous heard no step upon the passage.\n\nThe fire had sunk while they talked, and now it gave scarcely any warmth at all. Aldous sat with the deeds gathered in his lap, his fingers pressed hard upon them. The wine stood untouched beside him. He told himself, as he had told himself all the way up the pass, that this was a sale like any other, but the words would not hold.",
+         "error": null,
+         "id": "cfa19238-1ea9-4638-8b58-00626fc0fbf6",
+         "planned_beat_id": "0d9fb6fd-eff4-4212-814f-35de9fba4702",
+         "status": "completed"
+        }
+       ],
+       "summary": "Aldous Kerr arrives at the remote castle of Count Vasska to finalize a property sale, greeted only by silent stone halls and his mysterious host.",
+       "title": "The Summons to the Crag",
+       "total": 2,
+       "words": 1826
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Aldous Kerr"
+         ],
+         "title": "The Sealed Exits"
+        },
+        {
+         "characters": [
+          "Aldous Kerr",
+          "Count Vasska"
+         ],
+         "title": "The Undead Truth"
+        }
+       ],
+       "position": 2,
+       "pov": "Aldous Kerr",
+       "queued": 2,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "Aldous woke in that grey and comfortless hour which is neither night nor morning, when the candle had guttered to a stub and the window showed only a pallid smear above the black line of the forest. He lay a while listening. No step sounded in the passage; no voice murmured beyond the door. The Count, he knew, kept to his own strange hours and was nowhere about at such a time. The thought, which on other mornings had been a relief, now struck him with a curious chill.\n\nHe rose and dressed with deliberate care, as a man might who wished to persuade himself that he was about some ordinary business. He would walk the grounds. He would breathe the open air, set his feet upon honest earth, and come back to breakfast like any guest in any house. There could be no harm in it. Yet as he drew on his coat he found that he was holding his breath, and he could not have said why. Very softly he lifted the latch.\n\nThe passage was dark and the stair darker, and he went down it with one hand upon the cold wall, counting the turns as a child counts to keep off fear. At the foot the great hall opened about him, vast and dim, its roof lost in shadow. The door stood where he remembered it, black oak strapped with iron, studded like a fortress gate.\n\nHe set his hand to the ring and drew. Nothing yielded. He drew again, harder, and then put his shoulder to the wood; it did not so much as tremble. He looked for the bolts that he had heard clank back upon the night of his coming, and found only the bare scarred wood where they ought to have been. Stooping to the chinks, he saw a dark bar lying across the grey beyond. It had been thrown from the outside.\n\nSome servant, he told himself, some careless fellow who locks up for the night and is not yet astir. There must be a reason. Yet his fingers, still upon the iron, had begun to shake.\n\nHe took his hand from the ring and turned away, and now he did not walk but went quickly, half running, down the corridor that led westward from the hall. A low side door stood at its end, arched and iron-bound. He wrenched at it; it held as though it were part of the wall. On he went, by winding passages that seemed to fold back upon themselves, until the smell of old ashes told him he was near the kitchens. There was a postern there, narrow and mean, such as servants use. He flung his weight against it, and it gave back nothing but a dull shock to his shoulder. Then down a sloping way where straw lay mouldering on the flags, toward where the stables must surely be. That door was barred like the rest, and from beyond, always from beyond. He stood and called aloud, and no one answered. Only his own footsteps came back to him, hurrying and hollow, as if some other man ran in the dark ahead.\n\nA turret stair opened at his left hand, and he took it blindly, round and round, his breath sawing in his throat, until a thin slit of window showed grey against the stone. Here at least the air came in. He thrust his face to it.\n\nBelow him there was nothing; or rather, there was everything, and all of it a fall. The wall went down sheer and smooth, without ledge or creeper, to a tumble of black rocks a thousand feet beneath. Beyond lay the forest, close and dark as fur, rolling away into the mist. A stone dropped from that sill would not be heard to strike.\n\nHe understood then, and the understanding came not as thought but as a blow. Every door had been barred, and every window left open, because the windows needed no bar. Nothing had been forgotten. Nothing had been left to chance. He tried to reason, to order the matter as he would a deed of conveyance, and could not hold two thoughts together. His hands slid upon the cold sill. His breath came short and shallow, and would not come at all.\n\nHe stumbled down from the window, three steps or four, until the turret gave onto a corridor so dim that the grey of morning scarcely reached it. There his knees failed him, and he slid down the wall until he sat upon the flags, the stone cold through his coat and the damp of centuries against his cheek.\n\nFor a long while he could not speak. Then, because it seemed that he must hear it said or go mad for want of hearing it, he forced the words out into the dark.\n\n\"I am a prisoner. I am shut up in this place as surely as any felon in his cell, and there is no one in all the world who knows it.\"\n\nThe words went from him and were swallowed. No echo came back, no answering step, no stir of any living thing. The silence pressed upon him like water closing over a drowned man's head, and in it his panic grew still and cold. He thought of the Count's courteous hand, his soft voice, his promise that Aldous might go anywhere he wished. What manner of host bars every door against his guest, and leaves only the windows open to the fall?",
+         "error": null,
+         "id": "34844943-dbf0-4dc3-b5be-012e7e121c88",
+         "planned_beat_id": "a3a4f533-7f24-42e6-9e7a-685860697156",
+         "status": "completed"
+        },
+        {
+         "content": "The day went out of the window-slits as he sat, and with the dusk came a soft knocking upon his own chamber door, and the Count's voice bidding him come down, if he would be so good, to the inner room.\n\nHe went. What else was there to do?\n\nThe Count stood beside the great hearth, where no fire burned, and the cold of the dead ashes came up from it like breath from a cellar. A single lamp stood upon the table among the papers. He bowed in his courtly way as Aldous entered, and hoped that his guest had passed an agreeable day.\n\nOf the doors he said nothing whatever.\n\n\"Most agreeable, I thank you,\" said Aldous, and marvelled that his voice should come out so level. \"I have seen a good deal of the house.\"\n\nHe took the chair offered him. He smiled, and inclined his head, and talked of trifles, while every nerve in him was drawn toward the tall still figure across the hearth, as a man watches the coil of a sleeping adder.\n\nPresently the talk turned to the business of the purchase, and the Count drew the great ledger of deeds across the table toward him. It lay half upon the edge, and as Aldous leaned to turn a leaf it shifted beneath his hand and began to slide. The Count reached across to steady it.\n\nHis fingers closed over Aldous's wrist.\n\nIt was not the grip that struck him, though that was firm enough, but the cold of it. It was no chill of a draughty room, nor of a hand come in from the night air. It was a cold that went down and down, deep and patient and without end, like a stone drawn up from the bed of a river where no sun had ever reached. It struck through his cuff and into the very bone.\n\nHis breath caught in his throat. Before he could govern himself he had shrunk back in his chair, and his arm drew away of its own accord, as a man starts from the touch of a corpse.\n\nHe would know. The thought came to him whole and cold, and with it a resolve so sudden that he scarcely knew it for his own. He made as though to rise, murmuring some excuse of the lamp's glare upon his eyes, and as he came up from the chair he let his foot catch upon the rug and pitched forward, flinging out his hand as any man might who falls.\n\nIt struck the Count full upon the breast, and stayed there.\n\nHe felt the fine black cloth beneath his palm, the hard flat bone beneath the cloth, and he waited, bent half over, for what any living breast must give him. There was no beat. He held his hand there a moment, and then a moment longer, until the pause grew indecent; and still there was nothing. There was no knock of the heart against the ribs, and no rise and fall of breathing. The Count stood as still as the stones of the hearth behind him, and a stillness came up through Aldous's hand into his arm that was more dreadful than any motion could have been.\n\nThen the Count stepped back, unhurried, and Aldous's hand fell away from him into the empty air.\n\nA smile came slowly upon that pale face. It was no smile of courtesy, for it reached the eyes, and there was something in it of a man who has watched a child try a locked door. He did not glance at the hand that had lain upon his breast. He did not trouble to.\n\n\"You are unwell, I think,\" said he, softly, and as one faintly diverted. \"The air of the mountains does not agree with everyone. You had best keep to your rooms tonight, my friend. Rest is a great physician.\"\n\nAldous straightened, and found that he could not answer. The Count bowed, very courtly, as though nothing in the world had passed between them.\n\nHe knew. He knew to the last particular what Aldous had sought and what he had found, and it moved him no more than the ash moved in the cold grate behind him.\n\nHe did not remember the passage back, nor the turning of the key, only that he stood at last within his own chamber with his back against the door and the candle guttering on the table where he had set it down.\n\nSlowly, as a man might test a wound, he laid his hand flat upon his own breast.\n\nThe heart beat there, quick and hard, knocking against his palm like a thing that wished to be let out. He felt the warmth of his own body come up through the linen, felt his chest rise and fall with his ragged breathing. It was nothing; it was what every living man carries with him and never thinks upon. And yet he could not take his hand away.\n\nAll his fine excuses fled before it. There had been no failing lamp, no chill of the mountain air, no fancy bred of solitude. He had touched the one breast and now the other, and there was no more room for doubt.\n\nHe sank down upon the bed and sat there trembling, and dared not say aloud what thing it was that held him here.",
+         "error": null,
+         "id": "bb4b6088-bb9a-4ef1-a558-758bf499c327",
+         "planned_beat_id": "c15c8912-2b38-49d9-bac8-69ed90852817",
+         "status": "completed"
+        }
+       ],
+       "summary": "Aldous discovers that the castle is sealed, finding undeniable physical proof that Count Vasska is no living man and that escape is impossible.",
+       "title": "The Iron Doors",
+       "total": 2,
+       "words": 1825
+      },
+      {
+       "calls": 10,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis"
+         ],
+         "title": "The Unnatural Fog"
+        },
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis",
+          "Count Vasska"
+         ],
+         "title": "The Silent Vessel"
+        }
+       ],
+       "position": 3,
+       "pov": "Nora Vance",
+       "queued": 2,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "The evening had settled over the wharf like a well-worn quilt, and Nora Vance let it. Gulls wheeled and complained above the moorings, their wings gone pink with the last of the sun, while along the stones the fishermen bent to their nets, coiling the wet hemp in slow, practiced loops. The air smelled of tar and salt and someone's supper frying in a cottage up the hill.\n\nCora walked close at her side, swinging her bonnet by its ribbons as though she were twelve.\n\n\"And then Mrs. Pell insisted the lace was French, Nora, *French*, when I could see the very thread had come from Tibbet's on the high street. I nearly laughed into my tea.\"\n\n\"You did laugh into your tea,\" Nora said. \"I watched you do it.\"\n\n\"Well. Quietly.\"\n\nNora smiled, and the smile was real, and still something beneath it would not quite lie flat. It was so easy here: the creak of the boats, the familiar slap of water against the pilings, Cora's chatter rising and falling like the tide itself. She could almost believe nothing in the world had shifted.\n\nBut her hand had found the letter in her pocket again, the old one, its creases soft from handling. Aldous had written nothing since. Weeks now.\n\nShe drew her shawl closer and made herself listen.\n\nCora stopped mid-step, her bonnet swinging to stillness against her skirts.\n\n\"Now that's peculiar. Look there, Nora, out by the mouth. Do you see it?\"\n\nNora followed the line of her friend's pointing finger. Beyond the last of the moored boats, where the harbor narrowed between its two dark arms of rock, a bank of mist lay low upon the water. It was white, whiter than any sea-fret she remembered, and it hugged the surface as though it had been poured there.\n\n\"It wasn't there a moment ago,\" Cora said. \"I'd swear it. And there's not a breath of wind, is there? Feel.\" She lifted her face. \"Nothing at all.\"\n\nIt was true. The pennant on the nearest mast hung slack. Overhead the sky was still clear, deepening to violet, with the first star pricked out above the hill. Fog did not come on such evenings. Fog came with damp and a turning wind, and this evening had neither.\n\nNora watched the water. The tide was going out; she could see it in the drag of weed along the pilings, in the dull glint of a bottle easing seaward past the steps.\n\nThe mist was coming in.\n\nIt moved slowly, steadily, against the current, as a swimmer might, or a thing with a purpose. Nora felt the skin along her arms tighten beneath her sleeves.\n\n\"Yes,\" she said quietly. \"I see it.\"\n\nIt came faster than any fog had a right to. One moment it lay at the harbor mouth; the next it had swallowed the outermost boats, their masts thinning to pencil strokes and then to nothing. It rolled over the water in a soft, unbroken wall, and where it passed, the surface went flat and dull as pewter.\n\nAlong the wharf someone had lit the lamps. Nora watched the nearest one as the mist reached the stones and spilled up over the edge like milk from a tipped pail. The flame did not go out. It simply drowned, shrinking to a sullen smear of yellow that lit nothing at all.\n\nThe gulls stopped.\n\nShe had not noticed how loud they were until they were gone. No cry, no beat of wings. The slap of water against the pilings went muffled and far away, as though heard through wool.\n\nDown the quay the fishermen had stopped too. Then, without a word between them, they gathered up their half-coiled nets and went. Nora knew those men. She had heard them argue and curse and sing on worse evenings than this. Now not one looked back. Their boots made no sound on the stones.\n\n\"Well,\" Cora said, very small. \"Well.\"\n\nNora could not answer. A moment ago she had wanted to see. Now something cold was moving slowly down her spine, and the wanting had gone out of her entirely.\n\nThe cold reached her first through the wool of her shawl. It was not the sharp, salt-edged cold of a sea wind. It was a still cold, close and heavy. It made her think of stone that had never once seen the sun, of the church crypt where her mother's people lay, of earth turned over in November. It settled against her skin and stayed there.\n\nCora's fingers closed on her arm, hard enough to hurt.\n\n\"Nora.\" A whisper, quick and breathless. \"Nora, come away. Let's go home, there's a dear. Your aunt will have the kettle on, and I don't like this, I don't like it one bit.\"\n\n\"Yes,\" Nora said. She did not move.\n\nThe grey had closed behind them now as well as before, and the wharf had shrunk to a few yards of wet stone. Beyond the edge there was no harbor left, no boats, no far arm of rock. There was only the mist, faintly luminous, breathing.\n\nAnd something out there was moving.\n\nShe could not see it. She could not hear it. Yet she knew it as surely as she would know a step on the stair behind her in a dark house. Something was out on the hidden water, and it was coming steadily in toward the land, toward the stones where she stood.",
+         "error": null,
+         "id": "347f4ca4-7e63-448a-bc7b-4fddb4991b6e",
+         "planned_beat_id": "85780f54-5c43-4419-8e6c-219b9b54d217",
+         "status": "completed"
+        },
+        {
+         "content": "First there was only a darkening in the grey, a place where the mist grew thicker, as though the fog were gathering itself around some weight at its heart.\n\nThen the bowsprit came through.\n\nIt slid out of the murk long and black and dripping, and behind it the hull followed, low in the water, her timbers dark as a wet slate roof. Nora looked for a lantern at the bow, at the stern, anywhere along the rail, and found none. Not one window glowed. No pennant hung at the masthead; the mast simply rose into the mist and was lost, bare as a winter tree.\n\nHer sails were set. That was the worst of it. Canvas hung from every yard, grey and heavy, and not one sheet stirred. The air lay dead against Nora's face. There was no wind to fill them, none at all. Yet the ship came on, smooth and unhurried, cutting the pewter water without so much as a ripple curling back from her stem.\n\nShe did not pitch. She did not roll. She moved toward the wharf the way a coffin moves down an aisle, borne along by something that would not show itself.\n\nNora's breath stopped in her throat. Beside her, Cora's grip tightened, and neither of them made a sound.\n\nThe hull met the pilings and made no sound.\n\nNora waited for it: the groan of timber taking weight, the shudder through the planks beneath her boots, the wet slap of water squeezed between ship and wharf. Every vessel she had ever watched come in had announced itself so. This one simply arrived. Her flank settled against the weed-slick posts as gently as a hand laid on a sleeping child, and the harbor beyond lay flat and dull as tin.\n\nNo rope flew. No boots thudded on the deck. No voice called out to make her fast. The silence pressed in on Nora's ears until she could hear her own pulse knocking.\n\nCora pressed against her side, so close that Nora felt her shivering through two layers of wool.\n\n\"Nora.\" It was barely breath. \"The wheel. Look at the wheel. There's nobody there. There's nobody *anywhere*.\"\n\nNora looked. Aft, beneath the hanging canvas, the helm stood bare, its spokes beaded with mist. No figure leaned on it. No hand had turned it to bring her so precisely home.\n\nSomething cold uncoiled in Nora's stomach. Until then the ship had only been wrong, a strangeness she might have reasoned her way around. Now it was a thing that had steered itself across the sea, and it had stopped here.\n\nThen the mist on the deck moved.\n\nIt was nothing at first, only a thickening near the rail, like the darkness that had gathered before the bowsprit came. But it rose. It drew itself upward, and up again, until it stood taller than any man Nora had ever stood beside. She could not have said where the fog ended and the figure began. It seemed to unfold out of the grey the way a bat's wing opens, fold upon black fold, and when it was done there was a shape at the rail: long, narrow, cloaked, and very still.\n\nIt stepped across onto the wharf.\n\nNora's eyes told her the boards must take its weight. Her ears heard nothing. There was no creak, no scrape of a heel, not the faintest knock of a boot on wet timber. The planks beneath her own feet did not so much as tremble.\n\nThe head turned.\n\nShe saw no face, only a paleness where a face should be. Yet she felt the gaze come over her, slow and deliberate, cold as river water. It touched her brow, her throat, the hollow of her collar, the way a hand might, lingering as if it had every right to linger. Cora made a small sound and went rigid.\n\nThen the mist closed around the shape, and the wharf was empty.\n\nThe fog began to thin. It drew back from the wharf in slow grey rags, and the ship sat behind it, dark and patient, as though it had never moved at all.\n\nNora could not make her feet obey her. Cold had settled into her hands, and the cold had nothing to do with the weather.\n\n*A gentleman of very old family,* Aldous had written, in that careful clerk's hand she had teased him for. *Count Vasska. He means to buy the abbey house by the harbor, and I am to see the papers signed at his own seat. Foreign, but most courteous.* She had read it by the fire and thought only how far away the mountains sounded, and how long the post would take.\n\nThe post had taken a very long time. Then it had stopped.\n\nShe had blamed the roads. She had blamed the winter, the foreign mails, Aldous's habit of forgetting her when his work absorbed him. She had never once thought the silence might be the letter.\n\n\"Nora?\" Cora's voice wavered, thin and young. \"You've gone white as milk. What is it? Do you know him?\"\n\nNora stared at the empty boards where no footprint showed.\n\n\"He's come,\" she whispered. \"The Count. He has come for the house.\"",
+         "error": null,
+         "id": "a8ec4a5c-628c-495a-8870-b893f87de21f",
+         "planned_beat_id": "2a07f914-15d8-41de-9459-451e5b8bc5ff",
+         "status": "completed"
+        }
+       ],
+       "summary": "Nora Vance and Cora Ellis notice strange atmospheric disturbances as a ship carrying Count Vasska arrives silently by the sea.",
+       "title": "Arrival by Tide",
+       "total": 2,
+       "words": 1784
+      },
+      {
+       "calls": 11,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Elias Ward",
+          "Verhoeven"
+         ],
+         "title": "Consulting the Scholar"
+        },
+        {
+         "characters": [
+          "Elias Ward",
+          "Verhoeven",
+          "Nora Vance",
+          "Cora Ellis",
+          "Count Vasska"
+         ],
+         "title": "The Threat at the Doorstep"
+        }
+       ],
+       "position": 4,
+       "pov": "Elias Ward",
+       "queued": 2,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "The lamp in Verhoeven's study burned low and yellow, and the room smelt of tallow and old paper. Elias Ward set down his bag beside the hearth and drew from his coat the notebook he had filled since dusk, its pages crowded with a hand grown less steady as the night wore on. He did not sit at once. He laid the book open upon the desk, smoothing the leaves flat with his palm, as though order on the page might lend him some order of mind.\n\n\"Four cases,\" he said. \"Four houses, and in each the same. The patient is pale beyond any pallor I have seen in the living, the lips bloodless, the pulse thin as thread; yet there is no wound to account for it, no haemorrhage, no stain upon the linen. Only this.\" He turned the page and set his finger beside a small sketch: two marks, close together, at the throat. \"Punctures, paired, the edges whitened. And every one of them begged me to leave the curtains drawn. They would not have the lamp near them.\"\n\nHe straightened, and found that his hand had closed upon the edge of the desk.\n\n\"I have gone over all I know,\" he said, more quietly. \"There is nothing in it, Professor. Nothing.\"\n\nVerhoeven did not answer at once. He drew the notebook toward him and bent over the sketch, his spectacles pushed high upon his brow, and for a long moment the only sound was the small hiss of the wick.\n\n\"When?\" he said at last. \"Tell me when first. Not the day you are called; the day they sicken.\"\n\nElias turned back the leaves. \"The first, a fortnight since. The others within these eight days, each nearer upon the last.\"\n\n\"So. And they dream, these poor ones? Of what do they dream?\"\n\nElias hesitated. He had set down the dreams only because it was his habit to set down everything. \"Of a weight upon the breast. Of cold, and of eyes that are red in the dark. One spoke of a voice that called her to the window.\"\n\nThe old man nodded slowly, as a man nods who hears a lesson he has learned by heart. \"And the houses. Are they near to the water? To the harbour, where the ships come in?\"\n\n\"Three of them lie in the streets above the quay.\" Elias heard his own voice grow sharp. \"How should you know to ask it?\"\n\nVerhoeven made no reply. He only took off his spectacles and wiped them with great care, and Elias saw that the old man's fingers were not quite steady.\n\nHe rose, without a word, and went to the shelves behind him. Elias watched him run a finger along the spines until it halted at a squat volume bound in cracked calf, its lettering foreign and half worn away. Verhoeven laid it upon the desk beside the notebook and opened it, and a breath of dust and old damp came up from the pages.\n\n\"See,\" he said. \"Read if you can; if not, look. The pictures do not need the tongue.\"\n\nElias bent to the page. The woodcut was crude: a woman upon a bed, her face drawn in hollows, and at her throat two black marks set close together. Below, a column of close type ran on, and in the margin some long-dead hand had inked a cross.\n\n\"A wasting fever,\" Elias said. \"Consumption, very likely. The engraver had seen bites of some vermin and made a symbol of them.\"\n\n\"So? Turn.\"\n\nHe turned. Another bed, a child this time, the shutters drawn and the same paired wounds. Then a man, and a page of dates set one beneath the other, each nearer upon the last.\n\n\"Rats,\" Elias said, and heard how thin it sounded. \"A pestilence from the shipping. Such things travel.\"\n\nVerhoeven did not argue. He only turned one more leaf, slowly, and waited.\n\nElias did not look at the page. His eyes had gone to the window, where the fog lay thick against the glass and, somewhere beyond it, the harbour lights burned low.\n\n\"There was a ship,\" he said slowly. \"Ten days past, perhaps more. A foreign vessel, much talked of upon the quay. She brought in a nobleman, some count from the east, who has taken a house above the water. I am told no one has seen him by day.\" He tried a laugh and found he had none. \"It is idle gossip. I mention it only because it came to mind.\"\n\nVerhoeven had gone entirely still. The hand that rested upon the open book did not move; even the breath seemed to have stopped in him. The wick hissed. A cart passed far off in the street and was gone.\n\n\"Friend Elias,\" the old man said at last, very low, \"you must not call it gossip. Not now, not any more. What walks in those streets is no fever and no rat. It is the dead that do not stay dead. The *Un-Dead*. And it has come across the sea to us.\"\n\nElias opened his mouth to answer, to reason, to set some plain fact against the words. But no fact came. He felt the cold of it settle into him, slowly, as water fills a sinking boat.",
+         "error": null,
+         "id": "6962c452-ab96-4e0a-b4f4-a0ec0df95d8d",
+         "planned_beat_id": "e4d68b07-db9f-414e-9505-70983a74b020",
+         "status": "completed"
+        },
+        {
+         "content": "A knocking broke upon the hush, quick and hard, as of a hand that would not wait. Elias started up so sharply that his chair scraped the boards. Verhoeven did not rise; he only lifted his eyes to the door and kept his palm flat upon the open book.\n\nIt wanted yet an hour of dawn. No honest caller came at such a time.\n\nElias took the lamp and went. When he drew back the bolt the fog rolled in upon him, and out of it stepped Cora Ellis, her hair blown loose beneath her hood, her face so white that for one instant he thought of the woodcut and the bed. Behind her stood a second figure, slighter, wrapped close in a dark shawl.\n\n\"Forgive us, Dr. Ward,\" Cora said, and her voice shook. \"We did not know where else to come. This is my friend, Miss Nora Vance.\"\n\nElias held the lamp higher and could find no word. He thought only that the dark had followed him home.\n\nHe brought them in to the fire, and Verhoeven rose at last and set chairs for them. Cora would not sit. She stood with her gloved hands knotted together and spoke fast, as one who fears to stop.\n\n\"There was a ship came into the harbour at dusk, a foreign ship, with all her canvas loose. She drifted in upon the tide, Dr. Ward, and no one stood at the wheel. No one at all.\"\n\nNora took up the thread more quietly, and her voice was steadier than her friend's, though her eyes never left the floor. \"When she struck the pier, something leaped from her bows to the sands. It was like a great black dog, but larger than any dog I ever saw, and it ran up the cliff path and was gone. Afterward, in the dark, men came with carts and took away boxes from the hold. One fell and broke. It was full of earth.\"\n\nElias kept his face still, as he had learned to keep it at many a bedside. But his eyes went to the papers on the desk, to the pale wounds set down there in Verhoeven's hand, and he found he could scarcely draw breath.\n\nNora lifted her eyes at last, and Elias saw that the steadiness had been bought dear, for her lip trembled before she could govern it.\n\n\"I must tell you the rest, though I scarcely know how it bears upon anything. My fianc\u00e9, Mr. Aldous Kerr, went abroad in the spring upon business for a nobleman, to settle the purchase of a house in this country, and he has not written to me in many weeks, not one line, though he was never used to be silent.\" She drew a breath that caught. \"The nobleman is Count Vasska. And the carters, Dr. Ward, I heard them say where the boxes were bound. It was to that very house, the one Aldous arranged for him to buy.\"\n\nThere was no sound in the study but the settling of the coals. Elias turned his head and saw Verhoeven's hand, which had lain so flat and patient upon the open volume, close upon the page until the knuckles stood out white.\n\nThen Elias knew that the thing they had hunted through fever-charts and wounds was nameless no longer. It had a name now, and a house to go to.\n\n\"And where does that house stand?\" Elias asked, and was ashamed to hear how thin the question came out of him.\n\nIt was Cora who answered. \"Carfell, the old place behind the high wall. It is barely a street from my mother's door. I pass the gates every day.\" She gave a little laugh that broke in the middle. \"I have not slept well of late. I wake so tired, as though I had walked all night, and I cannot think why.\"\n\nElias looked at her throat. He did it as he would have looked at any patient, or so he told himself, but the collar of her dress was pinned high and close beneath her chin with a small gold brooch, which had never been her habit. Something turned cold in his breast. He found that he had half risen from his chair, and that his hand was out towards her, and he could not make his face into a doctor's face again however he tried.\n\nVerhoeven rose without haste. He crossed to the window, drew the shutters together over the grey glass, and dropped the iron bar into its sockets, testing it once with his hand. Then he turned to the women, and his voice was low and very gentle.\n\n\"Now you must hear me, and you must be brave, both. This Count is no man such as we are. He is dead, and yet he walks; he sleeps in his own earth, and by night he goes out and feeds upon the blood of the living. That earth is come now to Carfell. So! I say it plain, for there is no more time for softness.\"\n\nNora put her hand into Cora's and held it. Neither of them spoke. Elias saw Cora's fingers go up, slowly, to the little gold brooch at her throat, and stop there.\n\nThe coals settled again in the grate. Elias looked from the barred shutter to the two white faces before him, and understood that it was no longer strangers who lay waiting in the dark.",
+         "error": null,
+         "id": "d5602088-619f-4bd5-be7b-250118b5a960",
+         "planned_beat_id": "d8e357a6-3dd1-474e-979a-f3c34af83732",
+         "status": "completed"
+        }
+       ],
+       "summary": "Elias Ward and Professor Verhoeven examine disturbing local symptoms and recognize the unmistakable, ancient mark of the undead in Vasska's approach.",
+       "title": "The Mark of the Undead",
+       "total": 2,
+       "words": 1796
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Cora Ellis",
+          "Nora Vance",
+          "Elias Ward",
+          "Verhoeven",
+          "Count Vasska"
+         ],
+         "title": "Uniting the Allies"
+        },
+        {
+         "characters": [
+          "Cora Ellis",
+          "Nora Vance",
+          "Elias Ward",
+          "Verhoeven",
+          "Cassidy Boone",
+          "Count Vasska"
+         ],
+         "title": "The Arrival of Cassidy Boone"
+        }
+       ],
+       "position": 5,
+       "pov": "Cora Ellis",
+       "queued": 2,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "The lamp had been turned low, as though Nora grudged it every inch of brightness, and the parlour lay in a brown and wavering gloom. The curtains were drawn close, pinned at the edges, and still Cora fancied she could feel the dusk pressing upon the glass behind them.\n\nNora sat very upright at the little table. Before her lay a bundle of letters tied with faded ribbon, and beside them Aldous's journal, its covers scuffed and its corners worn soft with travel. Her hands rested flat upon it. They did not move. Cora watched them and thought they looked like hands laid upon a coffin lid.\n\n\"You have not touched your tea, dear,\" Cora said softly. \"Do drink a little!\"\n\n\"I shall presently; I find I cannot put my mind to anything but these pages, and I would rather be quite composed when the others come than have them find me trembling over a cup.\"\n\nHer voice was even. Too even, Cora thought; it had the brittleness of thin ice over deep water.\n\nA knock sounded below, and then the maid's step, and voices in the hall. Nora's hands closed upon the journal.\n\nElias Ward came in first. His face was grey as ashes, and Cora, who had known it bright with kindness at her own bedside, felt her heart sink to see it so. Behind him stooped an old man in a dark coat, with bushy brows and a jaw like iron.\n\n\"Miss Vance, Miss Ellis, forgive the lateness of the hour. This is Professor Verhoeven, my old master, who has come a great way at my asking, and in whose judgement I would trust my life before my own.\"\n\nThe old man bowed. \"Ladies, I am honoured. It is a sad time to make friends, but so.\"\n\nHis eyes did not rest upon either of them at first. They went to the windows, to the pinned curtains, as if he were measuring them. Then they came slowly back and lingered on Nora's throat, pale above her collar, until Cora wanted to cry out and bid him look away.\n\nNora untied the ribbon with fingers that fumbled at the knot. She began low, and more than once stopped to steady herself.\n\n\"He wrote that the castle stood upon a crag so high that the clouds lay below its windows, and that every door he tried was locked, and that he understood at last he was not a guest but a prisoner. And he wrote,\" she touched a line with one fingertip, \"that when the Count stood behind him as he shaved, there was no figure in the glass but his own.\"\n\nCora's breath caught. She remembered how Nora had laughed at that very page once, and called it fever.\n\nElias did not sit. \"A ship came ashore in the gale last week. Every man of her crew was dead, the captain lashed to his wheel. Yet her cargo was taken off: long boxes of common earth, carted away inland by night.\"\n\nEarth, Cora thought, and the glass that held no face. Her own throat throbbed beneath its velvet band, and the pieces would not stay apart.\n\nVerhoeven had listened with his head bowed, his great hands folded upon the knob of his stick. Now he lifted his eyes, and Cora saw no surprise in them at all, only a heavy, patient sorrow, as of a man who hears at last the news he has long awaited.\n\n\"So. It is as I feared, and worse.\" He spoke quietly, almost gently. \"The glass that will not hold him; the earth he must carry, for he cannot rest save in his own soil; the dead men at the wheel. These are not chances, my friends. They are signs, and they are written plain. He is not living, this one. He is of the undead, who walk when the sun is down and feed upon the blood of the quick.\" He paused, and his gaze went once more to Nora's throat. \"Count Vasska has come ashore. He is here, among us.\"\n\nThe lamp seemed to burn lower. Cora felt the walls draw in about her, close and airless, and her own small terrors, the dreams, the window, the ache beneath the velvet, were hers alone no longer.\n\nNo one spoke. The clock upon the mantel ticked on, and somewhere below a door settled in its frame, and Cora found she was holding her breath as though the very air might carry their words out into the dark.\n\nThen Nora closed the journal. Her hand, which had trembled so at the ribbon, was quite steady now; she laid it flat upon the worn cover and kept it there, as one might lay a hand upon a sleeping child. She lifted her eyes to Elias, and to the old Professor, and last of all to Cora, and held each gaze in turn.\n\n\"Aldous wrote these pages that someone might read them and believe,\" she said. \"I did not believe. I will not fail him so again.\"\n\nCora's fingers crept to the velvet at her throat. She thought of her own window, standing open to the night, and of how she had told herself each morning that it was nothing, only dreams. There would be no more telling herself so. Not now, not ever.\n\n\"Nor I,\" she whispered.",
+         "error": null,
+         "id": "ca071ca3-dfba-4c9b-b3a8-214cd3e81969",
+         "planned_beat_id": "af0f65ff-f959-492a-9075-9dddea0461a5",
+         "status": "completed"
+        },
+        {
+         "content": "A knock fell upon the street door, hard and sudden, three blows that seemed to shake the very lamp. Cora started, and her hand clenched upon the velvet. Nora half rose. Only Elias moved with any purpose; he crossed to the hall, and Cora heard the bolt drawn back, a murmur of voices, and then a heavy tread upon the boards.\n\nThe man who followed Elias into the parlour was broad in the shoulder and brown in the face, his coat grey with the dust of the roads. Across his back hung a long case of oiled leather, and Cora knew, without being told, that it held a rifle.\n\n\"This is Mr. Cassidy Boone, an old friend of mine, and a better man in a tight place than any I know,\" said Elias. \"I sent to him this afternoon, when I saw how matters stood, and I am more glad than I can say that he has come so soon.\"\n\n\"Ma'am. Ladies.\" The stranger swept off his hat. \"Sorry to come knocking so late. Seemed like the kind of business that wouldn't keep.\"\n\nHis voice was slow and warm and quite unhurried. Cora let out her breath. After so much whispering, it was like a window thrown open on a summer day.\n\nVerhoeven did not waste the moment. He rose, his bushy brows drawn close, and told it plainly: the ship come ashore with no living hand at the wheel, the marks upon Cora's throat, the thing that walks by night and must sleep by day. Cora waited for the stranger to laugh, as any sensible man surely must. He did not. He only turned his hat slowly in his brown hands and nodded once, as though he had heard of worse.\n\n\"You believe this, sir?\" asked the Professor, very sharp.\n\n\"I believe a man who's been to sea comes back with stories,\" said Mr. Boone. \"And I spent today down at the docks, asking after that wrecked ship's cargo. Folks there had a story too.\"\n\nCora saw Nora lean forward, and Elias, and even the Professor bent his great head.\n\n\"Long boxes, fifty-odd. Heavy as lead, and full of nothing but common earth. Hired men carted them off, quick and quiet, on a shipping agent's orders.\"\n\nMr. Boone drew from his breast a folded paper, much creased and grimed at the edges, and spread it upon the table beside Aldous's journal. Cora bent to look. It was a carter's manifest, the lines scrawled in a hasty hand, and the stranger set one broad finger beneath each in turn.\n\n\"Twelve boxes to a warehouse by the river. Nine to a house on Chiswell Street. Some more to the east side, a place called Bermondsey. And the rest out past the city, to an old estate. Carfax, the fellow wrote here.\"\n\nNora had gone very still. Cora saw her draw the journal towards her and turn the pages with fingers that did not tremble at all, until she stopped and laid her hand flat upon the leaf.\n\n\"Carfax,\" she said quietly. \"Aldous wrote of it. It is the house he went out to sell to the Count.\"\n\nA cold little shock ran through Cora, as though a door she had thought shut had swung open behind her. Then that was where he slept!\n\nThe Professor struck his hand upon the table, so that the lamp-flame shivered in its glass.\n\n\"So! Now we have him,\" he said, and his eyes were very bright. \"Mark you, my friends. These boxes, they are no mere baggage. In each is the earth of his own land, and in that earth only may he rest. Without it he cannot sleep; and when the sun is up he must lie in it, helpless as the dead he is. Find the box, sanctify the earth, and that bed is his no more. He is driven out!\"\n\nCora looked from face to face. All the long evening they had talked of bolts and shutters and garlic at the window, of keeping the dark outside. Now Elias stood straighter, and Mr. Boone's slow smile had gone thin and hard.\n\n\"By daylight,\" Elias said slowly, as if weighing each word. \"When he cannot stir.\"\n\n\"By daylight,\" said Verhoeven. \"We go to him.\"\n\nCora felt her heart give one great leap. Oh, to go to him, and not to wait!\n\nThey drew close about the table, and the lamp threw our five shadows long upon the wall. The Professor took up a pencil and marked the manifest with quick strokes.\n\n\"Carfax first, for it is the nest of him. Then the river, then Chiswell Street, then Bermondsey. We go at first light, all together, for one alone is too little.\"\n\n\"First light, then,\" said Elias quietly. \"I shall see that we are provided.\"\n\nCora saw that Nora's hand still lay upon the journal, pressed flat and firm, as though she held Aldous himself there and would not let him go. Mr. Boone had unslung his rifle case and was working at the clasps, unhurried, the way another man might wind his watch before bed.\n\nSomething in Cora that had shivered so long went quite still and hard.\n\n\"And I am to come too,\" she said. \"Oh, do not look at me so! He has had my blood. Surely I have the best right of anyone to go!\"",
+         "error": null,
+         "id": "b07da404-a9a3-4320-a60c-65727510253d",
+         "planned_beat_id": "c4095c6d-d379-430b-878e-ce84c6f74742",
+         "status": "completed"
+        }
+       ],
+       "summary": "Nora, Cora, Elias, Verhoeven, and Cassidy Boone unite to pool their knowledge and prepare a desperate plan to hunt down Count Vasska.",
+       "title": "The Gathering Band",
+       "total": 2,
+       "words": 1788
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis",
+          "Elias Ward",
+          "Verhoeven",
+          "Cassidy Boone",
+          "Count Vasska"
+         ],
+         "title": "Breaching the Lair"
+        },
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis",
+          "Elias Ward",
+          "Verhoeven",
+          "Cassidy Boone",
+          "Count Vasska",
+          "Aldous Kerr"
+         ],
+         "title": "The Destruction of Vasska"
+        }
+       ],
+       "position": 6,
+       "pov": "Nora Vance",
+       "queued": 2,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "The tide was coming in below them, and the rocks were slick with it, so that Nora had to set her boots with care upon the stones above the crypt. The last red of the sun had gone behind the headland. Before her the iron door stood sunk in the cliff like a mouth half shut, and Verhoeven knelt at it, crumbling the Host between his fingers and pressing the white fragments into every seam, his bushy brows drawn hard together.\n\n\"So. Now he shall not pass this way, not in, not out. Only through us.\"\n\nElias stood close at her shoulder, speaking low. \"Keep near the light, all of you. Whatever you may see below, do not leave the others, and do not go forward alone.\"\n\nCassidy Boone said nothing, but weighed the crowbar in his hands as a man weighs a thing he means to use.\n\nNora looked at their lanterns and thought how very small they were against that darkness, and that somewhere beneath it, perhaps, lay Aldous.\n\nCassidy Boone set the crowbar into the seam where the hinge had rusted to the stone, and Elias put his weight beside him. For a moment nothing gave. Then the iron moved with a long, tearing shriek that seemed to go through Nora's very teeth, and the door swung outward and hung crooked, scraping on the rock.\n\nA breath came up out of the dark. It was not air so much as a thing that had lain shut away a long while, thick with old earth and corruption and the cold salt of the sea, and it rolled up the stairs and over them all. Nora turned her face aside and gagged, one hand pressed hard against her mouth.\n\nThen Cora's fingers were upon her arm. They were cold as the stones, and they shook, but they held.\n\n\"Oh, Nora, I am here! Lean upon me, dear.\"\n\nNora held to that hand. She could not tell whose trembling she felt, Cora's or her own.\n\nThey went down in a line, Cassidy Boone first with his lantern held low, then Elias, then Cora and herself, and Verhoeven last. The steps were worn hollow and wet. Nora kept her eyes upon the swaying glow ahead. It slid over the walls and showed her coffins in the vault below, a great many of them, heaped about with damp earth as though new-dug from some churchyard.\n\nThen she heard it, a thin squealing far off in the stones. It came again, nearer, and then from everywhere at once. The walls seemed to pour. Rats came out of every crevice and ran over the steps in a grey, heaving tide. One crossed her foot. She cried out and stamped. All about her were boots striking stone, the lanterns swinging wild, Cassidy Boone cursing, and above it all Verhoeven's great voice:\n\n\"In nomine Patris! Stamp, stamp, and fear not! They are but his servants!\"\n\nNora could no longer tell where the others stood. She felt their careful plan coming apart in the dark like wet paper.\n\nThen, as suddenly as they had come, the rats were gone. The squealing thinned away into the stones, and there was only the drip of water somewhere and the sound of five people breathing hard.\n\nNora found Cora again by the lantern's swing. She had gone down before her and stood now upon the lowest step, quite still, her face turned toward the dark of the vault. Her hand had slipped from Nora's arm.\n\n\"Cora, dear, come back to me.\"\n\nCora did not turn. When she spoke it was hardly above a breath. \"He knows we are here. Oh, Nora, he has known all along!\"\n\nThen a wind came. It did not come down the stair behind them, nor from any opening Nora could see. It rose out of the vault itself, cold as a hand laid flat upon her face, and it went among them. Two of the lanterns guttered and went out.\n\nNora stood in the sudden half-dark with her heart beating sick and slow. She knew then, past all doubting, that they had not come hunting anything. They had been let in.\n\nOnly Cassidy Boone's lantern still burned. Its flame shrank and leaned and trembled, and the light it threw went shuddering over the heaped coffins and the wet stones, and out at last to the far end of the vault, where a low archway opened upon deeper dark.\n\nSomeone stood within that arch.\n\nNora had not seen him come. He was simply there, tall and very pale, his hands folded before him, watching them as a host might watch late guests upon his threshold. The light found his face and stayed. Count Vasska smiled at them. He did not move, nor speak, nor seem to breathe.\n\nCassidy Boone raised the crowbar with a hiss of breath. Elias put out his arm and drew Cora back behind him, gently and firmly, never taking his eyes from the arch.\n\n\"Stand close, all of you,\" he said, low. \"Do not let him part us.\"\n\nNora's terror did not leave her. It grew cold and settled and hardened within her like iron. Behind her lay the stair, and the crooked door, and the dusk. She did not turn to look. She knew he would never let them climb it.",
+         "error": null,
+         "id": "4c6abe46-75b4-4d07-b25f-ff8c21bea7b9",
+         "planned_beat_id": "022c4bfd-f807-469e-8993-299b7822df26",
+         "status": "completed"
+        },
+        {
+         "content": "The Count's eyes came to rest upon her alone, as though the others were no more than shadows on the wall.\n\n\"Madam Vance,\" he said, and bowed in his old courtly way. His voice was soft, almost kind. \"You have come so very far. It would be a cruelty to keep you from him longer. Aldous has been asking for you.\"\n\nHe stepped aside.\n\nBehind the archway was a niche cut in the living stone, and in it, half sitting, half fallen, was Aldous. A rusted chain ran from his wrist to an iron ring in the wall. His head hung forward, and his face was white as tallow. For one dreadful moment Nora thought him dead. Then she saw his breast rise, faintly, and fall again.\n\nThe cold iron that had settled in her broke apart. In its place came something hot and blind that she had never felt in all her life. She did not hear Elias call her name. She was already running.\n\nBefore she had gone three steps Cassidy Boone was past her, the crowbar raised high in both hands, a great wordless shout tearing from him. The Count did not seem to move. Yet Cassidy was lifted as a child lifts a doll and flung backward, and he struck the heaped coffins with a crash of splitting wood and lay among them, groaning.\n\nNora faltered. Beside her Cora had gone strangely still. Then she began to sway forward, her lips parted and her eyes wide and soft, as one who hears her name spoken very gently.\n\n\"Yes,\" she whispered. \"Oh, yes, I am coming!\"\n\nElias caught her about the waist and dragged her back against him, though she strained in his arms.\n\nVerhoeven stepped into the lantern-light. In one hand he held up the crucifix, and in the other the last crumb of the wafer.\n\n\"Back!\" he cried. \"Here is that which you dare not touch! Back, I say!\"\n\nThe Count's face writhed. He gave a hiss like water flung upon hot iron, and he gave ground. He went back one pace, and then another. Nora saw it, and her heart leaped within her, for until that moment she had not believed that he could be driven at all.\n\nShe reached the niche and fell upon her knees. Aldous's hands were cold as stones in hers. Behind her she heard Verhoeven's voice, steady and terrible, holding the Count where he stood.\n\nThen Cassidy was beside her, blood running from his brow into his beard, the crowbar still gripped in his fist. He set its point behind the iron ring. Nora laid her hands over his upon the bar, and together they threw their weight against it. The mortar groaned. Rust flaked and stung her eyes. With a shriek of tearing metal the ring came away, and the chain fell clattering to the floor.\n\nAldous lifted his head. His eyes found her face, and slowly the dullness went out of them.\n\n\"Nora,\" he said, very low. \"I had dreamed so often of your coming that I dared not trust it now.\"\n\nHe rose, shaking, one hand upon the wall. Then he reached into Verhoeven's satchel and drew out a stake, and held it fast.\n\nAll the hope Nora had shut away came flooding back into her heart.\n\nAldous went at the Count with a cry that Nora had never heard from any human throat. Cassidy was with him in an instant, and between them they bore the snarling creature backward, step by step, until his knees struck the great box of earth behind him and he went down across it. He fought like a beast in a snare. His long nails tore at Aldous's sleeve; his red eyes blazed up at them.\n\nVerhoeven bent over him, his iron jaw set, and pressed the crucifix full upon that white brow. The flesh smoked beneath it.\n\n\"Now, friend Elias! Strike, and do not stay your hand!\"\n\nElias left Cora clinging to the archway and took the stake from Aldous. He set its point above the heart and raised the mallet. It fell once, and again, and again.\n\nSuch a shriek rose then that the vault rang with it. Nora did not turn her face away. She saw the proud features shrink and darken, the skin draw tight and crack like old parchment, and the whole frame fall in upon itself and crumble into dust.\n\nThe cold went out of the vault. Nora felt it go, as one feels a hand lifted from one's shoulder: that dreadful chill which had no source and had clung to them since the stair. The lantern, which had guttered and leaned all the while, now stood up straight and still, and burned with a clear yellow flame.\n\nBehind her Cora drew a long, shuddering breath, like a sleeper roused from an evil dream.\n\n\"Oh, where am I? Elias! Nora, dear, is it over? Is it truly over?\"\n\nAldous's knees gave way, and Nora went down with him upon the wet stone and held him fast. His heart beat against her own, faint but living. Cassidy sat among the broken coffins, wiping the blood from his eyes. Verhoeven lowered the crucifix at last, and Elias leaned upon the mallet with his head bowed.\n\nNora looked at the little heap of grey dust upon the earth and did not tremble. A fierce gladness rose in her, such as she had never known. He was gone. He was gone, and he would not come again.",
+         "error": null,
+         "id": "9aa10c44-0383-4b2c-8165-6dbcb7aec93f",
+         "planned_beat_id": "f8f6ae87-3c0f-43fe-bacd-0da17844a841",
+         "status": "completed"
+        }
+       ],
+       "summary": "The small band confronts Count Vasska in a final, brutal confrontation, destroying the vampire and ending his reign of terror.",
+       "title": "The Final Reckoning",
+       "total": 2,
+       "words": 1809
+      }
+     ],
+     "chapters_asked": 6,
+     "judge_explanation": "chapters: 12/12 chapters written (outline /home/runner/work/Polyphony/Polyphony/prior-reports/40651541095/eval-report-40651541095/eval-report-dracula.json, 2 replicate(s)); judge with chapters_compare",
+     "outline": [
+      {
+       "act_index": 0,
+       "characters": [
+        "Aldous Kerr",
+        "Count Vasska"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Aldous Kerr"
+         ],
+         "children": [],
+         "node_id": "b00ef70d-841b-4313-b792-c16d596e87ff",
+         "secondary_names": [],
+         "setting": "The outer courtyard and entrance hall of Count Vasska's castle",
+         "summary": "Aldous Kerr crosses the desolate threshold of the remote castle, transitioning from a confident solicitor to an uneasy traveler as he enters the silent stone halls.",
+         "title": "Arrival at the Crag",
+         "tone": "Apprehensive"
+        },
+        {
+         "characters": [
+          "Aldous Kerr",
+          "Count Vasska"
+         ],
+         "children": [],
+         "node_id": "0d9fb6fd-eff4-4212-814f-35de9fba4702",
+         "secondary_names": [],
+         "setting": "The grand parlor",
+         "summary": "Aldous meets Count Vasska face-to-face, shifting his impression of the transaction from a routine legal duty to a deeply unsettling encounter with an unnerving, icy host.",
+         "title": "Meeting the Host",
+         "tone": "Ominous"
+        }
+       ],
+       "node_id": "de9c8e03-1203-4ed7-ae4f-49a92a5da8cd",
+       "pov": "Aldous Kerr",
+       "secondary_names": [],
+       "summary": "Aldous Kerr arrives at the remote castle of Count Vasska to finalize a property sale, greeted only by silent stone halls and his mysterious host.",
+       "threads": [
+        "The property sale"
+       ],
+       "title": "The Summons to the Crag"
+      },
+      {
+       "act_index": 0,
+       "characters": [
+        "Aldous Kerr",
+        "Count Vasska"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Aldous Kerr"
+         ],
+         "children": [],
+         "node_id": "a3a4f533-7f24-42e6-9e7a-685860697156",
+         "secondary_names": [],
+         "setting": "The castle corridors",
+         "summary": "Aldous discovers that all heavy iron doors are bolted from the outside, transforming his unease into outright panic as he realizes he is entirely trapped.",
+         "title": "The Sealed Exits",
+         "tone": "Desperate"
+        },
+        {
+         "characters": [
+          "Aldous Kerr",
+          "Count Vasska"
+         ],
+         "children": [],
+         "node_id": "c15c8912-2b38-49d9-bac8-69ed90852817",
+         "secondary_names": [],
+         "setting": "The inner chamber",
+         "summary": "Aldous uncovers undeniable physical proof that Count Vasska lacks a heartbeat and human warmth, shattering his remaining delusions and sealing his terrifying realization of the host's true nature.",
+         "title": "The Undead Truth",
+         "tone": "Terrifying"
+        }
+       ],
+       "node_id": "4a3346e4-53e5-44bc-a258-b754833570e2",
+       "pov": "Aldous Kerr",
+       "secondary_names": [],
+       "summary": "Aldous discovers that the castle is sealed, finding undeniable physical proof that Count Vasska is no living man and that escape is impossible.",
+       "threads": [
+        "The imprisonment of Aldous"
+       ],
+       "title": "The Iron Doors"
+      },
+      {
+       "act_index": 1,
+       "characters": [
+        "Nora Vance",
+        "Cora Ellis",
+        "Count Vasska"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis"
+         ],
+         "children": [],
+         "node_id": "85780f54-5c43-4419-8e6c-219b9b54d217",
+         "secondary_names": [],
+         "setting": "Coastal wharf near Nora's home",
+         "summary": "Nora Vance and Cora Ellis observe an unnatural, chilling mist rolling in from the harbor, shifting the local atmosphere from a normal evening into an oppressive dread.",
+         "title": "The Unnatural Fog",
+         "tone": "Eerie"
+        },
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis",
+          "Count Vasska"
+         ],
+         "children": [],
+         "node_id": "2a07f914-15d8-41de-9459-451e5b8bc5ff",
+         "secondary_names": [],
+         "setting": "The harbor edge",
+         "summary": "Nora and Cora watch a ghostly, unflagged ship dock without a sound, and Nora realizes that Count Vasska has arrived from the sea.",
+         "title": "The Silent Vessel",
+         "tone": "Ominous"
+        }
+       ],
+       "node_id": "a1ad9ab5-7417-45df-9b27-33bf8dd3e616",
+       "pov": "Nora Vance",
+       "secondary_names": [],
+       "summary": "Nora Vance and Cora Ellis notice strange atmospheric disturbances as a ship carrying Count Vasska arrives silently by the sea.",
+       "threads": [
+        "Vasska's arrival"
+       ],
+       "title": "Arrival by Tide"
+      },
+      {
+       "act_index": 1,
+       "characters": [
+        "Elias Ward",
+        "Verhoeven",
+        "Nora Vance",
+        "Cora Ellis",
+        "Count Vasska"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Elias Ward",
+          "Verhoeven"
+         ],
+         "children": [],
+         "node_id": "e4d68b07-db9f-414e-9505-70983a74b020",
+         "secondary_names": [],
+         "setting": "Verhoeven's study",
+         "summary": "Elias Ward brings disturbing medical anomalies to Professor Verhoeven, transforming their shared bewilderment into the realization of a dark, historical precedent.",
+         "title": "Consulting the Scholar",
+         "tone": "Tense"
+        },
+        {
+         "characters": [
+          "Elias Ward",
+          "Verhoeven",
+          "Nora Vance",
+          "Cora Ellis",
+          "Count Vasska"
+         ],
+         "children": [],
+         "node_id": "d8e357a6-3dd1-474e-979a-f3c34af83732",
+         "secondary_names": [],
+         "setting": "Verhoeven's study",
+         "summary": "Nora Vance and Cora Ellis arrive to share their harbor sightings with Elias and Verhoeven, locking in the terrifying truth that Count Vasska's reach extends directly to their home and threatens them all.",
+         "title": "The Threat at the Doorstep",
+         "tone": "Alarmed"
+        }
+       ],
+       "node_id": "252cf924-51d0-402c-8a85-3c1d8c51e795",
+       "pov": "Elias Ward",
+       "secondary_names": [],
+       "summary": "Elias Ward and Professor Verhoeven examine disturbing local symptoms and recognize the unmistakable, ancient mark of the undead in Vasska's approach.",
+       "threads": [
+        "Identifying the supernatural threat"
+       ],
+       "title": "The Mark of the Undead"
+      },
+      {
+       "act_index": 2,
+       "characters": [
+        "Cora Ellis",
+        "Nora Vance",
+        "Elias Ward",
+        "Verhoeven",
+        "Cassidy Boone",
+        "Count Vasska"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Cora Ellis",
+          "Nora Vance",
+          "Elias Ward",
+          "Verhoeven",
+          "Count Vasska"
+         ],
+         "children": [],
+         "node_id": "af0f65ff-f959-492a-9075-9dddea0461a5",
+         "secondary_names": [],
+         "setting": "Nora's parlor",
+         "summary": "Cora Ellis witnesses Nora Vance, Elias Ward, and Professor Verhoeven come together, turning their isolated fears into a shared realization that Count Vasska has arrived.",
+         "title": "Uniting the Allies",
+         "tone": "Grim"
+        },
+        {
+         "characters": [
+          "Cora Ellis",
+          "Nora Vance",
+          "Elias Ward",
+          "Verhoeven",
+          "Cassidy Boone",
+          "Count Vasska"
+         ],
+         "children": [],
+         "node_id": "c4095c6d-d379-430b-878e-ce84c6f74742",
+         "secondary_names": [],
+         "setting": "Nora's parlor",
+         "summary": "Cassidy Boone joins the group, bringing crucial intelligence that shifts their defensive panic into an active strategy to hunt down the vampire.",
+         "title": "The Arrival of Cassidy Boone",
+         "tone": "Determined"
+        }
+       ],
+       "node_id": "af0dd952-899f-40d2-b578-8bc8e6b6f134",
+       "pov": "Cora Ellis",
+       "secondary_names": [],
+       "summary": "Nora, Cora, Elias, Verhoeven, and Cassidy Boone unite to pool their knowledge and prepare a desperate plan to hunt down Count Vasska.",
+       "threads": [
+        "The alliance against Vasska"
+       ],
+       "title": "The Gathering Band"
+      },
+      {
+       "act_index": 2,
+       "characters": [
+        "Nora Vance",
+        "Cora Ellis",
+        "Elias Ward",
+        "Verhoeven",
+        "Cassidy Boone",
+        "Count Vasska",
+        "Aldous Kerr"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis",
+          "Elias Ward",
+          "Verhoeven",
+          "Cassidy Boone",
+          "Count Vasska"
+         ],
+         "children": [],
+         "node_id": "022c4bfd-f807-469e-8993-299b7822df26",
+         "secondary_names": [],
+         "setting": "The seaside crypt",
+         "summary": "Nora Vance watches as Cora, Elias, Verhoeven, and Cassidy Boone breach the vampire's stronghold, transforming the rescue mission into a perilous war zone.",
+         "title": "Breaching the Lair",
+         "tone": "Tense"
+        },
+        {
+         "characters": [
+          "Nora Vance",
+          "Cora Ellis",
+          "Elias Ward",
+          "Verhoeven",
+          "Cassidy Boone",
+          "Count Vasska",
+          "Aldous Kerr"
+         ],
+         "children": [],
+         "node_id": "f8f6ae87-3c0f-43fe-bacd-0da17844a841",
+         "secondary_names": [],
+         "setting": "The seaside crypt",
+         "summary": "Nora witnesses the final confrontation where the united band and a freed Aldous Kerr overcome Count Vasska, destroying the entity and permanently ending his terror.",
+         "title": "The Destruction of Vasska",
+         "tone": "Triumphant"
+        }
+       ],
+       "node_id": "faf33f71-66f1-458c-93d3-b4662e0def28",
+       "pov": "Nora Vance",
+       "secondary_names": [],
+       "summary": "The small band confronts Count Vasska in a final, brutal confrontation, destroying the vampire and ending his reign of terror.",
+       "threads": [
+        "Destruction of the vampire"
+       ],
+       "title": "The Final Reckoning"
+      }
+     ],
+     "outline_digest": "9ff4f200919075af5aaf56b9e2f3dcf622f5c9f26eb8ee8a05f545a02ff6d66a",
+     "outline_source": "/home/runner/work/Polyphony/Polyphony/prior-reports/40651541095/eval-report-40651541095/eval-report-dracula.json",
+     "replicates_asked": 2,
+     "requests": {
+      "left_today_at_end": null,
+      "per_chapter": [
+       11,
+       12,
+       11,
+       12,
+       12,
+       12,
+       12,
+       12,
+       10,
+       11,
+       12,
+       12
+      ],
+      "setup": 6
+     },
+     "score": null,
+     "started_at": "2026-12-13T14:54:47+00:00",
+     "stopped": null,
+     "voice_indexed": true
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 115,
+      "purpose": "beat_prose",
+      "tokens": 604073,
+      "usd": 3.188452
+     },
+     {
+      "calls": 24,
+      "purpose": "plan_beats",
+      "tokens": 59281,
+      "usd": 0.557076
+     },
+     {
+      "calls": 3,
+      "purpose": "extraction_map",
+      "tokens": 46316,
+      "usd": 0.143504
+     },
+     {
+      "calls": 2,
+      "purpose": "extraction_reduce",
+      "tokens": 10677,
+      "usd": 0.152324
+     },
+     {
+      "calls": 1,
+      "purpose": "extraction_synopsis",
+      "tokens": 3820,
+      "usd": 0.020416
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 4.061772,
+    "models": {
+     "claude-opus-5-5": {
+      "left": null,
+      "per_day": null
+     },
+     "claude-sonnet-5-5": {
+      "left": null,
+      "per_day": null
+     }
+    },
+    "month_cost_usd": 4.061772,
+    "monthly_cost_ceiling_usd": 8.5,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 1000000000000,
+    "tokens_used_24h": 724167,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "49124000149",
+ "schema": 1,
+ "sha": "b98f712bd665053a94df8f53e7c05caeb72c8bc3",
+ "tier": "experiment"
+}
