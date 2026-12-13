@@ -1941,3 +1941,25 @@ def test_a_deterministic_zero_wins_over_an_unscored_rubric():
     assert rubrics.outline_score(out, {"R6"}, structural=False) == 0.0
     assert rubrics.outline_score(out | {"R1": 0.0}, {"R6"}) == 0.0
     assert rubrics.outline_score(out, {"R6"}) is None
+
+
+@pytest.mark.parametrize("book", _development_corpora())
+def test_every_declared_counterpart_stands_in_the_graded_window(book):
+    # SPEC-94 D19-8 (amended 2026-12-13): a counterpart the window does not hold could
+    # never be quoted, so declaring it would be a silent no-op.
+    from evals.graders import continuity
+
+    text, gt = pipeline.load_corpus(book)
+    source = (
+        pipeline.load_excerpts(book)
+        if gt.get("continuity_source") == "excerpts"
+        else text
+    )
+    injected, expected, _ = continuity.inject(
+        source[: pipeline._CONTINUITY_WINDOW],
+        gt.get("continuity_injections") or [],
+        limit=pipeline._CONTINUITY_WINDOW,
+    )
+    for e in expected:
+        for passage in e["counterpart"]:
+            assert continuity._occurrences(passage, injected), (e["id"], passage)

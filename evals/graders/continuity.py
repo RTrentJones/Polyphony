@@ -12,6 +12,11 @@ text; because we authored the errors we know exactly what should be flagged.
   injected span, or its detail names the replacement where it occurs only
   once — either side of the contradiction is credited; quotes and names are
   compared with typography normalised)
+  (SPEC-94 D19-8, amended 2026-12-13: a quote that joins two passages with an ellipsis is
+  located piece by piece, single and double quotation marks compare equal,
+  and an injection may declare the `counterpart` passages it contradicts — a
+  finding that quotes one and names the replacement in its detail is
+  credited even where the replacement occurs more than once)
 - false positives (SPEC-94 S2b), from the CLEAN control texts (should be ~0):
   `control_fp_per_1k_words` = control findings per 1,000 control words, and
   `control_flagged_share` = the share of control texts with any finding.
@@ -59,6 +64,15 @@ def _changed(loc: str, rep: str) -> tuple[int, int]:
     return a, b
 
 
+def _counterparts(inj: dict) -> list[str]:
+    """The passages an injection declares as the other side of its
+    contradiction (`counterpart`: one string or a list), blanks dropped."""
+    raw = inj.get("counterpart") or []
+    if isinstance(raw, str):
+        raw = [raw]
+    return [str(c) for c in raw if str(c).strip()]
+
+
 def inject(
     clean_text: str, injections: list[dict], limit: int | None = None
 ) -> tuple[str, list[dict], list[dict]]:
@@ -102,6 +116,7 @@ def inject(
                 "replace": rep,
                 "original": loc,
                 "span": [idx + a, idx + b],
+                "counterpart": _counterparts(inj),
             }
         )
     if limit is not None:
@@ -208,23 +223,70 @@ def _norm(text: str) -> str:
     return normalise(text)[0].strip()
 
 
+# A checker citing both sides of a contradiction joins them in one quote:
+# `had been sent under. ... "Nobody reads the appendices," said Halvard Bell`.
+_ELLIPSIS = re.compile(r"\s*(?:\[\s*)?(?:\.{3,}|…)(?:\s*\])?\s*")
+
+
+def _pieces(quote: str) -> list[str]:
+    """The quote whole, then (when an ellipsis joins several passages) each
+    passage on its own. The whole comes first: the text may itself hold the
+    ellipsis."""
+    parts = [p.strip().strip(_QUOTES).strip() for p in _ELLIPSIS.split(quote)]
+    parts = [p for p in parts if p]
+    return [quote] + (parts if len(parts) > 1 else [])
+
+
+def _fold_marks(s: str) -> str:
+    """Single and double quotation marks compare equal (one character for
+    one, so the index map still holds): a checker answering in JSON re-quotes
+    `"Nobody reads," said Fen` as `'Nobody reads,' said Fen`."""
+    return s.replace("'", '"')
+
+
 def _quote_overlaps(quote: str, span: tuple[int, int], text: str) -> bool:
     """Whether some occurrence of `quote` in `text` (typography-, case- and
-    whitespace-insensitive, see `normalise`) overlaps `span`; a quote under
-    _MIN_QUOTE characters must cover the whole span."""
-    q = _norm(quote)
-    if not q:
-        return False
+    whitespace-insensitive, see `normalise`; quotation marks of either kind
+    compare equal) overlaps `span`; a quote under _MIN_QUOTE characters must
+    cover the whole span. A quote that joins passages with an ellipsis
+    overlaps where any one of its passages does, each held to the same
+    length rule."""
     hay, where = normalise(text)
+    hay = _fold_marks(hay)
     a, b = span
-    at = hay.find(q)
-    while at != -1:
-        start, end = where[at], where[at + len(q) - 1] + 1
-        if start < b and end > a:
-            if len(q) >= _MIN_QUOTE or (start <= a and end >= b):
-                return True
-        at = hay.find(q, at + 1)
+    for piece in _pieces(quote):
+        q = _fold_marks(_norm(piece))
+        if not q:
+            continue
+        at = hay.find(q)
+        while at != -1:
+            start, end = where[at], where[at + len(q) - 1] + 1
+            if start < b and end > a:
+                if len(q) >= _MIN_QUOTE or (start <= a and end >= b):
+                    return True
+            at = hay.find(q, at + 1)
     return False
+
+
+def _occurrences(passage: str, text: str) -> list[tuple[int, int]]:
+    """Every [start, end) in `text` where `passage` stands, compared as a
+    quote is (`_quote_overlaps`)."""
+    hay, where = normalise(text)
+    hay, q = _fold_marks(hay), _fold_marks(_norm(passage))
+    spans = []
+    at = hay.find(q) if q else -1
+    while at != -1:
+        spans.append((where[at], where[at + len(q) - 1] + 1))
+        at = hay.find(q, at + 1)
+    return spans
+
+
+def _names(name: str, detail: str) -> bool:
+    """`detail` names `name` as whole words, both normalised."""
+    name = _norm(name).strip("'\" ,.;:")
+    return bool(name) and bool(
+        re.search(rf"(?<!\w){re.escape(name)}(?!\w)", _norm(detail))
+    )
 
 
 def _norm_name(s: str) -> str:
@@ -252,7 +314,10 @@ def _finding_matches(expected: dict, finding: dict, text: str) -> bool:
     occurs nowhere in `text` but at the injection. A contradiction has two
     sides: a correct finding may quote the other, untouched side and name the
     injected one in its detail. A quote that locates nowhere falls back to
-    the same detail rule. Merely mentioning a token (the original name, which
+    the same detail rule. Where the replacement is not unique (a name that
+    already stands in the text, planted where it cannot be), the ground truth
+    declares the `counterpart` passages instead: a quote on one of them, with
+    a detail naming the replacement, is the same catch. Merely mentioning a token (the original name, which
     stands all over the text; "before"; "1") is not a catch. Quotes and names
     are compared typography-normalised (`normalise`). Type-agnostic: checkers
     vary in how they label."""
@@ -262,9 +327,21 @@ def _finding_matches(expected: dict, finding: dict, text: str) -> bool:
     detail = str(finding.get("detail") or "")
     if not detail.strip():
         return False
-    return any(
-        _names_only_here(_norm_name(name), detail, text)
-        for name in (expected["replace"], expected.get("injected") or "")
+    names = (expected["replace"], expected.get("injected") or "")
+    if any(_names_only_here(_norm_name(name), detail, text) for name in names):
+        return True
+    # The declared other side (SPEC-94 D19-8, amended 2026-12-13): the quote stands on a
+    # passage the ground truth says the injection contradicts, and the detail
+    # names the replacement. The replacement need not be unique here, since
+    # the quote has already placed the finding at this contradiction.
+    return (
+        bool(quote)
+        and any(
+            _quote_overlaps(quote, span, text)
+            for passage in expected.get("counterpart") or []
+            for span in _occurrences(passage, text)
+        )
+        and any(_names(_norm_name(name), detail) for name in names)
     )
 
 

@@ -188,6 +188,10 @@
       "locate": "Old Fen",
       "replace": "Halvard Bell",
       "expect_type": "character",
+      "counterpart": [
+        "by lunch Halvard Bell had been sent under",
+        "Facilities cleared his desk"
+      ],
       "note": "Halvard Bell speaks after he was sent under at lunch and his desk was cleared"
     },
     {
