@@ -564,7 +564,15 @@ pass to them.
 ### What follows
 1. The same-code held rate (10 of 39, both directions) goes into the next pre-registration as the floor a
    contrast must clear in one direction.
-2. The empty Frankenstein chapter is a bug to trace before that book is used in another compare.
+2. ~~The empty Frankenstein chapter is a bug to trace before that book is used in another compare.~~ **Corrected
+   2026-12-13:** this was already traced, and the line above was my lapse. It is SPEC-98 D98-5 (diagnosed
+   2026-11-15, repaired for new outlines 2026-11-19). The third draw's report (run 48675848798) shows the same cause:
+   the stored outline the same-code runs reuse (from run 40651268575, 2026-10-28, before the repair) plans chapter 3
+   around the creature, who is not in the renamed corpus's cast, so its beats name no cast member and the product
+   refuses the chapter with 422 "Pick at least one character from the cast" before any model call. The chapter is
+   therefore empty in every draw from that outline, at no cost, and says nothing about the writer. What remains is a
+   choice for the next Frankenstein compare: keep the stored outline and five chapters (comparable with these
+   draws), or draw a fresh outline under the repair and accept that it is a different outline.
 3. The experiment and gate lines are spent. What is left of the credit needs `EVAL_CLAUDE_LINES` raised, which is
    the owner's.
 
