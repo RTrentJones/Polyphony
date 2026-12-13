@@ -28,19 +28,28 @@ import argparse
 import json
 import os
 import sys
+import time
 from pathlib import Path
 
 MIN_LEFT_USD = 3.0  # one book costs about $2.60 with Opus (SPEC-90 D1)
 DEFAULT_TIER = "experiment"  # what an attempt with no eval-tier.json was
 # SPEC-98's monthly lines in USD; the $10 left of a $100 month is the reserve.
 LINES = {"gate": 30.0, "experiment": 35.0, "release": 20.0, "calibration": 5.0}
+# One UTC month's lines where the owner changed that month's money, by month
+# ("YYYY-MM"); every other month keeps LINES. 2026-12 (SPEC-99, fourth
+# extension): the credit was refilled to $110 on 2026-12-13 with three days to
+# use it ("Fan out max usage"), so the two lines that work is charged to grow
+# by what it is planned to cost. The month's budget is the dispatch's
+# `claude_monthly_usd`, as before.
+MONTH_LINES = {"2026-12": {"experiment": 125.0, "release": 32.0}}
 
 
-def parse_lines(text: str | None) -> dict[str, float]:
-    """`"gate=30,experiment=35"` -> {tier: usd}; blank -> LINES. Raises
-    ValueError on a malformed entry or an amount that is not positive."""
+def parse_lines(text: str | None, month: str | None = None) -> dict[str, float]:
+    """`"gate=30,experiment=35"` -> {tier: usd}; blank -> LINES, with that
+    `month`'s MONTH_LINES over them. Raises ValueError on a malformed entry or
+    an amount that is not positive."""
     if not text or not text.strip():
-        return dict(LINES)
+        return {**LINES, **MONTH_LINES.get(month or "", {})}
     out: dict[str, float] = {}
     for part in text.split(","):
         name, sep, usd = part.partition("=")
@@ -129,7 +138,7 @@ def main(argv: list[str] | None = None) -> int:
     lines: dict[str, float] = {}
     if a.tier is not None:
         try:
-            lines = parse_lines(a.lines)
+            lines = parse_lines(a.lines, time.strftime("%Y-%m", time.gmtime()))
         except ValueError as e:
             print(f"::error::{e}")
             return 1

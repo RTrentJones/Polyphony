@@ -351,6 +351,8 @@ def test_a_runs_ceiling_is_also_bounded_by_its_tiers_line(
     from evals import spend
 
     monkeypatch.delenv("GITHUB_STEP_SUMMARY", raising=False)
+    # The standing lines, whatever month the test runs in (MONTH_LINES).
+    monkeypatch.setattr(spend, "MONTH_LINES", {})
     _attempt(tmp_path, "1/a1", cost=4.0)  # no tier file: experiment
     _attempt(tmp_path, "2/a1", cost=28.5, tier="gate")
     _attempt(tmp_path, "3/a1", cost=1.0, tier="release")
@@ -391,3 +393,33 @@ def test_a_spent_or_unknown_tier_is_refused(tmp_path, capsys, monkeypatch):
     for bad in ("gate", "gate=0", "gate=x", "gate=1,gate=2"):
         assert spend.main([*args, "gate", "--lines", bad]) == 1
     assert spend.parse_lines(" ") == spend.LINES
+
+
+def test_one_months_lines_can_differ_and_no_other_month_inherits_them():
+    # SPEC-99, fourth extension: December 2026's experiment and release lines
+    # were raised by the owner; the variable still wins, and January is LINES.
+    from evals import spend
+
+    december = spend.parse_lines("", "2026-12")
+    assert december == {**spend.LINES, "experiment": 125.0, "release": 32.0}
+    assert spend.parse_lines(None, "2027-01") == spend.LINES
+    assert spend.parse_lines("gate=1", "2026-12") == {"gate": 1.0}
+    assert set(spend.MONTH_LINES["2026-12"]) <= set(spend.LINES)
+
+
+def test_a_run_in_an_amended_month_is_bounded_by_that_months_line(
+    tmp_path, capsys, monkeypatch
+):
+    from evals import spend
+
+    monkeypatch.delenv("GITHUB_STEP_SUMMARY", raising=False)
+    monkeypatch.setattr(
+        spend.time, "strftime", lambda fmt, t=None: "2026-12" if fmt == "%Y-%m" else ""
+    )
+    _attempt(tmp_path, "1/a1", cost=34.48, tier="experiment")
+    args = [str(tmp_path), "--budget", "197", "--tier", "experiment"]
+    assert spend.main(args) == 0
+    assert capsys.readouterr().out.strip() == "90.52"  # 125 less 34.48
+    monkeypatch.setattr(spend, "MONTH_LINES", {})
+    assert spend.main(args) == 0
+    assert capsys.readouterr().out.strip() == "0.52"  # the standing 35

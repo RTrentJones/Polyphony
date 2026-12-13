@@ -2,7 +2,7 @@
 **Depends on**: SPEC-95 (E4), SPEC-96 and SPEC-97 (wave 21's chapters and results), SPEC-98 (tiers, P2's judge table, the
 candidate gate). **Directed** by the user on 2026-11-28: "I have a budget of $98 on Claude platform to use by December
 15. Help me create a plan to use that most effectively here". **Status**: wave 22 is analysed (Result, 2026-12-01)
-and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension). The third extension is analysed too (Result: the third extension). The fourth extension (2026-12-13) is registered and waits on the owner raising the lines.
+and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension). The third extension is analysed too (Result: the third extension). The fourth extension (2026-12-13) is registered; its lines were raised by the owner the same day.
 
 ## Why
 E4 found Sonnet preferring wave 17's chapters to wave 18's about 3 times in 10. Wave 21 could not say which wave 18
@@ -582,10 +582,11 @@ Written before any of these runs exists. The user reports the credit refilled to
 December's ledger stands at about $86.8 of the $100 month, and the lines have $3.13 left between them (experiment
 $0.52, release $1.84, calibration $0.64, gate $0.13). **Nothing here can run until the owner raises the lines and
 the month's budget**: the coordinating session attempted a dated override in `evals/spend.py` and was refused, as it
-should be, so the change is the owner's, through the repository variables `EVAL_CLAUDE_LINES`
-(`gate=30,experiment=125,release=36,calibration=5`: experiment $34.48 spent plus $88 planned, release $18.16
-spent plus $9.50 and the optional $6.20 holdout pass below, each with about $2 of headroom) and `EVAL_CLAUDE_MONTHLY_USD` (`197`). About $100 is planned;
-the rest is margin for estimates.
+should be, so the change is the owner's. **Raised 2026-12-13, by the owner's approval of that one edit:**
+`MONTH_LINES` in `evals/spend.py` sets December 2026's experiment line to $125 ($34.48 spent plus $88 planned) and
+its release line to $32 ($18.16 spent plus $9.50), and no other month's; the month's budget is each dispatch's
+`claude_monthly_usd` of 197. The repository variable `EVAL_CLAUDE_LINES` still overrides both. About $98 is
+planned; the rest is margin for estimates.
 
 **Why this and not more of the same.** The pushes so far say three things about the preference compare on
 Claude-written chapters: Sonnet holds an answer across orders on about a quarter of same-code pairs (10 of 39);
@@ -602,8 +603,8 @@ asked where the paid tier is: on Claude-written chapters, with a null written in
 | The Claude-written development row a second time (Dracula and Frankenstein, then Wuthering, every step) | release | $9.50 | A band for the paid development row, which has one pass |
 
 The holdout row is not repeated: a holdout run is dispatched from its tag and reads that tag's lines, which only the
-variable changes. If the owner sets the variable, one more Claude-written holdout pass ($6.20, release) is the
-first use of the margin.
+variable changes. If the owner sets the variable (`gate=30,experiment=125,release=38,calibration=5` covers it), one
+more Claude-written holdout pass ($6.20, release) is the first use of the margin.
 
 **Labels.** The application tree (`app`, `alembic`, `alembic.ini`, `requirements.txt`) is identical at 350a49a,
 56a9549, 9c8a91a and 546053a (checked by tree hash, and identical at today's `main`). As before the sha is a label
