@@ -1,0 +1,961 @@
+{
+ "attempt": 1,
+ "ceiling": {
+  "ceiling": 5.5
+ },
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-frankenstein.json": {
+   "ablation": "no_excerpts",
+   "app_sha": "546053a47c0a85870eb7a9b9e401ec86fc55bca0",
+   "book": "frankenstein",
+   "generator": {
+    "model": "claude-opus-5-5",
+    "provider": "anthropic",
+    "source": "config"
+   },
+   "harness_sha": "b98f712bd665053a94df8f53e7c05caeb72c8bc3",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "requested": "anthropic,groq,openrouter",
+    "requested_mode": "claude",
+    "self": true
+   },
+   "judge_cost_usd": 0.0,
+   "mode": "boot",
+   "model": "claude-opus-5-5",
+   "relogin": 0,
+   "repeat": 1,
+   "run": null,
+   "steps": {
+    "chapters": {
+     "batch": "ca727cda7b3f",
+     "chapters": [
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "The Crucible of Experiment"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "The First Pulse"
+        }
+       ],
+       "position": 1,
+       "pov": "Emeric Vandel",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The candle had burned down to a stub that guttered and spat in its own tallow, and by its wavering light Emeric Vandel bent over the workbench, the glass vessel held fast between his fingers. It was past two; the house had long since fallen silent about him, and only the faint ticking of the clock upon the mantel told him that the world still kept its hours. He tipped the phial by degrees. The last measure of the compound slid, grain by grain, toward the lip. His hands shook, not from fear but from the long privation of sleep, and he watched the tremor with something like contempt, as though it belonged to another man. His eyes burned; a dull ache had settled behind his temples three days since and would not be dislodged. He would not heed it. To rest now, upon the very threshold, would be to make a mockery of every wasted night and every forsaken friend that had brought him here. The powder fell; the measure was exact.\n\nHe set the vessel aside and turned to the apparatus. The trough of cells stood ranged along the bench, their plates sunk in acid, and from them ran the copper leads he had wound and rewound a dozen times. These he now drew toward the specimen, a pale strip of preserved tissue that lay upon its glass slab, dull and inert as wax. He fixed the first wire to its clamp and tested the joint with his thumb. Then he did it again. He traced each coil with his finger, counting the turns beneath his breath, and stooped to see that no strand had frayed. The candle swam before him; twice the bench seemed to tilt, and he gripped it until it was still. His pulse beat so loudly in his ears that he could no longer hear the clock. Yet his care did not falter. He knew, though he would not say it even to himself, that he had made these same motions many times before, and that each time the dead flesh had stayed dead.\n\nHe drew the last wire toward its terminal and held it there a moment, poised above the brass, as a man might pause upon the edge of a precipice. Then he pressed it home. A small blue spark leapt and died. The cells began to hiss in their trough, a thin and ceaseless sibilance like breath drawn through clenched teeth, and a sharp reek of scorched metal rose to sting his nostrils and water his eyes. He leaned close over the slab. The tissue lay as before: pale, waxen, utterly indifferent. He counted his own heartbeats, ten, twenty, forty, and still it did not stir. The candle sputtered; the hiss went on and on, mocking him with the semblance of motion where there was none. Something heavy and cold began to settle upon his breast, grey and soft as the ash of a dead hearth, and he felt his shoulders bow beneath it. \"Nothing,\" he murmured, and the word fell dully into the silence of the room. \"Again, nothing.\"\n\nHe had half turned from the bench when a sound arrested him, or rather the absence of one, for the hiss of the cells had faltered and caught, like a breath held. He looked back. The tissue shuddered. It was a small motion, no more than the tremor of a leaf, yet it ran the whole length of the strip. The pale fibres drew together, slackened, and drew together again, and beneath the waxen surface a faint flush bloomed where the compound had entered, as though some dim warmth were stealing up from within. Emeric's breath left him. He stumbled backward, and his heel struck the leg of a stool, which went over with a clatter he scarcely heard. Joy rose in him, wild and choking. Yet beneath it something colder stirred, an old and nameless dread, such as a child feels in a dark room. For the dead thing moved, and it moved because he had bidden it.\n\n\"It lives,\" he whispered. \"Great God, it answers me.\"\n\nHe groped behind him for the table's edge and found it, and clung there until the floor ceased its slow wheeling. His notebook lay open where he had left it, among the spilled grains of the compound. He seized the pen. His fingers would scarcely close upon it; the nib shook and spattered, and the first line he wrote was a blot. He set his teeth and wrote again: the hour, the number of cells, the strength of the acid, the interval of forty heartbeats before the first contraction. *Fibres shortened throughout the length. Repeated. A flush beneath the surface, faint, rose-coloured.* The letters ran together and staggered across the ruled lines like drunken men, yet he would not stop, for method was the one rope that held him above the dark. And all the while his heart hammered against his ribs, and a voice within him, exultant and terrible, cried that no man living had stood where he now stood. He glanced up. The tissue trembled still.",
+         "error": null,
+         "id": "96eb66ad-7d3c-4dfb-9073-ea9ef1b7efb7",
+         "planned_beat_id": "03be41b2-2904-478a-beb3-7dcf7dadb8af",
+         "status": "completed"
+        },
+        {
+         "content": "He laid the pen down upon the open page, slowly, as though it were a thing of glass, and turned his eyes again to the slab. The tremor had not spent itself. He had expected it to dwindle, as the twitching of a severed limb dwindles beneath the knife, and to leave the tissue as cold and still as he had found it. But it had not dwindled. It had gathered itself, and steadied, and now it came at intervals, a faint flicker that rose beneath the pallid surface, sank, and rose again with a regularity he dared not yet name. He crossed the boards without a sound and bent over the bench until the reek of the acid filled his throat. There he held his breath. He feared that the least stirring of the air, the creak of his own joints, even the beating of his own heart, might break the slender thread by which this wonder hung and send it back into the dark.\n\nThe candle had burned nearly to its socket, and its flame leaned and guttered in some draught he could not feel, so that the light upon the slab swelled and shrank by turns. Yet even by that wavering glimmer he saw it. Where the compound had been drawn into the tissue, the grey and sodden fibres, which for weeks had worn the dull hue of the charnel-house, were taking on a faint tinge, the colour of a shell held against the sun. It crept outward by slow degrees along the courses of the vessels, and wherever it passed the flesh seemed to lose its waxen heaviness and grow soft and full. He blinked, and pressed the heels of his hands against his burning eyes, and looked again. It had not vanished. It had spread. Two nights without sleep had taught him to distrust his senses, and he told himself it was fatigue, or the trick of the flame. But corruption does not run backward. He had seen it run only one way, in every vault and dissecting-room he had haunted. And here, beneath his gaze, it ran the other.\n\nHe stretched out his hand, and saw that it shook like a palsied man's; he could not still it, and he did not try. With the tips of his fingers he touched the frame where the breast-bone was joined, and the flesh yielded beneath them, cool and yet not wholly cold. For a long moment there was nothing. Then something stirred against his touch: a faint knock, ill-timed and hesitant, like a hand groping at a door in the dark. It came again, and faltered, and came again. He did not breathe. By slow degrees the faltering ceased; the knocks drew together and found their measure, and at last there beat beneath his fingers a true and steady pulse. A shock ran through him that was nearer to worship than to joy. His own heart had risen into his throat and was hammering there, and he could no longer tell which rhythm was his and which belonged to the thing upon the slab.\n\nThen a doubt seized him, cold as the slab itself. What if this pulse were no more than the echo of the current? The galvanic apparatus still hissed at the bench's end, its jars bubbling faintly, and the copper leads ran from it into the frame like the cords of some unnatural birth. Perhaps it was the battery that beat, and not the heart; perhaps he had made nothing but a puppet that danced upon a wire. He reached out, and his hands shook so violently that he fumbled twice at the first clasp before it yielded. He eased it free, then the second, scarcely daring to look. The hiss sank to a sputter and died away, and a silence fell upon the chamber so entire that he heard the rain upon the panes. He pressed his fingers once more to the breast. The beat was there. It did not falter. It knocked on, steady and patient, wanting nothing from him now. Emeric could not draw breath; wonder had taken it from him utterly.\n\nHe felt behind him for the stool and sank upon it, for his knees would no longer bear him, yet he did not lift his hand from the breast. The flesh had grown warm beneath his palm, warm as his own, and the warmth seemed to him a thing more marvellous than the beat itself. He bent his head low over the slab, and in a voice scarcely louder than the rain he began to count.\n\n\"One,\" he whispered. \"Two. Three.\" He paused, and the fourth came as he had prayed it would. \"Four. Five. Oh, steady, steady; I am here.\"\n\nHe dared not raise his voice, nor shift upon the stool, nor even let his breath fall too heavily upon the still face. It seemed to him that this new life hung upon a thread as fine as gossamer, and that the least rough sound might snap it. The candle sank and fluttered, and the shadows crept inward along the walls, and still he sat and counted on into the dark.",
+         "error": null,
+         "id": "1cfa1c06-9c5a-4b2a-9297-f196da443290",
+         "planned_beat_id": "359549e2-065b-4047-b5f6-e4a7f902fe01",
+         "status": "completed"
+        }
+       ],
+       "summary": "Emeric Vandel works in feverish isolation, finally unlocking the secret to animating lifeless tissue in his laboratory.",
+       "title": "The Spark of Life",
+       "total": 2,
+       "words": 1719
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "Awakening Gaze"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "Flight into Isolation"
+        }
+       ],
+       "position": 2,
+       "pov": "Emeric Vandel",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The candle had burned down to a stub of tallow, and its flame leaned and shivered in the draught from the casement, so that the shadows of the jars and retorts swelled and shrank upon the walls like things that breathed. It was long past midnight. Emeric Vandel stood bent above the table, one hand braced upon its edge, and did not dare to straighten, lest in the moment of his inattention the spark should take and he should miss it. Before him lay the form he had laboured upon for two years: the long limbs, the seams drawn close with waxed thread, the chest still as a closed coffer. His eyes ached; his fingers, stained and trembling, had lost all feeling at their tips. He had starved, he had forsaken sleep and friends and the very season's turning, and now every faculty that remained to him was gathered into a single, fevered watchfulness. He scarcely breathed, that he might hear the faintest stirring, and the silence answered him with nothing.\n\nThen, so slight that at first he took it for a trick of the guttering light, a tremor passed along one outflung arm. It ran into the shoulder and down through the trunk, and the fingers of the left hand contracted upon nothing. Emeric's breath stopped in his throat. A convulsive motion agitated the limbs, the heels scraped once against the boards, and from deep within that sealed chest there came a sound, harsh and labouring, as of air dragged through a passage long disused. The ribs rose beneath their seams and fell again. It breathed.\n\nA giddiness seized him, so that he must grip the table to keep his feet. All his privations returned to him at once and were justified: the nights in charnel-houses, the fevers, the letters left unanswered, the wasting of his own flesh. He had pursued nature to her hiding-places and wrested from her the one secret she had kept from every man before him. The dead had been given back to breath, and his was the hand that had done it.\n\nThe lids stirred. They parted with a slowness that seemed to cost the thing some labour, peeling back from the orbs beneath, and in the last faint glimmer of the candle Emeric beheld the eyes. They were dull, and yellow, and watery, of so sickly a hue that they could scarce be told from the dun sockets in which they swam. His exultation faltered. He looked, as though for the first time, upon the face he had chosen feature by feature for its fairness, and saw the skin drawn shrivelled and jaundiced over the work beneath, the black lips stretched thin and straight, and behind them teeth of so pearly a whiteness that their very beauty mocked the rest. What he had pictured through two years of fevered nights as a noble and comely being was a mummy given back to motion. The dream that had been his bread and his rest turned in an instant to loathing, and a cold dread crept upward from his belly into his throat.\n\nThe eyes did not wander. For a moment they rolled loosely in their sockets, as though the thing knew not yet what eyes were for. Then they settled, and found him, and fixed upon him with a steadiness more dreadful than any rolling. Emeric could not tell whether there was thought behind that gaze or only the blind fastening of a new-made sense upon the nearest object; he knew only that he was seen. Slowly, with a jerking hesitancy, as if each sinew must be separately commanded and some obeyed while others did not, the right arm rose from the boards. The fingers, long and yellow and stiff at the joints, unfolded one by one and stretched toward him across the narrow space of the table. Perhaps it entreated; perhaps it meant only to grasp. To Emeric it was neither supplication nor wonder, but the reaching of the grave itself, closing upon him by inches through the failing light.\n\nHe started back as though struck. His hip met the bench behind him, and the instruments upon it rang and toppled: a retort rolled from its stand, a jar of spirits rocked and spilled its cold reek across his hand, and the wires of his apparatus jangled like the chains of some dungeon. He did not turn to save them. His heart beat so hard and so quickly that he felt each stroke in his temples and his wrists, and his breath came in short gasps that would not fill him. Where, an instant since, there had been pride, there was now nothing but dread, naked and entire. He had made this; he had called it up out of the charnel-house; and now it sought him. The candle sank to a bead of blue flame. In that last glimmer the yellow hand still reached across the dark, the fingers groping and crooking toward him. Though every nerve cried out to him to fly, he could not take his eyes from it.",
+         "error": null,
+         "id": "ced40e32-e80b-4798-b045-934d0028f878",
+         "planned_beat_id": "9aa7bea1-8abe-41d9-8878-473015f50b03",
+         "status": "completed"
+        },
+        {
+         "content": "By a violence of will that felt like the tearing of flesh, Emeric wrenched his eyes from the hand and flung himself about. The candle guttered out behind him, and he went blind into the dark, his arms thrust before him like a sleeper's. His shin struck the leg of a bench; a crucible clattered to the boards; his palm closed upon something cold and soft that yielded beneath his fingers, and he snatched it back with a cry he scarcely knew for his own. He groped along the wall until the doorframe met his hand, and he stumbled through it and seized the door and dragged it after him with all the strength left in his body. It shut with a hollow shock. Yet the latch would not catch, for his fingers shook so excessively that they slid from the iron twice before the bolt dropped home. He held it there, pressing his weight against the panel, as though a few inches of old wood could hold back what his own hands had made.\n\nHe turned at last and set his back against the wall of the passage, for his legs would no longer bear him without some support. The darkness there was entire; no window gave upon that corridor, and he could not see his own hand when he raised it trembling before his face. He drew breath in great ragged gulps, as a drowning man might, but the air brought him no relief. It was cold, and it stank, and he understood with a fresh sickness that the stench was his own. The vaults had soaked into his coat and his linen and the very hair of his head, and he could not breathe without tasting them. Then the old house began to speak around him. A board settled somewhere below; a beam ticked as the night chilled it; a draught stirred along the floor and fingered the hem of his coat. To his fevered ears each sound became a heavy, uncertain tread, a dragging foot, a body that did not yet know how to walk, feeling its slow way toward him through the dark.\n\nThen, through the door at his shoulder, there came a sound that was not the house. It was low, and it was wordless; a scrape, he thought, as of a heel or a nail drawn slowly across the boards, and with it, or beneath it, a rasping that rose and broke and rose again. He held his breath to hear it better, and could make nothing of it. Was it the labour of new lungs, unused to air? Was it pain? Was it some blind and terrible hunger, waking in a body that had never known food? Or was it the creature dragging itself, inch by inch, toward the place where its maker had last stood? He could not tell; and the not knowing was worse than any certainty could have been, for his imagination supplied each meaning in turn and then all of them together. His heart beat so violently that he pressed both hands to his breast to still it, and he did not dare to move, lest the thing within should hear him.\n\nAnd then, as he stood rigid in the blackness, his horror turned upon himself. Two years! For two years he had starved his body and robbed it of sleep. He had numbered the nights by the guttering of his candles and not by any rest he took. He had gone down among the graves with a spade and a dark lantern; he had lingered in charnel-houses, where the dead were heaped like refuse, and had chosen among them with a steady hand. He had believed every hour of it sanctified by the end he pursued. All his ardour, all his labour, and all the hope he had poured, like a libation, upon that table had come to this: a single wretched shape, yellow and groping, that gasped in the dark behind a door he dared not open. Shame rose in his throat, thick as the stench that clung to him, and dread rose with it. Between the two he could scarcely draw breath.\n\nHe did not take up the lamp. It stood within, upon the bench beside the table, and he would sooner have thrust his hand into a fire than open that door to fetch it. He pushed himself from the wall and went, groping blindly along the passage with one palm upon the plaster, his feet stumbling upon the boards, and he did not once turn his head. Behind him the rasping rose again and broke, and he fancied he felt it upon his neck like breath. His shoulder struck the newel of the stair. He seized it, found the first step with his foot, and descended in a headlong rush, careless of the noise he made, careless of the fall that every step invited. Below lay the street door, and beyond it the night, the rain, the indifferent town. He fixed his whole soul upon that door, as though distance were absolution, and as though a man might run fast enough to leave his own deed behind him in the dark.",
+         "error": null,
+         "id": "85f9ff89-03f0-42b6-ae63-21ce544c0f2d",
+         "planned_beat_id": "33fda5a0-00c2-4950-a66e-60c6d932babb",
+         "status": "completed"
+        }
+       ],
+       "summary": "The artificial man opens its eyes and reaches for its maker, driving a terrified Emeric to flee his workshop and abandon his creation.",
+       "title": "Horror in the Dark",
+       "total": 2,
+       "words": 1716
+      },
+      {
+       "calls": 0,
+       "error": "generate-planned failed (422): {\"detail\":{\"message\":\"Pick at least one character from the cast.\"}}",
+       "failure": "product",
+       "planned_beats": [
+        {
+         "characters": [],
+         "title": "The Hidden Observer"
+        },
+        {
+         "characters": [],
+         "title": "Letters in the Dark"
+        }
+       ],
+       "position": 3,
+       "pov": null,
+       "replicate": 1,
+       "scenes": [],
+       "summary": "Cast out into the wilderness, the creature secretly observes a poor family, teaching itself human speech and reading.",
+       "title": "Shadows and Letters"
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Emeric Vandel",
+          "Soraya",
+          "Fenwick"
+         ],
+         "title": "Shattered Bonds"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "The Monstrous Ultimatum"
+        }
+       ],
+       "position": 4,
+       "pov": "Emeric Vandel",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The sun had already sunk behind the line of firs when Emeric Vandel drew rein at the foot of the avenue, and the last grey light lay upon the estate like ashes upon a hearth long cold. He perceived at once that the gate hung from a single hinge, its iron bars twisted outward, as though some prodigious weight had been flung against them. No dog bayed at his approach; no lamp burned in any window of the house, which rose before him dark and silent as a sepulchre.\n\nHe dismounted, and his limbs trembled. *A storm,* he told himself; *the servants are gone to the village; the dogs are shut within the stables.* He summoned every argument that reason could furnish, and each one fell away beneath the weight of that unnatural quiet. The wind had ceased; not a bird stirred among the branches. He stood a long moment upon the gravel, his heart labouring painfully, and dared not lift his eyes to the darkened door.\n\nThe door stood ajar, and he pushed it inward with a hand that scarcely seemed his own. Within, the hall lay in ruin: chairs flung upon their sides, a cabinet thrown down so that its glass lay scattered like frost across the boards, and the tapestries torn from their rods. He groped forward through the gloom, and his foot struck something that rolled. It was a candlestick, bent nearly double. The banister of the great staircase had been wrenched apart, its balusters splintered and hurled outward, as though by a fury that disdained mere hands.\n\nThen he saw the prints. They were pressed in mud upon the pale floor, each one longer than his own forearm, and set at such intervals as no man's stride could compass. He followed them with his eyes, and a name rose within him, unbidden and terrible.\n\n\"No,\" he whispered, \"it cannot be; I will not think it.\" Yet his heart had already spoken what his lips refused.\n\nThe library door had been torn wholly from its frame, and he passed through the gap into a chamber where the dying embers of the hearth cast a faint and sullen glow. There, crumpled against the stones as though flung aside like a thing of no worth, lay Fenwick. Emeric fell upon his knees beside him and raised the grey head, and the cold of that dear face struck through his very palms. About the throat the flesh was bruised black, and the marks of the fingers spanned it wholly round, each one broader than any human hand could furnish.\n\n\"Fenwick, my good, my faithful friend,\" he cried, \"what have they done to thee? What have I done?\"\n\nFor he knew those hands. He had shaped them himself, joint by joint, in the long nights of his labour. The grief that had risen in his breast soured within him even as it swelled, and became a guilt so heavy that he bowed beneath it and could not weep.\n\nHe rose at length, and perceived, by the last red light of the embers, a candle lying upon the threshold, and beyond it another, overturned upon the stair, its tallow spilled and hardened. One by one they led him upward, as though they had been strewn there for his guidance, and he followed with a step that faltered at every tread.\n\nThe chamber at the head of the stair stood open. The bed had been made ready with fresh linen, and a sprig of rosemary lay upon the pillow, as Soraya had ever laid it against his coming home. Upon that bed she lay, her hair unbound, her eyes open and fixed upon the ceiling.\n\nHe gathered her into his arms. Her cheek was cold as marble against his own, and he held her as if his warmth might yet recall her.\n\n\"Soraya,\" he breathed, \"it was for me thou wert slain; for me alone.\"\n\nAnd he knew it was no blind rage that had sought her out. She had been chosen, because she was dearest to him of all things on earth.\n\nNight came on while he knelt there, and the window grew black, and still he did not loose her from his arms. In the darkness his mind, against its will, began to order what his eyes had gathered. The gate had not been forced in haste; it had been torn down that he might see it. The candles had not fallen by chance; they had been laid, one after another, to draw him up the stair to this bed and no other. Fenwick had been left below, where he must pass him first. Nothing had been stolen; nothing had been spared. Every ruin had been set out in its order, as a lesson is set before a pupil.\n\nHe had flung that being from him in disgust, and it had kept a reckoning of every blow and every scorn. Now it had made each one of those wrongs into a stroke against himself.\n\n\"I made thee,\" he said aloud to the silent house, \"and all of this I made.\"\n\nHis mourning seemed a small thing beside that knowledge. He bowed his head over her cold hair, and he could not rise.",
+         "error": null,
+         "id": "54394cc5-bce6-4e17-ac0d-d92505831746",
+         "planned_beat_id": "2d3a196b-da84-4399-81fb-904e40942008",
+         "status": "completed"
+        },
+        {
+         "content": "Morning came at last, grey and cheerless, and found him still kneeling where the night had left him. He could no longer endure the stillness of that house, where every chamber held its dead and every object accused him. He laid Soraya gently upon the linen, closed her eyes with a trembling hand, and went out by the ruined gate without once turning his face towards the hall.\n\nAbove the estate a narrow path wound upward among the pines, and this he took, scarcely knowing why, except that it led away. He climbed with a quick and unequal step. The trees thinned and failed; the track grew stony, then narrower still, until it was no more than a ledge of bare rock hung over a precipice whose bottom was lost in mist. There the wind came keen and bitter off the heights, and pierced him through.\n\nHe did not shelter from it. He stood upon the brink and suffered it gladly, wishing that the cold might enter him wholly, and empty him of all memory and all feeling, until nothing remained.\n\nHow long he stood thus he could not afterwards have said. The mist stirred below him; the wind sang among the crags; and then, from the corner of his eye, he perceived a shadow move among the rocks above the path, a shadow too great and too deliberate to be cast by any cloud. He turned. A figure descended with a strange and terrible ease, and came to rest upon the narrow track by which he had ascended, the only way down.\n\nHe knew it at once. He knew the stature, exceeding that of any man; the yellow skin drawn ill over the frame beneath; the seams, puckered and livid, which his own needle had made. Every feature was an accusation, and every one was his.\n\nRage rose in him so violently that he trembled with it; Soraya's cold face, Fenwick's, swam before his eyes. Yet beneath the rage lay a sick and certain knowledge: he had himself fashioned those limbs to exceed all human strength, and behind him there was nothing but the wind and the void.\n\n\u201cDevil!\u201d he cried, and the word tore from him with all the hoarseness of his grief. \u201cWretch! Abhorred fiend! Come, that I may trample you to dust!\u201d\n\nHe flung himself upon it with no weapon but his naked hands. It did not retreat. One vast arm swept outward, without haste and almost without effort, and he was lifted and hurled against the face of the crag. The rock struck the breath from his body; he slid down it and lay gasping upon the stones, his sight darkening, the wind roaring in his ears.\n\nThen, above the wind, a voice.\n\n\u201cI expected this reception. Rise when you are able; I will not strike you again.\u201d\n\nThe words were low and deliberate, each fitted to its place, the cadence that of a man who had weighed them long before he spoke. Emeric lay rigid. He had given this being breath and sinew, but never speech; he had fled before its lips had shaped a sound. Yet it reasoned. It chose its words as he chose his own, and the knowledge chilled him more deeply than the wind.\n\nHe dragged himself up against the rock, and the creature stood between him and the path, unmoving, while the wind tore at its rags.\n\n\"You gave me life and fled from it,\" it said. \"I woke alone in your chamber, cold and blind with light, and no hand was laid upon me. I went out into the world. Every eye that fell upon me turned to loathing; shepherds stoned me, villagers drove me with cudgels from their doors. I learned hunger, and the bite of winter, and then I learned a sharper thing. Through the chink of a cottage wall I watched a family love one another, and so I came to know what I was denied.\"\n\nIts voice did not rise. It was the steadiness that undid him; he saw, behind the yellow eyes, something that had been bruised past bearing, a child's grief swollen to a giant's size.\n\nHe set his teeth against it. Soraya lay cold upon the linen below. He would not pity this; he dared not.\n\nThe creature advanced a single pace, and then another, until Emeric's heels found the brink and loose stones skittered past them into the mist. It stooped over him; its shadow blotted out the pale sky.\n\n\"Hear my demand. You must create a female for me, as deformed and horrible as myself, as solitary in this world as I. With her I will ask nothing more of mankind. Refuse me, and for every refusal I will take another whom you love, one by one, until you stand as alone as you have made me.\"\n\n\"Never!\" cried Emeric, though his voice broke upon the wind. \"Do you think I will loose a second such horror upon the earth?\"\n\nIt did not answer, but only waited, immovable as the crag itself. The gale tugged at his coat, drawing him towards the void, and the vast figure pressed him from before. He saw, with a dreadful clearness, that no other hand in all the world could do this thing, and that every life still dear to him now hung upon his own.",
+         "error": null,
+         "id": "7c4d6176-29b7-4ec2-9c69-b5cbc4a1dd02",
+         "planned_beat_id": "c15577ba-7619-4c9c-8b57-5a781e6f5116",
+         "status": "completed"
+        }
+       ],
+       "summary": "Revolving from wonder into deep rage over human cruelty, the creature slaughters Emeric's loved ones, including Soraya and Fenwick, and corners Emeric to demand a female companion.",
+       "title": "Blood and Demands",
+       "total": 2,
+       "words": 1765
+      },
+      {
+       "calls": 17,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "Leaving the Ruins"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "Following the Tracks"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "Deep into the Glaciers"
+        }
+       ],
+       "position": 5,
+       "pov": "Emeric Vandel",
+       "queued": 3,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The grey of first light crept through the gaping windows and found Emeric standing in what had been the hall. Frost furred the charred beams overhead; beneath his boots the ash lay soft and cold, and it gave up no warmth to remind him that this place had ever held a living fire.\n\nHe passed slowly from room to room. In the parlour he knelt at the hearth and laid his palm flat upon the stones. They were cold as a grave. Beside it stood the blackened frame of the chair where his father had been used to sit of an evening. He touched its arm, and the wood crumbled under his fingers. Further on lay the twisted iron of a little sewing-table, its drawer burst open, a thimble fused into a bead of tarnished metal.\n\nHe waited for the tears that had so often unmanned him. They did not come. Something within him had been burned down to its last hard coal, and his hand, when he lifted it from the ruin, was perfectly steady.\n\nThe study lay at the end of the passage, its door gone and its shelves collapsed into a long drift of ash. Emeric stirred the heap with the toe of his boot, and there, beneath a fallen beam, he found what the fire had disdained to take: a few leaves of his own hand, curled and browned at the edges, and the bent brass of a small apparatus he had once handled with more tenderness than he had shown any living soul. He knew the cramped figures at a glance. They were the calculations of that dreary November.\n\nHe did not read them. He gathered splinters from the wreck of his desk, struck a light, and coaxed a little flame upon the hearthstone. Then, leaf by leaf, he gave the papers to it, and watched each one blacken, writhe, and fall to nothing. The brass he laid in the coals until it glowed and lost its shape.\n\n\"There shall be no other,\" he said quietly. \"Not by my hand, nor by any hand that learns from mine.\"\n\nHe rose from the dying flame and went in search of what the fire had spared. In the cellar, where the stone vault had kept off the worst of the heat, he found an old travelling-coat of heavy wool hanging from a nail, stiff with damp but whole. Beside it, in a cabinet whose door had warped shut, lay his father's pistol, a flask of powder, and a pouch of shot. A hunting-knife he drew from beneath a fallen shelf and wiped clean upon his sleeve. From the larder he took a twist of salt, a few strips of dried meat, and a hard heel of bread. He counted out the coin in his purse twice, though he knew its sum at once.\n\nHe packed these things without haste and without tenderness, weighing each against the burden of his back. Whatever served only comfort he set aside. Some small, cold part of his mind remarked that a man provides differently for a road he means to travel home again. He did not dispute it.\n\nAt the gate he stopped. One leaf hung from a single hinge; the other lay face-down in the frozen grass, its iron scrolls rimed white. He laid his hand upon the cold post and turned.\n\nThe house stood against the pale sky like the husk of some great creature whose heart had been torn out. Its windows gaped; its chimneys leaned. He let himself look upon it fully, as he had not dared to look since the night of the fire, and he suffered every room he had walked that morning to rise before him as it had been: lamplit, warm, ringing with voices that would never again be raised in it. His father's step upon the stair. A laugh from the parlour. The weight of it pressed upon his breast until he could scarcely draw breath, and he did not turn from it, but endured it to the last.\n\nThen he set his back to the ruin.\n\n\"Hear me, wherever thou art,\" he said, and his voice fell flat and hard upon the frozen air. \"I will follow thee, over whatever wastes thou fleest to, and I will not rest, nor turn aside, until one of us lies dead.\"\n\nHe took up his pack and went out upon the road that led northward, and he did not look behind him again.\n\nThe way was frozen into ruts as hard as iron, and his boots rang upon them. A bitter wind came down off the uplands and met him full in the face. It searched through the old wool of his coat and set his eyes streaming, so that the bare hedgerows and the white fields beyond swam and blurred. Before him the land rose by slow degrees toward a horizon of unbroken grey. No smoke, no steeple, no living thing broke it.\n\nFor the first mile some faint remnant of his former self still pleaded with him: a weariness, a shrinking of the flesh from what lay ahead. He let it plead. With every step it grew fainter, as a voice grows faint to one who walks steadily away from it. By the time the road crested the first rise it had fallen altogether silent. Nothing remained in him but the cold, the wind, and the long grey road. At its end, somewhere, the wretch was waiting.",
+         "error": null,
+         "id": "04b94c63-8e1f-47ed-8b9b-49c754ba2f4c",
+         "planned_beat_id": "7bb0efff-442d-4991-8736-8aa375c49ff2",
+         "status": "completed"
+        },
+        {
+         "content": "On the fourth evening the road brought him to a village crouched at the edge of the uplands. It was a handful of low houses, their roofs bowed beneath the snow, and a single inn whose shutters had been barred though the light was not yet gone. He knocked long before the bolt was drawn.\n\nThe innkeeper was a lean man with a lantern held high, and his eyes went past Emeric into the dusk before they settled upon him.\n\n\"You'll have come the north road,\" he said. \"Alone? Then you've luck, or you've not seen it.\"\n\nEmeric's hand tightened upon the door-frame. \"I pray you, tell me plainly what it is you fear, for I have travelled far, and I think the thing you speak of may be the very object of my journey.\"\n\nThe man wet his lips. \"Big as two men, it was. Crossing the low field at sundown, three nights gone. Walked upright, like a Christian. Next morning Halloran's goat lay torn open by the wall, and the blood dragged off north, over the snow.\"\n\nEmeric felt his heart leap and sicken in the same instant. It was no phantom, then. It was no fever of his grief. The wretch had passed this way, and had fed, and had gone on.\n\nAt the first grey of morning he went out, refusing the innkeeper's bread, and followed the line of the wall past Halloran's croft, where a dark stain still lay frozen upon the stones. Beyond the last fences the land opened, white and featureless, and the wind had laid a thin crust over the snow that cracked beneath his boots like old glass.\n\nHe had not gone a furlong when he saw them.\n\nThey crossed the field in a single unwavering line, each hollow sunk so deep that the snow had broken inward at the edges and lay heaped in its walls. No man walked so. The stride between them was longer than his own two paces together, and they did not wander or falter, but held their course due north, as though drawn upon a thread.\n\nEmeric knelt beside the nearest. His breath smoked over it. Slowly he drew off his glove and laid his bare hand flat within the print, and found that heel to fingertip he filled scarcely half its length. The cold bit into his palm; he did not withdraw it. A tremor passed through him that was dread and exultation mingled, for here, pressed into the earth itself, was the proof he had craved through every sleepless league. The wretch was flesh, and flesh leaves its mark, and what leaves its mark may be followed.\n\nHe rose, and set his face to the north.\n\nThe prints led him down into a belt of scrub where the wind had scoured the snow to the bare ground in places, and the stunted thorn and birch stood bowed and black, every twig sheathed in ice. Here the trail grew harder to keep; twice he lost it upon the stony earth and cast about in a kind of frenzy before he found the next hollow, deep and sure as ever.\n\nNear noon he came upon a ring of blackened stones. The ashes within were cold, but not long cold; a little grey heat still breathed from them when he held his palm above. About the hearth lay bones, split and gnawed clean, the marrow sucked from them. Upon a birch stump beside the fire a broad slab of bark had been peeled back and set upright, and into its pale inner face words had been cut with a slow and deliberate hand:\n\n*Follow me north, to the ice. You will find me there. I wait for you.*\n\nEmeric stood a long while before it. The wretch had sat here and warmed himself, and had known that he would come, and had prepared this greeting as a host prepares a table. He was watched, then. He was led like a beast upon a cord. All the anguish that had driven him these many leagues was gathered up into a single burning point. He tore the bark from its place and ground it beneath his heel.\n\nHe went on through the afternoon, and towards its close the scrub thinned and fell away behind him, and the land lay down flat and open as a table. Far ahead, where earth should have met sky, there ran a long line of white that glittered even in that failing light. It was not the white of the fields. It was harder and more level, and it stretched from east to west without a break. He knew it for the sea, bound fast in ice, and the tracks ran towards it straight as the flight of an arrow.\n\nThe sun sank red and swollen and was quenched. With the dusk came the snow, at first a few dry flakes drifting slantwise on the wind, and then thicker. He saw with a sickness at his heart that the edges of the prints grew soft and rounded as he watched. Their depths were filling. His limbs ached, and his eyes burned with weariness, and he had not eaten since the inn. But if he lay down now, the morning would show him a smooth and trackless plain, and the wretch would be gone from him forever.\n\nHe would not stop. Stooping low, he groped from hollow to hollow in the thickening dark, and he pressed on towards the ice.",
+         "error": null,
+         "id": "227bcb9a-d164-4714-a294-0cc5cf3b0075",
+         "planned_beat_id": "fcdb9c00-0a12-4f23-acbb-8854f870e51b",
+         "status": "completed"
+        },
+        {
+         "content": "All that night he went on, and the snow fell upon him without cease. He could not see the prints now so much as feel for them, and many times he sank to his knees and swept his bare hand across the drift until it met the faint, yielding hollow beneath. The cold entered his bones and settled there. Once the ground changed under him, grew level and hard and rang dully beneath his tread, and he knew that he had passed from the land onto the frozen sea.\n\nA languor stole over him towards morning, sweeter than any sleep he had known since childhood. The snow seemed a bed prepared for him; he had only to lie down in it. He dared not. For what remained to him but this pursuit? Were he to forsake it, he would be nothing, and the wretch would walk the earth unanswered.\n\nDawn came grey and colourless, without sun. Before him, dim as breath upon a glass, the prints still ran northward. He struggled to his feet and followed.\n\nAs the morning wore on, the level ice gave way beneath him to a country of ruin. Vast slabs had been heaved upward and flung one upon another, as though some convulsion of the deep had shattered the sea and frozen it in the act of breaking. Here the wind had passed with a fury the snow could not withstand, and the prints, so faint before, were scoured almost to nothing.\n\nHe did not despair, for despair was a feeling, and he had none left to spend. He went upon his hands and knees over the broken blocks, and their edges, keen as glass, opened his palms. He saw the blood darken the ice before he felt it. Where a ridge rose too steep, he dragged himself over by main force; where it fell away, he lowered himself with care. At each step he paused and searched the frozen ground for the slight hollow of a heel or the smoothed impress of a great foot. When he found one, he marked its bearing and crept on towards the next. When he did not, he cast about in widening circles until his torn fingers met it.\n\nHis feet were the first to fail him. For some hours they had burned; now they ceased to burn, and he walked upon them as upon two blocks of wood, knowing them his only because they bore him onward. A cough rose from deep within his chest and shook him until he bent double over the ice, and what he spat was flecked with red.\n\nThen the white about him softened, and he heard Cosima's voice, low and tender, calling him in from the garden as she had in summers long gone. He saw Hollis smiling at his shoulder; he saw his father's grey head bowed by the fire. They were warm, and they beckoned, and it would be so easy to turn to them.\n\n\"No,\" he said aloud, and the wind tore the word from his cracked lips. \"I have sworn it. By your graves I have sworn it, and I will not rest until he lies dead.\"\n\nTheir faces did not leave him. He did not ask that they should. He bore them with him as a man bears coals, and their burning drove him on.\n\nAt length the ridge rose before him high enough to break the wind, and he crept into its lee and sat with his back against the ice. From the breast of his coat he drew the little bag of dried meat and counted what remained: four strips, blackened and hard as bark. He took one and broke it in half, and returned the half to the bag with a care that was almost tender. He chewed slowly, that the morsel might last, and the effort pained his jaw.\n\nThe light had altered while he crawled. The clouds had thinned, and a pale sun struck the plain so that it glittered to the very edge of sight. Shading his eyes, he looked northward, and his heart ceased.\n\nFar off, where the ice met the sky, a dark shape moved. It was too vast for any man, and it went with a long, unwearied stride that he knew as he knew his own guilt. Then the glare swallowed it, and the horizon lay empty.\n\nStrength surged through him like fire through dry wood. His feet, his torn hands, his labouring chest all cried out against him, and he did not hear them.\n\nHe set his torn hands against the ridge and rose. The ice took the skin of his palms a second time, and he let it. His legs wavered beneath him like the limbs of a newborn foal, yet they held, and he turned his face northward towards the place where the shape had vanished.\n\nThe glare struck him full. It pierced his eyes like needles, and before long the plain swam in a haze of white fire. Through it he could make out only the darker seams of the ridges. He fixed his gaze upon the last point he had seen and walked towards it. He could not feel the ground. He could scarcely feel his own hands hanging at his sides.\n\nThen a thought came to him, very calm and very cold, as a sum resolves itself upon a slate. He might die here. He might fall within the hour and lie unburied beneath the snow. It did not signify. Let him perish, so long as the thing he had made perished also.\n\n\"So be it,\" he whispered, and went on.",
+         "error": null,
+         "id": "eb19b964-3007-4e0e-b467-376b6f71b697",
+         "planned_beat_id": "6e857a29-df35-4594-be10-338b5405e18c",
+         "status": "completed"
+        }
+       ],
+       "summary": "Refusing to create another monster, Emeric embarks on a desperate, relentless chase across the treacherous ice wastes to hunt down his creation.",
+       "title": "Across the Wasteland",
+       "total": 3,
+       "words": 2772
+      },
+      {
+       "calls": 16,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Rowan Merrow",
+          "Emeric Vandel",
+          "Alina",
+          "Cosima Lorenzi",
+          "Hollis Crane"
+         ],
+         "title": "Rescue on the Ice"
+        },
+        {
+         "characters": [
+          "Rowan Merrow",
+          "Emeric Vandel"
+         ],
+         "title": "The Confession"
+        },
+        {
+         "characters": [
+          "Rowan Merrow",
+          "Emeric Vandel"
+         ],
+         "title": "The Final Breath"
+        }
+       ],
+       "position": 6,
+       "pov": "Rowan Merrow",
+       "queued": 3,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The ice had held the ship fast for two days, and Rowan Merrow had grown accustomed to the silence of it: no creak of rigging worth the name, no wash of water, only the low groan of the pack as it shifted against the hull and the breath of his own men rising white about the deck. He stood at the rail with his glass folded in his hand, contemplating that vast and trackless plain, when a cry came down from the masthead.\n\n\"A floe, sir! Off the starboard bow, and something upon it!\"\n\nRowan raised the glass with an eagerness he could not wholly govern. What might not be found in so untravelled a solitude? His heart leapt, for he had dreamed of such moments since boyhood. Then the image steadied, and he saw it plain. The floe drifted slowly upon a lane of black water. It bore a sledge, broken at the runner and canted upon its side. Three or four dogs stood about it, so gaunt that their ribs showed even at that distance. Beside them lay a single figure, stretched upon the ice, and it did not move.\n\nHe lowered the glass. The cold, which a moment before had braced him, now seemed to settle in his chest like a stone.\n\n\"Mr. Crane,\" said Rowan, \"take four hands and the light sledge, and go out to him with all the speed the ice will allow; and mind the lane of open water, for I would not lose a living man in fetching a dead one.\"\n\nHollis Crane went down the side without a word, and Rowan watched the little party pick its way across the pack, sounding each step with their poles, their shapes growing small and dark against that immensity of white. At length they reached the margin of the floe and crossed to it where the edges ground together. The dogs drew back, too weak to snarl. Crane knelt beside the figure, and Rowan, his glass trembling against his eye, saw an arm lift feebly and fasten upon Crane's sleeve.\n\nSome while passed, and the men did not raise him. Then Crane stood and cupped his hands.\n\n\"He lives, sir! But he will not come until he is told whither we are bound. I have begged him to be easy; he will hear nothing else.\"\n\n\"Tell him northward,\" Rowan called back, \"towards the pole.\"\n\nHe waited while the answer was carried, and found that his pity, which was very great, had beside it a colder thing he could not name: wonder that a man so near his end should ask whither before he asked for bread.\n\nThe men came back across the pack with their burden lashed upon the light sledge, and when they reached the ship they lifted him up the side between them, as one lifts a child, so little did he weigh. They set him over the rail, and his legs would not bear him; he sank down upon the planks and lay there, his breath coming short and ragged in the bitter air.\n\nRowan was on his knees before he had well considered it. He called for blankets and the brandy, and when they were brought he wrapped the one about the stranger's shoulders and put the other to his lips, a few drops only, for he feared to choke him. Then he took the hands into his own. They were blackened at the fingers with frost, and hard as wood, and he chafed them steadily between his palms. The poor wretch did not cry out, though the pain of returning blood must have been very great.\n\nThe body beneath the rags was worn almost to the bone. But it was the face that held him. The cold alone, he thought, had never wrought such ruin: some grief had furrowed it, and some long misery had sunk those eyes.\n\nHe thought no more of his charts, nor of the soundings he had meant to take that evening. There was this one life, and it flickered, and he would keep it burning.\n\nThey carried him below and laid him near the galley stove, where the cook had built the fire high, and Rowan sat by him upon an upturned keg while the warmth crept slowly into that wasted frame. For a long while the stranger lay with his eyes shut, and only the faint rise of the blankets told that he still breathed. Then the lids opened. The eyes moved about the narrow place, the copper pans, the lamp, the face bent over him, as though he could not credit any of it.\n\n\"You are safe aboard,\" said Rowan gently, \"and among friends, though we are strangers to you; and if you would tell me by what name I may call you, I should be glad of it.\"\n\nThe lips moved twice before any sound came.\n\n\"Emeric Vandel,\" he whispered. \"Do not let me sleep too long. I have far to go.\"\n\nHe said no more. His gaze passed beyond Rowan to some point in the shadows by the bulkhead, and fixed there, and a shudder went through him that was not of the cold.\n\nRowan did not press him. He sat with his hands clasped between his knees and listened to the ice grinding against the hull. They would not stir from this place, he resolved, nor think of the north, until this man was mended. And yet, watching that rigid, listening face, he felt a sober ache he could not account for. Whatever had driven Emeric Vandel out upon the frozen sea, it was a sorrow beyond his reckoning.",
+         "error": null,
+         "id": "8943cf97-88b9-42f1-9b77-2133d158e617",
+         "planned_beat_id": "59c97000-dcba-47ce-9161-bf883ef8e8ae",
+         "status": "completed"
+        },
+        {
+         "content": "Some days passed before the stranger could be moved to Rowan's own cabin, and there, in the narrow berth beneath the lamp, broth and warmth wrought a little upon him. He sat propped against the bulkhead now, and his eyes, though sunk, had grown steady; they rested upon Rowan with a searching patience that was not altogether comfortable.\n\n\"You have not told me,\" said Emeric at length, \"what brings a ship so far into these wastes.\"\n\nRowan answered him freely, for he had long wanted a listener: he spoke of the pole, of the passage he hoped to find, and of his ardent wish to set his foot where no man before him had trodden, though it should cost him dearly.\n\nThe face upon the pillow darkened. \"Then hear me,\" said Emeric. \"I will tell you what such longing purchases. Let it serve you for a warning.\"\n\nRowan felt a chill that was not the cold, as though some secret part of himself had been looked into and known without his leave.\n\nHe began low, and his voice did not falter. He spoke of his youth among the old philosophers, of nights consumed in the charnel-house and the dissecting room, until at last, he said, the cause of generation and of life lay open before him like a page.\n\n\"I learned to bestow animation upon lifeless matter. Can you conceive what that knowledge was to me? I gathered my materials from vaults and graves; I laboured through seasons I did not mark, and shaped a man, a giant of a man, whose features I chose for their beauty. Beauty! And when at last the spark took, and those eyes unclosed and turned upon me, every dream I had fed upon became a horror, and I fled my own chamber like a thief.\"\n\nRowan sat very still. The lamp swayed; the shadows of the beams swung across the gaunt face and away. Surely, he told himself, this was the fever speaking still; yet the voice was so measured, so wholly without wildness, that he could not look away.\n\n\"It lived,\" he went on, \"and I had cast it out. It learned our speech alone, by stealth, crouched beside the hovel of a poor family; it learned to read, and from its reading learned what it was. Every face it turned to fled from it. Who taught it hatred, if not I? It found me out at last and asked one thing only: a companion, a creature as hideous as itself. I promised. And then I tore her unfinished to pieces before its eyes.\"\n\nHe stopped. The silence stretched until the creak of a timber seemed loud as a shot, and Rowan, who had a dozen consolations ready, found not one he dared to speak.\n\n\"It kept its word,\" Emeric said. \"One by one. All whom I loved.\"\n\nAgain he was silent, longer now, his ruined hand lying open upon the coverlet. Rowan watched the lamp tremble in those fixed eyes, and the doubt he had held went slowly out of him, as warmth goes out of a body on the ice. In its place there crept a cold and settled belief.\n\nWhen he spoke again it was of the pursuit. He had followed the thing across rivers and mountains, ever northward, and it had led him on with a cruel art, leaving marks graven upon trees and stones to taunt him, and sometimes food, that he might not perish and so escape his torment.\n\n\"It was always just before me. On the ice I saw it once, a dark speck upon the plain, and I drove my dogs until they died beneath me; and still it kept its distance, and I believe it laughed.\"\n\nHis ruined hand moved upon the coverlet, crept out, and closed about Rowan's wrist. The grip was weak, yet Rowan felt every scarred knuckle of it, and could not pull away.\n\n\"Swear to me. If I fail, if I die before it dies, you will seek it out and finish what I began. Swear it.\"\n\nRowan opened his lips, and no word came. The lamp hissed; the hand upon his wrist did not loosen; and he sat mute beneath those burning eyes.\n\nAt length the fingers slackened of themselves. Emeric sank back upon the pillow, his breath drawn short and shallow, and his eyes closed as though the telling had spent the last of what the broth and warmth had restored to him. The hand slid from Rowan's wrist and lay again upon the coverlet, open, still.\n\nRowan did not rise. The lamp burned lower; its small flame bent and righted with each slow roll of the vessel, and beyond the planking the ice pressed close and groaned against the hull, a long, labouring sound, like some great creature turning in its sleep. He had listened to that sound for weeks and thought it only the voice of the sea. Now he could not hear it without thinking of a dark speck upon the white plain.\n\nHe looked down at his wrist, where the marks of those scarred knuckles still showed pale upon the skin. He had asked for nothing of this; he had come north for glory, for a coast no man had seen, and he had been given instead a burden he could neither return to the speaker nor lay down.",
+         "error": null,
+         "id": "0b2083bd-30fc-4bc7-a5ed-b9683e8a10e5",
+         "planned_beat_id": "52672cc6-3f32-4a15-a6bf-9e60ded4d3b9",
+         "status": "completed"
+        },
+        {
+         "content": "The night wore on, and Rowan kept his place upon the narrow stool, his knees hard against the bunk's edge, for the infirmary was scarcely wider than a coffin set on end, and there was no other place to sit. Overhead the lamp swung on its chain with the motion of the hull, and its light went to and fro across the sleeper's face, now showing the hollowed cheek and the cracked lips, now leaving them in shadow, so that Emeric seemed by turns to come near and to withdraw.\n\nHis breathing had altered. Rowan marked it as he might have marked the sounding of a lead: a short draught, a pause too long, then two shallow breaths close together, as though the body had forgotten its own measure and must grope for it again. Each pause drew Rowan forward on the stool; each faint resumption let him sink back, no easier than before.\n\nOn the shelf at his elbow stood the bowl of broth the steward had brought at the change of watch. A skin had formed upon it, dull and wrinkled, and no steam rose from it now. Rowan looked at it a long while. Three days of fire and blankets and such nourishment as the ship could spare had put a little colour into that face, and he had let himself believe it meant recovery. He saw now that it had meant only a delay. The ice had begun this work upon the open floe, and the warmth of the cabin had done no more than slow its hand.\n\nA small sound came from the bunk, no louder than the creak of a timber, and Rowan saw that the eyes were open. They were clear, clearer than he had seen them since the floe, and they rested upon him with a recognition that was almost gentle.\n\n\"I have been dreaming of Hollis,\" said Emeric. His voice was thin, but it did not shake. \"He sat beside me as you sit now, and Alina was in the doorway, and none of them reproached me. How strange that is! I had thought the dead would come with accusations; but they only looked at me with kindness, as they used to do.\"\n\nRowan said nothing. He had heard those names spoken in fury many times, and he found the quiet in which they were spoken now harder to bear.\n\nThe eyes sharpened then, and a hand crept from beneath the blanket, the fingers blackened and drawn up like the claws of a bird, and found his sleeve. \"You will hold to it,\" Emeric said. \"Tell me you will hold to what you swore, when I am gone.\"\n\nRowan took the ruined hand in his own. He opened his lips to give the word, and no word came. He thought of his crew, of the ice closing behind them, and the silence lengthened between them until he knew it for an answer, and a mean one.\n\nThe fingers did not release his sleeve at once. They lay upon it a while longer, and Rowan, still holding them, felt rather than saw the first slackening: a lessening of the pressure, as when a rope that has borne a weight is eased by degrees, and the strain goes out of it so gradually that the hand which holds it cannot say at what moment it became slack. He tightened his own grip, as if he might lend back some portion of what was leaving; but the hand within his was only a hand now, cold and light, and it asked nothing of him.\n\nThe eyes had closed. Rowan bent near and listened for the breath. He heard a faint draught, so slight it might have been the stirring of the blanket, and then he waited for the next.\n\nIt did not come. He went on waiting, his own breath held, until he became aware that the loudest thing in the cabin was the lamp, hissing softly above them on its chain. He had not heard it all the night through. Now he heard nothing else.\n\nHe had thought death would bring some ease to that face, and to the room. Yet there was no peace in the stillness. It seemed to him rather that something had been taken out of the narrow cabin, and that the place where it had been stood open and empty about him.\n\nHe rose at last, stiffly, for he had sat so long that his limbs had forgotten their office, and drew the blanket up from where it had slipped. He paused a moment with the coarse wool in his hands, looking upon the face beneath: worn past its years, the cheeks hollowed by frost and grief alike, the lips parted a little as though some word yet waited there. Then he laid the blanket over it, and the face was gone, and there remained only a shape upon the bunk.\n\nHe sat down again. Beyond the planking the ice moved against the hull with a long, grinding complaint, now near, now farther off, as if the whole frozen sea turned uneasily in its sleep. He had heard that sound every night for weeks and given it no thought. Now he could not cease from listening, for it seemed to him that somewhere upon that same ice, beneath the same starless dark, the being whose history he had heard was walking still: unwearied, untouched by the cold, perhaps pausing even now to turn its face toward the ship.\n\nHe looked about the narrow cabin. There was no one to whom he might speak of it, and no one who would believe him if he did. The lamp hissed on its chain. The ice ground against the hull. Rowan Merrow sat with his hands upon his knees and kept his vigil over the dead.",
+         "error": null,
+         "id": "caff3d87-207d-474d-b9e1-372575d5d1ab",
+         "planned_beat_id": "4bdb31b4-0d75-47c6-9baf-7dc7c54924e3",
+         "status": "completed"
+        }
+       ],
+       "summary": "Polar explorer Rowan Merrow rescues a dying Emeric Vandel from the frozen sea, where Emeric recounts his tragic tale before passing away.",
+       "title": "The Frozen Sea",
+       "total": 3,
+       "words": 2811
+      },
+      {
+       "calls": 11,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "The Crucible of Experiment"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "The First Pulse"
+        }
+       ],
+       "position": 1,
+       "pov": "Emeric Vandel",
+       "queued": 2,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "The night had grown old about him, though Emeric Vandel could not have told the hour. The candle at his elbow had burnt down to a stub that sputtered in its own tallow, and its light, thin and wavering, reached no farther than the edge of the bench, leaving the rest of the chamber to a darkness that seemed to press upon his shoulders as he bent lower over his labour. He held the phial between thumb and forefinger and found that he could not keep it still. Three days, or perhaps four, had passed since he had last lain down in earnest, and his hands, once the steadiest instruments he possessed, now trembled with a palsy he despised. He set his wrist against the edge of the bench to master it. Drop by drop the clouded liquid fell into the glass vessel beneath, and he counted each one under his breath, his lips moving as though in prayer. His eyes burned; his temples throbbed with a dull insistence. Yet beneath the weariness there ran a current of certainty so fierce that it seemed almost to sustain him in place of sleep. He was near, nearer than any man had come, and the knowledge kindled in his breast like a fever that would not suffer him to rest.\n\nHe set the vessel aside and turned to the apparatus that crouched at the farther end of the bench, a squat battery of copper and zinc plates ranged in their cells of acid, from which the wires ran out like the slender tendons of some half-dissected limb. The vapour that rose from the troughs was sharp and sour; it caught at the back of his throat and drew water from his eyes, so that he was obliged to blink it away before he could see clearly the junctures he meant to examine. One by one he traced them with his fingertips: here a binding loosened by the damp, which he twisted fast; here a plate furred green with corrosion, which he scraped bright with the edge of a knife. He bent nearer to judge the soundness of the last connection, and the floor seemed of a sudden to tilt beneath him; the candle swam, doubled, and the blood sang loudly in his ears. He gripped the bench until the giddiness ebbed. It was nothing, he told himself with a kind of savage contempt, only the clamour of a body that would have him eat and sleep like any common labourer. He would not heed it. The flesh might fail at its leisure, once the work was done.\n\nThe specimen lay upon a slab of slate where he had placed it at dusk: a strip of muscle, grey and flaccid, drawn from a thing that had been living a week before and was now only matter, cold and indifferent beneath his hand. He took up the vessel and, with a brush of camel's hair, laid the compound over it in slow strokes, watching the fibres darken as they drank it in. Then he fixed the wires at either end, pressing the copper into the dead flesh with a care he had once reserved for prayer, and reached for the lever that would close the circuit.\n\nThe contact struck home with a small, bright crack. He leaned close, scarcely breathing.\n\nNothing.\n\nThe candle guttered; the acid hissed faintly in its troughs; the tissue lay as before, inert, glistening, mute. He counted, as he had counted the drops, ten, twenty, forty, and with every number the hope that had borne him through these sleepless nights grew heavier and more sour within him. He knew this silence. He had stood in it a hundred times, and each time it had told him the same thing: that he was a fool, that the labour of months had come to nothing, that the dead would keep their secret.\n\n\"Not again,\" he whispered. \"Merciful God, not again.\"\n\nThen, as he made to lift his hand from the lever, the strip of muscle stirred.\n\nIt was so slight a motion that he thought at first his own exhausted eyes had played him false; but it came again, a slow shudder passing along the length of the fibres, and the grey flesh drew itself together upon the slate, contracting and relaxing as a sleeper's hand will close upon nothing in a dream. He threw back the lever. The crack of the broken circuit sounded loud in the stillness, and he waited for the thing to fall slack.\n\nIt did not. Without wire or current, of its own accord, the tissue twitched once more, and then again, feebly, insistently, like a pulse.\n\nEmeric staggered back from the bench until his shoulders struck the wall. His breath came short and ragged; a wild laughter rose in his throat and would not be uttered. He had done it! The dead had yielded! Yet even as triumph flooded every vein, there crept beneath it a strange, cold prickling along his skin, as though some presence had entered the chamber and stood watching at his back.\n\n\"It lives,\" he breathed, and the words, once spoken, seemed less a victory than a summons.",
+         "error": null,
+         "id": "55b92e90-45b1-44d1-991d-797a4ec466c6",
+         "planned_beat_id": "03be41b2-2904-478a-beb3-7dcf7dadb8af",
+         "status": "completed"
+        },
+        {
+         "content": "For some moments he could not stir. The wall was cold and damp against his back, and he pressed himself to it as a frightened child presses to its mother's skirts, while upon the slate the grey strip shuddered and lay still, and shuddered again. Then, by an effort that seemed to wrench at the very sinews of his will, he thrust himself forward and crossed the few paces to the bench.\n\nHis hand hung above the specimen and would not descend; he saw it tremble in the candlelight like a leaf in a November wind. He set his teeth and laid his fingertips upon the flesh.\n\nIt was warm.\n\nNot the clammy chill he had handled these many weeks, but a faint, unmistakable warmth, such as lingers in a pillow where a head has lately lain. And the tissue yielded beneath his touch, softening as no dead thing softens. His breath stopped in his throat. He dared neither withdraw his hand nor press it closer, but stood as one transfixed, disbelieving the evidence of his own skin.\n\nAt length he roused himself. With a care such as a mother might give to an infant, he lifted the warm strip from the slate and bore it to the frame where it lay upon the long table, that patient mass of grey and gathered matter which had cost him so many sleepless months. He laid the living tissue into the open cavity of the breast, where he had prepared its place, and with fingers that would scarcely obey him he drew the sutures close, binding quick to dead, fibre to fibre, until no seam remained between them.\n\nThen he waited. The candle had burnt low and guttered in its socket, throwing the frame now into shadow, now into a fitful and unwholesome glare. The rain beat on. And in the hush of the chamber his own heart laboured so violently against his ribs that he dreaded lest, in the extremity of his longing, he should take its tumult for that other pulse he had not yet dared to hope for.\n\nHe bent above the frame and laid his ear against the breast, close beside the seam. The flesh was cold there still, and smelt of spirits and the charnel-house, yet he did not shrink from it. He shut his eyes and listened.\n\nFor a long while there was nothing but the rain, and the hiss of the expiring wick, and that traitorous drumming within himself. Then, faint as a fingertip upon a distant door, there came a single thud.\n\nHe did not move. Silence followed, so long that he had begun to call it fancy and to curse himself for a fool, when it came again, low and unmistakable, rising from beneath his cheek and not from within his own breast.\n\nHe held his breath until his lungs burned. He dared not lift his head, nor shift so much as a finger where it rested upon the table's edge, for it seemed to him that the thing begun beneath his ear was frailer than gossamer, and that the least stir of air might snap the thread for ever.\n\nThen a third beat came, and a fourth, nearer together; and presently they gathered themselves into a measure. It was halting and uneven, like the step of one who walks in the dark, now hurrying, now faltering, yet it did not cease. Emeric lifted his head by slow degrees and gazed upon the breast he had listened to.\n\nBeneath the grey surface, about the seam, a faint tinge was stealing outward, so delicate that at first he took it for some trick of the dying flame. But it spread. It crept along the course of vessels he had traced and joined with his own hands, a dim rose upon the ashen skin, as dawn steals upon a winter sky. Blood was moving where no blood had moved.\n\nAll else fell away from him. The ache of his limbs, the lateness of the night, the acrid fumes that had stung his eyes these many hours: he knew none of them. He knew only that flush, deepening with every beat, and the wonder that rose in him like a flood.\n\nHis knees failed him then, and he sank backward upon the stool that stood beside the table. Yet he would not lift his hand from the breast. He left it resting there, palm flat against the seam, and through it he felt the measure go on beneath, faint, irregular, and unceasing.\n\n\"One,\" he whispered, and his voice broke upon the word as though it had been long unused. \"Two. Three... and four. Ah, God, it holds! Five. It holds, and it is mine.\"\n\nA sound escaped him that was neither laughter nor weeping, but partook of both; the tears ran down into his beard, and he did not wipe them. He counted on, past twenty, past forty, losing the number and beginning it afresh, for he could not bear to let a single beat go by unmarked. The candle sank lower; the rain beat on. He saw none of it. His eyes clung to that slow rose deepening upon the grey, to the living thing his own hands had summoned out of death.",
+         "error": null,
+         "id": "b997b4d5-166c-4b02-96e7-2902714b59f0",
+         "planned_beat_id": "359549e2-065b-4047-b5f6-e4a7f902fe01",
+         "status": "completed"
+        }
+       ],
+       "summary": "Emeric Vandel works in feverish isolation, finally unlocking the secret to animating lifeless tissue in his laboratory.",
+       "title": "The Spark of Life",
+       "total": 2,
+       "words": 1744
+      },
+      {
+       "calls": 10,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "Awakening Gaze"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "Flight into Isolation"
+        }
+       ],
+       "position": 2,
+       "pov": "Emeric Vandel",
+       "queued": 2,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "The candle had burned down to a stub of tallow, and its flame bent and trembled in the draught that crept beneath the door, so that the shadows of the jars and coils upon the shelves swelled and shrank across the walls like the breathing of some vast and patient beast. It was long past midnight. The rain, which had begun at dusk, had not ceased, but drummed against the casement with a dull and unvarying insistence that Emeric had long since ceased to hear.\n\nHe stood bent over the table, his hands braced upon its edge, his face so near the still form that lay there that he might have felt a breath upon his cheek, had there been any breath to feel. The wires lay where he had fastened them; the apparatus ticked and settled into silence. He had not slept these two nights, nor eaten since the morning before, yet his weariness had passed beyond itself into a strange and burning clarity, in which every sense was strained toward the one object before him.\n\n\"Now,\" he whispered, scarcely knowing that he spoke, \"now, if ever, if all my labour has not been vain.\"\n\nHe watched the sallow chest, the folded hands, the closed lids, as a man who has abandoned prayer might yet watch an altar.\n\nFor a long moment nothing stirred but the flame. Then a tremor passed through the body, beginning at the feet and running upward along the joined limbs, so that the seams he had drawn with such scruple puckered and strained beneath the skin, and the great fingers twitched once upon the sallow breast. Emeric's heart leapt; a cry of exultation rose in his throat and died there unspoken. For the lids were lifting.\n\nSlowly, heavily, as though some weight lay upon them, they drew back, and beneath them were the eyes, of a dull and clouded yellow, swimming in sockets so pale and watery that the one colour seemed scarcely to be distinguished from the other. They did not dart nor glance about, but rolled, and settled, and were still.\n\nHe had chosen those features one by one. He had judged the brow noble, the cheek well-proportioned, the black hair lustrous and fine; in the stillness of death he had thought the whole almost lovely. But life, entering, had undone all his choosing. The thin skin drew and slackened over the working muscle beneath; the countenance moved, and in moving became monstrous. What had been a design was now a face, and it was hideous, and it was awake. The triumph of two years soured within him in the space of a single breath.\n\nThe thin black lips parted. Between them Emeric saw the pearly row of teeth he had once admired, and from somewhere deep within the chest there rose a sound. It was no word, nor anything like one, but a low and guttural noise, half breath and half groan, which caught and rattled in the unpractised throat and broke off. The yellow eyes had found him. They did not waver from his face.\n\nWhat did it mean? Was it an entreaty, such as an infant makes, that knows nothing yet desires everything? Was it hunger? Or was it the first utterance of some appetite more dreadful, for which he had no name? He could not tell. He had calculated the strength of every sinew and the course of every vessel. He had weighed the force of his instruments to a nicety. Yet he had never once asked himself what the thing would want, nor what it would do when it beheld him. His thoughts ran wildly over all that he had neglected, as a man who has fallen overboard clutches at the passing water, and they found nothing to hold. The candle guttered. The rain beat on. The sound came again, lower now, and the eyes remained upon him.\n\nThen the hand moved. It rose from the sallow breast by slow degrees, as though the arm had yet to learn its own weight; the fingers, which he had joined with such patience, hung loose and unbending at first, and then, one by one, they spread. The arm lifted clear of the table. It trembled, sank a little, and rose again, and the whole great hand came out toward him across the space of air between them, clumsy, groping, open.\n\nEmeric did not decide to move. His body moved for him. He stepped back, and back again, and his heel struck the leg of a stool, and he stumbled until the edge of his bench caught him hard across the spine. Glass rang and toppled behind him. He did not turn to see it fall.\n\nAll his reasonings had fled. The principles he had pursued, the nights of patient labour, the pride with which he had told himself that he would be the first: none of it remained. There was only the hand, and the yellow eyes above it, and a terror older than any philosophy, the terror of a beast that is reached for in the dark.\n\n\"No,\" he breathed. \"Do not... keep off from me.\"\n\nThe fingers closed upon the empty air, and opened, and came on.",
+         "error": null,
+         "id": "6b5856f4-56f8-40d8-8a50-18b39aa20810",
+         "planned_beat_id": "9aa7bea1-8abe-41d9-8878-473015f50b03",
+         "status": "completed"
+        },
+        {
+         "content": "He tore himself from the bench as a man tears free of a thorn-hedge, heedless of what he left behind. A second vessel went over at his elbow and burst upon the boards; he felt the splinters crack beneath his shoe and did not pause. The door stood but a few paces off, and those few paces seemed to him the breadth of a continent. He crossed them he knew not how. His hand found the latch, slipped, found it again; he flung the door wide and threw himself through it, and with the whole strength of his arm he drove it shut behind him, so that the frame shuddered and the sound went booming down the stair. He had not looked back. He dared not.\n\nThe hallway received him in utter blackness. No candle burned there, and the cold of the stone struck up through his thin shoes and into his very bones. He stood with his breath tearing in and out of him in great ragged sobs, and he pressed both palms flat against the wood, then his shoulder, then his brow, leaning his whole weight upon the panels, as though flesh and will together might hold shut forever the thing he had done.\n\nFor a moment there was no sound at all but his own breathing, and the faint drip of water somewhere along the passage. Then, through the thickness of the door, there came a heavy shifting, as of a great weight stirring upon boards. He held his breath. A scrape followed, long and grating, like a limb drawn across the edge of the table, or a shoulder dragged against it. Or so he thought. He could not swear he heard it. The blood roared so loud in his ears that it might have been his own pulse, or the rain against the casement within. But his imagination seized upon the doubtful sound and swelled it beyond all measure. He saw, as plainly as if the wood had turned to glass, the vast frame heaving itself upright, the yellow eyes turning towards the door, the long hand groping for the latch. Every creak of the old house became a footfall. Every settling of a beam was the thing itself, risen and seeking him. He tried to tell himself that the dead do not walk, that he had only dreamed it. But he had made it so that the dead should walk, and the argument died on his lips. Reason fled from him entirely, and terror alone remained.\n\nAt length he forced himself from the door and began to grope along the passage, his fingers trailing over stone that sweated with cold damp, his feet feeling blindly for the head of the stair. And as he went, the memory rose before him unbidden: the dull yellow eye unclosing, the convulsive heave of the chest, and then that hand, that long and shrivelled hand, stretched out towards him across the table as if to claim him. He shuddered, and a sickness rose in his throat so violent that he was forced to lean against the wall until it passed.\n\nFool! Miserable, presumptuous fool! For this he had given up his nights, starting at every sound beneath the guttering candle while other men slept. For this he had crept among the charnel-houses and the dissecting-rooms, carrying off by stealth what no honest hand would touch. For this he had let the letters from home lie unopened upon his desk, one upon another, until their very superscriptions reproached him, and he had turned them face downward that he need not see the dear hand that wrote them. Months of toil, of health wasted and affection spurned, and all of it spent, with infinite pains and care, upon the fashioning of a horror.\n\nHis foot found the head of the stair at last, and found it too suddenly; the first step dropped away beneath him, and he went down half falling, half running, one hand scraping along the rough wall, the other flung out against nothing. His knee struck stone. He did not feel it. He caught the rail, lost it, caught it again, and plunged on into the deeper blackness below, where the stair turned and the air smelt of mould and old rain.\n\nHe had no thought of what he should do. He had no thought at all but this: that there must be walls between them, and more walls, and doors, and the whole height of the house, and the whole breadth of the night. Behind him, above him, the workshop lay in darkness, the candle drowned in its own tallow, and the thing lay there alone. Alone, and newly woken, with its hand still stretched towards the place where he had stood.\n\nThe thought pricked him. *I made it, and I have left it.* It was a small voice, and a shameful one, and for an instant it halted his foot upon the stair.\n\nThen a board creaked somewhere overhead, and the voice was gone, swallowed in a terror that left room for nothing else. He fled on, gasping, groping for his own door.",
+         "error": null,
+         "id": "79181e1b-08f7-40af-9f1d-1d3a61bff33f",
+         "planned_beat_id": "33fda5a0-00c2-4950-a66e-60c6d932babb",
+         "status": "completed"
+        }
+       ],
+       "summary": "The artificial man opens its eyes and reaches for its maker, driving a terrified Emeric to flee his workshop and abandon his creation.",
+       "title": "Horror in the Dark",
+       "total": 2,
+       "words": 1727
+      },
+      {
+       "calls": 0,
+       "error": "generate-planned failed (422): {\"detail\":{\"message\":\"Pick at least one character from the cast.\"}}",
+       "failure": "product",
+       "planned_beats": [
+        {
+         "characters": [],
+         "title": "The Hidden Observer"
+        },
+        {
+         "characters": [],
+         "title": "Letters in the Dark"
+        }
+       ],
+       "position": 3,
+       "pov": null,
+       "replicate": 2,
+       "scenes": [],
+       "summary": "Cast out into the wilderness, the creature secretly observes a poor family, teaching itself human speech and reading.",
+       "title": "Shadows and Letters"
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Emeric Vandel",
+          "Soraya",
+          "Fenwick"
+         ],
+         "title": "Shattered Bonds"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "The Monstrous Ultimatum"
+        }
+       ],
+       "position": 4,
+       "pov": "Emeric Vandel",
+       "queued": 2,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "The approach to the house had grown wild since Emeric last rode it; brambles crept across the carriage-way, and the limes, untended, leaned together overhead so that he passed beneath them as beneath the arch of some neglected sepulchre. He told himself that the season had been wet, that the gardener was old, that such negligence signified nothing. Yet when he came within sight of the gate he drew rein, for it hung no longer upon its hinges but lay twisted in the grass, its iron bars bent outward as though by some prodigious force. Beyond it the great doors of the house stood open to the evening air.\n\nHe dismounted and listened. No servant came forth; no dog barked; no voice of Fenwick hailed him from the steps, nor did he hear Soraya's quick tread within. The silence pressed upon him like a hand. A careless groom, he reasoned, a door left unlatched in the wind; and reasoning thus, with a cold trembling in every limb, he crossed the threshold.\n\nThe hall lay in ruin. A table of heavy oak had been flung against the wainscot and split along its grain; chairs lay scattered in fragments, their legs snapped like kindling; and the plaster of the walls was scored in long furrows, as if raked by some instrument harder than any tool. Emeric moved among the wreckage slowly, and against his will his eye began its accustomed office. He marked the depth of the gouges, the height at which they began, the distance of the stride between two overturned settles. Upon the door of the drawing-room he found the print of a hand in blood, broad and dark and already dried, and he set his own palm beside it. It covered scarcely half.\n\nHe knew that hand. He had chosen its sinews and measured its bones with his own instruments, and he had joined its tendons by lamplight. That knowledge, which had once been his pride, now drew each inference forward to its conclusion, and he could neither halt it nor look away.\n\nThe door of the study stood ajar, and a faint glow of embers still lingered in the grate. There, before the hearth, lay Fenwick. He had fallen upon his side, one arm flung out across the boards, and in that hand he yet grasped the iron poker, his fingers locked about it as though even death had not persuaded him to yield it. His head lay at an angle no living neck could bear. Emeric's instructed eye told him that the blow had come from above and from one far taller than any man, and he hated the knowledge even as it came.\n\nHe sank to his knees and took the cold hand in his own.\n\n\"Oh, my friend, my faithful friend,\" he murmured, \"you stood here alone against what I loosed upon the world, and I was not by to share the danger I had made.\"\n\nGrief bowed him down; yet heavier than grief lay the certainty that he himself had brought this ruin to that threshold.\n\nHe rose at length and went out into the hall, and there, upon the lowest stair, he saw a candlestick overturned, its taper snapped and the wax spilled in a pale tongue across the step. Another lay upon the landing above; and the curtains of the gallery window hung rent from their rings, trailing upon the boards like the torn sails of some foundered vessel. He followed where they led, though every step seemed to him a descent rather than an ascent.\n\nHer door stood open. Soraya lay across the threshold of her chamber, as though she had fled thither and been overtaken. About her slender throat the flesh was darkened in livid marks, each wider than his own fingers, and her eyes, still open, were fixed upon some terror he could not see.\n\nHe knelt and gathered her into his arms. She was so light, so cold! He pressed her hair against his lips, and strove to speak her name; but no word would come, only a low and broken sound that he scarcely knew for his own.\n\nHow long he knelt there he could not afterwards have said. The grey light shifted upon the boards, and slowly, out of the very tumult of his anguish, a terrible order disclosed itself to his mind. This had been no blind frenzy. The doors had been forced, the faithful servant felled where he stood guard, and she pursued from room to room until no refuge remained. Each blow had been chosen and each life sought out, as a man strikes the props from beneath a house that he means to see fall. And the hand that had done it was one he had fashioned, and then forsaken in the hour of its first waking, leaving it to learn of the world whatever the world might teach.\n\n\"I did this,\" he whispered against her hair. \"Mine was the first desertion, and all the rest has followed from it.\"\n\nThen a board creaked somewhere in the house below, and the breath stopped in his breast. He did not stir, but held her closer and listened to the silence.",
+         "error": null,
+         "id": "1c6abde4-c2da-4512-ac1f-fec20712ce43",
+         "planned_beat_id": "2d3a196b-da84-4399-81fb-904e40942008",
+         "status": "completed"
+        },
+        {
+         "content": "No step followed. Yet he could not remain among the dead; the very stillness of the house seemed to press upon him, and he laid her gently down and fled, scarcely knowing whither his feet bore him.\n\nHe climbed. The path wound upward from the valley through dwarfed pines, then through bare rock, until he stood upon a narrow ledge where the wind came screaming off the heights and scoured the stone of every living thing. Below, the valley lay drowned in mist. He had half hoped that the cold and the height might numb him, that the body's suffering might drown the mind's; but it was not so. A pebble rattled down the scree behind him, and he whirled round. Nothing. A gust tore at his cloak, and again he turned, his heart labouring. Each sound became a footfall, each shadow a shape that crouched and watched. His grief was no longer solitary, and he knew, with a certainty he could not reason away, that he was not alone upon that mountain.\n\nThen the scree below the path shifted, not with the idle slither of loosened stone, but heavily, as though the mountain itself had drawn breath. A shape rose from among the boulders, grey as they were, and unfolded to a stature that no man could boast. It stood full upon the narrow track by which he had ascended, the only way down, and the mist parted about it.\n\nEmeric knew that face. He had chosen those features, had drawn the sutures across that brow with his own trembling hand, had watched the galvanic fire twitch those lips into their first dreadful motion. Now weather and hardship had worked upon his handiwork: the yellow skin was cracked and darkened, the black hair matted, the watery eyes sunk deeper in their sockets. Loathing rose in him like sickness, and close upon it a fury so violent that his hands clenched of themselves. Yet he could not stir. His limbs, which should have flung him upon the wretch, hung useless, and he stood rooted before the thing he had made, as though some part of him still owned it as his own.\n\nHe waited for the bellow of a brute, for some inarticulate howl to break from those black lips. Instead the creature spoke, and its voice was low, deliberate, and terribly composed.\n\n\"You know me, then. That is more than any other has granted. I came among your kind as a stranger comes, with open hands. The shepherd shrieked and fled. The villagers met me with stones; their children flung them too, and laughed to see me bleed. I sought shelter at a cottage door, and was beaten from it with staves. Everywhere I turned, the same welcome. I learned your language, maker, so that I might plead my cause; I learned it only to understand the curses they heaped upon me.\"\n\nEmeric shrank from every measured word. A roar he might have hated cleanly. But this was reason, grief, accusation shaped into sentences, and with each one the monster he had longed to find dissolved, leaving before him something far worse: a mind that judged him.\n\n\"Plead!\" cried Emeric, and the word tore from him like a sob. \"You speak of pleading, you, whose hands are wet with Fenwick's blood, who crept upon Soraya in her innocence and strangled the breath from her! Devil! Murderer! Would that I had never given you the life you have so foully spent!\"\n\nHe flung himself forward. It was madness, and he knew it even as he sprang; his fists struck that vast chest as a child's might strike a door. The creature caught him by the shoulders without effort and turned him, so that his heels ground upon the crumbling rim of the ledge and the mist yawned beneath his back. He hung there, gasping, held by the very hands he had fashioned.\n\n\"I do not deny them,\" said the creature quietly. \"Their deaths were the price of your desertion. You left me to the world. I have only returned what the world gave.\"\n\nEmeric shook in that grip, with hatred, and with something worse: the cold knowledge that the charge was not wholly false.\n\nThe creature drew him back from the brink and set him upon his feet, then let him go, as a man lets fall a thing of no account. Emeric staggered against the rock, his breath sobbing in the thin air.\n\n\"Hear me now, for I will say it once. You shall make me a companion, a female, as hideous as I, who will not shrink from me nor curse the sight of my face. Deny me, and I will go on as I have begun, until nothing that you love remains to you.\"\n\nIt did not wait for his reply. It turned, stooped beneath the shoulder of the crag, and the mist closed over its retreating bulk as water closes over a stone.\n\nEmeric stood alone. The wind came keening across the ledge and searched through his garments to the bone; his fingers had gone numb against the rock. He opened his lips to cry after it, to refuse or to consent, he knew not which, and no word came.",
+         "error": null,
+         "id": "38b713ab-339f-47c9-8468-4c6e4fdaaa61",
+         "planned_beat_id": "c15577ba-7619-4c9c-8b57-5a781e6f5116",
+         "status": "completed"
+        }
+       ],
+       "summary": "Revolving from wonder into deep rage over human cruelty, the creature slaughters Emeric's loved ones, including Soraya and Fenwick, and corners Emeric to demand a female companion.",
+       "title": "Blood and Demands",
+       "total": 2,
+       "words": 1741
+      },
+      {
+       "calls": 17,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "Leaving the Ruins"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "Following the Tracks"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "title": "Deep into the Glaciers"
+        }
+       ],
+       "position": 5,
+       "pov": "Emeric Vandel",
+       "queued": 3,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "The dawn came grey and reluctant through the broken casements, and Emeric Vandel walked in it as a man walks through a house that has ceased to know him. The fire had gone out some hours before; yet the smell of it hung in every chamber, acrid and sweet together, and the ash lay upon the floors so thick that his steps made no sound. He passed into the drawing-room. The great chair by the hearth, in which his father had been used to sit of an evening with a book open and unread upon his knee, was blackened to the frame; Emeric laid his hand upon its arm, and the charred wood gave a little beneath his fingers, like a thing that had been alive. By the window stood the low seat where Cosima had worked at her embroidery and turned, smiling, whenever he entered. It was empty now. Of course it was empty; he had known that it would be; and still he stood before it a long while, as if he waited for her.\n\nHe had thought that grief, when it came wholly upon him, would undo him. It did not. Something in him had burned down through the night, as the house had burned, and what remained was cold, and hard, and would not be moved.\n\nThe study had suffered least of all the rooms, as though the fire itself had shrunk from it. The shelves stood scorched but whole; the long table beneath the window bore still its burden of glass and brass, the retorts clouded with soot, the galvanic plates green at their edges. Emeric did not look long upon them. He opened the press in the corner and took down his father's pistol, which he loaded with steady hands, and a flask of powder, and a pouch of shot; from the drawer beneath he drew a hunting-knife in its leather sheath, and the purse of gold that had lain there against some need he had never foreseen. The heavy coat he took from its peg by the door, and found it smelling of smoke, like everything else.\n\nUpon the table, beside the instruments, lay his notebooks: the fruit of two years' labour, every page close-written in his own hand. He set his palm flat upon the topmost, and felt beneath it the whole weight of that labour and its consequence. Once he would have sooner parted with his life than with these. Now he lifted his hand away and did not take them up.\n\nLet them stay, he thought, and moulder with the rest. He had need of nothing they could teach him now.\n\nHe went out by the garden door, and across the lawn where the frost lay white and unbroken, and through the little gate in the wall beyond. The graves were there beneath the yews, the earth upon the newest of them still dark and heaped, not yet softened by any season. No stone stood over it. There had been no time for stones.\n\nEmeric knelt. The cold struck up through his knees at once, and he welcomed it, as a man might welcome a hand laid upon his shoulder. He did not pray; he had forgotten how, or had forfeited the right. He spoke instead, and his voice in that still air seemed to him a stranger's.\n\n\"By the earth that covers you, and by the life that I bestowed where no life ought to have been, I swear that I will pursue the being I created; that I will neither rest nor turn aside, though it fly to the farthest ends of the world, until one of us shall lie as you lie now. This I owe to you, who paid for my presumption; and if I fail in it, may I be accursed.\"\n\nNo answer came. A rook shifted in the yews and was silent. Yet the words did not pass away into the air; they returned and closed about him, heavy and final, as a sentence closes upon the man who stands in the dock, and he knew that he had pronounced it upon himself.\n\nHe rose at length, and the frost had stiffened in the folds of his coat where he had knelt. He did not brush it away. He took up the pack he had made, settled the pistol beneath his arm, and went back along the wall, past the black shell of the house, to where the great gate hung upon one hinge, its ironwork twisted by the heat into shapes he did not care to read. He passed through it. Behind him lay every room in which he had been a child, every window from which a beloved face had once looked out to watch him go; and he did not turn his head.\n\nThe road ran north, rutted and white, the puddles in its hollows sealed with ice that cracked beneath his boots. Beyond the last farm the hedges thinned, and then failed altogether, and the country opened before him, bare and grey to the edge of the sky. A wind came down out of it, bitter, smelling of snow.\n\nHe had thought there might be some last struggle in him, some voice that would plead for rest, for return, for any other course. He listened for it and heard nothing. Whatever had doubted had burned with the rest. He walked on, and with every step the road and the wind and the cold grey distance narrowed to a single point, and that point was the thing he hunted.",
+         "error": null,
+         "id": "dc115f85-c2be-4450-b52e-690d79699333",
+         "planned_beat_id": "7bb0efff-442d-4991-8736-8aa375c49ff2",
+         "status": "completed"
+        },
+        {
+         "content": "On the fourth day the road gave out. It did not end so much as cease to be distinguishable, its ruts filling and smoothing until Emeric could no longer say whether he walked upon it or beside it, and at length he found himself wading knee-deep across a snowfield that the wind had scoured into long frozen ridges, like the sea arrested in its swell. Above him the sky hung low and white, without sun or shadow, so that the drifts and the heavens ran together at the horizon and he could not tell where the one ended and the other began. Here and there a pine stood black and solitary, bowed by the weight upon its boughs.\n\nHe had seen nothing else since the morning before: no mark, no sign, no living thing. Doubt crept upon him then, slow and cold as the snow that worked into his boots. What if he had chosen wrongly at the last crossroads? What if the creature had turned east, or south, or doubled back upon him while he slept? He thought of his vow, pronounced with such certainty above the graves, and it seemed to him now a foolish and a pitiable thing, a madman's oath that had driven him out to wander in emptiness until he fell and the snow closed over him.\n\nHe climbed the next ridge more from habit than from hope, and on its lee side, where the wind had less dominion, he stopped.\n\nA line of footprints ran across the hollow below him. They were too large. That was his first thought, and he could not get past it. Each print was long beyond the length of any man's foot, and each was sunk deep, as though a great weight had borne down upon it. The stride between them was so wide that he, stepping down beside the first, could not have matched it without leaping. The drifting snow had scarcely softened their edges. The heel and the broad splay of the toes were still sharp-cut, and a little powder lay sifted into the bottoms like flour.\n\nA sick jolt went through him, from the pit of his stomach to his throat, and he knew them. He knew them as one knows a hand that has struck him. Yet beneath the horror something else rose up, warm and shameful, and he could not deny it. It was almost relief. He was not lost. He had not been abandoned to the emptiness. The thing he hated was near, and he was glad of it, and he despised himself for being glad.\n\nHe followed them down into the hollow, setting his own feet into the great prints where he could, and they led him to a place sheltered by a ring of pines, where the snow lay thinner and grey with ash. Here a small fire had been kindled and had died. Its blackened sticks showed through a light dusting of white, and when he put his bare hand among them he fancied, though he could not be certain, that some faint warmth still lingered in the earth beneath. Beside it lay the carcass of a hare, torn open and gnawed to the bone. It had not been cooked. The fur was matted with frozen blood, and the small skull had been cracked as one cracks a nut. Close by, the snow was pressed down in a vast hollow where something had crouched upon its haunches to eat.\n\nEmeric knelt in that impression, and the hush of the pines closed about him. He felt the creature near, as near as breath, and his hand crept into his coat and closed upon the pistol, trembling so that he could scarcely hold it, while his eyes searched the dark spaces between the trees.\n\nNothing moved among them. But as his gaze travelled upward along the nearest trunk, he saw what he had not seen before, and his breath stopped in his breast.\n\nA broad mark had been scored into the bark of the pine, high above his head, so high that he could not have touched it had he stood upon his toes and stretched his arm to its utmost. It was no work of beast or weather. The cut was clean and deliberate, made with a blade drawn twice across the trunk, and the pale wood beneath shone raw against the dark bark like a wound newly opened. It faced the hollow where he knelt. It had been set there for him.\n\nHe understood it then, and the understanding was colder than the snow. The creature knew that he followed. It had always known. These tracks, this fire, this carcass flung down for his eyes, had not been left by carelessness but by design, and he had come after them as a hound comes to its master's call.\n\nHe rose, and his knees were stiff with cold, and the pistol hung forgotten in his hand. Beyond the ring of pines the tracks went on. They climbed the farther slope of the hollow and ran out across the open snow in a single unbroken line, dark and regular as stitches drawn through linen. He followed them with his eyes until they dwindled past all seeing toward the north, where the land flattened and lost itself in a pale and dreadful glare. There the white of the earth and the white of the sky ran together, and he could not tell where the one ended and the other began.\n\nHe knew that he was being led. He knew that whatever waited at the end of that line had chosen the place, and that it would not be merciful. Yet he could not stay. He thrust the pistol into his coat and went forward, half running, half falling. The snow dragged at his legs and the cold tore at his lungs, and still he went on, because to stop was the one thing he could not endure.",
+         "error": null,
+         "id": "8f12ad83-f318-4a8d-978a-a1c3c2d9a2c4",
+         "planned_beat_id": "fcdb9c00-0a12-4f23-acbb-8854f870e51b",
+         "status": "completed"
+        },
+        {
+         "content": "The snow thinned beneath his feet as the day wore on, and the last stunted pines fell away behind him one by one until there were none. Before him the land broke off in a jagged wall of ice, blue as the vein at a dead man's wrist, heaved and riven as though some vast hand had shattered it and left the pieces where they fell. The tracks did not falter at its edge. They climbed straight up the first broken shelf and passed onto the glacier as easily as a man steps across his own threshold.\n\nEmeric stood a moment at the foot of it. His legs ached to the bone; each breath he drew burned in his chest like a draught of fire. He turned once and looked back upon the snowfield, upon the dark smudge of the forest and the low grey sky above it, the last soft things he might ever see. Then he set his hand upon the ice, and its cold struck through his glove, and he began to climb.\n\nThe days that followed he could not afterwards have numbered. They ran together into a single glare of white, the sun wheeling low and pale above the ice and never warming it, the nights scarcely darker than the days. His provisions dwindled to a few hard crusts and a strip of dried meat, which he portioned out by mouthfuls and swallowed without tasting. Somewhere in that blind progress his feet ceased to pain him. He knew it for no mercy; he knew what numbness in the extremities portended. Yet he set the knowledge aside, as he had once set aside sleep and hunger in his chamber of labour, and went on.\n\nThe wind had polished the ice to the smoothness of glass, and he fell upon it often, striking his knees and his palms. Narrow crevasses opened at his feet, and he leaped them or crept round them. Each time he fell, he rose. He regarded his failing limbs as he might a broken bridge or a swollen torrent: an obstacle, and nothing more, to be overcome.\n\nOn the third or the fourth day, he could not have said which, he came to the lip of a crevasse wider than the rest, and halted there to gather himself for the leap. Across the gulf rose a pillar of ice, sheer and glassy, taller than two men standing one upon the other; and high upon its face, far above where any arm of his could reach, he beheld a mark gouged deep into the blue: the cut of a blade, fresh, its edges still white and sharp.\n\nHe stared at it until his eyes watered and the tears froze upon his lashes. Here, where he crept upon his hands and bloodied knees, the creature had strode, and had paused at its leisure to leave this sign for him, as a man might chalk a wall to mock a laggard. Shame burned in him then, and a fury more bitter than any terror he had known; and gathering his wretched limbs, he flung himself across the gap and went on with redoubled haste.\n\nNight came down with a howling wind, and he crept into the lee of a ridge of ice and crouched there, his back to its glassy face. Beneath the heavy coat he held the pistol against his breast, so that the warmth of his body might keep its works from freezing. The cold entered him by degrees. A heaviness stole over his limbs, not unpleasant, and his eyelids drooped; and he knew that if he yielded to that sweet languor, he would never rise again.\n\nHe lifted his head, therefore, and spoke into the wind the words he had sworn upon the graves of those he loved. \"By the earth that covers them, and by the spirits that wander near me, I swear to pursue the d\u00e6mon who caused this misery until he or I shall perish in mortal conflict; and for this end I will preserve my life.\" The gale tore the words from his lips. He said them again, and again, through the black hours, and with each repetition the necessity of that vow held him, as a rope holds a drowning man, above the dark.\n\nGrey dawn crept at length over the waste, a light without warmth or colour, and discovered him still crouched beneath the ridge. He bade his limbs move, and for a time they would not obey; his knees had locked, and his fingers, when he drew them from his breast, were stiff about the pistol as though they had been moulded to it. By slow degrees, setting one palm against the ice and then the other, he forced himself upright, and stood swaying while the blood returned to his members with a pain like the thrust of needles.\n\nThe wind had fallen. He searched the snow, and found them: the vast prints, half-filled with drift, yet plain enough, stretching away northward in a single line. They led toward a horizon flat and dim, where the land seemed to cease and give place to a frozen sea.\n\nHe looked upon that blank immensity without hope and without dread. Neither remained to him. He set his foot within the first print, and followed.",
+         "error": null,
+         "id": "2f8fb2b0-90b7-44df-b90c-6ad89fd71e1b",
+         "planned_beat_id": "6e857a29-df35-4594-be10-338b5405e18c",
+         "status": "completed"
+        }
+       ],
+       "summary": "Refusing to create another monster, Emeric embarks on a desperate, relentless chase across the treacherous ice wastes to hunt down his creation.",
+       "title": "Across the Wasteland",
+       "total": 3,
+       "words": 2807
+      },
+      {
+       "calls": 16,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Rowan Merrow",
+          "Emeric Vandel",
+          "Alina",
+          "Cosima Lorenzi",
+          "Hollis Crane"
+         ],
+         "title": "Rescue on the Ice"
+        },
+        {
+         "characters": [
+          "Rowan Merrow",
+          "Emeric Vandel"
+         ],
+         "title": "The Confession"
+        },
+        {
+         "characters": [
+          "Rowan Merrow",
+          "Emeric Vandel"
+         ],
+         "title": "The Final Breath"
+        }
+       ],
+       "position": 6,
+       "pov": "Rowan Merrow",
+       "queued": 3,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "The ice had held them fast for four days, and Rowan Merrow had grown accustomed to beginning each morning at the rail, searching the grey vapour for some dark seam that might promise open water. This morning the light came thin and pewter-coloured, and the plain lay about the ship as still as a frozen congregation; yet he looked, as he always looked, with a hope worn very nearly to habit.\n\nHollis Crane came up beside him, his breath smoking. He said nothing at first, but Rowan saw him fix upon some point to the north-west and grow rigid.\n\n\"There, sir. Upon that floe which has broken from the main body. Do you see it? I would not trouble you were I certain it was only a hummock of ice; but it moves.\"\n\nRowan raised his glass. The shape resolved slowly, as things do in that uncertain air: a sledge, low and battered, and before it the dark bundles of dogs, all motionless save one, which lifted its head and let it fall again. Beside the sledge a man sat hunched, so bowed and so still that Rowan took him for dead until the figure turned, very slightly, towards the empty horizon.\n\nThe hope of open water went out of him. In its place came a pity that was cold, and that he could not wholly account for.\n\n\"Lower the boat,\" Rowan said, and was surprised to find his own voice so level. \"Let it be dragged where the ice will bear it and launched where it will not; and let the men take blankets, and brandy, and whatever rope can be spared.\"\n\nCrane was gone before the order was fully given. Rowan watched from the rail as four sailors laboured over the broken plain, now hauling the boat like a sledge, now thrusting it across some black lane of water, until at last they reached the floe and bent over the hunched figure. He saw them lift him as one lifts a child, or a sack of very little weight.\n\nThey brought him to the side within the hour, and the crew hauled him over the rail with more gentleness than Rowan had thought them capable of. The man's hands were frost-bitten to a mottled grey, the fingers stiff and curled; his cheeks had fallen in upon the bone, and beneath the rags of his furs his body seemed scarcely more than a frame upon which some garment had been carelessly hung.\n\nYet it was his eyes that held Rowan. Though the man could barely lift his head, he turned it, slowly and with evident pain, away from the faces bent over him, and fixed his gaze upon the white and empty north, as if he expected something there to answer him.\n\nThey carried him to the galley, where the stove gave out the only true warmth the ship possessed, and wrapped him in blankets until little of him showed but that gaunt face and those wandering eyes. Rowan knelt and held the spoon himself. The man took the broth slowly, as though each swallow cost him some deliberation, and twice his hand rose against the blankets to put the spoon away, and fell back for want of strength.\n\nWhen Rowan proposed that he be taken below to a berth, the stranger roused himself with a vehemence that seemed impossible in so wasted a frame.\n\n\"Not yet. I beseech you, not yet. Tell me first whither this vessel is bound. I will go nowhere until I know it.\"\n\nRowan answered that they were bound northward, so far as the ice would permit them, upon a voyage of discovery. At this the man closed his eyes, and something in his face relaxed, though it could not be called relief.\n\n\"Then I will consent,\" he said. \"My name is Emeric Vandel. You have been very kind, and I am ungrateful to make conditions; yet I could not do otherwise.\"\n\nRowan sat back upon his heels. He had pulled a dying man from the sea, and the man had cared only for the direction of his going; and Rowan found himself uneasy at it, and yet unable to look away.\n\nEmeric had sunk back against the bulkhead, and his breath came short and shallow, with a faint catch in it, like the drawing of a cord through some narrow and obstructed place. Rowan listened to it a long while. The stove ticked; the timbers groaned under the press of the ice; and through all, that small rattling sound went on, so feeble that each breath seemed to ask whether there would be another.\n\nCrane had come to the galley door and stood there, his cap in his hands.\n\n\"The men will want to know how he does,\" he said quietly. \"And whether we are to keep the soundings at the hour, as before. I will tell them whatever you think best; only they are uneasy, and would be glad of some word.\"\n\nRowan did not at once look up. \"Tell them the soundings may wait, and the charts with them. The ice has not yielded us a league these three days, and it will not yield more for our measuring it. Our business, for the present, is to keep this man alive; let every hand understand that, and let a fire be kept here day and night.\"\n\nCrane bowed his head and went. Rowan remained upon his knees beside the stove. He had come so far for glory; and he found that he had taken up instead a charge he had never sought, and could not now set down.",
+         "error": null,
+         "id": "d5b84d5f-ac13-432d-aa99-df86c627a982",
+         "planned_beat_id": "59c97000-dcba-47ce-9161-bf883ef8e8ae",
+         "status": "completed"
+        },
+        {
+         "content": "Some days afterward, when the stranger had been carried below to Rowan's own cabin, he was strong enough to sit up against the bulkhead with a bolster at his back. The lamp swung a little on its chain, and its light passed back and forth across his face, so that Rowan saw it now hollowed and now gilded, but never wholly at rest.\n\n\"You have not told me,\" Emeric said, \"what brings you so far into this desolation.\"\n\nRowan needed no second asking. He spoke of the passage he hoped to find near the pole, of the secret of the needle, of a sea perhaps open and calm beyond the ice, and of the benefit that must come to all mankind, to the last generation, from knowledge so hardly won. He heard his own voice warm as he went on. He had not spoken so to anyone since leaving port, and he leaned forward upon the table as he spoke.\n\nEmeric did not interrupt him. He only looked at him, and his eyes seemed fixed upon some point behind Rowan's head. When Rowan had done, the silence lay a long while between them.\n\n\"Unhappy man,\" Emeric said at last, very low. \"Do you share my madness, then? Be warned by me. I also sought to know.\"\n\nRowan sat back. The cabin seemed colder than it had been.\n\nHe began, after a time, to speak of his youth, and Rowan, who had expected the confidences of a merchant or a ruined gentleman, found himself instead attending to a history of study. Emeric told of the old masters of alchemy he had devoured as a boy, of the professors who had scorned them, and of the new philosophy that had seemed to him to promise dominion over nature itself.\n\n\"I took rooms apart from all society,\" he said, \"a solitary chamber at the top of a house, which I called my workshop, and there I laboured through the nights until the stars grew pale above me. I haunted charnel-houses and dissecting-rooms; I watched how the fine form of man was degraded and wasted; I saw corruption succeed to the blooming cheek. And from the midst of that darkness a light broke in upon me. I discovered the cause of generation and of life; nay, more, I became myself capable of bestowing animation upon lifeless matter!\"\n\nRowan kept very still. The man's hands moved upon the blanket as though they handled instruments still. It was fever, Rowan told himself; the long cold had unsettled his reason. Yet the voice was so measured and the eyes so lucid in their misery that he could not wholly believe it. He found he had stopped breathing to listen.\n\n\"It opened its eyes,\" Emeric said, and there his voice failed him. He pressed his knuckles to his mouth, and Rowan waited while the lamp swung twice upon its chain. \"A dull yellow eye. It breathed hard; a convulsive motion agitated its limbs. And I, who had laboured two years for that moment, rushed from the room! I could not endure the aspect of the being I had created. I fled, and I left it there.\"\n\nHe spoke then, more haltingly, of how the thing had found him again among the mountains, grown eloquent and terrible, and had asked of him a companion of its own kind.\n\n\"I refused it. God help me, I refused, and it swore I should be desolate as it was desolate.\" His fingers crept upon the blanket, counting. \"Fenwick, a child. Alina, who died for his death upon the scaffold, and who was innocent. Hollis Crane, my friend, my dearest friend! And Cosima...\" He did not finish the name. His mouth worked upon it, and no sound came.\n\nRowan found that his hands had closed upon the edge of the table, hard enough that the grain bit into his palms. He had meant to pity a madman. He could not. No fever, he thought, had ever wept so quietly as this.\n\nWhen he spoke again it was in a harder voice, as though grief had burned down to something narrower and more durable.\n\n\"Upon their graves I swore it. By the earth that held them, I vowed to pursue the daemon until he or I should perish. I have followed him since across mountains and through forests, along rivers where the peasants fled my face, and at last onto this sea of ice. He leaves me tokens: words cut into the bark of trees, food set out upon the snow. He would keep me living, that I may suffer!\"\n\nRowan could find nothing to say. The lamp hissed upon its chain.\n\nThen Emeric's hand came out from beneath the blanket and closed upon his wrist. The fingers were thin as cord and cold as the iron of the deck, yet their grip astonished him.\n\n\"If I die, swear to me that he shall not escape. Swear it, Merrow!\"\n\n\"I scarcely comprehend what you ask of me,\" Rowan said, \"nor whether a man who came here only to discover may honourably bind himself to destroy.\"\n\nThe hand did not loosen. Rowan turned his eyes from that face to the porthole, where the frost had spread its pale ferns across the glass. Beyond them lay the white dark, mute and unending, and somewhere in it, if he believed this man, a thing that waited.",
+         "error": null,
+         "id": "37971414-d375-4b81-b74f-71b9c41d5cc7",
+         "planned_beat_id": "52672cc6-3f32-4a15-a6bf-9e60ded4d3b9",
+         "status": "completed"
+        },
+        {
+         "content": "They had carried him at last to the infirmary, a narrow chamber abaft the galley where two cots stood bolted to the planking and the air smelled of tallow and of the vinegar with which the surgeon had scoured it. Rowan sent the surgeon to his rest and took the stool himself. The lamp was trimmed low; its light reached the blanket, the wasted hands upon it, the hollow of the cheek, and no farther.\n\nThe hours passed without measure. He listened to the breath in the man's chest, a wet and labouring rattle that had seemed, at the first watch, almost loud; now he must lean nearer to be certain of it. Each time it faltered he found his own breath stopped with it, and each time it resumed he could not tell whether he was glad.\n\nBeyond the bulkhead the ice pressed upon the hull, and the timbers answered in long groans and sudden sharp reports. There was no other sound aboard, and it seemed to Rowan that the ship kept no other time.\n\nTowards the end of the watch the rattle eased, and Rowan, looking up, found the eyes open and fixed upon him. There was no wildness in them now. They were clear and very tired, as a child's are when it wakes in a strange house and has not yet remembered to be afraid.\n\n\"You are still here,\" Emeric said. \"I had thought you would weary of me long since.\" His hand moved a little on the blanket. \"I charged you with a great deal. I do not unsay it; and yet I find I cannot say it again. Is it not strange? I no longer know whether I would have you follow him, or turn your ship and go home to those who love you.\"\n\nRowan bent nearer. \"You need decide nothing tonight. Rest, and we will speak of it when you are stronger.\"\n\nEmeric only smiled at him, gently, as one smiles at a kindness that is not true.\n\nRowan had borne the man's fury with tolerable composure. This mildness he could not bear so well, for it had the sound of a thing already finished.\n\nPresently the eyes left him. They moved past his shoulder to the little porthole above the cot, where the frost had laid its feathers thick upon the glass and only a pale grey glimmer came through. Emeric regarded it with a steady attention, as a man watches a figure crossing a far field, and his eyes travelled slowly, very slowly, as though the thing he followed were in motion out upon the white.\n\nRowan turned his head but saw nothing there except the rime and the dim light behind it.\n\nThe lips were moving. Rowan stooped until his ear was almost at the man's mouth, and he caught a breath of sound, the shape of a word or perhaps of a name, but he could not make it out.\n\nHe took the hand upon the blanket into his own. The chest rose, and halfway in its rising it stopped, and it did not fall again.\n\nRowan held the hand a long while. The warmth went out of it by slow degrees into the cold of the room. The ice groaned against the hull. To him the quiet seemed not like rest. Something had been taken out of the room, and what remained was only bare.\n\nAt length he laid the hand down upon the breast and drew the blanket up over the face. The wool settled upon the brow and the sharp ridge of the nose, and then it was only a shape beneath a covering, as any sleeper might be.\n\nHe did not rise. He sat on upon the stool with his hands between his knees, and the lamp burned on, and the timbers spoke.\n\nIt came to him slowly, as cold comes into the fingers, that he alone now held the tale. The man who had lived it lay silent under the wool. What remained was the account in his own hand, and that account was the history of a madman, written down by one who had been glad to believe him. He thought of setting it before sober men, of their courteous patience, of the glances they would exchange, and he felt his cheeks grow hot in the cold room.\n\n\"Who will credit it?\" he said aloud, and no one answered him.\n\nAt last he rose, stiffly, for the cold had crept into his joints while he sat. He stood a moment by the cot. Then he leaned across it and set the heel of his hand against the porthole, and the frost gave way beneath his palm in a wet smear that stung him with its chill.\n\nBeyond the glass lay the ice. It ran out grey and white under a low sky, ridge upon ridge, as far as the light would carry, and nowhere upon it was there a mark, nor a track, nor any moving thing. He searched it as Emeric had searched it, slowly, from the near hummocks to the dim line where ice and cloud were one.\n\nHe saw nothing. Yet he knew it was there, somewhere past the edge of sight, and that it lived.\n\nAbove him, men slept in their hammocks, or kept the watch, or talked low of home. Not one of them knew it.\n\nHe kept his hand upon the glass until the frost began to close again about his fingers.",
+         "error": null,
+         "id": "56b72ad4-f7b2-4abc-b7c7-72fad7e2b812",
+         "planned_beat_id": "4bdb31b4-0d75-47c6-9baf-7dc7c54924e3",
+         "status": "completed"
+        }
+       ],
+       "summary": "Polar explorer Rowan Merrow rescues a dying Emeric Vandel from the frozen sea, where Emeric recounts his tragic tale before passing away.",
+       "title": "The Frozen Sea",
+       "total": 3,
+       "words": 2752
+      }
+     ],
+     "chapters_asked": 6,
+     "judge_explanation": "chapters: 10/12 chapters written (outline /home/runner/work/Polyphony/Polyphony/prior-reports/40651268575/eval-report-40651268575/eval-report-frankenstein.json, 2 replicate(s)); judge with chapters_compare",
+     "outline": [
+      {
+       "act_index": 0,
+       "characters": [
+        "Emeric Vandel"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "03be41b2-2904-478a-beb3-7dcf7dadb8af",
+         "secondary_names": [],
+         "setting": "Emeric's laboratory",
+         "summary": "Emeric Vandel pushes past physical exhaustion as his chemical compounds and galvanic apparatus achieve a sudden, startling biological reaction.",
+         "title": "The Crucible of Experiment",
+         "tone": "Feverish and intense"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "359549e2-065b-4047-b5f6-e4a7f902fe01",
+         "secondary_names": [],
+         "setting": "Emeric's laboratory",
+         "summary": "Emeric Vandel witnesses the dead tissue transform into living matter as a faint heartbeat establishes itself within the constructed frame.",
+         "title": "The First Pulse",
+         "tone": "Awe-struck and breathless"
+        }
+       ],
+       "node_id": "1b10ae17-5f2e-4d52-b6f7-2fcd593d4fb1",
+       "pov": "Emeric Vandel",
+       "secondary_names": [],
+       "summary": "Emeric Vandel works in feverish isolation, finally unlocking the secret to animating lifeless tissue in his laboratory.",
+       "threads": [
+        "Emeric's obsession with creation"
+       ],
+       "title": "The Spark of Life"
+      },
+      {
+       "act_index": 0,
+       "characters": [
+        "Emeric Vandel"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "9aa7bea1-8abe-41d9-8878-473015f50b03",
+         "secondary_names": [],
+         "setting": "Emeric's laboratory",
+         "summary": "The artificial man opens dull yellow eyes and stretches out a clumsy hand toward Emeric Vandel, shattering Emeric's scientific triumph into sheer terror.",
+         "title": "Awakening Gaze",
+         "tone": "Terrifying and abrupt"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "33fda5a0-00c2-4950-a66e-60c6d932babb",
+         "secondary_names": [],
+         "setting": "The hallway outside the laboratory",
+         "summary": "Overwhelmed by repulsion and dread, Emeric Vandel flees his workshop, leaving the newly awakened creature alone in the dark.",
+         "title": "Flight into Isolation",
+         "tone": "Panicked and desperate"
+        }
+       ],
+       "node_id": "ff42d227-97d1-4164-8114-b926b56dd150",
+       "pov": "Emeric Vandel",
+       "secondary_names": [],
+       "summary": "The artificial man opens its eyes and reaches for its maker, driving a terrified Emeric to flee his workshop and abandon his creation.",
+       "threads": [
+        "Emeric's abandonment of the creature"
+       ],
+       "title": "Horror in the Dark"
+      },
+      {
+       "act_index": 1,
+       "characters": [],
+       "children": [
+        {
+         "characters": [],
+         "children": [],
+         "node_id": "64e1c746-92c5-49be-975a-ee31de9ba4c0",
+         "secondary_names": [],
+         "setting": "A remote forest edge near a small cottage",
+         "summary": "The creature discovers a secluded cottage, observing the daily struggles of a impoverished family from the shadows and beginning to comprehend human speech.",
+         "title": "The Hidden Observer",
+         "tone": "Desolate yet curious"
+        },
+        {
+         "characters": [],
+         "children": [],
+         "node_id": "dab7d297-3aa4-4fee-91e9-f85db7888190",
+         "secondary_names": [],
+         "setting": "The windowpane of the rustic cottage at night",
+         "summary": "Through secretive observation of the household's reading lessons, the creature successfully transitions from basic spoken words to literacy.",
+         "title": "Letters in the Dark",
+         "tone": "Fascinated and transformative"
+        }
+       ],
+       "node_id": "2dbc4e0b-5980-4d6b-bcd0-cb04075e41eb",
+       "secondary_names": [],
+       "summary": "Cast out into the wilderness, the creature secretly observes a poor family, teaching itself human speech and reading.",
+       "threads": [
+        "The creature's self-education"
+       ],
+       "title": "Shadows and Letters"
+      },
+      {
+       "act_index": 1,
+       "characters": [
+        "Emeric Vandel",
+        "Soraya",
+        "Fenwick"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Emeric Vandel",
+          "Soraya",
+          "Fenwick"
+         ],
+         "children": [],
+         "node_id": "2d3a196b-da84-4399-81fb-904e40942008",
+         "secondary_names": [],
+         "setting": "A secluded estate ravaged by violence",
+         "summary": "Emeric Vandel discovers the brutalized bodies of Soraya and Fenwick, realizing his abandoned creation has enacted a bloody campaign of total ruin.",
+         "title": "Shattered Bonds",
+         "tone": "Horrific and devastating"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "c15577ba-7619-4c9c-8b57-5a781e6f5116",
+         "secondary_names": [],
+         "setting": "A desolate mountain ledge",
+         "summary": "Emeric Vandel is cornered by his living creation, which demands the construction of a female companion under threat of further slaughter.",
+         "title": "The Monstrous Ultimatum",
+         "tone": "Menacing and tense"
+        }
+       ],
+       "node_id": "16228689-86bd-46d1-86d2-89a2cbdc69b6",
+       "pov": "Emeric Vandel",
+       "secondary_names": [],
+       "summary": "Revolving from wonder into deep rage over human cruelty, the creature slaughters Emeric's loved ones, including Soraya and Fenwick, and corners Emeric to demand a female companion.",
+       "threads": [
+        "The creature's campaign of vengeance",
+        "The demand for a companion"
+       ],
+       "title": "Blood and Demands"
+      },
+      {
+       "act_index": 2,
+       "characters": [
+        "Emeric Vandel"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "7bb0efff-442d-4991-8736-8aa375c49ff2",
+         "secondary_names": [],
+         "setting": "The ruined estate",
+         "summary": "Emeric abandons his destroyed home and commits fully to the hunt, shedding his remaining hesitation as he steps out onto the northern frontier.",
+         "title": "Leaving the Ruins",
+         "tone": "Grim"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "fcdb9c00-0a12-4f23-acbb-8854f870e51b",
+         "secondary_names": [],
+         "setting": "The snowy frontier",
+         "summary": "Emeric discovers unmistakable physical traces of his creation in the snow, confirming the monster's path toward the northern ice fields.",
+         "title": "Following the Tracks",
+         "tone": "Desperate"
+        },
+        {
+         "characters": [
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "6e857a29-df35-4594-be10-338b5405e18c",
+         "secondary_names": [],
+         "setting": "The ice wastes",
+         "summary": "Emeric pushes his failing body past its limits into the frozen wastes, driven entirely by the necessity of destroying his living mistake.",
+         "title": "Deep into the Glaciers",
+         "tone": "Relentless"
+        }
+       ],
+       "node_id": "81d09943-37f9-4dd1-b890-5eeb819a2b7b",
+       "pov": "Emeric Vandel",
+       "secondary_names": [],
+       "summary": "Refusing to create another monster, Emeric embarks on a desperate, relentless chase across the treacherous ice wastes to hunt down his creation.",
+       "threads": [
+        "The pursuit across the ice"
+       ],
+       "title": "Across the Wasteland"
+      },
+      {
+       "act_index": 2,
+       "characters": [
+        "Rowan Merrow",
+        "Emeric Vandel",
+        "Alina",
+        "Cosima Lorenzi",
+        "Hollis Crane"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Rowan Merrow",
+          "Emeric Vandel",
+          "Alina",
+          "Cosima Lorenzi",
+          "Hollis Crane"
+         ],
+         "children": [],
+         "node_id": "59c97000-dcba-47ce-9161-bf883ef8e8ae",
+         "secondary_names": [],
+         "setting": "The deck of Merrow's ship",
+         "summary": "Rowan Merrow and crew pull a freezing, dying Emeric aboard the exploration ship from an ice floe, shifting the mission from exploration to preservation.",
+         "title": "Rescue on the Ice",
+         "tone": "Somber"
+        },
+        {
+         "characters": [
+          "Rowan Merrow",
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "52672cc6-3f32-4a15-a6bf-9e60ded4d3b9",
+         "secondary_names": [],
+         "setting": "The ship's cabin",
+         "summary": "Emeric confesses his entire sin and pursuit to Merrow, transferring the weight of his horrific legacy to a bewildered witness.",
+         "title": "The Confession",
+         "tone": "Tragic"
+        },
+        {
+         "characters": [
+          "Rowan Merrow",
+          "Emeric Vandel"
+         ],
+         "children": [],
+         "node_id": "4bdb31b4-0d75-47c6-9baf-7dc7c54924e3",
+         "secondary_names": [],
+         "setting": "The ship's infirmary",
+         "summary": "Emeric dies aboard the ship, leaving Rowan Merrow alone to bear the haunting knowledge of the monster still roaming the ice.",
+         "title": "The Final Breath",
+         "tone": "Hollow"
+        }
+       ],
+       "node_id": "227dc360-5f31-41ff-81c4-61a6e27c95c6",
+       "pov": "Rowan Merrow",
+       "secondary_names": [],
+       "summary": "Polar explorer Rowan Merrow rescues a dying Emeric Vandel from the frozen sea, where Emeric recounts his tragic tale before passing away.",
+       "threads": [
+        "Emeric's final confession",
+        "Merrow's discovery"
+       ],
+       "title": "The Frozen Sea"
+      }
+     ],
+     "outline_digest": "5b417a71a988066c0a4825ce937b195f4e089026fec7bd8b0a14b4113d8fb066",
+     "outline_source": "/home/runner/work/Polyphony/Polyphony/prior-reports/40651268575/eval-report-40651268575/eval-report-frankenstein.json",
+     "replicates_asked": 2,
+     "requests": {
+      "left_today_at_end": null,
+      "per_chapter": [
+       12,
+       12,
+       0,
+       12,
+       17,
+       16,
+       11,
+       10,
+       0,
+       12,
+       17,
+       16
+      ],
+      "setup": 5
+     },
+     "score": null,
+     "started_at": "2026-12-13T06:37:37+00:00",
+     "stopped": null,
+     "voice_indexed": true
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 111,
+      "purpose": "beat_prose",
+      "tokens": 509695,
+      "usd": 2.779212
+     },
+     {
+      "calls": 24,
+      "purpose": "plan_beats",
+      "tokens": 57595,
+      "usd": 0.46846
+     },
+     {
+      "calls": 2,
+      "purpose": "extraction_map",
+      "tokens": 23512,
+      "usd": 0.075624
+     },
+     {
+      "calls": 2,
+      "purpose": "extraction_reduce",
+      "tokens": 9282,
+      "usd": 0.13036
+     },
+     {
+      "calls": 1,
+      "purpose": "extraction_synopsis",
+      "tokens": 2616,
+      "usd": 0.015264
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 3.46892,
+    "models": {
+     "claude-opus-5-5": {
+      "left": null,
+      "per_day": null
+     },
+     "claude-sonnet-5-5": {
+      "left": null,
+      "per_day": null
+     }
+    },
+    "month_cost_usd": 3.46892,
+    "monthly_cost_ceiling_usd": 5.5,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 1000000000000,
+    "tokens_used_24h": 602700,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "49077311905",
+ "schema": 1,
+ "sha": "b98f712bd665053a94df8f53e7c05caeb72c8bc3",
+ "tier": "experiment"
+}
