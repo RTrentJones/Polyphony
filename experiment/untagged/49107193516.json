@@ -1,0 +1,992 @@
+{
+ "attempt": 1,
+ "ceiling": {
+  "ceiling": 7.5
+ },
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-wuthering.json": {
+   "ablation": "no_excerpts",
+   "app_sha": "546053a47c0a85870eb7a9b9e401ec86fc55bca0",
+   "book": "wuthering",
+   "generator": {
+    "model": "claude-opus-5-5",
+    "provider": "anthropic",
+    "source": "config"
+   },
+   "harness_sha": "b98f712bd665053a94df8f53e7c05caeb72c8bc3",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "requested": "anthropic,groq,openrouter",
+    "requested_mode": "claude",
+    "self": true
+   },
+   "judge_cost_usd": 0.0,
+   "mode": "boot",
+   "model": "claude-opus-5-5",
+   "relogin": 0,
+   "repeat": 1,
+   "run": null,
+   "steps": {
+    "chapters": {
+     "batch": "46d1a79fed51",
+     "chapters": [
+      {
+       "calls": 11,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Pembury"
+         ],
+         "title": "Arrival at Fallowmere"
+        },
+        {
+         "characters": [
+          "Pembury",
+          "Varrick",
+          "Wendell Ashdown"
+         ],
+         "title": "Ascent to Blackmoss Heights"
+        }
+       ],
+       "position": 1,
+       "pov": "Pembury",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The hired gig jolted over a track that had evidently been laid down by sheep and confirmed by neglect, and Pembury, wrapped to the chin in a travelling-cloak of excellent London cut, surveyed the waste about him with the satisfaction of a man who has chosen his exile with taste. On either hand the moor rolled away in brown and sullen folds, darkening from umber to slate as the short December afternoon gave up its pretensions. Not a chimney, not a hedge, not a church spire broke the line of it. He could not have devised a more perfect separation from the drawing-rooms he had quitted had he drawn the map himself.\n\n\"A capital solitude,\" he observed aloud, chiefly for the pleasure of hearing so apt a phrase. \"One might live here a twelvemonth, and never be obliged to bow to a soul.\"\n\nThe driver, a silent fellow muffled to the eyes, made no reply beyond a cluck to the horse, and Pembury counted the silence as a further merit of the country. He composed, half in jest, the letter in which he would describe his hermitage to a certain lady who had lately found him too cold; she should learn that he preferred the heather. A lamp showed at last through bare trees below the road, and the wheels turned in between the gateposts of Fallowmere Grange.\n\nA woman with a shawl crossed over her bosom let him in, curtseyed without much conviction, and went before him with a candle through rooms that had plainly been shut against the winter and had not forgiven it. Shutters stood half-drawn; dust-sheets lay over the chairs like snow drifted indoors; and in every grate she knelt to coax a reluctant fire out of coal so damp it hissed at her. Pembury followed, his hands behind him, admiring the gloom as a connoisseur admires a ruin.\n\n\"You keep a very creditable darkness here,\" said he. \"I protest I could not have ordered a better from a theatre.\"\n\nShe made no answer but a puff at the kindling.\n\nIn the parlour, where the fire at length consented to smoulder, he drew his lease from his pocket and read it over by the candle. The house, he now perceived, belonged to one Mr. Varrick, resident at Blackmoss Heights, a farmhouse lying higher up the moor. Pembury pronounced the name twice, softly, and found it suited the weather.\n\nYet when the woman had withdrawn, and her steps had died along the passage, the quiet closed upon him with a weight he had not bargained for. The fire gave no warmth he could feel. He drew his cloak about him again, and smiled rather less.\n\nThe days that followed did not so much pass as settle upon the house, one over another, like the dust-sheets he had ordered removed and half wished restored. A fog came up from the low ground on the second morning and declined to go away; it pressed its grey face to the panes until noon, withdrew a little in the afternoon as if out of mere civility, and returned before four with the dusk upon its arm. Pembury lit his candles earlier each evening, and each evening found them burning longer.\n\nHe had brought his wit with him as other men bring their linen, and he aired it faithfully. He remarked upon the fog to the fog. He addressed a very tolerable epigram on the cooking to the woman with the shawl, who set down the dish, said \"Yes, sir,\" and went out. He tried the same on the empty parlour, where it fell flat upon the hearth-rug and lay there. A jest, he began to perceive, was a thing requiring two parties, like a duel or a minuet.\n\nHe read, and put the book down. He walked the length of the gallery and back, and the boards answered him with a dull creak. He began his letter to the lady three times. Each time the sentences that had sparkled on the road came out stiff, and he burned them.\n\nHe called it ennui, and found the word a comfort.\n\nOn the fifth afternoon the fog lifted, not as a kindness, but as a curtain is drawn back upon a stage that has nothing on it. Pembury stood at the parlour window with his cup going cold in his hand and looked out upon the moor.\n\nIt ran up from the garden wall in long dun swells, colourless as old leather, to a ridge that cut the sky like the edge of a blade. Upon that ridge, small and dark and leaning a little, as though it had set its shoulder against the wind, stood a house. That, he supposed, must be Blackmoss Heights. Above it the sky hung low and swollen, of a yellowish grey he did not like, and so heavy with snow that it seemed to rest its whole weight upon the chimneys.\n\n\"Mr. Varrick,\" said he aloud, and the name went out of him and was not answered.\n\nIt occurred to him that he had not paid his landlord the common civility of a call. A tenant owed so much; it was the custom of the country, no doubt, and he would not be thought a boor. He set down the cup. He told himself these things very reasonably, and found that his hand, reaching for his hat, was in rather more haste than courtesy required.",
+         "error": null,
+         "id": "9a547613-85cb-46a6-9f30-fc86ad6b62d3",
+         "planned_beat_id": "58b4bf78-263e-45b2-846f-d567a82d88d7",
+         "status": "completed"
+        },
+        {
+         "content": "He went out by the garden gate, and found the path at once, a pale thread laid up the hillside among the heather. The air had a raw, iron taste. He set off briskly, swinging his cane, and composed as he climbed the very phrases in which he should present himself: a neighbour's compliments, a tenant's regard, a word upon the beauty of the prospect.\n\nThe first flakes came singly, idling down as if they had no business anywhere. He thought them rather picturesque. Within a quarter of a mile they had ceased to idle. They drove at him slantwise off the ridge, thick and small and stinging, and the wind that bore them found out every seam of his coat, which had been cut in town for a drawing-room and had never been asked to do more.\n\nThe path grew faint, then fainter. He bent his head and walked on, his compliments quite forgotten. When he looked up again the house stood nearer, black against the whitening slope, its narrow windows set deep in the stone like eyes that had no wish to be looked into.\n\nThe gate stood open upon a yard trodden into frozen ruts, and he crossed it at a stumbling half-run and fell upon the door. It was of black oak studded with nails, and it did not yield. He struck it with his fist, then with the head of his cane. At once a clamour broke out within: dogs, two or more, baying with a deep, throttled fury that seemed to hurl itself against the very boards beneath his hand. No voice rebuked them. He knocked again, louder, while the snow piled upon his hat brim and slid wetly down his collar.\n\nAt length a bar grated back. The door opened a hand's breadth, then wider, and a young man stood in it. He was broad and roughly made, in a frieze coat and leather gaiters caked with byre-muck, and he looked at Pembury from under a heavy brow without the smallest sign of welcome.\n\n\"Good evening,\" said Pembury, summoning his pleasantest manner. \"I have walked up from the Grange, and should be very much obliged if I might see the master of the house.\"\n\nThe young man said nothing. His scowl deepened. He stepped back from the threshold, kicked a growling dog aside, and left the door gaping, as a man leaves a gate for cattle.\n\nPembury stepped in after him, shaking the snow from his shoulders, and found himself in a long, low kitchen beneath beams blackened by years of smoke. A peat fire smouldered in a cavernous hearth, sending more reek into the room than warmth. Pewter glinted dully along a dresser; the dogs slunk back beneath a settle, their eyes still upon him.\n\nA door at the far end opened, and a man came through it. He was tall, dark as a gipsy, with a hard, close-shut face, and he stopped short at the sight of his visitor without troubling to come further.\n\n\"Mr. Varrick, I presume?\" said Pembury, bowing. \"I have the honour to be your tenant at the Grange, sir, and thought it no more than proper to wait upon you.\"\n\n\"I am Varrick.\" The man's eyes travelled slowly from the wet hat to the ruined boots. \"You chose your weather.\"\n\nPembury laughed, and heard the laugh die unanswered among the rafters. The dark gaze did not leave him.\n\nTea came at length, though no one appeared to have ordered it: the young man slapped a brown pot upon the board, with bread and a crock of dripping, and sat down to eat as if alone. Varrick took the chair by the fire and drank nothing.\n\nPembury, who had never in his life endured a silence he could fill, ventured that the country was very wild, and very grand, and that he envied a gentleman the pleasure of bringing up his son amid such scenery, and here he inclined his head genially toward the youth.\n\nVarrick's lip lifted. \"My son? That is Wendell Ashdown. Ask him whose house this was.\"\n\nThe young man's knife stopped. Colour climbed darkly into his face. \"Nobody's asking you,\" he muttered, and drove the blade into the loaf.\n\nNo one spoke again. The peat hissed; a dog shifted beneath the settle. Pembury drank his tea, which was stewed and bitter. He felt that he had trodden upon something long buried and still warm, and could not have said what it was.\n\nPembury set down his cup, rose, and declared that he must not trespass longer upon their evening. He went to the door and drew it open himself, since no one offered to.\n\nThe world had gone. Where the track had lain there was only a pale, heaving blankness, and above it a darkness so complete that the snow seemed to issue out of nothing, flung at his face in stinging handfuls.\n\nHe shut the door and turned. \"I fear I am benighted. Might I beg the loan of a lad, or a lantern, to see me as far as the park wall? Failing that, I should be content with any corner by the fire till morning.\"\n\nVarrick did not move from his chair. \"There's no lad here to lend.\"\n\n\"Then perhaps your young friend\u2014\"\n\n\"I'm not stirring,\" said Wendell Ashdown, not looking up. \"Not for you.\"\n\nVarrick regarded him a moment longer, then turned his face to the hearth. Behind Pembury the wind leaned upon the door, and beneath the settle a dog began, very low, to growl.",
+         "error": null,
+         "id": "90cac90b-319c-437e-9049-a91c7163c179",
+         "planned_beat_id": "1f621a17-aa36-49eb-9778-2d8fad06525c",
+         "status": "completed"
+        }
+       ],
+       "summary": "Pembury rents Fallowmere Grange and ventures up to Blackmoss Heights in a storm, encountering the hostile household of Varrick and Wendell Ashdown.",
+       "title": "The Tenant of Fallowmere Grange",
+       "total": 2,
+       "words": 1834
+      },
+      {
+       "calls": 11,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Pembury",
+          "Rosalind Ashdown"
+         ],
+         "title": "The Scratched Names"
+        },
+        {
+         "characters": [
+          "Pembury",
+          "Varrick",
+          "Rosalind Ashdown"
+         ],
+         "title": "Reading the Dead"
+        }
+       ],
+       "position": 2,
+       "pov": "Pembury",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The servant woman went before him up the narrow stair, her candle cupped in a reddened hand, and Pembury followed with the stiffness of a man who had been tolerated rather than received. At the landing she paused, glanced back toward the murmur of the kitchen, and lowered her voice.\n\n\"Mind you keep the light low, sir, and tread soft,\" she said. \"Master keeps this room shut. He'll have nobody in it, if he can help it. Why, I couldn't say.\"\n\nShe pushed open a door, set the candle into his hand, and was gone before he could press her further. Her footsteps dwindled into the dark, and he was left alone with the creak of the boards and the howl of the wind against the gable.\n\nThe chamber was bare and cold. A chair, a press for clothes, and, filling the greater part of the wall, a vast oaken case like some antique coach stood on its end. He drew back its sliding panels and found within a bed, and a little window whose deep ledge did duty for a table. It was a box within a box, a shelter within a shelter.\n\nHe climbed in and drew the panels to behind him. The household's sullen looks, Varrick's scowl, the snow heaped against the door: all were shut out together. It was a rough hole, Pembury reflected, and a poor welcome; yet he owned to himself, with no great grace, that he was glad of it.\n\nHe set the candle upon the ledge, and as the flame steadied he perceived that the paint beneath it was not smooth, as he had supposed, but scored over in every direction with fine incisions, as though some patient hand had gone at it with a pin or the point of a knife. He bent nearer. It was writing, and the whole of it, so far as he could make out, a single name: _Rosalind_. It ran in great sprawling capitals along the front of the board, and crept in letters scarcely larger than a flea into the corners and the cracks of the grain. Some strokes were bold and fresh-looking; others had been worn almost smooth by elbows or by time.\n\nThe Christian name never varied, but the surname did. Here it was _Rosalind Ashdown_, which he took, with a moment's idle reckoning, to be some kinswoman of the sullen lad below. A little farther on it was _Rosalind Penhale_, a name that told him nothing. Then, cut deep and with evident deliberation, stood _Rosalind Varrick_.\n\nPembury drew back his head. He had been disposed to smile at the thing as a schoolgirl's foolery, but the smile would not come. That his landlord's name should be graven here, in this shut and forbidden chamber, coupled again and again with a woman's, struck him as something less than amusing, and a good deal more than he had any right to look upon.\n\nHe leaned his head back against the panelling and shut his eyes, resolved to think no more of it. The wind boomed in the chimney beyond the wall. The bed-curtains of the old case, or what passed for them, smelt of damp wool and dust, and a heaviness stole over his limbs that was not quite sleep.\n\nYet the name would not let him be. Out of the blackness behind his lids it rose in letters of a hard, unnatural whiteness, now great, now small, crowding upon one another and starting forward as if each had a voice to plead with: _Rosalind_, and _Rosalind_, and _Rosalind_ again, until the very dark seemed lettered with her.\n\nHe roused himself with a start, half vexed at his own fancy, and became sensible of a sharp, scorched smell. The candle had leaned over in its socket, and its wick lay guttering upon the topmost of a few mildewed volumes heaped together in the corner of the ledge. He snatched it upright. The calf binding beneath was blackened and blistered, and its board, warped by the heat, had lifted a little from the leaves. Upon the flyleaf so exposed he read, in a faded, girlish hand, the same name once more, _Rosalind Ashdown_, and beneath it a date some five-and-twenty years gone.\n\nA gust struck the house, and the snow, driven hard against the lattice, rattled it in its leaden frame like a hand trying the latch. Pembury did not look up. He had laid his forefinger upon the ledge, and was tracing, half without intent, the worn grooves of the largest _Rosalind_, feeling the edges of the letters dulled and softened, as a step is softened by many feet.\n\nThese were no idle scratches of an hour. He fancied he could see her (for he could not but think it a woman) sitting where he now sat, the panels drawn close and the house shut out, her knees drawn up and her head bent, cutting the same name again and again, as though the repetition might fix something that would not stay fixed. Alone, and often; the depth of certain strokes, gone over many times, told him that much.\n\nThe notion changed the whole aspect of the place. What he had taken for a rude cupboard, a poor shift against the weather and his host's ill humour, seemed now a thing kept: shut up, as the servant had said, because it was not to be disturbed. He had come into it as a man comes into a church to shelter from the rain, and found he had blundered upon a grave.\n\nHe felt himself an intruder, and was half ashamed. Yet his hand, almost of its own accord, drew the scorched volume from its fellows and brought it nearer the flame, where he sat holding it, still shut, and did not yet open it.",
+         "error": null,
+         "id": "575d0ad3-9de7-4bdf-b72e-7e525ce56ddf",
+         "planned_beat_id": "87f06c36-6097-4f46-81e9-5bf3b18d392d",
+         "status": "completed"
+        },
+        {
+         "content": "At length he lifted the board. It parted from the leaves with a dry crackle, and a little ash sifted down upon his knee. The book was a Testament, close-printed and much thumbed. Yet scarcely a page had been left to the printer alone. Every margin, every scrap of blank between chapter and chapter, was crowded with a cramped pen-and-ink hand. The lines ran sideways up the gutters and crept round the running-heads, as though the writer had grudged an inch of white paper and had written in haste, by a poor light, for fear of being found.\n\nHere and there stood a date, the ink gone brown as dead leaves, and one of them bore a year nearer thirty than twenty past.\n\nPembury had opened it as a man opens any old book in a strange house, with an idle and half-smiling curiosity. The smile did not survive the second page. These were not words set down for a reader. They had been hidden, as the name upon the ledge had been hidden, and he felt, bending nearer the flame, much as if he had laid his ear to a keyhole.\n\nHe trimmed the wick with his fingers and found, beneath a passage on the patience of Job, an entry headed only *Sunday*.\n\n*An awful Sabbath,* it ran. *Brandon will have no laughing and no fire in the parlour, and we must sit three hours together over sermons while he dozes in the warm. Poor Varrick was sent from table for looking up, and Brandon swears he shall be a plough-lad and no better, and shall not sit with us nor learn with me again. He struck him for it. I will not bear it. He is worth ten of Brandon, and I have told him so. We have settled it between us: the minute the house is still we take the dairywoman's cloak and run out upon the moors, and let them shout.*\n\nPembury lowered the book. Varrick? That hard and sullen man below, who had met him with a scowl and a grudging door, set down here as a beaten boy, and defended so hotly by a girl's pen? He bent to the next line with a curious unease.\n\nBut the hand grew fainter as it went, and the brown letters began to swim and run together like water under the candle. Pembury's head sank against the panelling. Without, the wind laboured about the gable; within, the little flame leaned and steadied.\n\nHe could not have said how long he lay so before the tapping began: a dry, persistent rapping at the lattice, as of a fir-bough worked upon by the gale. It vexed him past bearing. He rose, or dreamed he rose, and, finding the casement fast, drove his fist through the small leaded pane to thrust the branch away.\n\nHis fingers closed instead upon fingers: a small hand, cold as the drift it came from, which shut upon his own and would not loose it.\n\n\"Let me in! oh, let me in!\" a child's voice wailed, close against the broken glass. \"I am Rosalind, I am come home, and the snow is over me! Let me in!\"\n\nThen horror seized him wholly, and Pembury cried aloud.\n\nHasty feet came along the passage; the chamber door was flung back, and a light wavered through the panels at the head of the closet. Pembury sat upright, shuddering, the sweat cold upon his brow, and heard someone halt and mutter beyond the oak.\n\nHe slid the panel aside. Varrick stood there half-dressed, the candle shaking so in his grasp that the shadows reeled about the walls, and his face was drained of every trace of colour.\n\n\"It is only I, sir,\" Pembury said, mastering his voice with difficulty. \"I have had a most abominable dream, and cried out in it, I fear, like a frightened child. Some creature at the window, calling herself Rosalind, would have it that I must let her in out of the snow.\"\n\nThe name struck Varrick like a blow. His lip worked; the scowl that Pembury had thought fixed there broke wholly apart.\n\n\"Out,\" he said hoarsely. \"Take the light. Go. Leave me the room.\"\n\nIt was not rage, Pembury thought, stumbling past him. It was a man in pain.\n\nPembury had gained the passage, and was groping for the stair with the guttering candle, when a sound behind him held him fast. He turned. The door stood a hand's breadth ajar, and through it he heard Varrick wrench at the lattice: iron grated, wood split from its old setting, and the casement was flung back upon the night with a crash. The gale rushed in; the flame in Pembury's hand bowed nearly to its death.\n\n\"Come in! come in!\" The voice was Varrick's, yet he would scarcely have known it, so broken and so wild. \"Rosalind, do come. Oh, my heart's darling! Hear me *this* time. Rosalind, at last!\"\n\nNothing answered him. The snow drove in at the open window in a whirling cloud, and the wind went moaning off across the moor, and there was no other reply.\n\nPembury stood in the cold passage, chilled to the very bone, and did not stir. He felt himself an eavesdropper upon a sorrow that no stranger, and no guest, had ever been meant to witness.",
+         "error": null,
+         "id": "5f64433b-be21-404f-b75e-67c6b585c45a",
+         "planned_beat_id": "16032f9d-e088-4be6-97b5-5b358112f4b7",
+         "status": "completed"
+        }
+       ],
+       "summary": "Trapped by the snow for the night, Pembury sleeps in an old closet bearing scratched names of the dead Rosalind and reads her tragic diary while Varrick weeps in the storm.",
+       "title": "The Oak Closet",
+       "total": 2,
+       "words": 1862
+      },
+      {
+       "calls": 11,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Martha Bryce",
+          "Pembury",
+          "Varrick",
+          "Brandon",
+          "Rosalind Ashdown"
+         ],
+         "title": "Reminiscence by the Hearth"
+        },
+        {
+         "characters": [
+          "Martha Bryce",
+          "Pembury",
+          "Rosalind Ashdown",
+          "Aubrey Penhale",
+          "Varrick"
+         ],
+         "title": "The Misunderstood Vow"
+        }
+       ],
+       "position": 3,
+       "pov": "Martha Bryce",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The wind had got up again towards dusk, and it came moaning round the Grange as if it had followed the master home from the Heights and meant to have him back. Martha Bryce knelt and stirred the parlour fire till it settled into a clear red glow, then rose, smoothing her apron, and would have gone about her business; but Mr. Pembury, propped in his chair with a shawl about his shoulders and his cheeks flushed with more than the heat, bade her bring her work and sit.\n\n\"You lived there, Mrs. Bryce, did you not? Then tell me how that house came to be the den I found it! And the closet, the oak closet with the ledge, who scratched those names? Ashdown, Varrick, Penhale: was it one girl, or three?\"\n\nShe sat, and took up her knitting, and for a while let the needles answer him. He had a feverish brightness in his eye that she misliked, and the questions came too fast, like a child's. It was not his asking that troubled her, but that the names, spoken aloud in this quiet room, should rise up so sharp, when she had folded them away these many years and thought them laid to rest.\n\n\"It was one girl, sir,\" she said at last, \"and I could wish you had not slept there.\"\n\nShe drew a long stitch through and let it lie, and the fire ticked and settled before she went on.\n\n\"I was a girl myself then, sir, and running with the children more than I ought. The old master went off to Liverpool one harvest-time, on foot, sixty miles there and sixty back, and he bade Brandon and Miss Rosalind name what he should bring them. A fiddle the one wanted, and the other a whip. He came home at midnight of the third day, worn nearly to death, and opened his greatcoat on the kitchen floor; and there, instead of fiddle or whip, was a dirty, ragged, black-haired child, big enough to walk and talk, that stared about him and gabbled some gibberish none of us could follow.\"\n\nShe looked down at her hands, and Mr. Pembury, she saw, had leaned forward out of his shawl.\n\n\"I'm not proud of it. We none of us would have it in our beds. I set it on the landing, sir, like a stray cur, in hopes it might be gone by morning. And Miss Rosalind spat at it, for the fiddle was crushed to bits in the coat.\" Her needles stirred again, slowly. \"But she came round soon enough. In a week or two she'd sooner have him than any creature living.\"\n\n\"But Brandon never came round. He hated the boy from the first night, sir, for he saw his father had a fondness for him beyond what he showed his own son, and he took his revenge in pinches and blows whenever the old master's back was turned; and Varrick bore them like a lamb, not from meekness, I believe, but because he knew he had only to speak and Brandon would be thrashed for it.\" She paused, and counted her stitches without seeing them. \"Then the old master died, and Brandon came home master, and the first thing he did was to send the lad out of the house and down among the farm-lads, to sleep where they slept and labour as they laboured. He would have no more lessons for him, no curate, no books; and he beat him openly before us all, and bade us mark it.\"\n\nHer needles had stopped. Mr. Pembury was watching her, she saw, with his head a little on one side.\n\n\"You did not care for it, Mrs. Bryce.\"\n\n\"No, sir.\" The words came thinner than she meant them to, and she was vexed to hear it. \"But I was a servant, and I held my tongue, and I let it go on; and I have thought since that holding my tongue was the smaller part of my duty, and the easier.\"\n\nShe let the stocking lie in her lap, and when she spoke again it was lower, and she did not look at him.\n\n\"And yet, sir, I'll not pretend it made them wretched, not the two of them together. They were off to the moors at the first grey of morning, before ever the men were stirring, and we'd see nothing of them till dusk drove them home, wet to the skin, their hair full of heather and their faces burnt. Brandon would have them up before him, and flog the lad and send Miss Rosalind supperless to her room; and she'd only laugh, and say, 'What do I care? He's had worse, and so shall I!' And next morning they were gone again.\"\n\nHer eyes had wandered to the grate, where the coals had sunk to a dull red seam, and a little ash shifted and fell.\n\n\"It was not like children's fondness, sir, and I knew it even then. They would sit close in the settle, whispering, and turn on any of us that came near with such a look, the same look on both faces, as if they were one creature and we strangers. It frightened me. I could never have told you why.\"\n\nShe did not go on. The fire ticked once, and she sat watching it fade.",
+         "error": null,
+         "id": "970bb7a6-63b7-47d2-a7f1-427e734e9514",
+         "planned_beat_id": "a720f9c5-f31d-4dc8-90d7-55a0091f013c",
+         "status": "completed"
+        },
+        {
+         "content": "She roused herself at last, and took up the stocking again, though her fingers did no more than finger the wool.\n\n\"It was Mr. Aubrey Penhale that changed it, sir: the young master of this very house, as mild and fair-haired a lad as ever sat a horse, and with such manners as we had never seen the like of on our side of the moor. He took to riding up to the Heights on any excuse, or none, and Miss Rosalind bloomed under his courtesy like a rose set in a sunny window; she grew soft-spoken when he was by, and minded her frocks, and laughed at things she would have scorned a twelvemonth before.\"\n\nShe drew a breath, and it caught.\n\n\"And Varrick would come in from the fields, grimed to the elbows, and stand glowering in a corner while the other talked; and I could see her eyes go from the one to the other, sir, weighing them, and I could not bear it, for I knew which must come off the lighter.\"\n\nShe was silent a moment, and the fire settled in the grate before she went on.\n\n\"It was a wet evening in that summer, sir, and I sat alone in the kitchen at the Heights, as I supposed, rocking Wendell, who was but a babe then, when Miss Rosalind came slipping in by the inner door and knelt down by my chair, with her two hands upon my knee. I had seen Varrick stretched along the settle in the shadow beyond the hearth not half an hour before, and he lay so still I took him for asleep, being worn out with the field-work, and I gave him no more thought.\"\n\nHer fingers closed upon the wool.\n\n\"'Mattie, can you keep a secret?' says she. 'Aubrey has asked me, and I have said yes! Now tell me I was right!' And before I could answer her she ran on, and said that Varrick was brought so low by her brother that to marry him now would bring her low as well. I felt such a dread come over me at that, sir, I could scarce draw breath, though I knew not then wherefore.\"\n\nHer voice broke upon the last word, and she bent over the stocking, though she could not see the stitches for the firelight swimming in her eyes.\n\n\"And then, sir, I heard the settle creak. It was no more than a board easing, such as you'd hear a hundred times of a night and never heed; but I turned my head, and I saw a dark shape rise up out of the shadow and slip away by the back door, soft as a cat, and the latch fall to behind it. Miss Rosalind, kneeling there with her back to the settle, saw nothing. And it was only then, when he was gone, that she poured it all out: how Varrick was more truly her own self than she was, and how whatever souls were made of, his and hers were the same.\" She pressed the wool hard against her knee. \"That was the half he never heard, sir. And I knew he had been there, and I held my tongue, and never told the poor girl a word of it.\"\n\n\"Before the night was out, sir, the thunder came up over the moor, and she found him gone. She would not believe it. Out she ran, bareheaded, into the yard, with the rain coming down like rods and the lightning laying the whole hill white, and she stood at the wall calling, 'Varrick! Varrick! Come back, I tell you!' and then listening, and then calling again across the heather till her voice was hoarse with it. He never answered her, sir. Not once.\"\n\nMattie let the stocking lie idle in her lap, and the needles slid together with a small click she did not heed.\n\n\"And in the morning there was no sign of him, nor word, nor so much as a footprint left by the gate. I have asked myself these twenty years what one sentence from me might have done that evening, had I only spoken it in time.\" She lifted her eyes to Pembury, and could not hold his gaze. \"I kept silent, sir; and I have carried that silence ever since.\"\n\nShe was quiet a while, and the fire settled in the grate. When she spoke again it was lower, as though the orchard lay just beyond the shutter.\n\n\"Three years went by, sir. Miss Rosalind was Mrs. Penhale by then, and I had come with her to this house. One autumn evening I was gathering apples under the far trees, with the dusk coming down blue among the branches, when a tall man stepped out from the wall. He wore a fine dark coat, and he stood like a gentleman. I took him for some stranger, until he lifted his head, and I knew him by his eyes alone.\" Her hands tightened in her lap. \"There was little of the wild boy left in that face, sir. It was set cold and hard, like the moor in a frost. 'You know me, Nelly,' says he. 'I have come back.'\"\n\nShe stopped there. The wind tried the casement, and Mattie felt the old chill creep along her arms as if she still stood among the fallen apples, with his shadow lying across her basket.",
+         "error": null,
+         "id": "a18149b7-a557-4dfa-a646-011daf2f6949",
+         "planned_beat_id": "9ddf630e-d0c3-4c0c-acfe-c03a269113f9",
+         "status": "completed"
+        }
+       ],
+       "summary": "Back at the Grange, Mattie recounts to Pembury how a young Varrick was degraded by Brandon, loved Rosalind, and vanished after overhearing a crushing misunderstanding.",
+       "title": "The Housekeeper's Tale",
+       "total": 2,
+       "words": 1804
+      },
+      {
+       "calls": 11,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Martha Bryce",
+          "Ottilie Penhale",
+          "Penhale Varrick",
+          "Varrick"
+         ],
+         "title": "The Hidden Tokens"
+        },
+        {
+         "characters": [
+          "Martha Bryce",
+          "Ottilie Penhale"
+         ],
+         "title": "Consuming the Past"
+        }
+       ],
+       "position": 4,
+       "pov": "Martha Bryce",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "Mattie could not have named the morning it began; only that, by the close of that week, the Grange seemed to her a house with a draught running through it that no shutter would stop. Miss Tilly, who had ever needed coaxing from her pillow, was now dressed and below before the fire was fairly drawn, lingering about the kitchen passage with a careless air that sat ill upon her. When the lad came up from the village with his can, she was at the door before the dairymaid, and Mattie, scouring a pan she had no need to scour, saw a small white hand go quick into a jacket and quicker out again.\n\nIf a parcel came from Harlby for the master, the girl's cheek flushed scarlet and then paled, as though she had been called by name.\n\n\"Why, Martha, how you stare! Am I grown a stranger, that you must watch me so?\"\n\nMattie answered that she was watching nothing but the bread, and the girl laughed and was gone.\n\nBut in the library there stood a cabinet whose little drawer had once lain open to any eye, full of ribbons and pressed leaves; and now it was locked, and the key went up in Miss Tilly's pocket each night. Mattie loved her no less for it. She only found that loving her had become a thing done with the eyes wide, and the heart uneasy.\n\nIt was a raw evening, with the wind fretting at the casements, when Miss Tilly laid down her needle before the candles were well lit and declared her head ached past bearing.\n\n\"I shall go up, Martha; no, you needn't come. I want nothing but the dark and my pillow.\"\n\nShe kissed her father, who scarcely lifted his eyes from his book, and went; and Mattie heard her light step cross the landing, and the bolt drawn after it.\n\nThe master retired within the hour. Then Mattie stood alone in the library with her keys hanging heavy at her waist, and told herself plainly that she was about a mean errand. She had nursed the child; she had no business prying into a child's drawer like a thief into a poor-box. Yet the dread that had sat on her all the week would not be reasoned down. She tried one key, and another, her fingers clumsy with shame, till a small brass one, belonging she knew not to what, turned stiffly and gave.\n\nThere lay no ribbons now. There lay a bundle of letters, folded small and many times handled; a curl of pale hair tied with a thread of silk; and a few dry sprigs of heath and moorland harebell, brittle as ash.\n\nMattie stood very still. Such things were not kept hid for nothing at sixteen.\n\nShe carried the bundle to the table, set the candle near, and drew out the first sheet with fingers that would not keep steady.\n\nThe hand was cramped and wavering, the lines sloping down the page as though the writer had tired before he reached the end of each. Mattie knew it for Master Penhale's before she found the name. It was all ardour, but ardour of a borrowed sort: phrases that smelt of some old book of verses, \"my fairest angel,\" \"the lodestar of my sad existence,\" set down beside complaints that he had coughed all night, that the Heights was cold, that Ezekiel would not keep the fire up. And here and again, more ominous to her than all the rest: \"My father bids me tell you he thinks no harm of our writing.\" \"Papa says I must not lose heart, and asks after you very kindly.\"\n\nBeneath these lay Miss Tilly's own papers, never sent. They were blotted, begun three times over, and abandoned mid-sentence. They were warmer by far than anything she had received, simple and fond, offering him her pity as freely as she might have given her shawl to a beggar child.\n\nMattie laid one down and found her arms gone cold beneath her sleeves. So little had been needed to draw it all out of the girl: a few sickly lines, a kind word, and a door left on the latch.\n\nShe took up the boy's letter again, and read it this time not for its sense but for what lay behind it. The poor lad had never the strength to want anything long; Mattie had seen him whimper over a draught at the Heights door and forget his errand before it was shut. These pages did not tire. Each sheet, however feeble its hand, came round to the same point at the end, as a dog is brought to heel. *My father says. Papa bids me.* It was not the son who wrote so steadily. It was another will, a harder one, and she knew whose.\n\nShe could see him as plain as the candle before her: Varrick in the high-backed chair at the Heights, the fire low, his black eyes on the sickly boy bent over the paper. He would be setting the words in his mouth, and smiling to think whose daughter would read them. Rosalind's child and his own, the Grange joined to the Heights, and all the old wrong of years gone by coming round at last to be paid out of a girl's heart. He had not forgotten one jot of it. He had only grown patient.\n\nA board creaked upon the stair.\n\nMattie swept the letters, the curl and the crumbling flowers into her apron and gathered the corners close in her fist. Her heart knocked at her ribs. It was fear, and it was fear for Miss Tilly, but beneath the fear something was setting hard as frost on a pond.",
+         "error": null,
+         "id": "dc4c879d-9aa3-4ffa-9d68-f6343ea3bfc2",
+         "planned_beat_id": "bb3736be-23c9-432b-98d9-232944908769",
+         "status": "completed"
+        },
+        {
+         "content": "She held her breath and listened. Nothing followed: no slippered foot, no hand upon the rail. Only the wind fingering the casement, and presently a second creak, lower down and slower, the old timbers easing themselves after the warmth of the day, as they had done every night since she first came to the Grange. Mattie let the breath go, but she did not loose her apron.\n\nThe candle had guttered while she started, and burned now so low that the shelves stood round her black and the drawer gaped like a mouth. She stood a long while so, the bundle pressed against her, the curl of pale hair and the dry stalks of ling crackling faintly at every breath she drew. She was ashamed. She had picked a lock that was not hers to pick and read what was never meant for her eyes, and Miss Tilly would call it spying, and Miss Tilly would be right. Yet the drawer stood open behind her, and to lay them back in it, she thought, was to lay the child herself upon the Heights doorstep and knock.\n\nShe took the candle-end and went down by the back stair, feeling for each tread with her foot, the bundle held against her as if it might cry out. The kitchen lay warm and dim. The fire had been banked for the night under a crust of ash, and when she knelt and stirred it with the poker a red eye opened beneath and looked at her.\n\nJust so had she knelt on the hearth at the Heights, years since, with Miss Rosalind's hot hand fast in her own, and heard the girl pour out her heart, half laughing and half wild. And what had come of that night? Rosalind in her grave before she was twenty; the master widowed; Brandon drunk into ruin; and that dark man brooding over the whole of it still, like the weather over the moor.\n\n\"No,\" Mattie said aloud, softly, to the coals. \"Not hers too.\"\n\nLet Miss Tilly hate her, then. Better hated by the child than stand by and watch Rosalind's daughter paid over to settle Varrick's old score.\n\nShe untied the ribbon, which was one of Miss Tilly's own, a faded blue, and laid the first sheet upon the coals. It lay a moment untouched, as if the fire disdained it; then a brown stain crept in from the corner, and the boy's cramped, wavering hand curled up and went black, line by line, before she could help reading a word of it. *Dearest cousin.* She fed the next, and the next, faster now. Miss Tilly's own pages, the warmer ones, scored through and begun again and left off in the middle, caught more readily; they flared up bright and were gone, and the heat of them struck Mattie's face like a reproach.\n\nLast she took the curl of pale hair, and the little crushed sprigs of ling that the child had kept as tenderly as any relic, and let them fall. The hair shrivelled with a mean small hiss. Her hands shook so that she clasped them in her lap; and whether it was mercy she had done or cruelty, she could not for her life have said.\n\nA step on the flags behind her, and a cry. Miss Tilly stood in the doorway in her nightgown, barefoot, her hair loose about her shoulders, her face white as the linen. She had smelt the burning, Mattie supposed, for she sniffed even now like a frightened colt. Her eyes went past Mattie to the grate, where the last scrap of blue ribbon was writhing on the coals.\n\n\"Oh! What have you done? Martha, what have you *done*?\"\n\nShe flew forward and would have thrust her hand into the fire, had not Mattie caught her wrist.\n\n\"Let me go! They were mine! You hard, wicked woman, you've no right! Give them back to me!\"\n\nMattie held fast, though the words went into her like pins, and the child's tears fell hot upon her knuckles.\n\n\"They are ashes, Miss Ottilie, and you may cry till morning and not make them otherwise; and I tell you plainly, the thing is finished, for if another line goes to the Heights, or comes from it, your papa shall hear the whole of it from me.\"\n\nShe did not answer that. She only wrenched her wrist free, and looked at Mattie once, as if she had never seen her before; then she turned and fled, and Mattie heard her bare feet on the stair, and her sobbing all the way up, and the door of her chamber shut upon it.\n\nThe kitchen was very still after. Mattie knelt alone before the grate and took the poker again, and raked the ash over and over, breaking every grey flake that still held the ghost of a line, till there was nothing left but dust and a dull glow beneath. Her knees ached on the cold flags; she did not rise.\n\nShe had meant to cut the thread clean. But she knew that child: Rosalind's child, who had never in her life been crossed. Denied a thing, she would set her heart on it the harder.\n\nThe last coal settled with a soft sigh. Mattie bent nearer the warmth, and found no comfort in it.",
+         "error": null,
+         "id": "81180de1-cad7-4442-a73d-cde76054673c",
+         "planned_beat_id": "38119775-fffd-48fa-8361-37397d7613c0",
+         "status": "completed"
+        }
+       ],
+       "summary": "Mattie discovers and burns the secret letters passing between sheltered young Ottilie Penhale and the sickly Penhale Varrick, trying to sever the growing generational trap.",
+       "title": "Ashes on the Hearth",
+       "total": 2,
+       "words": 1854
+      },
+      {
+       "calls": 11,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Varrick"
+         ],
+         "title": "The Foggy Encounter"
+        },
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Varrick",
+          "Penhale Varrick"
+         ],
+         "title": "The Dying Boy's Plea"
+        }
+       ],
+       "position": 5,
+       "pov": "Ottilie Penhale",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The letters were ashes now; Martha had seen to that, kneeling at the library grate with her lips pressed thin, and since that morning the days had gone by like pages left uncut. Ottilie bore it a week. On the eighth afternoon, while Martha was busy in the still-room, she tied her bonnet with fingers that would not be steady and slipped out by the little gate in the park wall, telling herself, with a lift of her chin, that a girl of sixteen might surely walk where she pleased.\n\nThe moor took her gladly at first. Then the mist came down off the high ground, soft and white as fleece, and folded the Grange chimneys away behind her. It swallowed the clump of firs and the grey crag she had always steered by. She turned once, then again, and saw only the pale wall of it pressing near on every side. The pleasure of her disobedience went sour in her breast, for she could no longer tell which way was home.\n\nShe found a sheep-track at her feet, narrow and pressed bare between the heather, and took it, reasoning that sheep must go somewhere and that somewhere would surely be nearer the Grange than this. But the track forked, and forked again, and each branch ran on between the same dark tufts of ling and the same grey stones beaded with wet, so that she could not have sworn she had not passed that very boulder twice.\n\n\"It's only a little fog,\" she said aloud, and her voice fell dead a yard from her lips.\n\nNothing answered. Far off a curlew cried, thin and rising, and broke off as though something had hushed it. Then, beneath the drip of the heather, she thought she heard a horse: a slow strike of hoof on stone, a pause, another. She could not tell from which side it came; it seemed to shift as she listened.\n\nOttilie stood very still, her skirts heavy with damp. The white walls about her seemed to lean nearer, and she had the strangest fancy that the whole wide moor had turned its face upon her and was waiting.\n\nThe hoof-strokes came suddenly nearer, and out of the white, so close that she started back with a little cry, rose a horse and rider, dark against the fog as a blot on a clean page. The beast stood square across the track, its breath smoking, its flanks beaded like the heather; and the man upon it sat motionless, looking down at her.\n\nShe knew him at once: the swarthy face, the black brows, the erect, careless figure in its riding-coat. It was Mr. Varrick of Blackmoss Heights, who had been so cordial to her on the day she found her cousins. Yet her heart, which had leaped with fright, did not settle at the knowing. It beat on, quick and low, as though it had found something colder in his stillness than in all the mist about her.\n\nBut she had been taught her manners, and pride would not let her show a child's fear.\n\n\"Good afternoon, Mr. Varrick,\" she said, lifting her chin. \"You startled me terribly, coming out of nothing like that!\"\n\nHe swung down from the saddle without hurry, and the leather creaked in the hush like a door opening somewhere behind her.\n\n\"You have wandered a long way from your father's park, Miss Ottilie,\" he said, as easily as though they stood in a drawing-room. \"Three miles, I should judge, and the fog thickening. It is not wise for a young lady to walk the moor alone. Things happen to the unwary up here.\"\n\nWhile he spoke he drew the bridle round, and the horse came broadside across the track behind her, its great dark flank shutting out the way she had come.\n\n\"Then I had better go home at once,\" said Ottilie, \"and thank you for the warning, though I'm sure I don't need it.\" She gathered her wet skirts and stepped aside to pass him.\n\nHe moved too, only a pace, and was before her again. She tried the other side. Again he was there, smiling a little, his hands at rest.\n\nThen the cold of the fog seemed to find its way under her bonnet and down her neck. She could not go until he chose to let her.\n\nHe did not look away. His eyes, deep-set under the black brows, rested on her face with a level, searching patience, as if he were reading a page and meant to come to the bottom of it.\n\n\"Since fortune has brought us together,\" he said, \"I'll own I've been wishing for a word with you, Miss Ottilie. About certain letters. They came very regularly to the Heights for a while, and then they stopped, all at once, without a line of farewell. I should like to know why.\"\n\nThe blood rushed into her cheeks so hotly that the damp on them seemed to scald. He knew. Martha had burned every one, and Ottilie had cried herself to sleep over the ashes, and all the while he had known.\n\n\"They were not *your* letters,\" she said, her pride rising over her shame. \"I don't see why I should tell you anything about them.\"\n\nHe only smiled. The fog had drawn in closer while she spoke, softly, wall by wall, until there was nothing in the world but the dark horse, the grey stones, and his watching face, and she felt like a guest who has been shown into a room and hears the door shut behind her.",
+         "error": null,
+         "id": "578e142e-5447-4193-a784-015cd219ac12",
+         "planned_beat_id": "bada0907-293f-4f08-a044-81216601a391",
+         "status": "completed"
+        },
+        {
+         "content": "\"Then I'll tell *you* something instead,\" said Mr. Varrick, quite pleasantly, as if he were granting her a favour. \"Since those letters stopped, my son has been ill. He keeps to the house now. He sits by the window that looks down the road, and he watches it, hour upon hour, as though somebody had promised to come along it.\"\n\nOttilie stared at him. The mist beaded on his black brows, and he did not trouble to brush it away.\n\n\"But I didn't stop them!\" she cried, and her voice came out thin and broken in the wet air. \"Not of my own will, I didn't. They were *taken* from me. Martha found them in my drawer, and she burned them, every one, and I begged her not to. You can't say *I* did it.\"\n\nHe lifted one gloved hand a little and let it fall, as a man waves off a fly.\n\n\"Taken or given up,\" he said, \"it's all one to a boy at a window.\"\n\nShe opened her mouth and found nothing ready to put in it. It was *not* all one; she knew it was not; yet the more she turned it over, the less she could see how it helped Penhale. Her fright had somehow slipped away beneath her, and in its place was a hot, muddled feeling, as if she had been caught at something and must defend herself without quite knowing what it was.\n\nHe watched her while she floundered, his eyes fixed and dark under the dripping brim, and he seemed in no haste at all.\n\n\"He's wasting,\" he went on, slowly, laying each word down as a man lays stones in a wall. \"You'd not know him now. His wrists are like a bird's. He coughs in the night, long after the house is quiet; I hear it through the boards. Food is set before him and carried away again cold. And when he does speak, which is seldom, it is your name he speaks, and nothing else worth the hearing.\"\n\nOttilie's hands had crept together at her breast. She saw it as he said it: the thin face at the pane, the plate taken out untouched, the cough going on and on in a dark room.\n\n\"You played with him,\" said Mr. Varrick. \"A sickly lad, that had never had a kind word from anything prettier than a sheepdog, and you wrote him sweet nonsense until he believed it, and then you dropped him. Cast him off, and went home to your father's fire.\"\n\n\"I *didn't*,\" she whispered; but it had no force in it.\n\nThe fog pressed close and white about them. She was no longer afraid of the man on the horse. She was afraid of herself.\n\n\"Then perhaps\u2014\" Ottilie began, and had to stop, for her lip was shaking. She caught at the edge of her cloak and held it hard. \"Perhaps if I wrote him only *one* letter more? Just one, to say I didn't mean it, and that I'm sorry he's ill, and I'm not angry? Martha needn't know. I could manage it somehow. Wouldn't that comfort him a little?\"\n\nMr. Varrick looked down at her without any change in his face.\n\n\"Paper,\" he said. \"He has had paper. It's not paper will mend him.\" The horse shifted under him, and he gathered the rein without glancing at it. \"The sight of you might. Nothing else will.\"\n\nOttilie said nothing. The mist had got into her hair and was running cold along her neck.\n\n\"So you'd let him go, would you?\" he asked, very quietly. \"Your own cousin, your own blood, and you'd sooner see him into the churchyard than put yourself out to speak a kind word to him.\"\n\nSomething in the question made her uneasy. It came too neatly, like a gate swung to behind her, and she had a faint sense of being driven where she had not meant to walk. But when she tried to hold to that feeling, the thin face at the window rose up in front of it, and the cough in the dark, and she could not.\n\nHe seemed to see that she could not, for he asked her nothing more. He only looked at her a moment longer, as a man looks at a field he has finished ploughing, and then he drew the horse's head round and backed it off the track into the heather. The way home lay open before her, grey and empty, as easily as it had been shut.\n\n\"Go on, then,\" he said. \"I'll not keep you from your father.\" He settled himself in the saddle. \"But you may tell yourself what you like, Miss Ottilie, on the road. The lad's life is in your hands. Not mine. Yours.\"\n\n\"That isn't *fair*,\" she said, but he had already turned away. The hoofs went off softly into the white, and in a little while she could not hear them at all.\n\nShe began to walk. Then she began to run, and stumbled on a stone and caught herself, and walked again, because running did no good. The moor was quite still. Not a bird spoke; the fog lay on the heather and kept every sound to itself. She told herself she had done nothing, nothing at all, that Martha had burned the letters and not she. Yet with every step she carried the thing he had given her, close and heavy as a parcel she had never asked for, and could find no way to set down.",
+         "error": null,
+         "id": "eb11d80e-542c-4f47-b0da-2ce1265adb2c",
+         "planned_beat_id": "156da7e0-d9b9-4cf0-8f68-e304137b1727",
+         "status": "completed"
+        }
+       ],
+       "summary": "Varrick intercepts Ottilie as she wanders the moors and manipulates her empathy, telling her that his son is dying for love of her.",
+       "title": "Waylaid on the Moor",
+       "total": 2,
+       "words": 1860
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Martha Bryce"
+         ],
+         "title": "Leaving the Shelter"
+        },
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Varrick",
+          "Penhale Varrick"
+         ],
+         "title": "The Threshold of Blackmoss"
+        }
+       ],
+       "position": 6,
+       "pov": "Ottilie Penhale",
+       "queued": 2,
+       "reason": null,
+       "replicate": 1,
+       "scenes": [
+        {
+         "content": "The grey of morning had scarcely crept past the shutters when Ottilie came down, her cloak over her arm, and found Mattie planted before the parlour door as squarely as a gatepost. The housekeeper's keys hung jangling at her waist; her old brown shawl was crossed upon her bosom and knotted behind, as if she meant to stand there till noon.\n\n\"You'll take your breakfast first, Miss Tilly, and a good fire with it, for the frost lay white on the lawn at six, and I'll not have you catching your death for the sake of a whim you've not thought out.\"\n\nOttilie stood gazing at her. How many winters had she nestled against that very shawl, and loved the music of those keys going up and down the passages at night, because it meant that all was locked and safe? Now the jingling sounded to her like a gaoler's round, and the warm parlour behind Mattie's broad back seemed only a pretty box with the lid shut fast.\n\n\"Dear Martha,\" she said, lifting her chin, \"do you mean to keep me in there forever?\"\n\n\"Forever? No, nor need I, if you'd be ruled by them that love you,\" Mattie answered, folding her arms upon the shawl. \"Have you forgot already the little packet I put into the grate a week since, and how you knelt and cried to see the flames take it? I burned those letters for your good, Miss, and I'd burn a hundred more. And mark me now: the man on the moor does nothing without a reason of his own, and he wants something of you that's for his own ends and none of yours, whatever soft tale he tells you on the road.\"\n\nOttilie heard every word. Yet she could not make them fit the picture that rose before her of a pale face on a pillow at the Heights, the thin hands she remembered, the eyes turned all day toward the window for her coming. What ends could there be in that? Only a sick boy, waiting. And the more Mattie frowned, the firmer her pity set within her, until it was no longer pity at all, but a thing she meant to do.\n\n\"I am not a child any longer, Martha,\" she said, and her cheeks burned, but she would not drop her eyes. \"I am sixteen, and you may not keep me behind glass like the wax fruit on the sideboard. _You_ burned his letters. _I_ did not. And he will think I have forgotten him, and he lies there every day, and you say yourself his life is uncertain. Would you have him die believing that? I won't. I _won't_, whatever you or anybody says.\"\n\nShe watched Mattie's face as she spoke. The frown that had knit the housekeeper's brows began to loosen. The colour went out of her cheeks, and her mouth, which had been set so hard, fell a little open. The arms crossed upon the shawl drew tighter, as though she had taken a chill.\n\n\"Miss Tilly,\" she said, very low, \"you don't know what you're saying, child; you don't know that house.\"\n\nOttilie saw the fear plainly, and she understood it was real. But she would not take it into herself. She smoothed the cloak upon her arm and stood quite still.\n\nA voice called from the kitchen passage: the dairymaid, crying that the milk had turned and the churn would not come, and would Mrs. Bryce come quick. Mattie turned her head, then turned it back.\n\n\"Don't you stir, Miss,\" she said, and went, her keys clashing down the passage like a warning she had left behind her.\n\nOttilie did not wait to hear them die away. She caught up her bonnet from the hall table, tied the strings under her chin with fingers that would not keep steady, and flung the cloak about her shoulders. The garden door gave without a sound, and she ran down the frosted walk between the box hedges and lifted the latch of the little gate.\n\nThen the wind met her. It came straight off the heather, sharp and wild and smelling of peat, and it snatched her breath and stung her cheeks until she laughed aloud.\n\n\"There, Martha! You see I can manage very well alone!\"\n\nStill, she thought of the soured milk, and of Mattie coming back to an empty parlour.\n\nShe went on along the lane until the park wall ended in a tumble of grey stones, where a stile let out upon the open ground. There she stopped, one hand on the cold top bar, and looked back.\n\nThe Grange lay snug in its hollow, sheltered by its larches. Smoke went up from the chimneys in thin blue threads that the wind could not reach, and a lamp still burned in the parlour window, yellow against the grey morning, the very window where she had sat all her life to watch the hills. How small it looked from here, and how safe, like a house in a picture-book that one shuts and puts away.\n\n\"Goodbye, little house,\" she whispered, half laughing, half ashamed of herself. \"I shan't be long.\"\n\nThen she turned. Before her the moor climbed dark and bare to the sky, and the track ran up into it, narrowing as it went. She gathered her cloak, set her foot upon the stile, and did not look round again.",
+         "error": null,
+         "id": "dd5182d4-4c48-4612-8fca-02640e904ada",
+         "planned_beat_id": "27351ef9-f888-4e9e-97d6-ef599ae21dea",
+         "status": "completed"
+        },
+        {
+         "content": "The track grew worse as it climbed. Loose stones turned under her boots, and twice she had to catch at the heather to keep from falling. The wind came harder with every step. It tore at her bonnet strings until the knot gave, and she had to hold the brim down with one hand while the ribbons lashed her cheek like something alive. Her breath came short. Her skirts were wet to the knee.\n\nThen she reached the last rise and stopped.\n\nBlackmoss Heights stood out of the grey before her, low and dark, its walls the colour of the stones around it. A row of stunted firs leaned beside the gable, every one bent the same way, as if the wind had pressed on them for a hundred years. No smoke showed, and no face at any window. Yet the house did not look empty. It looked as if it had been waiting for her.\n\n\"I am not afraid,\" she said aloud, and the wind carried the words away. She lifted her chin and went on toward the door.\n\nShe had not reached the step, had not even lifted her hand, when the door swung inward on its hinges and Varrick stood in the gap. He filled it entirely, dark against the darker passage behind him, as though he had been standing there some while with his eye upon the path.\n\n\"Miss Penhale,\" he said, and bowed. It was a proper bow, neither too low nor too slight. \"You have had a hard climb of it. The wind is cruel on that last stretch.\"\n\nOttilie had braced herself for a scowl, or a gruff word she might toss her head at. This civility found her unready. She let go of her bonnet brim, then wished she had not, for the ribbons flew up at once.\n\n\"I said I would come,\" she answered, rather too quickly, \"and so I have, uncle. I don't break my word.\"\n\n\"No,\" he said. \"I did not suppose you would.\"\n\nHe did not smile. But his eyes rested on her, level and unhurried, and something in them was pleased, quietly and thoroughly, as a man is pleased when a sum comes out right. She could not tell why that should make her want to step back.\n\nThen he moved aside, slowly, as a man draws back a curtain, and the passage behind him opened on a low room where a fire burned red in a deep hearth.\n\nPenhale sat close beside it in a high-backed chair, a grey shawl pulled about his shoulders and drawn up nearly to his ears. Ottilie had remembered him as pale. She had not remembered him like this. His face had grown narrow, the bones of it showing plain under the skin, and his hands, lying on the shawl's fringe, looked thin enough for the firelight to shine through.\n\nAt the sight of her he half rose, then sank back, as though the effort cost him more than he had to spend.\n\n\"It's you,\" he said, in a high, fretful voice. \"It *is* you. I told them you would never come.\"\n\nHis eyes were bright, too bright, and fixed on her hungrily. Ottilie felt her throat tighten. So it was true, every word of it: he had been pining, and she had let him.\n\nPenhale's fingers worked at the fringe of his shawl. \"You never wrote,\" he said. \"Not once, all these weeks. I watched for the boy every day, and every day there was nothing. Don't stand there in the cold. Come in to the fire, can't you? The wind comes straight through to me.\"\n\nOttilie stayed on the step. Her cheeks burned, and not only from the wind.\n\n\"I *did* write,\" she said. \"That is, I would have. They were taken from me, Penhale, every one, yours and mine together. Martha found them and burned them, and I cried half the night. I never forgot. You mustn't think I forgot.\"\n\nAs she spoke, she remembered how she used to wait for those folded notes, and how she had read them over by candlelight with her heart running fast. The old warmth came back to her, sweet and foolish, and she leaned toward the fire a little.\n\nVarrick had not moved. He stood just at her shoulder, so close that she felt rather than saw him there. He was listening to every word, and he did not interrupt.\n\n\"Come in, then,\" Varrick said. \"Your cousin is not to be kept waiting in the draught. You can see for yourself he has none to spare.\"\n\nIt was gently said. Ottilie did not move at once.\n\nThe step beneath her was hollowed in the middle, worn smooth by feet that had crossed it long before hers. Behind her the moor ran away grey and wide under the driving cloud, and somewhere down there, past the ridge, lay the Grange, and papa, and Martha scolding in the kitchen. Before her the fire leaped, and Penhale's bright eyes waited on her face.\n\n\"I'm not afraid,\" she said, though nobody had asked her. She lifted her chin. \"I came to see Penhale, and I shall.\"\n\nShe stepped over the sill into the warmth. The smell of peat smoke closed about her.\n\nBehind her the door swung to, heavy on its hinges, and she heard the latch drop into place with a sound like a word that could not be taken back.",
+         "error": null,
+         "id": "5aee496f-da75-4edb-bea6-de11bffe4a49",
+         "planned_beat_id": "14d6ce9b-7ebd-400c-a278-42428c28e761",
+         "status": "completed"
+        }
+       ],
+       "summary": "Drawn by Varrick's design, Ottilie moves toward Blackmoss Heights to bind the rival families through her union with Penhale Varrick.",
+       "title": "The Union of the Houses",
+       "total": 2,
+       "words": 1812
+      },
+      {
+       "calls": 11,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Pembury"
+         ],
+         "title": "Arrival at Fallowmere"
+        },
+        {
+         "characters": [
+          "Pembury",
+          "Varrick",
+          "Wendell Ashdown"
+         ],
+         "title": "Ascent to Blackmoss Heights"
+        }
+       ],
+       "position": 1,
+       "pov": "Pembury",
+       "queued": 2,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "The chaise came to a stand before the gate of Fallowmere Grange a little after four o'clock, when the November light was already failing behind the long shoulder of the moor. Pembury let down the glass and looked out upon his new dominion with the air of a man inspecting a picture he had bought chiefly for its frame.\n\nIt was a solid house, he granted it that: grey stone, square and low-browed, its chimneys stout as gateposts, its windows deep-set as if to keep their own counsel. The grounds before it lay empty, a rough lawn gone sallow with the season, a row of firs leaning all one way, and beyond the wall nothing but heath rolling off into a dun obscurity that might have been cloud or might have been more heath. Not a cottage, not a spire, not so much as a wandering sheep.\n\n\"Capital,\" said he, half aloud, and smiled at his own satisfaction. In town he had declared to anyone who would listen that he wanted only to be let alone, and here, it seemed, was a country that had taken him at his word.\n\nThe postboy, stamping his feet upon the frozen ruts, said nothing whatever; and Pembury, stepping down, thought that a very proper beginning.\n\nAn elderly woman met him in the hall with a candle, curtsied as stiffly as if her knees had been hinged by the same smith who made the door, and led him through room after room where the furniture stood sheeted like mourners at a graveside. She knelt at each hearth in turn and coaxed a fire from the damp kindling; the flames rose obligingly enough, but the cold had sunk so far into the walls that they seemed only to light it, not to drive it out.\n\n\"You keep the place in admirable order,\" Pembury observed, drawing off his gloves and at once regretting it. \"I confess I had looked for cobwebs and owls, and find instead a house that has merely been asleep, and waits, I suppose, to be told whether it is worth the trouble of waking.\"\n\n\"It's been shut since Michaelmas, sir. Fires'll take hold by morning.\"\n\nHe thanked her, and said something agreeable about the prospect from the windows, though there was nothing in them now but his own candle and his own face. When her footsteps had gone off down the passage he stood listening, and heard no clock, no carriage, no voice anywhere; only the faint tick of the coals. He had boasted of wanting solitude. He had not bargained for a silence that seemed to be listening back.\n\nThe study, when he had carried his candle there after a solitary dinner, proved the least hostile room in the house. It was small enough for the fire to make some headway against it, and lined with shelves whose books, on inspection, ran chiefly to sermons and farriery. Pembury drew a chair to the hearth, unfolded the lease upon his knee, and read it through with more attention than he had given it in his solicitor's chambers, where it had seemed a mere formality between himself and his retirement.\n\nThe terms were plain enough. The landlord's name stood at the foot in a hand so heavy that the pen had nearly gone through the paper: *Varrick*. Beneath it, by way of direction, was written *Blackmoss Heights*, with a note that the farmhouse lay some four miles further up the moor.\n\n\"Four miles,\" he said aloud, and the words went out into the room and did not come back. \"It would be a discourtesy, I think, to occupy a man's house a full week and never once present myself at his door. Whatever the fashion may be in these parts, a gentleman owes his landlord that much.\"\n\nHe told himself it was duty. He told himself, too, that a man who had come so far to study solitude might fairly study his neighbours as well. That some smaller, quieter part of him simply wished to hear another voice was a notion he set aside, as he folded the lease, for some other evening.\n\nThe frost came on the second night, and by morning it had written itself over every pane in a fine grey script that Pembury could not read. For three days thereafter the clouds hung so low upon the moor that the hills beyond the garden wall were rubbed out entirely; there was no farmhouse to be seen, no chimney-smoke, no road but the white ruts that ran a little way from the gate and then gave up the attempt.\n\nHe began by finding this agreeable. He walked the length of the drive each forenoon with his hands behind him, remarking upon the stillness as a man remarks upon a picture. By the third afternoon he walked it twice, and then a third time, and caught himself stopping at the gate to stare up the slope where the lease said the Heights must lie, as though staring might thin the fog.\n\n\"I came here to be quit of company,\" he said to the housekeeper, when she brought his tea, \"and the moor, it seems, has taken me at my word with a thoroughness I hardly think I asked for.\"\n\nShe said the weather would likely hold.\n\nWhen she had gone he went again to the window. The light was failing, and the cloud had come down so close that it pressed, he fancied, against the very glass.",
+         "error": null,
+         "id": "6ae5e52f-b21a-46db-b1fc-f0dcf9005373",
+         "planned_beat_id": "58b4bf78-263e-45b2-846f-d567a82d88d7",
+         "status": "completed"
+        },
+        {
+         "content": "The next afternoon was raw rather than foggy, and Pembury, seizing upon the change as upon a reprieve, buttoned his greatcoat, took up his stick, and set out on foot with the lease folded in his breast pocket like a letter of introduction. For the first mile the track was plain, its way marked by upright stones whitened on the windward side. He hummed a little as he went.\n\nThen the snow began. It came thin at first, and he had leisure to remark how prettily it powdered his sleeves, but it thickened as the ground rose, until the hum died in his throat and the stones went under one by one, swallowed by drifts that filled the hollows. He stopped repeatedly to search for the next marker and found only whiteness. His feet grew strange to him; his cheeks stung, and then ceased to sting at all.\n\nWhen at last a low, squat shape heaved out of the murk, its few stunted firs all leaning one way as though the wind had beaten them into submission, Pembury felt no triumph at the sight of it, only a dull, unaccountable reluctance to go nearer.\n\nHe knocked with his stick, and then, receiving no answer, with his fist. At once a baying arose within, deep-throated and multiplied, as though the house kept a pack rather than a pair. Pembury waited, stamping, while the clamour swelled and no human step answered it. At length a bolt grated; the door was dragged inward against the drift, and a young man stood in the gap: broad, bare-headed, his hair hanging uncombed over a brow that seemed fixed in a scowl, his coarse shirt open at the throat.\n\n\"I beg your pardon for so unseasonable an intrusion,\" Pembury began, with what cheerfulness his frozen lips could muster, \"but I have walked up from the Grange, and the weather has rather outrun me.\"\n\nThe youth said nothing. He jerked his head toward the interior and turned his back, leaving the door to swing.\n\nPembury followed him into a low kitchen, stone-flagged and thick with peat-smoke. Three dogs closed about his legs, stiff-coated, lips lifting. He stood very still.\n\n\"Fine animals,\" he ventured.\n\n\"They bite,\" said the young man, and stared.\n\nA door at the far end of the kitchen banged open upon a gust of white, and a tall man came in from the yard, stooping beneath the lintel. He shook the snow from his shoulders as a dog shakes water, unhurried, and only then lifted his eyes, black beneath heavy brows, to the stranger standing among his hounds.\n\nPembury summoned his best manner. \"Forgive me. I am Pembury, your new tenant at Fallowmere Grange, or rather, the new tenant of whoever may be master here. I thought it only proper to pay my respects in person, though I confess the weather has made something of a pilgrimage of it.\"\n\nThe man did not offer his hand. He drew off his gloves finger by finger and laid them on the settle.\n\n\"Varrick,\" he said. \"The Grange is mine. You might have written.\"\n\nHe spoke with exact and chilling correctness, as one acknowledges a debt he means to dispute. Pembury, his smile stiffening on his lips, felt the warmth of the fire at his back and found it no comfort at all.\n\nThe silence lengthened. Somewhere above, the wind found a loose slate and worried at it.\n\nPembury, who could never abide a pause, turned with renewed amiability toward the young man by the hearth. \"And this, I take it, is your son? I fancy I see something of the family in the brow, the same disinclination to suffer fools, if you will forgive my saying so.\"\n\nVarrick laughed once, a short, mirthless sound that had nothing of amusement in it.\n\n\"My son? That is Wendell Ashdown.\" He let the name fall as a man drops something soiled. \"He eats at my table. You need not trouble yourself with him further.\"\n\nPembury glanced back, an apology already forming, and it died unspoken. The youth had gone rigid against the chimney-breast, his great brown hands clenched at his sides, and the look he bent, not upon Pembury but upon Varrick, smouldered with a hatred so settled, so patient, that it seemed older than the house itself.\n\n\"I'm no kin of his,\" he muttered. \"Nor ever shall be.\"\n\nVarrick did not so much as turn his head.\n\nPembury, finding no purchase anywhere in that kitchen, let his eyes go to the single deep-set window. The panes had dimmed while he stood there; what had been a grey murk was now a blind, whirling dark, and the snow drove against the glass with a dry, insistent hiss.\n\n\"I perceive I have stayed beyond my welcome, and beyond the daylight too,\" he said, contriving a little laugh. \"If you would be so good as to lend me a lantern, or better still a lad who knows the track, I should be home before the worst of it, and trouble you no further.\"\n\nVarrick turned a glove over on the settle. \"I have no lad to spare. Nor horse, nor lantern.\"\n\n\"Then perhaps your... perhaps Mr. Ashdown\u2014\"\n\n\"Not for you,\" said Wendell, without looking round.\n\nPembury stood with his hat in his hands. Behind him the dogs settled, watching. The wind leaned on the door he had come through, and he understood, coldly and completely, that it would not open for him again tonight.",
+         "error": null,
+         "id": "1ee77ab9-295b-4fd3-a03d-70ddd4c84e7d",
+         "planned_beat_id": "1f621a17-aa36-49eb-9778-2d8fad06525c",
+         "status": "completed"
+        }
+       ],
+       "summary": "Pembury rents Fallowmere Grange and ventures up to Blackmoss Heights in a storm, encountering the hostile household of Varrick and Wendell Ashdown.",
+       "title": "The Tenant of Fallowmere Grange",
+       "total": 2,
+       "words": 1828
+      },
+      {
+       "calls": 11,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Pembury",
+          "Rosalind Ashdown"
+         ],
+         "title": "The Scratched Names"
+        },
+        {
+         "characters": [
+          "Pembury",
+          "Varrick",
+          "Rosalind Ashdown"
+         ],
+         "title": "Reading the Dead"
+        }
+       ],
+       "position": 2,
+       "pov": "Pembury",
+       "queued": 2,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "The servant who led him up carried the candle low and shaded it with her palm, as though the very stairs might report them. She was a stout, unlovely woman with a shawl pinned crookedly at her throat, and she spoke only once, at the turn of the landing, to bid him tread soft, for the master was particular about this room and would not have it used if he knew of it. Pembury inquired why. She could not say, she answered; it was no business of hers, and she had her own work to mind. Then she set the light in his hand, pushed open a door that groaned upon its hinges, and was gone before he had well crossed the threshold.\n\nThe chamber held little: a chair, a washstand, and against the wall a great oaken case, black with age, square as a coffer and nearly tall enough to touch the ceiling. Its front was fitted with panels that slid in grooves. He drew one aside and found within a bed, a narrow window, and space enough for a man to sit.\n\nPembury climbed in, candle and all, and ran the panels shut behind him. He fancied himself now secure against Varrick's scowl, the young widow's disdain, and the lowering silence of the unlettered youth. A cupboard, it seemed, was the only civil lodging the Heights afforded.\n\nThe ledge beneath the window was barely wider than a man's hand, and Pembury set his candle upon it with some care, lest the flame catch the curtain of the bed or the cobwebs gathered in the lattice. A few old volumes lay stacked in the corner there, their spines softened with damp; he pushed them aside to give the light room, and in so doing remarked that the paint of the ledge was not smooth, as he had supposed, but roughened all over with fine lines, crossing and recrossing, like the scoring a child makes upon a slate.\n\nHe took it at first for the idle mischief of some former occupant, a schoolboy's pastime against a rainy afternoon. But, bending nearer, so that the candle warmed his cheek, he perceived that the lines were letters, and the letters a name, set down again and again in every manner of character, some bold and sprawling, some cramped and small as print: _Rosalind Ashdown_. And here, in a tighter hand, _Rosalind Varrick_; and there, crowded against the sash, _Rosalind Penhale_.\n\nPembury drew back a little. The light trembled on the grooves. What he had meant only as a diversion before sleep had grown, he knew not how, into something nearer disquiet, as though he had opened a letter not addressed to him and found it still warm.\n\nHe put out a finger and drew it along the nearest of the names. The grooves were shallow, and smoothed at their edges, as stone steps are smoothed by long treading; the paint within them had dulled to the colour of the wood beneath, and dust lay packed in the hollow of every letter. They were not the work of last winter, nor of the winter before. Some, indeed, were so faded that he could make them out only by the shadow the candle threw across their ridges, and these he followed more by touch than sight, as a blind man reads a face.\n\nYet faint or plain, the hand never tired of itself. It had written _Rosalind_ a score of times, and a score again, round the knots and up to the very sash, as though the writer feared the name might slip from her if she let it rest a moment.\n\nIt was the surnames that held him. A girl may own one name by birth and another by marriage; that is the common course of things. But three? _Ashdown_ he could not place; _Penhale_ was strange to him likewise. _Varrick_, however, he knew well enough, and he could not, for his life, conceive what woman would willingly set her name beside that of his churlish landlord, still less carve it there over and over, like a prayer.\n\nA gust struck the house then, and the lattice shook in its leads as though a fist had been laid against it; the snow hissed upon the panes, and the candle, shrinking from some draught he could not feel, bowed its flame almost to the tallow and lay there, blue and doubtful, before it rose again. In that brief dimness the closet seemed to draw in about him. Its panelled walls, which a quarter of an hour since he had thought merely mean, a box fit for linen or for a guest nobody wished to keep, took on another aspect altogether.\n\nSomeone had sat here. Not slept only, but sat, as he sat now, with her knees drawn up, perhaps, and the light at her elbow, and the wind going over the moor outside exactly as it went tonight; and she had bent to this ledge with a pin or a nail, alone, and set down her name, and set it down again, and had not been able to leave off.\n\nPembury found that he had ceased to rub the grooves. He took his hand from the paint as one takes it from the cover of a coffin, and sat very still, listening to the storm, and to the small, labouring breath of the candle, and to the house beneath him, which made no sound at all.",
+         "error": null,
+         "id": "a2185a42-ba9a-4c69-8008-6b16e9fd6d02",
+         "planned_beat_id": "87f06c36-6097-4f46-81e9-5bf3b18d392d",
+         "status": "completed"
+        },
+        {
+         "content": "Sleep, he knew, would not come for the asking. He shifted his candle along the ledge to escape the names, and its light fell upon a few books stacked at the far end, so swollen with damp that their boards had warped apart like the lips of shells. The topmost gave off a smell of mildew and old cellars as he lifted it. It was a Testament, small and much handled, and on the flyleaf, in letters that strove after a grown woman's flourish and did not quite achieve it, stood *Rosalind Ashdown, her book*, with a date some twenty-five years gone.\n\nHe turned the leaves, meaning only to pass the hour. But the print was nowhere left in peace. Every margin, every blank leaf, every narrow channel between the columns was crowded with a girl's faded, cramped writing, brown as dead fern, running crooked where the pen had hurried.\n\nPembury bent closer, and his unease, though it did not quite leave him, gave way to something warmer and less seemly. The carver of the ledge had found her tongue.\n\nHe read where the ink was thickest.\n\n*An awful Sunday*, the girl had written. *Rain all day, and Brandon master now, and so Varrick and I may not sit at the fire. He says the hearth is for his betters. He called Varrick a vagabond and a gutter-brat, not fit to sit with me, and swore he would thrash him if he so much as looked at the chimney-corner again. So we are in the back-kitchen, under the dairy-woman's cloak, cold as stones. Varrick does not cry. I wish he would. We mean to take the cloak and run out on the moors.*\n\nPembury raised his eyes from the page. The storm was beating at the lattice. *Varrick.* The name looked out at him from that childish scrawl like a face at a window, and it was not the face he had met at supper.\n\nHe thought of the man below stairs, the lifted hand and the cold, grudging welcome. He had taken it all for plain churlishness. Now it began to look more like the old ache of a wound that had never healed.\n\nThe candle had sunk to a stub, and its flame leaned and shivered in some draught he could not find. Pembury let the book slide to his knee, meaning only to rest his eyes a moment, and the storm, hammering at the lattice with a dull and patient fury, carried him down by degrees into a doze that was neither sleep nor waking. Somewhere in it a fir-bough began to scrape and tap upon the glass, and he resolved, with the heavy logic of dreams, to silence it. He struck his fist through the pane, and closed his fingers not upon a branch but upon a small hand, cold as the snow itself, which seized his own and would not loose it.\n\n\"Let me in! Let me in! I'm Rosalind Penhale. I've lost my way!\"\n\nHe tore at the grip and could not break it. Terror made him merciless: he dragged the thin wrist down upon the broken edge and sawed it to and fro, until the blood ran warm over the sill, and he heard his own voice cry out aloud.\n\nHe woke to his own cry still ringing in the closet, and to footsteps hurrying along the boards beyond. A light came shaking up the passage, and the sliding panel stood an inch ajar; through it Pembury saw Varrick at the chamber door, in shirt and breeches only, his feet bare, the candle trembling so in his grasp that the shadows leapt about the walls like startled birds. His face had no more colour in it than tallow.\n\n\"Who's there?\" he demanded, low and hoarse, as though he dreaded an answer.\n\nPembury pushed back the panel, mortified, his hands not yet steady. \"It is only I, sir, your guest, and I beg your pardon most heartily. I have had the misfortune to dream abominably. A child at the window, sir, a little cold hand that would not let go, crying to be admitted, and calling herself Rosalind Penhale. I fear I cried out.\"\n\nVarrick's features convulsed as if struck. For a moment he could not speak.\n\n\"Get out,\" he said at last. \"Take the light. Go.\"\n\nPembury caught up the guttering stub and stepped out into the passage. There he stopped, for the stair lay black before him and his feet would carry him no farther. Behind him he heard the bed-boards creak under a heavy knee and the lattice wrenched open, so violently that the hinge shrieked. A gust came roaring along the passage, and the snow came with it.\n\nThen came a sound he would not have believed that hard throat could make. It was a sobbing, wild and unrestrained, torn up out of the man by the roots.\n\n\"Come in! Come in!\" Varrick cried into the whirling dark. \"Rosalind, do come. Oh, my heart's darling, hear me *this* time, at last!\"\n\nThe wind answered him and flung the snow in his face. Pembury saw the yellow glimmer through the door-crack lean and drown, and the chamber went as dark as the passage. Nothing else replied.\n\nPembury stood with his back against the cold wainscot and held his breath. He was chilled to the marrow. The churlish host at supper was no longer in his mind. He felt himself an intruder who had blundered upon a grief far older than any quarrel of that evening, and he had no right to hear it.",
+         "error": null,
+         "id": "fe4ca391-748d-40e4-acbd-163aff6e3635",
+         "planned_beat_id": "16032f9d-e088-4be6-97b5-5b358112f4b7",
+         "status": "completed"
+        }
+       ],
+       "summary": "Trapped by the snow for the night, Pembury sleeps in an old closet bearing scratched names of the dead Rosalind and reads her tragic diary while Varrick weeps in the storm.",
+       "title": "The Oak Closet",
+       "total": 2,
+       "words": 1844
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Martha Bryce",
+          "Pembury",
+          "Varrick",
+          "Brandon",
+          "Rosalind Ashdown"
+         ],
+         "title": "Reminiscence by the Hearth"
+        },
+        {
+         "characters": [
+          "Martha Bryce",
+          "Pembury",
+          "Rosalind Ashdown",
+          "Aubrey Penhale",
+          "Varrick"
+         ],
+         "title": "The Misunderstood Vow"
+        }
+       ],
+       "position": 3,
+       "pov": "Martha Bryce",
+       "queued": 2,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "The wind came down off the moor that evening with a sound like a thing that wanted entry, and Martha Bryce drew her chair nearer the hearth and took up her sewing, for she could not abide idle hands. Mr. Pembury sat opposite, wrapped to the chin, and she marked how he started at every rattle of the casement; his night at Blackmoss Heights had left him paler than any snow-wading should.\n\n\"You lived there once, I think,\" said he. \"Then tell me, Mrs. Bryce: what manner of household is it? I never in my life met such a set! Who are they, and how came they to hate one another so?\"\n\nShe threaded her needle slowly, and considered. It was a servant's part to oblige the gentleman who paid the rent; but it was something besides that loosened her tongue, for she had carried those years a long while with nobody to set them down before.\n\n\"If you will have it, sir,\" she said, \"I shall tell it as plain as I can, though it is no cheerful history.\"\n\n\"It began,\" she said, \"one summer night when I was hardly more than a child myself, and the master, old Mr. Ashdown, came home from Liverpool on foot, three days' walking, and set down his greatcoat on the kitchen flags as if it held a great weight. When he opened it there was a child within: a dirty, ragged, black-haired thing, old enough to walk and talk, that stared round at us all and gabbled over some speech nobody could understand.\"\n\nShe drew her thread through and was silent a moment. She could see it yet: the mistress scolding, the children craning, the gypsy eyes turning from face to face.\n\n\"He had found it starving in the streets, sir, and owned to no one. The mistress was ready to fling it out of doors; and I, God forgive me, put it on the landing of the stairs that night, hoping it might be gone by morning. It had no name but what they gave it after. Varrick, they called him. And I was the first that shrank from him.\"\n\n\"Young Brandon hated him from the first hour,\" she went on, \"for the master had brought him a fiddle from Liverpool, and it came out crushed to morsels in that greatcoat. He never forgave the boy. He would strike him behind the master's back, and pinch him, and call him beggar and imp; and the child would take the blows without shedding a tear, which only galled Brandon the worse.\"\n\nHer needle moved more sharply. She had never said so much aloud, not even to Ezekiel.\n\n\"When the old master died and Brandon came home to the farm, he put Varrick out of the parlour among the servants. He took him from the curate's lessons and sent him to the fields and the stable, to labour as hard as any hired lad, and bade him go unlettered, since he was fit for nothing better.\"\n\nMr. Pembury said nothing, but his mouth tightened, and he looked at the fire as though it had offended him. Martha found she was glad of it. She had swallowed that same look a hundred times over the kitchen dishes.\n\nHer needle slowed, and something kinder crept into her voice.\n\n\"But he had Miss Rosalind, sir, and that was the one comfort of his life. She was a wild, wicked slip of a girl, always singing and laughing and plaguing everybody that would not do the same, and yet I never knew a child with a bonnier eye or a lighter foot. The pair of them would be off to the moors at dawn and stay there the whole day long, and come home at dusk muddied to the knees, and take their punishment together as if it were a thing they had agreed upon beforehand.\"\n\nShe smiled faintly at her thread. She could see the girl yet, chin up before her brother's rage: *\"Beat him, then, and beat me too! We'll be on the moor again tomorrow!\"*\n\n\"Brandon might flog the lad till his arm ached,\" Martha went on, \"but he could no more part them than he could part the wind from the heather. They had a way of looking at one another, across the kitchen or over the supper-table, that told all their secrets without a word passing, and the rest of us shut out entirely.\"\n\nHere Martha's needle stopped altogether. She let the linen rest in her lap and watched the fire, which had burned down to a red hollow among the coals, the brightness going out of it by slow degrees.\n\n\"I see it plain enough now, sir,\" she said at last, and her voice came low. \"A lad trodden into the dirt, and a girl that would have walked through fire after him. There was no good end could come of that. I ought to have seen it then.\"\n\nShe did not look up. A coal shifted and fell in, and a little spurt of flame rose and died. She remembered the two dark heads bent together in the chimney-corner, and how she had only scolded them for the mud on the flags.\n\nMr. Pembury stirred in his chair, as if he would speak; but he only leaned to take up the poker, and then, thinking better of it, laid it down again without disturbing the embers.\n\nThe clock ticked on. Martha drew a long breath, smoothed the cloth upon her knee, and gathered herself to go on.",
+         "error": null,
+         "id": "6fa2aad1-8c88-41be-ae4a-c4b48f4f5629",
+         "planned_beat_id": "a720f9c5-f31d-4dc8-90d7-55a0091f013c",
+         "status": "completed"
+        },
+        {
+         "content": "She took up her needle again, and the first stitch came slowly, as if the thread had grown heavy in the pause.\n\n\"It was about that time, sir, that young Mr. Aubrey Penhale began to ride over from this very house. A fair-haired, soft-spoken lad he was, with gloves as white as a bride's and manners that would not have shamed a bishop; and he would sit in our kitchen, looking about him at the hams and the guns as if he had strayed into a robbers' den, and yet he kept coming.\"\n\nMartha's mouth softened in spite of herself.\n\n\"And Miss Rosalind, she bloomed under it. She took to smoothing her curls and minding her tongue, and she would come home from the Grange full of their carpets and their silver and their gentle ways, till I was proud of her, sir. I'll own I was.\"\n\nHer needle faltered. She remembered a dark lad in the stable door, watching the bay horse go down the lane, and saying nothing at all.\n\n\"Then came an evening, sir, late in the year, when she slipped into the kitchen where I sat nursing Wendell, and dropped down on the flags beside my chair, all flushed and restless, plucking at her sleeve.\"\n\nMartha drew the thread through and let it hang.\n\n\"'He has asked me, Mattie,' says she, 'and I have said yes. Now tell me I was right!' Then it came out of her in a flood, all of it at once. 'Varrick is more myself than I am. Whatever our souls are made of, his and mine are the same. I shall never feel for Aubrey what I feel for him. Never! But Brandon has made him a stable-hand. It would degrade me to marry him now.'\"\n\nThe fire settled with a soft crumbling, and Martha looked into it rather than at her master.\n\n\"I scolded her for a wilful, foolish thing, and then I stroked her hair to quiet her, for she shook so. But I'll own the truth, sir: she frightened me. I had never heard a girl speak so, and I hadn't the least notion what to answer her.\"\n\nHer hands went still upon the linen, the needle standing upright between her fingers like a little stake.\n\n\"I had not finished stroking her hair, sir, when something stirred beyond the settle by the door. The settle had a high back, you understand, and Miss Rosalind, crouched on the flags, could see nothing past it. But I saw a shadow rise and go by the wall, and the latch lifted soft as a breath, and a dark shape passed out into the yard and was gone.\"\n\nShe swallowed, and the fire's glow trembled in her eyes.\n\n\"My heart dropped cold as a stone in a well. It was Varrick. He had been sitting there in the dark corner the whole while, and he had heard her say it would degrade her, and he had not waited for one word more. Not the half of it that mattered.\"\n\nMartha laid the sewing in her lap and pressed it flat with both palms.\n\n\"And I sat there like a lump of dough, sir. I never called out to him. I never rose to follow. God forgive me, I only held my tongue.\"\n\nOutside the Grange windows a gust went round the house, and Martha lifted her head to it as though it were the same wind come back.\n\n\"That night the storm broke, sir. Such thunder as I never heard before or since. And when Miss Rosalind learned he was gone, she would not stop indoors. Out she ran, bareheaded, into the lanes and over the moor, calling 'Varrick! Varrick!' till the rain flattened her hair to her skull. She came in at dawn soaked through to the bone, and sat by the cold hearth shaking, and would not be undressed.\"\n\nShe smoothed the linen again, slowly.\n\n\"By noon she was burning with fever. And of the lad there was never a trace, sir. Not a footprint, not a word from any carrier on the road. Weeks went, and then months, and we left off listening for him at the door. I said it myself at last: he's gone for good.\"\n\nHer voice thinned.\n\n\"And all for the half of a sentence.\"\n\nMartha took up the needle again, but she drew no thread through. Her eyes went about the room, to the panelled walls and the deep window-seat, as if the place itself must bear witness.\n\n\"Three years after, sir, Miss Rosalind was Mrs. Penhale, and mistress of this very house, and I had come over with her to serve here; and one mild evening in September, as I stood in the garden with a basket of apples, a voice spoke behind me out of the shadow of the porch. I turned, and there was a tall man, well dressed, with money in his pockets that he never troubled to show, for it showed itself in the very way he stood. And I didn't know him. I, who had washed that child's face and patched his rags a hundred times, didn't know him, till he looked at me.\"\n\nShe lowered her voice, though there was none but Pembury to hear.\n\n\"There was something hard in those eyes, sir, and watchful, like a thing that waits. I knew at once he had not come back for any good.\"\n\nThe needle hung idle. Martha bent over the linen and said nothing more, and her lips pressed together on what came next.",
+         "error": null,
+         "id": "34e1c200-f17b-407b-bc0a-510e7d64fd72",
+         "planned_beat_id": "9ddf630e-d0c3-4c0c-acfe-c03a269113f9",
+         "status": "completed"
+        }
+       ],
+       "summary": "Back at the Grange, Mattie recounts to Pembury how a young Varrick was degraded by Brandon, loved Rosalind, and vanished after overhearing a crushing misunderstanding.",
+       "title": "The Housekeeper's Tale",
+       "total": 2,
+       "words": 1855
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Martha Bryce",
+          "Ottilie Penhale",
+          "Penhale Varrick",
+          "Varrick"
+         ],
+         "title": "The Hidden Tokens"
+        },
+        {
+         "characters": [
+          "Martha Bryce",
+          "Ottilie Penhale"
+         ],
+         "title": "Consuming the Past"
+        }
+       ],
+       "position": 4,
+       "pov": "Martha Bryce",
+       "queued": 2,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "For the better part of a week Martha Bryce observed her young lady grown strangely fond of the dawn. Ottilie, who had ever needed coaxing from her pillow, was now dressed and below before the fires were fairly drawn, idling about the kitchen with a pretence of warming her hands, yet always contriving to stand nearest the door when the milk-lad came stamping in off the moor road with the damp of the heath upon his boots. Mattie, busy at the dresser, could not catch what passed between them, only that the child's colour rose and her eyes went everywhere but to the housekeeper's face.\n\nWorse was the library. Thrice that week Mattie entered on some errand and heard the small drawer of the cabinet driven home with a sharp report, and found Ottilie turned about with burning cheeks and a hand pressed flat upon the wood.\n\n\"You creep so, Martha! Must you always creep?\"\n\nMattie answered nothing; but she went out slowly, and her misgiving had hardened into something nearer certainty.\n\nNext morning, while Ottilie sat at her lessons with her father in the little parlour and the murmur of their two voices came faintly through the wall, Mattie went softly into the library and stood before the cabinet. The child had carried off its key, as was her custom; but Mattie had at her girdle a great bunch of keys, some of them older than the Grange's present furniture, and she tried them one after another with a guilty ear turned to the passage. The fourth turned stiffly and the drawer slid open.\n\nShe had looked for a note or two. Instead she found a hoard: folded letters packed close and tied with a faded blue ribbon, a sprig of pressed heather gone brown between them, and a lock of pale, fine hair coiled in a scrap of paper. Mattie's face grew hot, for it was a mean thing to rifle a young lady's drawer, servant or no. Yet her heart sank lower than her conscience, for there were so many of them. This had been going on for weeks.\n\nShe carried the bundle to the window, where the grey light off the park fell clearest, and unknotted the ribbon with fingers that would not be steady. The boy's letters lay uppermost: thin, cramped sheets, blotted here and there, full of complaint. His head ached; the wind at the Heights was cruel; Wendell was a brute; he had not slept. Between them lay Ottilie's own copies of her answers, warm and running, sprinkled with dashes and fond nonsense, the hand of a child who had never been crossed in anything.\n\nBut Mattie read on, and frowned. In the midst of Penhale's peevish lines came others of quite another temper: *Our houses were meant to be one. You need fear no man while I hold to you. What is promised I will keep.* These were no sickly lad's words. They were firm and sure and patient, and Mattie had heard their like spoken in a deeper voice across that very kitchen at the Heights. The son had held the pen, but the father had found the words.\n\nShe stood with the bundle in her two hands, and the grey park beyond the glass went out of her sight altogether. She saw instead the kitchen at the Heights, and Miss Rosalind upon the settle with her hair loose, declaring that Varrick was more herself than she was; and after it the long wretchedness, the fever, and that last day when he would not be kept from her. She saw again the white face on the pillow, and the little one born too soon into a house of mourning.\n\nAnd here was that little one's heart, pressed flat in a drawer between dead heather and a lock of hair.\n\nShe must tell the master. She knew it plainly. Yet she pictured his gentle face as he read, and how he would grieve, not for himself, but for his only child, whom he had kept so close and so tenderly. The paper rustled in her grasp, for her hands shook. It was the old snare at the Heights, set again with the same patience, and Mattie felt it drawing shut.\n\nThe door opened behind her, and Ottilie stood on the threshold, her lesson-book still in her hand. Her eyes went from Mattie's face to the bundle, and the colour flew up into her cheeks.\n\n\"Martha! Those are mine! Oh, give them back, please! Don't tell papa. You won't, will you?\"\n\nThe tears came fast, and she ran forward and caught at Mattie's arm, coaxing.\n\n\"Dear Martha, good Martha! It's only nonsense. Poor Penhale is ill and lonely. Where's the harm?\"\n\nMattie drew the letters back against her apron and held them close.\n\n\"The harm, Miss Ottilie, is more than you know or I can rightly tell you; and these shall not go back into that drawer, nor anywhere else that you may come at them.\"\n\nThen the girl's pride rose over her shame. She stamped her foot.\n\n\"You've no right! You *crept* in and *read* them! I hate you!\"\n\nMattie felt the words strike, and gripped the bundle tighter. She did not soften her face.",
+         "error": null,
+         "id": "c95c89b6-01b5-482b-a7b6-9b9779630286",
+         "planned_beat_id": "bb3736be-23c9-432b-98d9-232944908769",
+         "status": "completed"
+        },
+        {
+         "content": "The words were still in the air of the library when Mattie turned from the window and crossed to the hearth. The fire had sunk low since morning; a few coals glowed red beneath their grey crust, and a thin thread of smoke went up the chimney. She stood over it with the ribbon trailing from her fingers.\n\nOttilie was after her in a moment, and caught at her sleeve with both hands.\n\n\"Martha, no! Not there! Oh, you shan't, you *can't*! I'll do anything. I'll be good as gold, I will indeed!\"\n\nMattie looked down at her. The small fingers that had clung to her own when they could scarcely close round them clung now to her cuff, and the flushed, wet face was Miss Rosalind's face at that age, wilful and beseeching at once. Her heart went soft as wax.\n\nThen she thought of the deeper voice in those lines, patient and sure, reaching across the moor into this quiet room, and the softness went cold in her.\n\n\"Let go my arm, Miss Ottilie,\" she said.\n\nShe took up the poker and stirred the coals until a sullen flame crept out between them, and the heat came up against her face. Ottilie had not let go; she hung upon her arm and sobbed.\n\n\"I'll never write again, Martha, never, never! Only let me keep them! What harm can they do, lying in my drawer? Won't you let me?\"\n\nMattie made no answer. She drew the first letter from under the ribbon, and dropped it upon the fire, and watched it catch. The edge browned and lifted, and she saw, before the flame took it, the boy's stiff careful phrases, *my dearest cousin*, *I remain*, set down as if copied out of some book of forms. The next was in a harder hand. She knew whose lines those were, whatever name stood beneath them, and she let it fall without reading further. One after another she gave them to the grate, and the boy's words and the father's curled and blackened alike. She hated the work, and could not stop.\n\nNear the bottom of the bundle her fingers met something that was not paper: a sprig of heather pressed flat and brown between two leaves, and folded within a scrap of silk, a lock of pale hair, fine as thistledown, such as the sickly boy wore curling on his forehead. Mattie held them a moment in her palm. They weighed nothing at all, and she thought how a child might lie awake over such trifles, and turn them in the candlelight, and fancy them worth the whole world.\n\nOttilie saw them, and gave a sharp cry, and let go her sleeve to reach past her toward the grate.\n\n\"Not those! Martha, not *those*! Give them me!\"\n\nMattie put her back with one arm, and cast them in. The heather went up in a quick bright flare, crackling like a dry twig, and the hair shrank to nothing in an instant; but the smell of it rose sour and close into the room, and she knew, even as she breathed it, that of all she had done that morning this was the cruellest, and the one she should longest remember.\n\nThere remained only a few sheets in Ottilie's own round hand, copies she had kept of what she sent, and Mattie would not let her eyes rest on the warm, foolish words. She laid them on the coals together, and they went quickly, the ink showing silver for an instant on the black before the whole crumbled to ash.\n\nOttilie stood quite still. The colour had gone out of her cheeks, and she did not weep now, nor speak; her eyes were fixed upon the grate, and her chin was lifted, as if she would not give Mattie the satisfaction of seeing her hang her head.\n\n\"Now, Miss Ottilie,\" said Mattie, and found she was breathing hard, as though she had climbed the brow from Harlby, \"this goes no further than ourselves; I shall say nothing of it to your father, and he need never know, so long as no more letters pass between you and the Heights, not one, mind, nor any message by the milk-boy or any other.\"\n\nShe had meant it kindly; yet as she spoke she saw the child's lip quiver and grow firm again, and could not tell whether she felt more thankful or more ashamed.\n\nOttilie made her no answer. She turned, and went out of the library without a word or a look, and Mattie heard her light step cross the hall and mount the stair, and the door of her chamber close, not slammed, but shut softly, which was worse.\n\nShe stayed where she was. The fire had sunk again after its brief greed, and she took up the poker and stirred among the grey flakes, breaking each curled leaf that still held its shape, until no word, not so much as a stroke of the pen, could be read upon any of them. She raked on long after there was need, as though the ashes might yet put themselves together again if she left them.\n\n\"There,\" she said aloud, to nobody. \"There's an end of it.\"\n\nShe wished with all her heart it might be so; that what was burnt were burnt clean, and the old drawing between this house and that one gone up the chimney with the smoke. But the smell of the hair hung yet about the hearth, and she could not be sure.",
+         "error": null,
+         "id": "331c99a1-b293-4a1c-9ad3-bdefcdcadd1c",
+         "planned_beat_id": "38119775-fffd-48fa-8361-37397d7613c0",
+         "status": "completed"
+        }
+       ],
+       "summary": "Mattie discovers and burns the secret letters passing between sheltered young Ottilie Penhale and the sickly Penhale Varrick, trying to sever the growing generational trap.",
+       "title": "Ashes on the Hearth",
+       "total": 2,
+       "words": 1799
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Varrick"
+         ],
+         "title": "The Foggy Encounter"
+        },
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Varrick",
+          "Penhale Varrick"
+         ],
+         "title": "The Dying Boy's Plea"
+        }
+       ],
+       "position": 5,
+       "pov": "Ottilie Penhale",
+       "queued": 2,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "Since the morning Mattie had knelt at the library grate and fed the letters, one by one, into the flame, the Grange had seemed to Ottilie a house of held breath. Every door she opened, she fancied an eye behind it; every book she took up lay dead in her lap. Papa was kind and tired, and Mattie was kind and watchful, and kindness, she thought, could be a very close wall.\n\nSo when the afternoon grew grey and still, she took her bonnet without asking, crossed the lower lawn, and lifted the latch of the far gate where the park gave out upon the moor. It creaked; she winced, and glanced back at the blank windows.\n\n\"I am only walking,\" she told herself, half aloud. \"There is no law against walking.\"\n\nHer cheeks burned all the same. Yet the heather opened before her, brown and wide, and her heart lifted to meet it. Down in the hollows, low and white, the fog had begun to stir and climb.\n\nShe walked fast at first, swinging her bonnet-strings, and turned once at the brow of the first rise to see the Grange chimneys pricking above the beeches. When she turned again, they were gone. Not dimmed: gone, as if someone had drawn a wet cloth across a slate.\n\n\"Well, I know the way back perfectly,\" she said, and her voice fell flat and small into the white.\n\nThe sheep-track she had followed, so plain a moment since, began to fray. It thinned into a parting of the heather, then into nothing, and her foot went down through moss into cold black water to the ankle. She pulled it free with a gasp. Every grey stone looked like the last one. The fog crept nearer, close enough to touch, and there was no sound at all, not a bird, not a bleat, only her own breath.\n\nThe ground had been climbing, she understood slowly. All this while it had climbed, and the only house that lay uphill from Fallowmere was the Heights.\n\nSomething stood on the slope above her.\n\nAt first she took it for a boundary stone, one of the tall grey markers that leaned along the parish line, for it did not move. But the fog thinned a little, drawing back like a curtain stirred by a hand, and the stone had shoulders, and a hat, and the long dark fall of a coat. It stood squarely where the faint track rose, quite still, as if it had been waiting there since before the fog came.\n\nOttilie's breath caught. Here was a person, at least: a living creature in all that blank white. Her heart leapt toward him before she could check it.\n\nThen she saw his face.\n\nShe knew it at once: the dark gipsy skin, the black brows drawn level, the eyes that had watched her across the kitchen at Blackmoss Heights as though they were counting something. Mr. Varrick. He did not smile, or call out, or come down to her. He only looked.\n\nAnd the cold that had been in her wet foot crept up, very quietly, into her chest.\n\n\"I have lost my way,\" she said, and the words tumbled over one another. \"That is, I haven't lost it, not truly, only the fog came up so quickly, and I must go home. Papa will be wanting me. Good afternoon, Mr. Varrick.\"\n\nShe gathered her skirt and stepped aside to go round him, as one steps round a puddle.\n\nHe moved. There was no haste in it; he merely shifted his weight and took one pace along the slope, and he was in front of her again, as square and still as before. His hands stayed behind his back.\n\n\"You are a long way from your father's house, Miss Penhale,\" he said. His voice was low and quite civil, the voice of a man remarking on the weather.\n\nShe could not have said he threatened her. He had not raised a finger. Yet the moor, which had been so wide a moment since, seemed to draw in on every side, white wall upon white wall, until she stood in a room with no door and he was standing in it.\n\nThe fog pressed closer. It beaded on her lashes and on the wool of her cloak, and beyond his dark shape there was nothing, no hill, no sky, only white.\n\nHe let the silence go on a long while. Then, without moving, he said quietly, \"Why have you stopped writing?\"\n\nOttilie did not answer. She could not. The words went through her like the bog water had, cold and sudden, finding every part of her at once.\n\nHe knew. Of all people in the world, he knew. Those letters had been folded so small and kept so close, and she had told no one, not even Papa. They had been hers, the one secret thing in all that quiet house, and he had held them, or heard of them, and kept the knowledge in his pocket until now.\n\nHer face burned, and then her pride rose, and she lifted her chin. But her feet stayed where they were, rooted in the wet heather, and she found she could not take a single step.",
+         "error": null,
+         "id": "27ded06c-853a-4ee3-b6ac-66d7c6e4ab5b",
+         "planned_beat_id": "bada0907-293f-4f08-a044-81216601a391",
+         "status": "completed"
+        },
+        {
+         "content": "\"I did not stop,\" she said, and heard her own voice come out thin and quick. \"That is, I didn't _choose_ to stop. I was forbidden. Martha found them, every one, and she put them in the fire, and stood over them till they were ash, and said she would tell Papa if I wrote another line. So you see it was not _my_ doing at all.\"\n\nShe stopped. The heat ran up her throat and into her cheeks, and she pressed her lips together, too late. She had not meant to say a word of it. She had meant to be haughty and cold and give him nothing, and instead it had all come gushing out of her at a single question, as easily as water from the pump in the yard when the handle is worked once.\n\nHe had not even pressed her.\n\nMr. Varrick said nothing. The fog stirred about his shoulders, and his black eyes rested on her, unsurprised, as if she had only told him what he already had by heart. And Ottilie wondered, with a fresh small shiver, what else he knew.\n\nWhen at last he spoke, it was not in the harsh voice she remembered, but low, and so heavily that she had to lean a little toward him to catch it.\n\n\"He has watched the road,\" said Mr. Varrick. \"Every day since your last came, he has sat at the window with his face to the lane, waiting for the boy who brings the post. Every day, nothing. He left off asking a fortnight since. Now he keeps his bed, and eats what you'd give a bird, and grows thinner than you would credit.\"\n\nHe turned his head aside as he said it, so that the fog came between her and the half of his face she most wished to see.\n\nOttilie's fear went out of her all at once, and in its place came Penhale: the narrow white hands, the fretful mouth, the shawl he would draw about him in July, lying now against a pillow and listening for a step that never came. She swallowed.\n\nShe looked hard at Mr. Varrick. His brows were drawn, his jaw set, and she could not tell, she could not for the life of her tell, whether it was grief she saw there, or only a very good likeness of it.\n\n\"But it was not my fault,\" she said, and lifted her chin, though it trembled. \"I've told you so. And a few letters can't make anyone _ill_, Mr. Varrick. Nobody ever died of not getting a letter. That's nonsense, and you know it is.\"\n\nHe looked back at her then, and the grief, if it had been grief, was gone. His face was quite cool, as smooth as the stones of the wall beside her.\n\n\"A girl who plays at love with a dying lad,\" he said evenly, \"and fills his head with it, and then drops him without so much as a word, has done him worse than any fever could. The doctors give him little time. You may call that nonsense if you like.\"\n\nHe did not raise his voice. He had no need to.\n\nOttilie opened her mouth and found nothing in it. The letters she had written so gaily under the counterpane, laughing at Martha behind her back, rose up and turned over in her mind and looked quite different now. She could think of no answer at all.\n\nHe watched her a moment longer, and then something in him seemed to slacken. The hard line of his mouth eased; he drew a breath and let it go, slow, like a man setting down a load.\n\n\"There's none but you can help him now,\" he said, quite gently. \"I've tried. His own father's no use to him. But one kind word from you, Miss Ottilie, one line in your hand, and I believe the lad might rally yet.\" He paused. \"Your father's poorly himself, I hear. He knows what it is to lie and wait. I don't think he'd grudge his own sister's child that much mercy.\"\n\nOttilie stood very still. The fog pressed close on every side, grey and soft and endless, and the heather dripped at her feet. It did not feel like a snare any longer. It felt like something she was bound to.\n\n*Never go near the Heights*, Martha had said. *Never trust that man.*\n\nBut Penhale was lying white against his pillow, and listening.\n\nHe stepped back from the path then, quite easily, as a man might make room for a stranger at a stile, and lifted his arm.\n\n\"The fog's lifting yonder,\" he said. \"Keep the wall on your left hand till you reach the beck, and you'll see the Grange chimneys from the ford. You'll be home before you're missed.\"\n\nHe did not look after her. He had turned already to the moor, as if he had never meant to keep her at all.\n\nOttilie went. She did not run, for pride's sake, until the wall bent and hid him, and then she ran in earnest, her skirts heavy with wet, her heart knocking against her stays. The grey was thinning to white about her, and here and there a patch of brown heather showed clear.\n\nShe owed him something. Not the man; the boy. She owed Penhale something, and she would have to go.\n\nAnd what frightened her most, more than the fog, more than Martha, was that she believed every word.",
+         "error": null,
+         "id": "40be6171-90a7-4ed6-a2d8-602c7f98d138",
+         "planned_beat_id": "156da7e0-d9b9-4cf0-8f68-e304137b1727",
+         "status": "completed"
+        }
+       ],
+       "summary": "Varrick intercepts Ottilie as she wanders the moors and manipulates her empathy, telling her that his son is dying for love of her.",
+       "title": "Waylaid on the Moor",
+       "total": 2,
+       "words": 1799
+      },
+      {
+       "calls": 12,
+       "deferred": 0,
+       "failure": null,
+       "planned_beats": [
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Martha Bryce"
+         ],
+         "title": "Leaving the Shelter"
+        },
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Varrick",
+          "Penhale Varrick"
+         ],
+         "title": "The Threshold of Blackmoss"
+        }
+       ],
+       "position": 6,
+       "pov": "Ottilie Penhale",
+       "queued": 2,
+       "reason": null,
+       "replicate": 2,
+       "scenes": [
+        {
+         "content": "The window was only beginning to pale when Ottilie gave up pretending to sleep. She lay with the quilt drawn to her chin and watched the grey creep along the ceiling, and all the while Mr. Varrick's voice went on in her ear as it had gone on all night: the boy was wasting, he had said, sinking by inches, and for want of her.\n\nShe had wept for the letters. She remembered the hiss of them in the grate, Mattie's hand steady on the poker, her own cheeks burning. She had been ashamed then, a child caught at a foolish game. But shame, turned over long enough in the dark, had worn into something harder. Penhale had written in earnest. He had waited for answers, and none had come, and he had not been told why.\n\nShe sat up. The cold struck through her nightgown, and she welcomed it. It was not a game, then. It was a debt, and she was not a girl to leave a debt unpaid.\n\nShe dressed by feel in the half-dark: the stout boots, the grey cloak with its hood. On the stair she trod at the edges, where the boards did not complain.\n\nBut the parlour door stood open, and firelight spilled across the hall. Mattie was on her knees at the hearth, coaxing the coals with the bellows. Her cap was already pinned and her sleeves turned back, as though she had never been to bed at all. She looked round, and her eyes went from Ottilie's face to the cloak, and then down to the boots, and stayed there.\n\n\"You'll not be wanting your breakfast, I think, Miss Tilly,\" she said, rising slowly and setting the bellows by, \"for a body doesn't lace up her walking boots at this hour of a frosty morning to go no farther than the breakfast-table.\"\n\nOttilie stood in the doorway. The room was all warmth: the cushions plumped, the kettle singing, her own little footstool drawn to the fender. It had always been so. Now she saw the walls.\n\nMattie did not scold. She came across the hearthrug and took Ottilie's two hands in her own, which were rough and smelled of coal, and held them hard.\n\n\"Hear me, Miss Tilly, for I'll say it plainly and once: the master of the Heights means you no good, nor never did, nor any of your blood; and if that poor lad is fond of you, as I daresay he is, it's no comfort, for whatever's fond in him is only a tool in his father's hand, and he'll turn it on you as he turned...\" She stopped. Her mouth worked, and her eyes went past Ottilie to the dark hall.\n\n\"As he turned what, Mattie?\"\n\n\"No matter what. I've seen enough to know it.\"\n\nOttilie felt the old woman's fingers trembling. It was real fear, older than the burned letters and older than herself. Somewhere behind it lay a story that Mattie would not finish telling. A chill went down Ottilie's back, and she let it pass. She did not take her hands away, and she did not take off her cloak.\n\n\"I won't let him die thinking I was cruel, Mattie.\" Her voice came out quieter than she had meant, and steadier. \"He wrote to me. He waited. Nobody told him why I never answered. Is that fair?\"\n\nMattie opened her mouth, and Ottilie went on before she could use it.\n\n\"I'm not a child any longer. I'm old enough to choose my own road. You can't keep me by the fender all my life.\"\n\nShe watched the words go home. Mattie's face did not harden, as it did when she scolded. It fell, slowly, the way a candle sinks into itself, and the grip on Ottilie's hands slackened until it was hardly a grip at all.\n\n\"Then I've kept you there too long, it seems,\" Mattie said, \"and taught you nothing by it but to want the door.\"\n\nOttilie felt no anger rise to meet her, only a strange soft ache, like a knot drawn loose. She bent and kissed the rough cheek. The fingers let her go.\n\nShe went out by the front door and down the flagged path, and the cold met her at the gate like a hand laid flat against her face. The latch was furred with rime. She lifted it, stepped through, and let it fall behind her with a small iron sound.\n\nShe did not turn round. The windows would be lit, she knew, and Mattie would be standing at one of them, but she kept her eyes forward.\n\nThe heath lay grey and stiff, every tuft of ling crusted white, and the path went up between the stones in a long pale thread until the cloud came down and swallowed it. Somewhere under that cloud, past the last rise, the Heights must stand. She could not see it. She looked anyway.\n\nThe wind came off the moor with nothing in its way, and it caught her cloak and pulled, and she leaned into it. It did not feel strange. It felt as though it had been calling at the gate a long while, and she had only now come out to answer.",
+         "error": null,
+         "id": "35f058ee-7b3e-4490-9722-18ef1861befc",
+         "planned_beat_id": "27351ef9-f888-4e9e-97d6-ef599ae21dea",
+         "status": "completed"
+        },
+        {
+         "content": "The path steepened, and the last rise came up under her feet stiff with frost, each blade of grass snapping faintly as she trod. She was breathing hard when she reached the top. There, below her and not a stone's throw off, the cloud tore open, and she saw it.\n\nBlackmoss Heights sat low in a fold of the hill, crouched with its shoulder to the wind as if it had been beaten down and meant never to rise again. The walls were thick and dark, the windows narrow and deep-set, and a handful of stunted firs leaned all one way beside the gable, their crowns combed flat by years of weather. Over the door something was carved into the stone, letters and a date, worn so soft by rain that she could make out nothing but their shape.\n\nShe stood and looked at it until her eyes watered. It was smaller than she had pictured, and harder. It was real.\n\nOttilie lifted her chin. She had come this far. Behind her the Grange was a long way off under the cloud, and she did not let herself turn to find it.\n\nShe went down to the door quickly, before her courage could cool, and stood upon the step. It was worn hollow in the middle by generations of feet, and the frost had gathered in the dip like water in a basin. She raised her hand to knock.\n\nAnd there it stayed.\n\nThe wind came moaning along the eaves above her, low and long, as though the house itself were sighing at her. Somewhere within, a dog shifted; she heard the scrape of claws on stone and a heavy breath let out, and then nothing. Martha's voice rose up unbidden: *You're not to go near that place, Miss Ottilie. Not ever. You don't know what's in it.*\n\nOttilie's cheeks grew hot. What *was* in it, then? Martha had never said. She had only shaken her head and pressed her lips together and broken off, again and again, at the very point where a story ought to go on. An old woman's frights, with no ending to them! She would not be ruled by half a tale.\n\nShe drew a breath of the bitter air and curled her fingers to knock.\n\nThe door swung inward before her knuckles touched the wood, and she was left with her hand lifted foolishly in the empty air.\n\nMr. Varrick filled the frame. He was the man from the moor road, the same tall, dark figure, and he looked down at her without the smallest start, as though he had stood at some window and watched her toil up every yard of the hill.\n\n\"Good day to you, Miss Penhale,\" he said. His voice was rough, but he spaced the words out carefully, like a man laying stones. \"You've had a cold walk of it. The boy has been asking for you.\"\n\n\"I said I would come,\" Ottilie answered, and her pride lifted her chin higher than her cold cheeks warranted. \"And so I have.\"\n\nShe gazed up at him, curious. There was no kindness anywhere in his face. There was only a close, unblinking attention, and under it something quiet and settled, like a man watching a sum come out exactly as he had reckoned it long ago.\n\nPast his shoulder the house was dim, the only light a red, sullen fire on a wide hearth. Something stirred on the settle beside it, and a figure rose, slowly, with a hand braced on the high wooden back.\n\nIt was Penhale. He had a grey shawl drawn about his shoulders like an old woman's, and beneath it he seemed to have dwindled. His face was whiter than she remembered, the bones standing out sharp at the temples, and his fair hair clung damp to his forehead.\n\nFor one instant his whole countenance lit up, eyes wide, lips parted, as if she were sunshine come in at the door.\n\nThen it clouded.\n\n\"So you've come at last,\" he said, in a thin, aggrieved voice. \"I've watched that road every day. Every day! I thought you'd forgotten me entirely.\"\n\n\"I hadn't, Penhale! Indeed I hadn't.\"\n\nHe only sank a little against the settle, breathing hard, and looked at her with such peevish misery that her heart turned over. Whatever Martha said, she could not have stayed away. She owed him this much, surely.\n\nMr. Varrick said nothing more. He only drew back against the doorpost, one hand still upon the latch, and left the way clear before her.\n\nOttilie hesitated, not from fear, she told herself, but because he made the passage so narrow that she must go close by him to pass. She gathered her skirts, lifted her chin, and stepped over the worn sill.\n\nThe air within was thick with peat smoke and the smell of dogs and damp stone. The flags were uneven under her boots. Penhale put out one thin hand towards her, and she went to him, towards the red glow of the hearth, saying quickly, \"You must sit down, Penhale. You look quite ill with standing.\"\n\nBehind her the wind gave one last long cry at the doorway. Then the heavy door swung to, slowly, and shut it out.\n\nThe sound was not loud. Yet Ottilie felt it in her very breast, cold and certain as frost: she had chosen this, of her own will, and the moor had taken her in.",
+         "error": null,
+         "id": "c090ab8d-8a17-4504-8452-6404873c4874",
+         "planned_beat_id": "14d6ce9b-7ebd-400c-a278-42428c28e761",
+         "status": "completed"
+        }
+       ],
+       "summary": "Drawn by Varrick's design, Ottilie moves toward Blackmoss Heights to bind the rival families through her union with Penhale Varrick.",
+       "title": "The Union of the Houses",
+       "total": 2,
+       "words": 1788
+      }
+     ],
+     "chapters_asked": 6,
+     "judge_explanation": "chapters: 12/12 chapters written (outline /home/runner/work/Polyphony/Polyphony/prior-reports/41125885372/eval-report-41125885372/eval-report-wuthering.json, 2 replicate(s)); judge with chapters_compare",
+     "outline": [
+      {
+       "act_index": 0,
+       "characters": [
+        "Pembury",
+        "Varrick",
+        "Wendell Ashdown"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Pembury"
+         ],
+         "children": [],
+         "node_id": "58b4bf78-263e-45b2-846f-d567a82d88d7",
+         "secondary_names": [],
+         "setting": "Fallowmere Grange",
+         "summary": "Pembury establishes himself as the new tenant of Fallowmere Grange, shedding his urban detachment as the bleak moorland winter closes in around him.",
+         "title": "Arrival at Fallowmere",
+         "tone": "Isolated"
+        },
+        {
+         "characters": [
+          "Pembury",
+          "Varrick",
+          "Wendell Ashdown"
+         ],
+         "children": [],
+         "node_id": "1f621a17-aa36-49eb-9778-2d8fad06525c",
+         "secondary_names": [],
+         "setting": "Blackmoss Heights",
+         "summary": "Seeking his landlord, Pembury braves a rising blizzard to reach Blackmoss Heights, transitioning from a curious visitor into an intruder stranded in a hostile domain.",
+         "title": "Ascent to Blackmoss Heights",
+         "tone": "Menacing"
+        }
+       ],
+       "node_id": "c72fedea-91b7-49d6-9c4e-57ad7ac213ed",
+       "pov": "Pembury",
+       "secondary_names": [],
+       "summary": "Pembury rents Fallowmere Grange and ventures up to Blackmoss Heights in a storm, encountering the hostile household of Varrick and Wendell Ashdown.",
+       "threads": [
+        "Pembury's arrival in the moorland community"
+       ],
+       "title": "The Tenant of Fallowmere Grange"
+      },
+      {
+       "act_index": 0,
+       "characters": [
+        "Pembury",
+        "Varrick",
+        "Rosalind Ashdown"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Pembury",
+          "Rosalind Ashdown"
+         ],
+         "children": [],
+         "node_id": "87f06c36-6097-4f46-81e9-5bf3b18d392d",
+         "secondary_names": [],
+         "setting": "An oak closet at Blackmoss Heights",
+         "summary": "Pembury discovers the faded names of Rosalind Ashdown carved into the oak ledge of his chamber, shifting his view of the house from a rough shelter to a monument of past grief.",
+         "title": "The Scratched Names",
+         "tone": "Somber"
+        },
+        {
+         "characters": [
+          "Pembury",
+          "Varrick",
+          "Rosalind Ashdown"
+         ],
+         "children": [],
+         "node_id": "16032f9d-e088-4be6-97b5-5b358112f4b7",
+         "secondary_names": [],
+         "setting": "An oak closet at Blackmoss Heights",
+         "summary": "Pembury reads the private diary of Rosalind Ashdown, uncovering the emotional fault lines of the household as Varrick's midnight grief echoes through the storm outside.",
+         "title": "Reading the Dead",
+         "tone": "Haunting"
+        }
+       ],
+       "node_id": "b45f7e69-2eca-4604-9d08-c319e7c50c39",
+       "pov": "Pembury",
+       "secondary_names": [],
+       "summary": "Trapped by the snow for the night, Pembury sleeps in an old closet bearing scratched names of the dead Rosalind and reads her tragic diary while Varrick weeps in the storm.",
+       "threads": [
+        "Discovery of Rosalind's diary"
+       ],
+       "title": "The Oak Closet"
+      },
+      {
+       "act_index": 1,
+       "characters": [
+        "Martha Bryce",
+        "Pembury",
+        "Varrick",
+        "Rosalind Ashdown",
+        "Brandon",
+        "Aubrey Penhale"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Martha Bryce",
+          "Pembury",
+          "Varrick",
+          "Brandon",
+          "Rosalind Ashdown"
+         ],
+         "children": [],
+         "node_id": "a720f9c5-f31d-4dc8-90d7-55a0091f013c",
+         "secondary_names": [],
+         "setting": "Fallowmere Grange",
+         "summary": "Mattie reveals to Pembury the bitter origins of the household at Blackmoss Heights, detailing how the foundling Varrick suffered under Brandon's cruelty while sharing a deep bond with Rosalind Ashdown.",
+         "title": "Reminiscence by the Hearth",
+         "tone": "Melancholic"
+        },
+        {
+         "characters": [
+          "Martha Bryce",
+          "Pembury",
+          "Rosalind Ashdown",
+          "Aubrey Penhale",
+          "Varrick"
+         ],
+         "children": [],
+         "node_id": "9ddf630e-d0c3-4c0c-acfe-c03a269113f9",
+         "secondary_names": [],
+         "setting": "Fallowmere Grange",
+         "summary": "Mattie explains how Rosalind chose the gentle Aubrey Penhale, inadvertently leading Varrick to overhear a fragment that convinced him he was a degradation to her, prompting his three-year disappearance and vengeful return.",
+         "title": "The Misunderstood Vow",
+         "tone": "Tragic"
+        }
+       ],
+       "node_id": "b0ea36e0-1be5-4dc6-b3db-321571f7c26c",
+       "pov": "Martha Bryce",
+       "secondary_names": [],
+       "summary": "Back at the Grange, Mattie recounts to Pembury how a young Varrick was degraded by Brandon, loved Rosalind, and vanished after overhearing a crushing misunderstanding.",
+       "threads": [
+        "Unraveling the history of Varrick and Rosalind"
+       ],
+       "title": "The Housekeeper's Tale"
+      },
+      {
+       "act_index": 1,
+       "characters": [
+        "Martha Bryce",
+        "Ottilie Penhale",
+        "Penhale Varrick",
+        "Varrick"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Martha Bryce",
+          "Ottilie Penhale",
+          "Penhale Varrick",
+          "Varrick"
+         ],
+         "children": [],
+         "node_id": "bb3736be-23c9-432b-98d9-232944908769",
+         "secondary_names": [],
+         "setting": "Fallowmere Grange",
+         "summary": "Mattie uncovers a cache of clandestine love letters exchanged between Ottilie Penhale and the sickly Penhale Varrick, revealing Varrick's lingering design to entangle the next generation.",
+         "title": "The Hidden Tokens",
+         "tone": "Apprehensive"
+        },
+        {
+         "characters": [
+          "Martha Bryce",
+          "Ottilie Penhale"
+         ],
+         "children": [],
+         "node_id": "38119775-fffd-48fa-8361-37397d7613c0",
+         "secondary_names": [],
+         "setting": "Fallowmere Grange",
+         "summary": "Determined to break the cycle of vengeance and prevent the union of the houses, Mattie casts the secret correspondence into the fire, destroying the letters to ashes.",
+         "title": "Consuming the Past",
+         "tone": "Desperate"
+        }
+       ],
+       "node_id": "3f69dfae-a564-4da4-bf2c-c12c7fc20342",
+       "pov": "Martha Bryce",
+       "secondary_names": [],
+       "summary": "Mattie discovers and burns the secret letters passing between sheltered young Ottilie Penhale and the sickly Penhale Varrick, trying to sever the growing generational trap.",
+       "threads": [
+        "The secret correspondence of the second generation"
+       ],
+       "title": "Ashes on the Hearth"
+      },
+      {
+       "act_index": 2,
+       "characters": [
+        "Ottilie Penhale",
+        "Varrick",
+        "Penhale Varrick"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Varrick"
+         ],
+         "children": [],
+         "node_id": "bada0907-293f-4f08-a044-81216601a391",
+         "secondary_names": [],
+         "setting": "The desolate moorland near Blackmoss Heights",
+         "summary": "Ottilie wanders past the boundaries of Fallowmere Grange and finds her path blocked by Varrick, shifting her isolation into a trap.",
+         "title": "The Foggy Encounter",
+         "tone": "Ominous"
+        },
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Varrick",
+          "Penhale Varrick"
+         ],
+         "children": [],
+         "node_id": "156da7e0-d9b9-4cf0-8f68-e304137b1727",
+         "secondary_names": [],
+         "setting": "The moor path",
+         "summary": "Varrick reveals that Penhale Varrick is perishing from unrequited affection, transforming Ottilie's fear into a profound, guilt-ridden obligation.",
+         "title": "The Dying Boy's Plea",
+         "tone": "Manipulative"
+        }
+       ],
+       "node_id": "38d1fd8a-b178-4c33-b7d1-d0a150654015",
+       "pov": "Ottilie Penhale",
+       "secondary_names": [],
+       "summary": "Varrick intercepts Ottilie as she wanders the moors and manipulates her empathy, telling her that his son is dying for love of her.",
+       "threads": [
+        "Varrick's scheme to lure Ottilie to the Heights"
+       ],
+       "title": "Waylaid on the Moor"
+      },
+      {
+       "act_index": 2,
+       "characters": [
+        "Ottilie Penhale",
+        "Varrick",
+        "Penhale Varrick",
+        "Martha Bryce"
+       ],
+       "children": [
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Martha Bryce"
+         ],
+         "children": [],
+         "node_id": "27351ef9-f888-4e9e-97d6-ef599ae21dea",
+         "secondary_names": [],
+         "setting": "Fallowmere Grange",
+         "summary": "Ottilie defies the protective warnings of Martha Bryce, shifting her allegiance from the Grange's safety to the moor's dark pull.",
+         "title": "Leaving the Shelter",
+         "tone": "Resolved"
+        },
+        {
+         "characters": [
+          "Ottilie Penhale",
+          "Varrick",
+          "Penhale Varrick"
+         ],
+         "children": [],
+         "node_id": "14d6ce9b-7ebd-400c-a278-42428c28e761",
+         "secondary_names": [],
+         "setting": "Blackmoss Heights doorstep",
+         "summary": "Ottilie reaches the doors of Blackmoss Heights to meet Penhale Varrick, fulfilling Varrick's generational design to bind the rival houses.",
+         "title": "The Threshold of Blackmoss",
+         "tone": "Fateful"
+        }
+       ],
+       "node_id": "8ae90865-b0f7-4b52-bf10-f1485b0f06ae",
+       "pov": "Ottilie Penhale",
+       "secondary_names": [],
+       "summary": "Drawn by Varrick's design, Ottilie moves toward Blackmoss Heights to bind the rival families through her union with Penhale Varrick.",
+       "threads": [
+        "The final realization of Varrick's vengeance"
+       ],
+       "title": "The Union of the Houses"
+      }
+     ],
+     "outline_digest": "0b15bd10cbe29317fdea0b49fabac24aaad9304832f046d135c0474e47eecde9",
+     "outline_source": "/home/runner/work/Polyphony/Polyphony/prior-reports/41125885372/eval-report-41125885372/eval-report-wuthering.json",
+     "replicates_asked": 2,
+     "requests": {
+      "left_today_at_end": null,
+      "per_chapter": [
+       11,
+       11,
+       11,
+       11,
+       11,
+       12,
+       11,
+       11,
+       12,
+       12,
+       12,
+       12
+      ],
+      "setup": 7
+     },
+     "score": null,
+     "started_at": "2026-12-13T12:06:36+00:00",
+     "stopped": null,
+     "voice_indexed": true
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [
+     {
+      "calls": 113,
+      "purpose": "beat_prose",
+      "tokens": 589039,
+      "usd": 3.185644
+     },
+     {
+      "calls": 24,
+      "purpose": "plan_beats",
+      "tokens": 77677,
+      "usd": 0.70194
+     },
+     {
+      "calls": 4,
+      "purpose": "extraction_map",
+      "tokens": 67944,
+      "usd": 0.206968
+     },
+     {
+      "calls": 2,
+      "purpose": "extraction_reduce",
+      "tokens": 17108,
+      "usd": 0.229824
+     },
+     {
+      "calls": 1,
+      "purpose": "extraction_synopsis",
+      "tokens": 4642,
+      "usd": 0.023176
+     }
+    ],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 4.347552,
+    "models": {
+     "claude-opus-5-5": {
+      "left": null,
+      "per_day": null
+     },
+     "claude-sonnet-5-5": {
+      "left": null,
+      "per_day": null
+     }
+    },
+    "month_cost_usd": 4.347552,
+    "monthly_cost_ceiling_usd": 7.5,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 1000000000000,
+    "tokens_used_24h": 756410,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "49107193516",
+ "schema": 1,
+ "sha": "b98f712bd665053a94df8f53e7c05caeb72c8bc3",
+ "tier": "experiment"
+}
