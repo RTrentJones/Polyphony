@@ -1,0 +1,698 @@
+{
+ "attempt": 1,
+ "ceiling": {
+  "ceiling": 1.2
+ },
+ "done": true,
+ "experiment": "",
+ "ref": "refs/heads/main",
+ "reports": {
+  "eval-report-wuthering.json": {
+   "ablation": null,
+   "app_sha": "b98f712bd665053a94df8f53e7c05caeb72c8bc3",
+   "book": "wuthering",
+   "generator": {
+    "model": "claude-opus-5-5",
+    "provider": "anthropic",
+    "source": "config"
+   },
+   "harness_sha": "b98f712bd665053a94df8f53e7c05caeb72c8bc3",
+   "judge": {
+    "endpoint": null,
+    "fell_back": false,
+    "model": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "requested": "anthropic,groq,openrouter",
+    "requested_mode": "claude",
+    "self": true
+   },
+   "judge_cost_usd": 0.0,
+   "mode": "boot",
+   "model": "claude-opus-5-5",
+   "relogin": 0,
+   "repeat": 1,
+   "run": null,
+   "steps": {
+    "chapters_compare": {
+     "compare": {
+      "batch": "ee0f6e226881+52dcaa098ab4",
+      "book": "wuthering",
+      "counts": {
+       "excluded": 0,
+       "forfeits": 0,
+       "pairs": 12,
+       "unrated_sonnet": 0
+      },
+      "judges": {
+       "free": "openrouter",
+       "sonnet": "anthropic"
+      },
+      "outline_digest": "0b15bd10cbe29317fdea0b49fabac24aaad9304832f046d135c0474e47eecde9",
+      "pairs": [
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "56a95493290d1dc014adcfffe735656094fb1175": null
+        },
+        "forfeit": null,
+        "judges": {
+         "free": {
+          "orders": [
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            null,
+            "unavailable",
+            "openrouter"
+           ],
+           [
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            null,
+            "unavailable",
+            "openrouter"
+           ]
+          ],
+          "outcome": null,
+          "provider": "openrouter"
+         },
+         "sonnet": {
+          "orders": [
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            1,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "tie",
+          "provider": "anthropic"
+         }
+        },
+        "position": 1,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.86,
+           "trimmed": false
+          },
+          "56a95493290d1dc014adcfffe735656094fb1175": {
+           "score": 0.72,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 1,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1829,
+         "56a95493290d1dc014adcfffe735656094fb1175": 1851
+        }
+       },
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "56a95493290d1dc014adcfffe735656094fb1175": null
+        },
+        "forfeit": null,
+        "judges": {
+         "sonnet": {
+          "orders": [
+           [
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            2,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "56a95493290d1dc014adcfffe735656094fb1175",
+          "provider": "anthropic"
+         }
+        },
+        "position": 2,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.62,
+           "trimmed": false
+          },
+          "56a95493290d1dc014adcfffe735656094fb1175": {
+           "score": 0.78,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 1,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1854,
+         "56a95493290d1dc014adcfffe735656094fb1175": 1752
+        }
+       },
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "56a95493290d1dc014adcfffe735656094fb1175": null
+        },
+        "forfeit": null,
+        "judges": {
+         "sonnet": {
+          "orders": [
+           [
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            1,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "tie",
+          "provider": "anthropic"
+         }
+        },
+        "position": 3,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.74,
+           "trimmed": false
+          },
+          "56a95493290d1dc014adcfffe735656094fb1175": {
+           "score": 0.68,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 1,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1828,
+         "56a95493290d1dc014adcfffe735656094fb1175": 1771
+        }
+       },
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "56a95493290d1dc014adcfffe735656094fb1175": null
+        },
+        "forfeit": null,
+        "judges": {
+         "sonnet": {
+          "orders": [
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            1,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "tie",
+          "provider": "anthropic"
+         }
+        },
+        "position": 4,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.72,
+           "trimmed": false
+          },
+          "56a95493290d1dc014adcfffe735656094fb1175": {
+           "score": 0.72,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 1,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1842,
+         "56a95493290d1dc014adcfffe735656094fb1175": 1818
+        }
+       },
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "56a95493290d1dc014adcfffe735656094fb1175": null
+        },
+        "forfeit": null,
+        "judges": {
+         "sonnet": {
+          "orders": [
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            1,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "tie",
+          "provider": "anthropic"
+         }
+        },
+        "position": 5,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.72,
+           "trimmed": false
+          },
+          "56a95493290d1dc014adcfffe735656094fb1175": {
+           "score": 0.8,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 1,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1851,
+         "56a95493290d1dc014adcfffe735656094fb1175": 1835
+        }
+       },
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "56a95493290d1dc014adcfffe735656094fb1175": null
+        },
+        "forfeit": null,
+        "judges": {
+         "sonnet": {
+          "orders": [
+           [
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            1,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "tie",
+          "provider": "anthropic"
+         }
+        },
+        "position": 6,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.7,
+           "trimmed": false
+          },
+          "56a95493290d1dc014adcfffe735656094fb1175": {
+           "score": 0.76,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 1,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1859,
+         "56a95493290d1dc014adcfffe735656094fb1175": 1791
+        }
+       },
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "56a95493290d1dc014adcfffe735656094fb1175": null
+        },
+        "forfeit": null,
+        "judges": {
+         "sonnet": {
+          "orders": [
+           [
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            1,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "tie",
+          "provider": "anthropic"
+         }
+        },
+        "position": 1,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.72,
+           "trimmed": false
+          },
+          "56a95493290d1dc014adcfffe735656094fb1175": {
+           "score": 0.74,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 2,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1850,
+         "56a95493290d1dc014adcfffe735656094fb1175": 1823
+        }
+       },
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "56a95493290d1dc014adcfffe735656094fb1175": null
+        },
+        "forfeit": null,
+        "judges": {
+         "sonnet": {
+          "orders": [
+           [
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            1,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "tie",
+          "provider": "anthropic"
+         }
+        },
+        "position": 2,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.74,
+           "trimmed": false
+          },
+          "56a95493290d1dc014adcfffe735656094fb1175": {
+           "score": 0.76,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 2,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1791,
+         "56a95493290d1dc014adcfffe735656094fb1175": 1842
+        }
+       },
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "56a95493290d1dc014adcfffe735656094fb1175": null
+        },
+        "forfeit": null,
+        "judges": {
+         "sonnet": {
+          "orders": [
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            1,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "tie",
+          "provider": "anthropic"
+         }
+        },
+        "position": 3,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.62,
+           "trimmed": false
+          },
+          "56a95493290d1dc014adcfffe735656094fb1175": {
+           "score": 0.8,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 2,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1881,
+         "56a95493290d1dc014adcfffe735656094fb1175": 1913
+        }
+       },
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "56a95493290d1dc014adcfffe735656094fb1175": null
+        },
+        "forfeit": null,
+        "judges": {
+         "sonnet": {
+          "orders": [
+           [
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            1,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "tie",
+          "provider": "anthropic"
+         }
+        },
+        "position": 4,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.72,
+           "trimmed": false
+          },
+          "56a95493290d1dc014adcfffe735656094fb1175": {
+           "score": 0.72,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 2,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1830,
+         "56a95493290d1dc014adcfffe735656094fb1175": 1882
+        }
+       },
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "56a95493290d1dc014adcfffe735656094fb1175": null
+        },
+        "forfeit": null,
+        "judges": {
+         "sonnet": {
+          "orders": [
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            2,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            1,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "56a95493290d1dc014adcfffe735656094fb1175",
+          "provider": "anthropic"
+         }
+        },
+        "position": 5,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.68,
+           "trimmed": false
+          },
+          "56a95493290d1dc014adcfffe735656094fb1175": {
+           "score": 0.82,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 2,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1842,
+         "56a95493290d1dc014adcfffe735656094fb1175": 1894
+        }
+       },
+       {
+        "excluded": null,
+        "failure": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": null,
+         "56a95493290d1dc014adcfffe735656094fb1175": null
+        },
+        "forfeit": null,
+        "judges": {
+         "sonnet": {
+          "orders": [
+           [
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            1,
+            "ok",
+            "anthropic"
+           ],
+           [
+            "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+            "56a95493290d1dc014adcfffe735656094fb1175",
+            1,
+            "ok",
+            "anthropic"
+           ]
+          ],
+          "outcome": "tie",
+          "provider": "anthropic"
+         }
+        },
+        "position": 6,
+        "rc": {
+         "sonnet": {
+          "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": {
+           "score": 0.72,
+           "trimmed": false
+          },
+          "56a95493290d1dc014adcfffe735656094fb1175": {
+           "score": 0.8,
+           "trimmed": false
+          }
+         }
+        },
+        "replicate": 2,
+        "words": {
+         "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4": 1832,
+         "56a95493290d1dc014adcfffe735656094fb1175": 1817
+        }
+       }
+      ],
+      "releases": [
+       "350a49a1563c8c0fd0530dff7ab6e3a7c50673b4",
+       "56a95493290d1dc014adcfffe735656094fb1175"
+      ],
+      "report_id": "00cbc9da852e",
+      "resumed_from": null,
+      "seed": 20251027,
+      "stopped": null
+     },
+     "judge_explanation": "chapters_compare: 12 chapter pairs",
+     "score": null
+    }
+   },
+   "unscored": {
+    "claimed_empty": 0,
+    "items": 0,
+    "rubrics": 0,
+    "unavailable": 0,
+    "unparseable": 0
+   },
+   "usage": {
+    "allow_ensemble": false,
+    "by_purpose_30d": [],
+    "daily_token_limit": 20000000,
+    "deployment_cost_30d_usd": 0.743386,
+    "models": {
+     "claude-opus-5-5": {
+      "left": null,
+      "per_day": null
+     },
+     "claude-sonnet-5-5": {
+      "left": null,
+      "per_day": null
+     }
+    },
+    "month_cost_usd": 0.0,
+    "monthly_cost_ceiling_usd": 1.2,
+    "on_quota": "pause",
+    "tier": "free",
+    "tokens_remaining_24h": 1000000000000,
+    "tokens_used_24h": 0,
+    "unpriced_tokens_30d": 0
+   }
+  }
+ },
+ "run": "49142745010",
+ "schema": 1,
+ "sha": "b98f712bd665053a94df8f53e7c05caeb72c8bc3",
+ "tier": "experiment"
+}
