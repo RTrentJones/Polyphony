@@ -25,3 +25,23 @@ re-judgings read the first A/A's chapters again; their `P(new>old)` is not the r
 as first recorded. Per-pair outcomes across the three judgings are tabulated in SPEC-99, "Result: the second
 extension", from each report's `judges.sonnet.outcome` field (a sha when the answer held in both orders, `tie` when
 it flipped).
+
+## Fourth extension (2026-12-14)
+
+Fifteen files, produced the same way on 2026-12-14 after the last of the fourth extension's runs had finished, one
+analyzer call per comparison per judging. `j1` is the first judging and carries the registered statistics; `j2` and
+`j3` judge the same chapters again and are descriptive. The labels: 350a49a is S1, 56a9549 is S2 (both shipped),
+9c8a91a is V (`no_voices`), 546053a is N (`no_excerpts`); the application tree is identical at all four.
+
+| File (`ext4-jN-<old>-<new>.json`) | First judging runs | Second judging runs | Third judging runs |
+|---|---|---|---|
+| `350a49a-56a9549` (null) | 49079109073, 49109583016, 49126436726 | 49134249834, 49142745010, 49158753715 | 49174297332, 49190786367, 49199739097 |
+| `350a49a-9c8a91a` | 49080595159, 49110867689, 49127831320 | 49135664792, 49144569159, 49160290549 | 49175550970, 49192808900, 49201559418 |
+| `56a9549-9c8a91a` | 49096055676, 49112236271, 49129528667 | 49137248359, 49146194786, 49162106090 | 49177271299, 49194797625, 49202969901 |
+| `350a49a-546053a` | 49097378850, 49113947451, 49131004560 | 49139193636, 49147907150, 49163608465 | 49178744581, 49196149924, 49205005743 |
+| `56a9549-546053a` | 49098488932, 49115479239, 49132845367 | 49140599630, 49149294963, 49165371193 | 49180495851, 49198235119, 49206516355 |
+
+Runs in each cell are Frankenstein, Wuthering, Dracula. The chapters were written by runs 49072223124,
+49073891744, 49075591505, 49077311905 (Frankenstein S1, S2, V, N), 49099988902, 49102391483, 49104759228,
+49107193516 (Wuthering) and 49116815873, 49119264607, 49121686072, 49124000149 (Dracula). The null failed its
+registered test, so the lever files are kept and not read (SPEC-99, "Result: the fourth extension").

@@ -2,7 +2,7 @@
 **Depends on**: SPEC-95 (E4), SPEC-96 and SPEC-97 (wave 21's chapters and results), SPEC-98 (tiers, P2's judge table, the
 candidate gate). **Directed** by the user on 2026-11-28: "I have a budget of $98 on Claude platform to use by December
 15. Help me create a plan to use that most effectively here". **Status**: wave 22 is analysed (Result, 2026-12-01)
-and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension). The third extension is analysed too (Result: the third extension). The fourth extension (2026-12-13) is registered; its lines were raised by the owner the same day.
+and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension). The third extension is analysed too (Result: the third extension). The fourth extension (2026-12-13) is analysed too (Result: the fourth extension): its null failed, so no lever reading was made.
 
 ## Why
 E4 found Sonnet preferring wave 17's chapters to wave 18's about 3 times in 10. Wave 21 could not say which wave 18
@@ -655,6 +655,101 @@ first judging's. As in the second extension, every registered statistic above is
 only; the second and third describe how much of a held answer is the judge's draw. Frankenstein wrote 10 of 12
 chapters in each of its four runs (the unwritable third chapter, once per replicate), and Wuthering and Dracula 12
 of 12 in the runs read so far.
+
+## Result (2026-12-14): the fourth extension
+
+Fifty-nine runs, every one concluded successfully, all dispatched from one commit of `main` (b98f712; the
+third-judging registration, pull request 107, merged after the last run). Analyzer outputs are in
+`docs/specs/results/credit-push/` (files `ext4-j1-*` are the first judging and carry the registered statistics;
+`ext4-j2-*` and `ext4-j3-*` are the re-judgings, descriptive). Every compare rated 34 pairs: 12 for Dracula, 12 for
+Wuthering and 10 for Frankenstein, whose unwritable third chapter (D98-5) is excluded as both-empty in each
+replicate. No pair was left unrated.
+
+**The null fails, so no lever reading is made from this batch.** First judging, `--old 350a49a --new 56a9549` over
+runs 49079109073, 49109583016 and 49126436726:
+
+| Reading | Value | Registered test | Outcome |
+|---|---|---|---|
+| Sonnet's P(S2 over S1) | 0.574 [0.515, 0.647] | interval contains 0.5 | **fails** |
+| Rubric-mean difference (S2 − S1) | 0.010 [−0.020, 0.039] | interval contains 0 | passes |
+| Held in one direction | 5 of 34, all five for S2 | 5 to 13 agrees with 10 of 39 | agrees, at the low edge |
+
+The registered rule needs both intervals to pass, and the P interval does not. The mechanism is visible in the
+counts: 29 of 34 pairs flipped and count as ties, and all five held pairs went the same way, so no bootstrap
+resample over 17 outline chapters can put a held pair on S1's side and the percentile interval cannot reach 0.5.
+Five of five in one direction has a two-sided sign probability of 1 in 16, and in the second and third judgings the
+same chapters' held pairs split 3 to 1 and 3 to 2 with P intervals containing 0.5 (0.529 [0.471, 0.588], 0.515
+[0.471, 0.559]). None of that changes the registered outcome, which is decided by the first judging alone. What
+it does show is a property of the null as written: at this tie share, an A/A whose few held pairs happen to fall
+one way fails the P test without any difference between the arms, so a future registration should test the null
+on the held pairs (a sign test, or an interval on held pairs only) rather than on P with ties as halves.
+
+**Lever outputs, recorded and not read.** The registration says no lever reading is made when the null fails, so no
+class is assigned to either lever. The analyzer's first-judging outputs are kept beside the null's for the record:
+
+| Compare (old → new) | Runs | P(new over old) | Rubric difference | Held |
+|---|---|---|---|---|
+| S1 → V | 49080595159, 49110867689, 49127831320 | 0.544 [0.456, 0.618] | 0.013 [−0.015, 0.040] | 9 of 34 |
+| S2 → V | 49096055676, 49112236271, 49129528667 | 0.515 [0.426, 0.618] | 0.029 [−0.015, 0.074] | 11 of 34 |
+| S1 → N | 49097378850, 49113947451, 49131004560 | 0.588 [0.485, 0.691] | −0.019 [−0.046, 0.005] | 12 of 34 |
+| S2 → N | 49098488932, 49115479239, 49132845367 | 0.544 [0.471, 0.618] | 0.008 [−0.021, 0.035] | 9 of 34 |
+
+Every one of these eight intervals contains 0.5 or 0. That is stated so nobody has to infer it, and it is not a
+reading: had the null passed, both levers would have classed as "no difference detectable at this size", which the
+registration already said is not evidence that a lever is harmless.
+
+**Second and third judgings, as registered (descriptive).** Per pair, Sonnet's outcome is held for one side, held
+for the other, or flipped. Outcomes from the same chapters judged three times:
+
+| Compare | Same outcome in all three | Held in first judging | Of those, same in second | Of those, opposite in second | Held the same way in all three | Held by majority (first judging's held count) |
+|---|---|---|---|---|---|---|
+| S1 with S2 | 26 of 34 | 5 | 2 | 0 | 2 | 2 (5) |
+| S1 with V | 24 of 34 | 9 | 7 | 0 | 4 | 10 (9) |
+| S2 with V | 24 of 34 | 11 | 7 | 1 | 6 | 8 (11) |
+| S1 with N | 20 of 34 | 12 | 9 | 0 | 5 | 11 (12) |
+| S2 with N | 22 of 34 | 9 | 5 | 0 | 4 | 8 (9) |
+| All | 116 of 170 | 46 | 30 | 1 | 21 | 39 (46) |
+
+One pair in S1 with N had three different outcomes and has no majority. Across 170 pairs and three judgings, only
+two pairs were ever held in both directions. So a held answer is very rarely reversed on re-judging; about a third
+of first-judging held answers decay to a flip, and roughly as many flipped pairs become held, which leaves the held
+count by majority close to the first judging's. Held answers belong to the chapters far more than to the judge's
+draw, but a single judging's held set is noisy at its edges. The two S1-with-S2 pairs held in all three judgings
+are both Wuthering chapters (replicate 1 position 2, replicate 2 position 5), both for S2; the first of them is
+also held against S1 by V and by N in every judging, which points to one weak S1 chapter rather than to a
+difference between the arms.
+
+**The paid development row, second pass** (Dracula and Frankenstein run 49167105279, Wuthering run 49171410914),
+is in `docs/scoreboard.md` beside the first. Same writer, same judge; the code is later (b98f712 against ecf6243
+and 1820a68), and every pass draws a fresh outline, so each pass plans a different chapter. Most steps land within
+0.1 of the first pass. Two do not: Dracula's attribution (0.43, then 0.53) and Frankenstein's prose (0.57, then
+0.16). Frankenstein's second-pass chapter planned an unnamed stranger into its first scene, the judge capped three
+of four scenes on cast fidelity (the first pass capped one), and the score fell with those caps. One pass of the prose step is one planned chapter, so a 0.4 swing between passes is
+the band to read beside any single prose score.
+
+### Conduct notes
+- **The queue stalled three times** for session-worker restarts (about 3 hours on 2026-12-13 morning, 70 minutes
+  that evening, 80 minutes overnight). Runs execute on Actions; none was lost or dispatched twice.
+- **The writing runs cost $49 against $68 estimated**, which funded the third judging; that amendment was written
+  and merged before any judged outcome was read.
+- **The analyzer was run once per registered comparison** on the first judging, and once per comparison on each
+  re-judging from its own directory (re-judgings share a batch id with the first, so they cannot be analysed
+  together).
+- **Spend.** The fourth extension cost $90.12: writing $48.91, first judging $10.62, second $10.67, third $10.66
+  (experiment, $80.86 together), and the development row's second pass $9.25 (release). December's ledger stands at
+  about $176.9 of the $197 month: experiment $115.34 of $125, release $27.41 of $32, gate $29.87 of $30,
+  calibration $4.36 of $5. The holdout pass was not run; it needs `EVAL_CLAUDE_LINES`, which is the owner's.
+
+### What follows
+1. **The null's test needs rewriting before it gates anything.** P with ties as halves and a percentile bootstrap
+   fails an A/A whenever its few held pairs fall one way. The next registration should test the null on held pairs
+   (a sign test on held pairs, or an exact interval for their split) and keep the rubric interval as the second
+   test.
+2. **Same-code held rates now number four independent draws** (10 of 39 earlier; 5 of 34 here in the first
+   judging, 4 and 5 of 34 in the re-judgings). At about one held pair in seven to one in four, a 34-pair preference
+   compare on Claude-written chapters cannot separate levers of the size wave 22 asked about; the rubric difference,
+   whose intervals here run about ±0.03 to ±0.045, is the reading to register first.
+3. Wave 22's question (which wave 18 lever lost E4's preference) stays open on the paid writer.
 
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;

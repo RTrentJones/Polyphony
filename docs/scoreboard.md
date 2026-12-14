@@ -110,6 +110,25 @@ rows ran at later commits of `main` than the tag, so the holdout and development
 | revise | 0.80 | 0.85 | 0.77 | 0.82 | 0.87 |
 | attribution | step error | step error | 0.43 | 0.70 | 0.70 |
 
+The same development rows a second time (2026-12-14, SPEC-99's fourth extension: Dracula and Frankenstein run
+49167105279, Wuthering run 49171410914, $9.25 together, at b98f712). Same writer and judge as the first pass; each
+pass draws its own outline, so the prose step judges a different planned chapter each time. First pass; second pass:
+
+| step | Dracula (dev) | Frankenstein (dev) | Wuthering (dev) |
+|---|---|---|---|
+| extraction (cast F1) | 0.52; 0.64 | 0.70; 0.70 | 0.67; 0.65 |
+| ingestion (voices grounded) | 0.67; 0.65 | 0.67; 0.77 | 0.67; 0.65 |
+| retrieval (voice separation) | 0.82; 0.82 | 0.81; 0.81 | 0.50; 0.50 |
+| outline | 0.68; 0.67 | 0.77; 0.71 | 0.74; 0.73 |
+| continuity (planted errors found) | 1.00; 1.00 | 1.00; 1.00 | 1.00; 1.00 |
+| prose (one planned chapter) | 0.78; 0.74 | 0.57; 0.16 | 0.74; 0.77 |
+| revise | 0.77; 0.76 | 0.82; 0.73 | 0.87; 0.84 |
+| attribution | 0.43; 0.53 | 0.70; 0.67 | 0.70; 0.70 |
+
+Frankenstein's second-pass prose chapter planned an unnamed stranger into its first scene, and the judge capped
+three of its four scenes on cast fidelity (one in the first pass). A single prose score on this row moves by as
+much as 0.4 between passes.
+
 The free writer's holdout row again, two passes (run 48477593489, $1.10), beside the first row's single pass:
 
 | step | holdout-a: 2026-11-28, then two passes | holdout-b: 2026-11-28, then two passes |
