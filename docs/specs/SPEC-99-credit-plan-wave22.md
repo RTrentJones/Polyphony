@@ -645,6 +645,17 @@ what the second gives. The registered statistics above are computed from the fir
 
 **The release row is descriptive** and goes into `docs/scoreboard.md` beside the first pass.
 
+**Amendment (2026-12-13, with all twelve writing runs finished and one compare in six still to run; costs, run
+conclusions and chapter counts read, no judged outcome read).** The writing runs cost $49 against the $68 estimated,
+so the plan projects to about $81 and would leave some $19 of the raised experiment line unused. It goes to a
+**third judging** of all fifteen compares (compare only, about $11), dispatched after everything above. Registered:
+per pair, the outcome in each of three judgings and the majority outcome (a pair with three different outcomes has
+none). Reported per compare: pairs with one outcome in all three, and the held count by majority beside the
+first judging's. As in the second extension, every registered statistic above is computed from the first judging
+only; the second and third describe how much of a held answer is the judge's draw. Frankenstein wrote 10 of 12
+chapters in each of its four runs (the unwritable third chapter, once per replicate), and Wuthering and Dracula 12
+of 12 in the runs read so far.
+
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;
 `judge=strict` may run `arms_compare` or `calibration_answers` alone. Runs publish to the `eval-results` branch under
