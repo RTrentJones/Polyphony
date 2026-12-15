@@ -129,6 +129,20 @@ Frankenstein's second-pass prose chapter planned an unnamed stranger into its fi
 three of its four scenes on cast fidelity (one in the first pass). A single prose score on this row moves by as
 much as 0.4 between passes.
 
+Wuthering a third time (2026-12-15, SPEC-99's fifth extension, run 49443574226, $3.50, at deb0511). First; second;
+third pass:
+
+| step | Wuthering (dev) |
+|---|---|
+| extraction (cast F1) | 0.67; 0.65; 0.69 |
+| ingestion (voices grounded) | 0.67; 0.65; 0.65 |
+| retrieval (voice separation) | 0.50; 0.50; 0.50 |
+| outline | 0.74; 0.73; 0.62 |
+| continuity (planted errors found) | 1.00; 1.00; 1.00 |
+| prose (one planned chapter) | 0.74; 0.77; 0.76 |
+| revise | 0.87; 0.84; 0.79 |
+| attribution | 0.70; 0.70; 0.65 |
+
 The free writer's holdout row again, two passes (run 48477593489, $1.10), beside the first row's single pass:
 
 | step | holdout-a: 2026-11-28, then two passes | holdout-b: 2026-11-28, then two passes |
