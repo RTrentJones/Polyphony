@@ -45,3 +45,17 @@ Runs in each cell are Frankenstein, Wuthering, Dracula. The chapters were writte
 49073891744, 49075591505, 49077311905 (Frankenstein S1, S2, V, N), 49099988902, 49102391483, 49104759228,
 49107193516 (Wuthering) and 49116815873, 49119264607, 49121686072, 49124000149 (Dracula). The null failed its
 registered test, so the lever files are kept and not read (SPEC-99, "Result: the fourth extension").
+
+## Fifth extension (2026-12-15)
+
+Three files, produced the same way after the fifth extension's last run had finished. S3 is the third shipped-code
+draw of Wuthering, written at deb0511 (identical application tree) by run 49439713405.
+
+| File | Compare runs read | Registered as |
+|---|---|---|
+| `ext5-350a49a-deb0511.json` | 49447408732 | S1 with S3 (Wuthering) |
+| `ext5-56a9549-deb0511.json` | 49450224810 | S2 with S3 (Wuthering) |
+| `ext5-j4-350a49a-56a9549.json` | 49453263904, 49455447178, 49457227368 | S1 with S2, fourth judging (descriptive) |
+
+The registered held-pairs sign test is computed from the per-pair `judges.sonnet.outcome` fields of these reports
+and of the fourth extension's first-judging S1-with-S2 reports, and tabulated in SPEC-99.

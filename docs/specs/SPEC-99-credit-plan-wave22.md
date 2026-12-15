@@ -2,7 +2,7 @@
 **Depends on**: SPEC-95 (E4), SPEC-96 and SPEC-97 (wave 21's chapters and results), SPEC-98 (tiers, P2's judge table, the
 candidate gate). **Directed** by the user on 2026-11-28: "I have a budget of $98 on Claude platform to use by December
 15. Help me create a plan to use that most effectively here". **Status**: wave 22 is analysed (Result, 2026-12-01)
-and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension). The third extension is analysed too (Result: the third extension). The fourth extension (2026-12-13) is analysed too (Result: the fourth extension): its null failed, so no lever reading was made. A fifth extension (2026-12-15) is registered.
+and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension). The third extension is analysed too (Result: the third extension). The fourth extension (2026-12-13) is analysed too (Result: the fourth extension): its null failed, so no lever reading was made. The fifth extension (2026-12-15) is analysed (Result: the fifth extension): the held-pairs null is consistent, narrowly.
 
 ## Why
 E4 found Sonnet preferring wave 17's chapters to wave 18's about 3 times in 10. Wave 21 could not say which wave 18
@@ -785,6 +785,64 @@ outcome per pair; reported: pairs with one outcome in all four, and the held cou
 four; otherwise none).
 
 **The release row is descriptive** and goes into `docs/scoreboard.md` beside the first two passes.
+
+## Result (2026-12-15): the fifth extension
+
+Seven runs, every one concluded successfully, all dispatched from one commit of `main` (deb0511; the registration,
+pull request 109, merged after the last run). Analyzer outputs are in `docs/specs/results/credit-push/` (`ext5-*`).
+
+**Held-pairs null: consistent, narrowly.** First judgings of the four same-code compares, each held pair counted for
+the later-labelled arm (`--new`) or the earlier (`--old`):
+
+| Compare | Runs | Pairs | Held for `--new` | Held for `--old` | Flipped |
+|---|---|---|---|---|---|
+| S1 with S2, Frankenstein | 49079109073 | 10 | 2 | 0 | 8 |
+| S1 with S2, Wuthering | 49109583016 | 12 | 2 | 0 | 10 |
+| S1 with S2, Dracula | 49126436726 | 12 | 1 | 0 | 11 |
+| S1 with S3, Wuthering | 49447408732 | 12 | 3 | 1 | 8 |
+| S2 with S3, Wuthering | 49450224810 | 12 | 1 | 1 | 10 |
+| Pooled | | 58 | 9 | 2 | 47 |
+
+The exact two-sided sign test on 9 against 2 gives p = 0.065, which is at least 0.05, so the null is **consistent**
+as registered. It is close to the line, and the lean is in one direction: across these compares the later-labelled
+arm took nine of eleven held pairs. The registration said the pooled pairs share chapters, so this is a check of the
+instrument, and it passes. Whether something in the compare favours the arm passed second (`--new` is the second
+entry of `from_runs` in every one of these runs) is not tested here; the fourth extension's second and third
+judgings of S1 with S2 split their held pairs 3 to 1 and 3 to 2 for S2 on the same chapters, which does not separate
+an order effect from two strong S2 chapters.
+
+Reported beside it, as registered and unread for any class:
+
+| Compare | Held | Agrees with 10 of 39 (1 to 6 of 12) | P(S3 over the other) | Rubric difference (S3 − other) |
+|---|---|---|---|---|
+| S1 with S3 | 4 of 12 | yes | 0.583 [0.500, 0.667] | 0.018 [−0.015, 0.050] |
+| S2 with S3 | 2 of 12 | yes | 0.500 [0.375, 0.625] | −0.001 [−0.042, 0.038] |
+
+**Fourth judging of S1 with S2** (runs 49453263904, 49455447178, 49457227368): P(S2 over S1) 0.544 [0.471, 0.632],
+11 of 34 held, rubric difference −0.013 [−0.053, 0.030]. Over four judgings, 20 of 34 pairs had one outcome every
+time (all twenty flipped every time); by majority (three of four), 2 are held, both for S2, 29 flipped, and 3 have no
+majority. The two held by majority are the two Wuthering chapters held in all three earlier judgings, and they are
+held in the fourth as well. No pair was ever held in both directions across the four.
+
+**The Wuthering development row, third pass** (run 49443574226, at deb0511) is in `docs/scoreboard.md` beside the
+first two. Retrieval (0.50) and continuity (1.00) are identical in all three passes; prose reads 0.74, 0.77 and 0.76
+with no scene capped; extraction, ingestion and attribution stay within 0.05 of the other passes. Outline (0.74,
+0.73, then 0.62) and revise (0.87, 0.84, then 0.79) are the widest.
+
+### Conduct notes
+- **One registration error was corrected before any judging ran.** Review of pull request 109 pointed out that the
+  agreement band was written for 24 pairs while each compare has 12; the band was corrected to 1 to 6 of 12 while
+  the first writing run was still in progress.
+- **Spend.** The fifth extension cost $11.64: experiment $8.14 (writing $4.59, five compares $3.55), release $3.50.
+  December's ledger stands at about $188.5 of the $197 month: experiment $123.48 of $125, release $30.91 of $32, gate
+  $29.87 of $30, calibration $4.36 of $5. What is left on each line is below the cost of any registered unit of work.
+
+### What follows
+1. The held-pairs sign test replaces P with ties as halves as the A/A check in the next registration. Its first
+   use passed at p = 0.065, which is close enough to the line that the next A/A should be registered to test the
+   presentation order too: swap which run is passed second in half the compares.
+2. Same-code held rates now stand at 10 of 39, 5 of 34, 4 of 12 and 2 of 12 in first judgings: 21 of 97 pooled, about
+   one in five.
 
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;
