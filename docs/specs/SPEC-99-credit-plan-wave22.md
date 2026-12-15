@@ -2,7 +2,7 @@
 **Depends on**: SPEC-95 (E4), SPEC-96 and SPEC-97 (wave 21's chapters and results), SPEC-98 (tiers, P2's judge table, the
 candidate gate). **Directed** by the user on 2026-11-28: "I have a budget of $98 on Claude platform to use by December
 15. Help me create a plan to use that most effectively here". **Status**: wave 22 is analysed (Result, 2026-12-01)
-and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension). The third extension is analysed too (Result: the third extension). The fourth extension (2026-12-13) is analysed too (Result: the fourth extension): its null failed, so no lever reading was made.
+and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension). The third extension is analysed too (Result: the third extension). The fourth extension (2026-12-13) is analysed too (Result: the fourth extension): its null failed, so no lever reading was made. A fifth extension (2026-12-15) is registered.
 
 ## Why
 E4 found Sonnet preferring wave 17's chapters to wave 18's about 3 times in 10. Wave 21 could not say which wave 18
@@ -750,6 +750,41 @@ the band to read beside any single prose score.
    compare on Claude-written chapters cannot separate levers of the size wave 22 asked about; the rubric difference,
    whose intervals here run about ±0.03 to ±0.045, is the reading to register first.
 3. Wave 22's question (which wave 18 lever lost E4's preference) stays open on the paid writer.
+
+## Fifth extension (2026-12-15, directed by the user: "Spend remaining credit")
+
+Written before any of these runs exists. After the fourth extension, December's lines hold about $9.66 (experiment)
+and $4.59 (release), and the credit window closes on 2026-12-16. The fourth extension's first follow-up is to test
+the A/A null on held pairs rather than on P with ties as halves; this spends the experiment line on more same-code
+pairs for that test, and the release line on a third pass of one development row. No lever is read here, and
+nothing below revisits the fourth extension's registered outcome.
+
+| Work | Line | Estimate | What it answers |
+|---|---|---|---|
+| Wuthering written a third time by the shipped code (S3), six chapters at two replicates from the frozen outline 41125885372 | experiment | $4.55 | Chapters for the two compares below |
+| Compares S1 with S3 and S2 with S3 (Wuthering), Sonnet in both orders | experiment | $1.50 | 24 more same-code pairs |
+| The three S1-with-S2 compares judged a fourth time | experiment | $2.20 | A fourth draw of the fourth extension's per-pair table |
+| The Claude-written Wuthering development row a third time | release | $3.55 | A three-pass band for one development row |
+
+**Label.** S3 is written at deb0511 (today's `main`), whose application tree (`app`, `alembic`, `alembic.ini`,
+`requirements.txt`) is identical to 350a49a's, checked by hash. Every run carries a per-run cap below its line's
+remainder, and all are dispatched from one commit of `main`.
+
+**Held-pairs null, registered.** Over the first judgings of four same-code compares (the fourth extension's three
+S1-with-S2 compares, and S1 with S3 and S2 with S3 here), each pair held in both orders is counted for the
+later-labelled arm (`--new`) or the earlier (`--old`). Test: an exact two-sided sign test on the pooled held pairs.
+The null is **consistent** if p is at least 0.05 and **rejected** otherwise. Stated now: the four compares share
+chapters (S1, S2 and S3 each appear twice), so the pooled held pairs are not independent and the test is a check of
+the instrument, not of any code. Reported beside it: the held count of S1 with S3 and of S2 with S3, each set
+against the reference 10 of 39 (each compare has 12 pairs, six chapters at two replicates; a count agrees if it
+lies in 1 to 6 of 12, the central 90 percent of a binomial at 10/39; corrected before any judging ran, after review
+pointed out that the first text applied a 24-pair band to each compare), and each of those two compares' P and rubric-mean difference with their intervals, unread for any class.
+
+**Fourth judging, registered.** The fourth extension's per-pair table for S1 with S2 is extended by a fourth
+outcome per pair; reported: pairs with one outcome in all four, and the held count by majority (at least three of
+four; otherwise none).
+
+**The release row is descriptive** and goes into `docs/scoreboard.md` beside the first two passes.
 
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;
