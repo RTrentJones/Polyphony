@@ -776,8 +776,9 @@ later-labelled arm (`--new`) or the earlier (`--old`). Test: an exact two-sided 
 The null is **consistent** if p is at least 0.05 and **rejected** otherwise. Stated now: the four compares share
 chapters (S1, S2 and S3 each appear twice), so the pooled held pairs are not independent and the test is a check of
 the instrument, not of any code. Reported beside it: the held count of S1 with S3 and of S2 with S3, each set
-against the reference 10 of 39 (it agrees if it lies in 3 to 10 of 24, the central 90 percent of a binomial at
-10/39), and each of those two compares' P and rubric-mean difference with their intervals, unread for any class.
+against the reference 10 of 39 (each compare has 12 pairs, six chapters at two replicates; a count agrees if it
+lies in 1 to 6 of 12, the central 90 percent of a binomial at 10/39; corrected before any judging ran, after review
+pointed out that the first text applied a 24-pair band to each compare), and each of those two compares' P and rubric-mean difference with their intervals, unread for any class.
 
 **Fourth judging, registered.** The fourth extension's per-pair table for S1 with S2 is extended by a fourth
 outcome per pair; reported: pairs with one outcome in all four, and the held count by majority (at least three of
