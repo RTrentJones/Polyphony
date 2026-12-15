@@ -820,7 +820,7 @@ Reported beside it, as registered and unread for any class:
 
 **Fourth judging of S1 with S2** (runs 49453263904, 49455447178, 49457227368): P(S2 over S1) 0.544 [0.471, 0.632],
 11 of 34 held, rubric difference −0.013 [−0.053, 0.030]. Over four judgings, 20 of 34 pairs had one outcome every
-time (all twenty flipped every time); by majority (three of four), 2 are held, both for S2, 29 flipped, and 3 have no
+time (18 flipped every time and 2 were held for S2 every time); by majority (three of four), 2 are held, both for S2, 29 flipped, and 3 have no
 majority. The two held by majority are the two Wuthering chapters held in all three earlier judgings, and they are
 held in the fourth as well. No pair was ever held in both directions across the four.
 
