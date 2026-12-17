@@ -590,7 +590,12 @@ def test_claude_generate_yes_keeps_claude_yes_meaning(tmp_path):
 def test_claude_generate_no_wires_the_judge_but_not_the_writer(tmp_path):
     code, _, env = _claude_step(tmp_path, "no")
     assert code == 0
-    assert env == {"ANTHROPIC_API_KEY": "sk-test", "MONTHLY_COST_CEILING_USD": "4.50"}
+    # The continuity check stays on the default provider too (BRD R7.10).
+    assert env == {
+        "ANTHROPIC_API_KEY": "sk-test",
+        "MONTHLY_COST_CEILING_USD": "4.50",
+        "CLAUDE_PURPOSES": "",
+    }
     code, out, env = _claude_step(tmp_path, "maybe")
     assert code == 1 and not env and "::error::claude_generate" in out
 
