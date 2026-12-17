@@ -855,7 +855,9 @@ the second extension.
 now also chooses per call: a purpose listed in `CLAUDE_PURPOSES` (unset means `continuity`) goes to Anthropic for
 every author when `ANTHROPIC_API_KEY` is set (`provider_for_call` in `app/llm/providers.py`), and without the key it
 stays where it was. The checker uses the default Claude model, the one the Dec 10 run measured. The continuity
-report's recorded model and the check's cost estimate follow the same rule. No other purpose moves. BRD R7.10.
+report's recorded model and the check's cost estimate follow the same rule. A staged outline's check against its sources
+calls the same checker, so it moves too, and the outline estimate prices that call on Claude and its stages on the
+author's provider. No other purpose moves. BRD R7.10.
 
 **Evidence it rests on.** Five passes on `cel` with the checker on Claude found five of five planted contradictions
 each time, including the one no free model found in 14 draws (Result, 2026-12-10). Ten calls cost $0.62. The same

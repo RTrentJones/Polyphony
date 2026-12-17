@@ -43,6 +43,10 @@ class Estimate:
     output_tokens: int
     degraded_from: Optional[str] = None
     notes: list[str] = field(default_factory=list)
+    # The share of the tokens spent by the continuity checker, which may run
+    # on a different provider from the author's (BRD R7.10).
+    continuity_input_tokens: int = 0
+    continuity_output_tokens: int = 0
 
     @property
     def tokens(self) -> int:
@@ -169,11 +173,15 @@ def outline(*, canon_chars: int, source_chars: int, staged: bool = True) -> Esti
     tokens_out = (
         _OUTLINE_OUT["skeleton"] + _OUTLINE_OUT["chapters"] + 4 * _OUTLINE_OUT["beats"]
     ) // 2
+    check_in = check_out = 0
     if source_chars:
         calls += 1  # the outline in, at most what its stages wrote
-        tokens_in += estimate_tokens(source_chars) + tokens_out + 800
-        tokens_out += _CONTINUITY_OUT // 3
-    est = Estimate("outline", "staged", calls, tokens_in, tokens_out)
+        check_in = estimate_tokens(source_chars) + tokens_out + 800
+        check_out = _CONTINUITY_OUT // 3
+    est = Estimate(
+        "outline", "staged", calls, tokens_in + check_in, tokens_out + check_out
+    )
+    est.continuity_input_tokens, est.continuity_output_tokens = check_in, check_out
     est.notes.append(
         "If a principal character is missing, the chapters and beats are "
         "regenerated once (up to 5 more calls)."
@@ -240,6 +248,21 @@ async def requests_left_today(
     return max(0, ceiling - used)
 
 
+async def _priced(user_id: UUID, est: Estimate, provider, model) -> Optional[float]:
+    """The estimate's price, with the continuity checker's share priced on the
+    provider that call is routed to (an outline's source check goes to Claude
+    under BRD R7.10 while the stages run on the author's provider)."""
+    from app.llm.providers import provider_for_call
+
+    c_in, c_out = est.continuity_input_tokens, est.continuity_output_tokens
+    check = await provider_for_call(user_id, "continuity") if c_in or c_out else None
+    if check is None or check is provider:
+        return _usd(est.input_tokens, est.output_tokens, provider, model)
+    rest = _usd(est.input_tokens - c_in, est.output_tokens - c_out, provider, model)
+    paid = _usd(c_in, c_out, check)
+    return None if rest is None or paid is None else round(rest + paid, 4)
+
+
 async def assess(db: AsyncSession, user_id: UUID, est: Estimate, model=None) -> dict:
     """The estimate plus what the author can afford, and whether it is allowed."""
     from app.llm.providers import provider_for_call
@@ -248,7 +271,7 @@ async def assess(db: AsyncSession, user_id: UUID, est: Estimate, model=None) -> 
     remaining = await remaining_budget_24h(db, user_id)
     requests = await requests_left_today(model, provider)
     out = est.as_dict()
-    out["usd"] = _usd(est.input_tokens, est.output_tokens, provider, model)
+    out["usd"] = await _priced(user_id, est, provider, model)
     out["remaining_tokens_24h"] = remaining
     out["remaining_requests_today"] = requests
     out["share_of_remaining"] = round(est.tokens / remaining, 4) if remaining else None
