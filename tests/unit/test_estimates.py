@@ -218,3 +218,29 @@ async def test_active_jobs_list_is_owner_scoped(
     r = await client.get("/api/v1/jobs", headers=auth_headers)
     assert r.status_code == 200 and len(r.json()["jobs"]) == 1
     assert r.json()["jobs"][0]["status"] == "queued"
+
+
+@pytest.mark.asyncio
+async def test_the_outline_source_check_is_priced_on_its_own_provider(monkeypatch):
+    """(F) BRD R7.10: an outline's source check goes to the continuity
+    checker's provider, so the estimate prices that call there and the stages
+    on the author's provider."""
+    from app.llm import providers
+
+    author, checker = object(), object()
+
+    async def routed(user_id, purpose=""):
+        return checker if purpose == "continuity" else author
+
+    def usd(tokens_in, tokens_out, provider=None, model=None):
+        return (tokens_in + tokens_out) * (10 if provider is checker else 1)
+
+    monkeypatch.setattr(providers, "provider_for_call", routed)
+    monkeypatch.setattr(estimates, "_usd", usd)
+    est = estimates.outline(canon_chars=20_000, source_chars=40_000)
+    check = est.continuity_input_tokens + est.continuity_output_tokens
+    assert check > 10_000
+    priced = await estimates._priced(None, est, author, None)
+    assert priced == (est.tokens - check) + 10 * check
+    bare = estimates.outline(canon_chars=20_000, source_chars=0)
+    assert await estimates._priced(None, bare, author, None) == bare.tokens

@@ -2,7 +2,7 @@
 **Depends on**: SPEC-95 (E4), SPEC-96 and SPEC-97 (wave 21's chapters and results), SPEC-98 (tiers, P2's judge table, the
 candidate gate). **Directed** by the user on 2026-11-28: "I have a budget of $98 on Claude platform to use by December
 15. Help me create a plan to use that most effectively here". **Status**: wave 22 is analysed (Result, 2026-12-01)
-and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension). The third extension is analysed too (Result: the third extension). The fourth extension (2026-12-13) is analysed too (Result: the fourth extension): its null failed, so no lever reading was made. The fifth extension (2026-12-15) is analysed (Result: the fifth extension): the held-pairs null is consistent, narrowly.
+and the credit push is analysed (Result, 2026-12-10), as is its second extension (Result: the second extension). The third extension is analysed too (Result: the third extension). The fourth extension (2026-12-13) is analysed too (Result: the fourth extension): its null failed, so no lever reading was made. The fifth extension (2026-12-15) is analysed (Result: the fifth extension): the held-pairs null is consistent, narrowly. The continuity check was routed to Claude on 2026-12-17 (Decision, below).
 
 ## Why
 E4 found Sonnet preferring wave 17's chapters to wave 18's about 3 times in 10. Wave 21 could not say which wave 18
@@ -843,6 +843,35 @@ with no scene capped; extraction, ingestion and attribution stay within 0.05 of 
    presentation order too: swap which run is passed second in half the compares.
 2. Same-code held rates now stand at 10 of 39, 5 of 34, 4 of 12 and 2 of 12 in first judgings: 21 of 97 pooled, about
    one in five.
+
+## Decision (2026-12-17): the continuity check runs on Claude
+
+Directed by the owner: "Please route the continuity check to Claude, the option your Dec 10 run on cel tested (run
+48486113846, about $0.06 a call), knowing it keeps charging after the credit lapses on Dec 15 ... This covers the
+continuity checker's model only." This closes the routing item left open in "What follows" of the credit push and of
+the second extension.
+
+**What changed.** The app chose a provider per author (R7.9): only authors in `ANTHROPIC_USERS` reached Claude. It
+now also chooses per call: a purpose listed in `CLAUDE_PURPOSES` (unset means `continuity`) goes to Anthropic for
+every author when `ANTHROPIC_API_KEY` is set (`provider_for_call` in `app/llm/providers.py`), and without the key it
+stays where it was. The checker uses the default Claude model, the one the Dec 10 run measured. The continuity
+report's recorded model and the check's cost estimate follow the same rule. A staged outline's check against its sources
+calls the same checker, so it moves too, and the outline estimate prices that call on Claude and its stages on the
+author's provider. No other purpose moves. BRD R7.10.
+
+**Evidence it rests on.** Five passes on `cel` with the checker on Claude found five of five planted contradictions
+each time, including the one no free model found in 14 draws (Result, 2026-12-10). Ten calls cost $0.62. The same
+passes raised three findings on the control text in every pass; whether the control truly disagrees with the canon
+is not adjudicated, so the checker on Claude may report findings an author judges spurious.
+
+**Cost and limits.** About $0.06 a call, one call per 2,500 words checked, so a 25,000-word book costs about $0.60 a
+full check. It is charged at list price once the credit lapses, and `MONTHLY_COST_CEILING_USD` is the cap that holds
+it, as for R7.9 authors. The model can be moved back without a code change by setting `CLAUDE_PURPOSES` blank.
+
+**Evals.** Push and gate runs carry no key, so their continuity step stays on the free default and the gate's
+measurement does not move. A `claude=yes` run that writes with Claude already checked continuity on Claude. A
+`claude=yes` run that only judges (`claude_generate=no`) sets `CLAUDE_PURPOSES` blank, so its continuity check stays
+free as before.
 
 ## What is built
 `arms_compare` (`evals/chapters/arms.py`) and its analyzer (`evals/chapters/arms_analyze.py`) implement the above;

@@ -447,6 +447,10 @@ jobs:
             if [ "$GENERATE" = "yes" ]; then
               echo "ANTHROPIC_USERS=@polyphony.eval"
               echo "EVAL_MODEL_LABEL=claude-opus-5-5"
+            else
+              # Claude only judges: the continuity check, which the app routes to Claude for
+              # every author when the key is set (CLAUDE_PURPOSES), stays on the default provider.
+              echo "CLAUDE_PURPOSES="
             fi
           } >> "$GITHUB_ENV"
           echo "Claude writes: $GENERATE" | tee -a "$GITHUB_STEP_SUMMARY"

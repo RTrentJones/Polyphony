@@ -90,7 +90,8 @@ in one string joined by an ellipsis, which stands nowhere in the text. The match
 passage by passage, treats single and double quotation marks alike, and credits a quote on a passage the ground
 truth declares as the other side when the detail names the planted replacement. Re-graded from their stored
 findings, wave 11's five draws read 4, 4, 4, 4, 4, which is the hand reading; the recorded values above stand
-as graded at the time. The checker's model routing is unchanged and still open.
+as graded at the time. The checker's model routing was decided on 2026-12-17: the owner routed it to Claude
+(BRD R7.10, SPEC-99).
 
 
 ## 2026-12-10 — the paid writer beside the free one (SPEC-99, the credit push)
@@ -205,7 +206,7 @@ the canon summary does not put them in, and a timeline faster than the synopsis 
 two more. They are consistent enough that the control text may really disagree with the canon summary; if so the
 free models' silence on it was a miss, not a clean bill. Reading the control against the canon is the next step,
 and it is not done here. At about $0.06 a call, routing continuity to the paid model is affordable per chapter;
-the decision is the owner's.
+the owner made that decision on 2026-12-17 (BRD R7.10).
 
 ## 2026-12-10 — the free writer on the development books (SPEC-99, second extension)
 
