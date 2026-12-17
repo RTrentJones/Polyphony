@@ -162,3 +162,46 @@ async def test_a_claude_author_has_no_daily_cap_and_no_gemini_rpd(listed, monkey
     assert await budget._user_limit(listed) == 0
     monkeypatch.setattr(settings, "LLM_MAX_RPD", 10)
     assert effective_rpd(CLAUDE, "claude-opus-5-5") is None
+
+
+async def test_the_continuity_check_goes_to_claude_for_every_author(monkeypatch):
+    """SPEC-99 (2026-12-17): the owner routed the continuity check to Claude.
+    A purpose in CLAUDE_PURPOSES (default "continuity") is served by Anthropic
+    whoever the author is, when the key is set; every other purpose, and every
+    purpose without the key, stays on the author's provider."""
+    author = uuid4()  # not listed in ANTHROPIC_USERS
+    monkeypatch.delenv("ANTHROPIC_USERS", raising=False)
+    monkeypatch.delenv("CLAUDE_PURPOSES", raising=False)
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "sk-ant-test")
+    assert (await providers.provider_for_call(author, "continuity")).id == "anthropic"
+    assert (await providers.provider_for_call(None, "continuity")).id == "anthropic"
+    for purpose in ("beat_prose", "extraction_map", "revise", ""):
+        got = await providers.provider_for_call(author, purpose)
+        assert got.id == settings.LLM_PROVIDER, purpose
+    monkeypatch.setenv("CLAUDE_PURPOSES", "")  # blank: nothing is routed
+    assert (await providers.provider_for_call(author, "continuity")).id == (
+        settings.LLM_PROVIDER
+    )
+    monkeypatch.setenv("CLAUDE_PURPOSES", " continuity , revise ")
+    assert (await providers.provider_for_call(author, "revise")).id == "anthropic"
+    monkeypatch.delenv("CLAUDE_PURPOSES")
+    monkeypatch.delenv("ANTHROPIC_API_KEY")  # no key: the author's provider
+    assert (await providers.provider_for_call(author, "continuity")).id == (
+        settings.LLM_PROVIDER
+    )
+
+
+async def test_the_router_sends_a_continuity_call_to_claude(listed, monkeypatch):
+    author = uuid4()
+    monkeypatch.setitem(providers._emails, author, "them@example.com")  # unlisted
+    monkeypatch.delenv("CLAUDE_PURPOSES", raising=False)
+    router, create, _ = await _claude(listed, monkeypatch, _reply(text="ok"))
+    free = AsyncMock()
+    router._clients[settings.LLM_PROVIDER].generate = free
+    got = await router.generate(
+        MSGS, user_id=author, purpose="continuity", model="not-a-claude-model"
+    )
+    assert got.text == "ok" and create.await_count == 1 and free.await_count == 0
+    assert create.await_args.kwargs["model"] == providers.resolve_model(CLAUDE, False)
+    await router.generate(MSGS, user_id=author, purpose="beat_prose")
+    assert free.await_count == 1 and create.await_count == 1

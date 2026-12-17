@@ -242,9 +242,9 @@ async def requests_left_today(
 
 async def assess(db: AsyncSession, user_id: UUID, est: Estimate, model=None) -> dict:
     """The estimate plus what the author can afford, and whether it is allowed."""
-    from app.llm.providers import provider_for
+    from app.llm.providers import provider_for_call
 
-    provider = await provider_for(user_id)
+    provider = await provider_for_call(user_id, est.action)
     remaining = await remaining_budget_24h(db, user_id)
     requests = await requests_left_today(model, provider)
     out = est.as_dict()

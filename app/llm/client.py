@@ -4,7 +4,7 @@ The single entry point every feature uses: `get_llm_client().generate(...)`.
 One `openai.AsyncOpenAI` client per provider (parameterized by base_url), or
 the native `anthropic` client for kind "anthropic", wrapped with the provider
 pacer, retry + circuit breaker, Prometheus counters, and per-user usage rows in
-`api_usage`. Each call goes to its author's provider (`provider_for`).
+`api_usage`. Each call goes to its provider (`provider_for_call`).
 """
 
 import time
@@ -47,8 +47,9 @@ from .providers import (
     Provider,
     active_provider,
     provider_api_key,
-    provider_for,
+    provider_for_call,
     resolve_model,
+    selectable,
 )
 
 logger = setup_logging("llm.client")
@@ -450,7 +451,8 @@ def _retry_after_seconds(error: Exception) -> Optional[float]:
 
 
 class LLMRouter:
-    """The app's client: each call goes to its author's provider (provider_for),
+    """The app's client: each call goes to its provider (provider_for_call: a
+    purpose routed to Claude, else the author's provider, provider_for),
     one LLMClient per provider. The deployment's provider is built up front so a
     missing key still fails at startup."""
 
@@ -462,7 +464,9 @@ class LLMRouter:
     async def generate(
         self, messages: list[dict], *, user_id: Optional[UUID] = None, **kwargs
     ) -> GenResult:
-        provider = await provider_for(user_id)
+        provider = await provider_for_call(user_id, kwargs.get("purpose", ""))
+        if kwargs.get("model") and kwargs["model"] not in selectable(provider):
+            kwargs["model"] = None  # a model the routed provider does not offer
         if provider.id not in self._clients:
             self._clients[provider.id] = LLMClient(provider)
         return await self._clients[provider.id].generate(

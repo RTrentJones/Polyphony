@@ -273,6 +273,25 @@ async def provider_for(user_id: Optional[UUID]) -> Provider:
     return anthropic if listed else active_provider()
 
 
+def claude_purposes() -> set[str]:
+    """Call purposes served by Anthropic for every author (SPEC-99, 2026-12-17:
+    the owner routed the continuity check to Claude). `CLAUDE_PURPOSES` is a
+    comma-separated list of purposes; unset means "continuity", blank means none.
+    Read per call, never cached at import."""
+    raw = os.getenv("CLAUDE_PURPOSES", "continuity")
+    return {p.strip() for p in raw.split(",") if p.strip()}
+
+
+async def provider_for_call(user_id: Optional[UUID], purpose: str = "") -> Provider:
+    """The provider that serves one call: Anthropic for a purpose in
+    claude_purposes() when its key is set, else the author's (provider_for).
+    Without the key a routed purpose stays on the author's provider."""
+    anthropic = PROVIDERS["anthropic"]
+    if purpose and purpose in claude_purposes() and provider_api_key(anthropic):
+        return anthropic
+    return await provider_for(user_id)
+
+
 ModelChoice = Annotated[
     Optional[str], AfterValidator(_job_model), Field(validate_default=True)
 ]
